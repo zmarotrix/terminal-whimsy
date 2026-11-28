@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T13:03:27Z",
+ "updated": "2026-11-28T20:57:10Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,97 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "World of Warcraft: Forever Players Need to Circle December 9 on Their Calendars",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd0lOMVRGcmc4Z3FyY25LUXRXQ2RvU05tZUVNSG9jenFYZFR2QWxaRnpCb3Btb01tMUI5NnEwUjV4UVdJZjRoQ2hTcnJ2RjBGR2RaeVRSck50VUxDS1NESmx4RXZXenE5SHdITTN1Z2pjaHZTZm9wd2p4QV91WHktTVkxVDFTUWIydW9JT00zLWxJcFFKcmo1dFMzZk5RbW4ycWljT3lSWEs0MW9pVmwyNDNB?oc=5",
+   "date": "2026-11-28T20:12:23Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "OpenCritic",
+   "icon": "inv_misc_spyglass_03",
+   "id": "b3905fe7e5",
+   "first": "2026-11-28T20:12:23Z",
+   "last": "2026-11-28T20:12:23Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
+   "date": "2026-11-28T19:02:15Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "7a73b4bb42",
+   "first": "2026-11-28T19:02:15Z",
+   "last": "2026-11-28T19:02:15Z",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "rogue"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW: Forever's First Patch Will Bring Back What Players Missed Most",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLXFvT01UQWtDb1ZrbHdmQVM2VWxmRFlHVWlqcDd2anVwbnNWcG9KMGNNSVV5bFpVaEc1UXN4TmJWXzlETTQ3cG1xWE5iQ3VXdk55MGIwMWNfbUxHMnc2MGlBMVdXUEkzbjJNQkxldko3bWxhdG5zdlA2cDVHaUxJWg?oc=5",
+   "date": "2026-11-28T18:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Yahoo Tech",
+   "icon": "inv_misc_spyglass_03",
+   "id": "ba0bb75019",
+   "first": "2026-11-28T18:00:00Z",
+   "last": "2026-11-28T18:00:00Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever Drowned City: Entrance, Bosses and Boots",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tNGUyNlkydmZZWXlLc3M1VG1VdlhwRDBxVFB5V1Y5Vi1aRFl6eWk0ZlNuMUNFRkV3YWxuOHpXRGl4N3dsVjdQenNySlNFOTFFMkV0UmU0Yl8xem9USi1VbHdSdG5pcXdCOXc5UjRn?oc=5",
+   "date": "2026-11-28T17:29:33Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "space4games",
+   "icon": "inv_misc_spyglass_03",
+   "id": "7563b1ad0c",
+   "first": "2026-11-28T17:29:33Z",
+   "last": "2026-11-28T17:29:33Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Dire Maul Tribute Chest Rewards Reduced When Resetting Bosses in WoW: Forever",
+   "url": "https://www.wowhead.com/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever",
+   "date": "2026-11-28T15:43:54Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "In WoW: Forever, the Dire Maul Tribute run has changed, with the Tribute Chest dropping less loot for specific actions during the run. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "120aa01eef",
+   "first": "2026-11-28T15:43:54Z",
+   "last": "2026-11-28T15:43:54Z",
+   "tags": [
+    "items"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "World of Warcraft: Forever Players Can Officially Get Huge Upgrades With Secret Quest",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdjFZdVJDMFRJZ2o2NklxcDhscHJ2VTJsazlHVVdnQWgyczNLZnhpRzlQcXRkaVl1TVJOa1p2dnFneGxlR2pIcnBZd0IwVTU4ZUpZY1RuZmV1b2hWWV9KM0NxTXVnVkFrYjZUN1BJaGdxekFXMXd6N2RablZEbnIxY0lKQ2RkVm1YOG8tY3RXYTlRTUl1aGQ2dXhWc0I0clBaM2toQ05XNUlLRk5TQVh1MFRpd09Fbzc1b2c?oc=5",
@@ -63,8 +154,8 @@
    "first": "2026-11-27T20:12:17Z",
    "last": "2026-11-27T20:12:17Z",
    "tags": [
-    "economy",
-    "classes"
+    "classes",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -84,8 +175,8 @@
    "last": "2026-11-27T19:57:12Z",
    "tags": [
     "classes",
-    "leveling",
-    "items"
+    "items",
+    "leveling"
    ],
    "classes": [
     "paladin"
@@ -95,7 +186,7 @@
    "also": []
   },
   {
-   "title": "8 gaming upgrades I’d actually buy for World of Warcraft: Forever, with Black Friday deals up to 46% off",
+   "title": "World of Warcraft: Forever is here, and these 8 gaming upgrades are already up to 46% off",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUHdzM0lLWFpPa0lrLTFscFRaWHpQb3Q1X2dSYVVJbXhUclF5M2JJVGltMER1VklBMUJVWU5RWlFUSEZqeTZ5dXZFRFpsVlJ2VzlOWDhYZnBQQWRkcWd5aDNfdVdldXgxSjVweEYxd0hXNTQ3RDBFTjkyTjA1aUkzXzBUckt6cGQtS1hUeERMZkd6Y2VlT19yMHBmUUhCcURHb2VTZlpQanhQb0JXenNkRG9CeC1JbWZXdFQtWmtna1lXalVoQWFETHZyQXd2Q3QxQTY2WGxtQnFoSmZLM1Z3MzloMWU1UQ?oc=5",
    "date": "2026-11-27T19:11:33Z",
    "label": "press",
@@ -234,25 +325,56 @@
    "also": []
   },
   {
-   "title": "WoW Forever News: Lockbox Change, World Buffs and Druid Talents",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84NGNpdjAzbFROQ0JCblpXYTA4clV2c2JUT2t4YXVwVGR5N2M5TTBGWWhfRHc5WmRPY2tJSGxRMzFBWHA3T3N0QnZlNU41WTZrVkhsajBTeUtpa0tKX3BOTGNBeDJ2S1pUcjBFV0RDU2tPQQ?oc=5",
-   "date": "2026-11-27T09:43:06Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "space4games",
-   "icon": "inv_misc_spyglass_03",
-   "id": "2190283072",
-   "first": "2026-11-27T09:43:06Z",
+   "title": "Balance Druid Adjustments - November 25",
+   "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007/1",
+   "date": "2026-11-25T18:32:04.328000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance. Classes Druid Improved Wrath is now renamed Starlight Wrath. Starlight Wrath also reduces the cast time of…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "8fd5406c17",
+   "first": "2026-11-25T18:32:04.328000Z",
    "last": "2026-11-27T09:43:06Z",
    "tags": [
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [
     "druid"
    ],
-   "n": 1,
-   "official": false,
-   "also": []
+   "n": 5,
+   "official": true,
+   "also": [
+    {
+     "title": "Balance Druid Talent Changes Now Live in WoW: Forever - 10% Damage Buff While in Moonkin Form",
+     "url": "https://www.wowhead.com/news=383992/balance-druid-talent-changes-now-live-buffs-to-moonkin-form",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-11-25T18:33:57Z"
+    },
+    {
+     "title": "Balance Druid Adjustments in WoW: Forever - November 25",
+     "url": "https://www.mmo-champion.com/content/14722-Balance-Druid-Adjustments-in-WoW-Forever-November-25",
+     "source": "MMO-Champion",
+     "label": "press",
+     "date": "2026-11-25T18:39:00Z"
+    },
+    {
+     "title": "Balance Druid Receives Surprise Update",
+     "url": "https://www.warcrafttavern.com/forever/news/balance-druid-receives-surprise-update/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-11-25T18:44:58Z"
+    },
+    {
+     "title": "WoW Forever News: Lockbox Change, World Buffs and Druid Talents",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84NGNpdjAzbFROQ0JCblpXYTA4clV2c2JUT2t4YXVwVGR5N2M5TTBGWWhfRHc5WmRPY2tJSGxRMzFBWHA3T3N0QnZlNU41WTZrVkhsajBTeUtpa0tKX3BOTGNBeDJ2S1pUcjBFV0RDU2tPQQ?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-11-27T09:43:06Z"
+    }
+   ]
   },
   {
    "title": "WoW Forever vs Classic: What Is Actually New",
@@ -399,147 +521,42 @@
    "also": []
   },
   {
-   "title": "WoW Forever Raid Locations: How To Get To Every Raid",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8teVBIOC0tYWpzTDc1cFVvQ3FYNVdMUzdhT1paT2FXLXRLcmN1QVR5bDJ1VnNyNU42LURCc0J6MWpBMWU1S0Z0Z1hFQm00WV9ObnJjcUpoM1JVZTJERXJYRzRzY2t4Z01rV0JPdjd6STV3MThpbTM1T3NFS2VuOE0?oc=5",
-   "date": "2026-11-26T16:09:06Z",
+   "title": "Mage Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mOV9qTTlvdElKanp4TkNBQ0lvZVhsc2w1TG44WjN2aVQ5MUZuc2dQMEpucHFkWUc3YkJnanVncmh1cTg5ckRWRzQzandSTWh0RXF5Uk11bWRkUmYyVjRxY1J2N2wxZ05xd2NTTUdn?oc=5",
+   "date": "2026-11-26T18:56:08Z",
    "label": "press",
    "source": "Google News",
-   "who": "Hotspawn",
+   "who": "Mobalytics",
    "icon": "inv_misc_spyglass_03",
-   "id": "3a687ad87f",
-   "first": "2026-11-26T16:09:06Z",
-   "last": "2026-11-26T16:09:06Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW Forever Balance Druid Changes: Starfire Improvements And Moonkin Hits Harder",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcG1PdnVaOFhPLWw4TmkzZXZQMWdDV2VVaE1tWHRvcWFBMl9LZU1pRmFWclpKaHZRVU54Z0VsSGp6dElsaVZHbDREZmpwNklLbEtaVjJZNFZRNnJrMHRqbDNPQnVPTV9Ybl9GSWE2OWZkVExGQ1Q0WG9KNTFUVF91X3p5YzYzTkpxSnpRT3ZsWnNWUmM?oc=5",
-   "date": "2026-11-26T16:09:06Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Hotspawn",
-   "icon": "inv_misc_spyglass_03",
-   "id": "16e247f0c2",
-   "first": "2026-11-26T16:09:06Z",
-   "last": "2026-11-26T16:09:06Z",
-   "tags": [],
-   "classes": [
-    "druid"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever – Legacy Talents Explained",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMDVjc0I1TGNvbXZ4aVpiR21UUnFQOC1xRHB5dHlpRDFjdWlRWTljMmcxNnhhMDlycWZ4M3B3Q3RUVTFmZjBPMTlZT0FOQm4ySTNmTjBaeTIyR1NvSUR5R2Ewa3RiOURDVWF4V2NRVW54a1Y5SVlrN3d2eVNJZTk1SkpoWjFXRkRJZDQ4?oc=5",
-   "date": "2026-11-26T16:00:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "VICE",
-   "icon": "inv_misc_spyglass_03",
-   "id": "1577184768",
-   "first": "2026-11-26T16:00:00Z",
-   "last": "2026-11-26T16:00:00Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "I could never play WoW Forever without an MMO mouse, and this Razer Naga squeaker is now 43% off for Black Friday",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWUJfUHN5ZWRsVXM0bHZZWlZFZ1BOeDhsV013clMxNGNFN3Uxem9xSXQweE9JZVhIWVdvSVQ4MDJDcWI1UXctcGZ6Z2ZtdExCU1pGN2RhU3lqSGh3NUFtYzRmS2MwdUYtcDlPQmhZTllYd29xWXF0b1ZJYkJpVUFjck9WeEhIWmN3UUlnNTVGRTR3WjRVRHJjYXMzZW5IcXh6QXhROTctbUk4TDhPNWJKMEg3XzhlcVRkc1ZxdnU4dmI1MlMtNnF2TVZJbFp6VlQxZTR5S3Z1TEt1bElzZEwyWTAwb2lVU3pyVWZPSzRR?oc=5",
-   "date": "2026-11-26T13:59:19Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "PC Gamer",
-   "icon": "inv_misc_spyglass_03",
-   "id": "23703d31c6",
-   "first": "2026-11-26T13:59:19Z",
-   "last": "2026-11-26T13:59:19Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Balance Druid Adjustments - November 25",
-   "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007/1",
-   "date": "2026-11-25T18:32:04.328000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance. Classes Druid Improved Wrath is now renamed Starlight Wrath. Starlight Wrath also reduces the cast time of…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "8fd5406c17",
-   "first": "2026-11-25T18:32:04.328000Z",
-   "last": "2026-11-26T13:50:46Z",
+   "id": "9a8d6dfccc",
+   "first": "2026-11-26T18:56:08Z",
+   "last": "2026-11-26T18:56:08Z",
    "tags": [
     "classes",
-    "leveling",
-    "hotfix"
+    "leveling"
    ],
    "classes": [
-    "druid"
+    "mage"
    ],
-   "n": 5,
-   "official": true,
-   "also": [
-    {
-     "title": "Balance Druid Talent Changes Now Live in WoW: Forever - 10% Damage Buff While in Moonkin Form",
-     "url": "https://www.wowhead.com/news=383992/balance-druid-talent-changes-now-live-buffs-to-moonkin-form",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-25T18:33:57Z"
-    },
-    {
-     "title": "Balance Druid Adjustments in WoW: Forever - November 25",
-     "url": "https://www.mmo-champion.com/content/14722-Balance-Druid-Adjustments-in-WoW-Forever-November-25",
-     "source": "MMO-Champion",
-     "label": "press",
-     "date": "2026-11-25T18:39:00Z"
-    },
-    {
-     "title": "Balance Druid Receives Surprise Update",
-     "url": "https://www.warcrafttavern.com/forever/news/balance-druid-receives-surprise-update/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-11-25T18:44:58Z"
-    },
-    {
-     "title": "November 25 Hotfix Updates Balance Druid Talents for World of Warcraft: Forever",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYnZJMDBCdEoxUHptYV9lcWZIS0o4YkFKOTVPX3VzNlExeEZaYV85d0VfMVN2bWVsOGNmaW9MV3JoZTBSZ0tPbzlHUndGajBnRjM2U1dqQW4tVGpWZllWVXhYQnR3Y2VtOEdNZ1czQ1VzeFBSQVV3R3RZcFZtNXRPTTlEQzVRUXBMcWNCcg?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-11-26T13:50:46Z"
-    }
-   ]
+   "n": 1,
+   "official": false,
+   "also": []
   },
   {
-   "title": "World of Warcraft: Forever's Worst Spec Officially Gets Buffs and Free Respec",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXFyRnRVVFAzYmhGX1dkZ2lkaWRqdTdCM0ZsOUJOMVJvdHY0R2RxemdEd04wdl9mazhkY09iaFQ3ZmVMc01hdmppalJsak9jZDVtOV9hRWhoekNXSG1lZUpjV3pmTHlVci1NUmVIbjRnbklQblNrN0otdjBXSnU3OGcxWUxqZlE4YjdqcVU4UDF6MFV3TUJPVzlLVW1oWTF6cVlPMFIwNFI1blVaQ2c?oc=5",
-   "date": "2026-11-26T12:21:37Z",
+   "title": "Survival Hunter | Staedt - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80M0taYUxrUHVPZzFtYy1OanE3UnhuaFlldHBlZ1JfbkEyYU9VSEUxTE5fOU9va2dqOHkwc1Y4UG1hMVFidmdHT19mWmVsMzJPUlRNR3d3WnRzTjhaYkZSUjN3eUt5RkZBQVZocHlkX3ZLNFJjZ2VOSktja3Y?oc=5",
+   "date": "2026-11-26T18:03:59Z",
    "label": "press",
    "source": "Google News",
-   "who": "OpenCritic",
+   "who": "Mobalytics",
    "icon": "inv_misc_spyglass_03",
-   "id": "64cc2bf96b",
-   "first": "2026-11-26T12:21:37Z",
-   "last": "2026-11-26T12:21:37Z",
-   "tags": [
-    "classes"
+   "id": "a7775a7537",
+   "first": "2026-11-26T18:03:59Z",
+   "last": "2026-11-26T18:03:59Z",
+   "tags": [],
+   "classes": [
+    "hunter"
    ],
-   "classes": [],
    "n": 1,
    "official": false,
    "also": []
@@ -554,7 +571,7 @@
    "icon": "inv_misc_book_09",
    "id": "cd51e2194c",
    "first": "2026-11-25T23:11:07Z",
-   "last": "2026-11-26T11:37:33Z",
+   "last": "2026-11-26T16:58:20Z",
    "tags": [
     "pvp"
    ],
@@ -563,26 +580,28 @@
    "official": false,
    "also": [
     {
-     "title": "Blizzard Changes Alterac in World of Warcraft Forever to Combat Reputation Farming",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVkNVNzJKb1dWQUVFeXJ4YUZSLVZQYWVyUkVCU09WeWpsMGRPVjdLQ25zTHY1ZUhvcG12QzBQSENMQlJwNTBWUWZpWE1MWV82ZThNeDlFTUlYby1GSHc5ZDBiQ3BDTEJ6NjJPdmZhUENVVjZBeGpYd0lXSzFvTF9yZzAwOEc0bWpMREF0MHV2UVY2U3ZuVGVmMkY5aTFoSXhoMVJLS3p1eV9YZHRhTUtQbTF0NXhJRE5h?oc=5",
+     "title": "Blizzard steps in as World of Warcraft: Forever fans exploit Alterac Valley for reputation – but PvP players think it's a little too late",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTTJROXRiZUhnbjFiemxVVjRwMmw0aUI3bEdRXzZ3dFJycEE4N1R6OFhncU01bDRnWE0zakhXT1ZCQTBKRUJGV0xfcjhFMHZ0NUpBWWdHTk1iWnpibWVuNHRzNGU1LW9wTmVKSHkyZVhLZ1M3MEdKUFlTcXpDUUlzczR4bG9yeHNnMkh3WkxWV1hadnBMVXJHdHpyNGdPVG5raVBuV0M0a3BUSk9ta19TbjVJci0tYmZWQ09ET1lHMXFodlhuY3BrLXA3WTB2ZEgyUlp3VFFvZ1dGRGxFYW03RVpoakVSeEwyMkZFZ2NlUE9FWEtZQUNrWEdBaXdBWG5RYlhCeExNR2w2anI5YVlmbnlUTQ?oc=5",
      "source": "Google News",
      "label": "press",
-     "date": "2026-11-26T11:37:33Z"
+     "date": "2026-11-26T16:58:20Z"
     }
    ]
   },
   {
-   "title": "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRkRGbWp4UmdFQlRwb1NfSWdxbTh5TFAyV1FsLTJqYUFLZy1KcWxjX2lNMEFFTGxUU1ZENV9nX3poUEE5ajlfRGdOMU9keTJYLV94cXJPaVF2dk9ETEY3R25oNG5BbUdzOG91bjkzaG1hVUVKOTVKWURldkt2Qzh5c3llR3ZvZmNwMXFCbktIbzNqMVZkWHFfMWc3bFZNMFFyNWdibENvOW9MTmVUVDM4YW5zQUZnMTJPcWtNdWhRbDdmNkc1S3VjN2duMWJuSVRhVEE?oc=5",
-   "date": "2026-11-26T11:11:17Z",
+   "title": "WoW Forever Raid Locations: How To Get To Every Raid",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8teVBIOC0tYWpzTDc1cFVvQ3FYNVdMUzdhT1paT2FXLXRLcmN1QVR5bDJ1VnNyNU42LURCc0J6MWpBMWU1S0Z0Z1hFQm00WV9ObnJjcUpoM1JVZTJERXJYRzRzY2t4Z01rV0JPdjd6STV3MThpbTM1T3NFS2VuOE0?oc=5",
+   "date": "2026-11-26T16:09:06Z",
    "label": "press",
    "source": "Google News",
-   "who": "PC Gamer",
+   "who": "Hotspawn",
    "icon": "inv_misc_spyglass_03",
-   "id": "a66cd53203",
-   "first": "2026-11-26T11:11:17Z",
-   "last": "2026-11-26T11:11:17Z",
-   "tags": [],
+   "id": "3a687ad87f",
+   "first": "2026-11-26T16:09:06Z",
+   "last": "2026-11-26T16:09:06Z",
+   "tags": [
+    "raids"
+   ],
    "classes": [],
    "n": 1,
    "official": false,
@@ -640,9 +659,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "story",
+    "items",
     "business",
-    "items"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -684,8 +703,8 @@
    ],
    "classes": [
     "druid",
-    "warlock",
-    "mage"
+    "mage",
+    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -873,8 +892,8 @@
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "items",
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -902,8 +921,8 @@
    "last": "2026-11-24T02:10:52Z",
    "tags": [
     "classes",
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1110,8 +1129,8 @@
    "first": "2026-11-23T01:00:37Z",
    "last": "2026-11-23T01:00:37Z",
    "tags": [
-    "economy",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1277,8 +1296,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T19:00:55Z",
    "tags": [
-    "realms",
     "ui",
+    "realms",
     "hotfix"
    ],
    "classes": [],
@@ -1306,9 +1325,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "story",
     "classes",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1430,8 +1449,8 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-20T00:42:07Z",
    "tags": [
-    "story",
     "items",
+    "story",
     "leveling"
    ],
    "classes": [],
@@ -1517,8 +1536,8 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T19:19:21Z",
    "tags": [
-    "story",
     "items",
+    "story",
     "raids"
    ],
    "classes": [],
@@ -1547,8 +1566,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1626,8 +1645,8 @@
    "first": "2026-11-19T17:24:03Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "story",
     "classes",
+    "story",
     "items"
    ],
    "classes": [],
@@ -1662,8 +1681,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:15:00Z",
    "tags": [
-    "story",
-    "classes"
+    "classes",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2129,10 +2148,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "items",
     "classes",
-    "professions",
-    "hotfix"
+    "items",
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2171,8 +2190,8 @@
    "first": "2026-11-17T02:23:22Z",
    "last": "2026-11-17T02:23:22Z",
    "tags": [
-    "items",
     "classes",
+    "items",
     "leveling",
     "hotfix"
    ],
@@ -2602,8 +2621,8 @@
    "first": "2026-11-15T19:00:00Z",
    "last": "2026-11-15T19:00:00Z",
    "tags": [
-    "economy",
-    "business"
+    "business",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2655,25 +2674,6 @@
    ]
   },
   {
-   "title": "Dungeon Mobs Now Grant Zero Experience When Highest Player is 13 Levels Above the Creature in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383883/dungeon-mobs-now-grant-zero-experience-when-highest-player-is-13-levels-above",
-   "date": "2026-11-15T01:20:35Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "In a brand-new change, dungeon mobs will now grant zero experience when the highest-level player is more than 12 levels above the creature, instead of when the mob is grey! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "7c0b31e889",
-   "first": "2026-11-15T01:20:35Z",
-   "last": "2026-11-15T01:20:35Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Player-Level Dungeon XP Adjustment - November 14",
    "url": "https://us.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-november-14/2416343/1",
    "date": "2026-11-15T01:18:23.191000Z",
@@ -2683,8 +2683,8 @@
    "who": "Kaivax (Community Manager)",
    "icon": "inv_scroll_03",
    "id": "f87c0b1c9f",
-   "first": "2026-11-14T16:16:46Z",
-   "last": "2026-11-15T01:18:23.191000Z",
+   "first": "2026-11-14T19:25:06Z",
+   "last": "2026-11-15T01:20:35Z",
    "tags": [
     "leveling",
     "hotfix"
@@ -2694,18 +2694,18 @@
    "official": true,
    "also": [
     {
-     "title": "Dungeon Mobs Grant Zero Experience if Trivial to Anyone in Party in WoW: Forever",
-     "url": "https://www.wowhead.com/news=383880/dungeon-mobs-grant-zero-experience-if-trivial-to-anyone-in-party",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-14T16:16:46Z"
-    },
-    {
      "title": "WoW Forever Players Reporting Dungeons Giving No Exp After Recent Change",
      "url": "https://www.warcrafttavern.com/forever/news/wow-forever-players-reporting-dungeons-giving-no-exp-after-recent-change/",
      "source": "Warcraft Tavern",
      "label": "press",
      "date": "2026-11-14T19:25:06Z"
+    },
+    {
+     "title": "Dungeon Mobs Now Grant Zero Experience When Highest Player is 13 Levels Above the Creature in WoW: Forever",
+     "url": "https://www.wowhead.com/news=383883/dungeon-mobs-now-grant-zero-experience-when-highest-player-is-13-levels-above",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-11-15T01:20:35Z"
     }
    ]
   },
@@ -2769,8 +2769,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2863,8 +2863,8 @@
    "last": "2026-11-13T18:31:00Z",
    "tags": [
     "story",
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -3015,8 +3015,8 @@
    "first": "2026-11-10T21:56:33Z",
    "last": "2026-11-10T21:56:33Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -3036,8 +3036,8 @@
    "first": "2026-11-10T21:56:23.698000Z",
    "last": "2026-11-10T21:56:33.192000Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 3,
@@ -3205,8 +3205,8 @@
    "last": "2026-11-07T01:07:59.018000Z",
    "tags": [
     "classes",
-    "hotfix",
-    "ui"
+    "ui",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3639,6 +3639,67 @@
  ],
  "items": [
   {
+   "title": "World of Warcraft: Forever Players Need to Circle December 9 on Their Calendars",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd0lOMVRGcmc4Z3FyY25LUXRXQ2RvU05tZUVNSG9jenFYZFR2QWxaRnpCb3Btb01tMUI5NnEwUjV4UVdJZjRoQ2hTcnJ2RjBGR2RaeVRSck50VUxDS1NESmx4RXZXenE5SHdITTN1Z2pjaHZTZm9wd2p4QV91WHktTVkxVDFTUWIydW9JT00zLWxJcFFKcmo1dFMzZk5RbW4ycWljT3lSWEs0MW9pVmwyNDNB?oc=5",
+   "date": "2026-11-28T20:12:23Z",
+   "who": "OpenCritic",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
+   "date": "2026-11-28T19:02:15Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "rogue"
+   ]
+  },
+  {
+   "title": "WoW: Forever's First Patch Will Bring Back What Players Missed Most",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLXFvT01UQWtDb1ZrbHdmQVM2VWxmRFlHVWlqcDd2anVwbnNWcG9KMGNNSVV5bFpVaEc1UXN4TmJWXzlETTQ3cG1xWE5iQ3VXdk55MGIwMWNfbUxHMnc2MGlBMVdXUEkzbjJNQkxldko3bWxhdG5zdlA2cDVHaUxJWg?oc=5",
+   "date": "2026-11-28T18:00:00Z",
+   "who": "Yahoo Tech",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "WoW Forever Drowned City: Entrance, Bosses and Boots",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tNGUyNlkydmZZWXlLc3M1VG1VdlhwRDBxVFB5V1Y5Vi1aRFl6eWk0ZlNuMUNFRkV3YWxuOHpXRGl4N3dsVjdQenNySlNFOTFFMkV0UmU0Yl8xem9USi1VbHdSdG5pcXdCOXc5UjRn?oc=5",
+   "date": "2026-11-28T17:29:33Z",
+   "who": "space4games",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Dire Maul Tribute Chest Rewards Reduced When Resetting Bosses in WoW: Forever",
+   "url": "https://www.wowhead.com/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever",
+   "date": "2026-11-28T15:43:54Z",
+   "summary": "In WoW: Forever, the Dire Maul Tribute run has changed, with the Tribute Chest dropping less loot for specific actions during the run. Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "items"
+   ],
+   "classes": []
+  },
+  {
    "title": "World of Warcraft: Forever Players Can Officially Get Huge Upgrades With Secret Quest",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdjFZdVJDMFRJZ2o2NklxcDhscHJ2VTJsazlHVVdnQWgyczNLZnhpRzlQcXRkaVl1TVJOa1p2dnFneGxlR2pIcnBZd0IwVTU4ZUpZY1RuZmV1b2hWWV9KM0NxTXVnVkFrYjZUN1BJaGdxekFXMXd6N2RablZEbnIxY0lKQ2RkVm1YOG8tY3RXYTlRTUl1aGQ2dXhWc0I0clBaM2toQ05XNUlLRk5TQVh1MFRpd09Fbzc1b2c?oc=5",
    "date": "2026-11-28T12:22:23Z",
@@ -3695,7 +3756,7 @@
    ]
   },
   {
-   "title": "8 gaming upgrades I’d actually buy for World of Warcraft: Forever, with Black Friday deals up to 46% off",
+   "title": "World of Warcraft: Forever is here, and these 8 gaming upgrades are already up to 46% off",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUHdzM0lLWFpPa0lrLTFscFRaWHpQb3Q1X2dSYVVJbXhUclF5M2JJVGltMER1VklBMUJVWU5RWlFUSEZqeTZ5dXZFRFpsVlJ2VzlOWDhYZnBQQWRkcWd5aDNfdVdldXgxSjVweEYxd0hXNTQ3RDBFTjkyTjA1aUkzXzBUckt6cGQtS1hUeERMZkd6Y2VlT19yMHBmUUhCcURHb2VTZlpQanhQb0JXenNkRG9CeC1JbWZXdFQtWmtna1lXalVoQWFETHZyQXd2Q3QxQTY2WGxtQnFoSmZLM1Z3MzloMWU1UQ?oc=5",
    "date": "2026-11-27T19:11:33Z",
    "who": "Windows Central",
@@ -3876,6 +3937,48 @@
    "classes": []
   },
   {
+   "title": "Mage Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mOV9qTTlvdElKanp4TkNBQ0lvZVhsc2w1TG44WjN2aVQ5MUZuc2dQMEpucHFkWUc3YkJnanVncmh1cTg5ckRWRzQzandSTWh0RXF5Uk11bWRkUmYyVjRxY1J2N2wxZ05xd2NTTUdn?oc=5",
+   "date": "2026-11-26T18:56:08Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "mage"
+   ]
+  },
+  {
+   "title": "Survival Hunter | Staedt - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80M0taYUxrUHVPZzFtYy1OanE3UnhuaFlldHBlZ1JfbkEyYU9VSEUxTE5fOU9va2dqOHkwc1Y4UG1hMVFidmdHT19mWmVsMzJPUlRNR3d3WnRzTjhaYkZSUjN3eUt5RkZBQVZocHlkX3ZLNFJjZ2VOSktja3Y?oc=5",
+   "date": "2026-11-26T18:03:59Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "hunter"
+   ]
+  },
+  {
+   "title": "Blizzard steps in as World of Warcraft: Forever fans exploit Alterac Valley for reputation – but PvP players think it's a little too late",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTTJROXRiZUhnbjFiemxVVjRwMmw0aUI3bEdRXzZ3dFJycEE4N1R6OFhncU01bDRnWE0zakhXT1ZCQTBKRUJGV0xfcjhFMHZ0NUpBWWdHTk1iWnpibWVuNHRzNGU1LW9wTmVKSHkyZVhLZ1M3MEdKUFlTcXpDUUlzczR4bG9yeHNnMkh3WkxWV1hadnBMVXJHdHpyNGdPVG5raVBuV0M0a3BUSk9ta19TbjVJci0tYmZWQ09ET1lHMXFodlhuY3BrLXA3WTB2ZEgyUlp3VFFvZ1dGRGxFYW03RVpoakVSeEwyMkZFZ2NlUE9FWEtZQUNrWEdBaXdBWG5RYlhCeExNR2w2anI5YVlmbnlUTQ?oc=5",
+   "date": "2026-11-26T16:58:20Z",
+   "who": "GamesRadar+",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "pvp"
+   ],
+   "classes": []
+  },
+  {
    "title": "WoW Forever Raid Locations: How To Get To Every Raid",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8teVBIOC0tYWpzTDc1cFVvQ3FYNVdMUzdhT1paT2FXLXRLcmN1QVR5bDJ1VnNyNU42LURCc0J6MWpBMWU1S0Z0Z1hFQm00WV9ObnJjcUpoM1JVZTJERXJYRzRzY2t4Z01rV0JPdjd6STV3MThpbTM1T3NFS2VuOE0?oc=5",
    "date": "2026-11-26T16:09:06Z",
@@ -3886,96 +3989,6 @@
    "tags": [
     "raids"
    ],
-   "classes": []
-  },
-  {
-   "title": "WoW Forever Balance Druid Changes: Starfire Improvements And Moonkin Hits Harder",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcG1PdnVaOFhPLWw4TmkzZXZQMWdDV2VVaE1tWHRvcWFBMl9LZU1pRmFWclpKaHZRVU54Z0VsSGp6dElsaVZHbDREZmpwNklLbEtaVjJZNFZRNnJrMHRqbDNPQnVPTV9Ybl9GSWE2OWZkVExGQ1Q0WG9KNTFUVF91X3p5YzYzTkpxSnpRT3ZsWnNWUmM?oc=5",
-   "date": "2026-11-26T16:09:06Z",
-   "who": "Hotspawn",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "druid"
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever – Legacy Talents Explained",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMDVjc0I1TGNvbXZ4aVpiR21UUnFQOC1xRHB5dHlpRDFjdWlRWTljMmcxNnhhMDlycWZ4M3B3Q3RUVTFmZjBPMTlZT0FOQm4ySTNmTjBaeTIyR1NvSUR5R2Ewa3RiOURDVWF4V2NRVW54a1Y5SVlrN3d2eVNJZTk1SkpoWjFXRkRJZDQ4?oc=5",
-   "date": "2026-11-26T16:00:00Z",
-   "who": "VICE",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "I could never play WoW Forever without an MMO mouse, and this Razer Naga squeaker is now 43% off for Black Friday",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWUJfUHN5ZWRsVXM0bHZZWlZFZ1BOeDhsV013clMxNGNFN3Uxem9xSXQweE9JZVhIWVdvSVQ4MDJDcWI1UXctcGZ6Z2ZtdExCU1pGN2RhU3lqSGh3NUFtYzRmS2MwdUYtcDlPQmhZTllYd29xWXF0b1ZJYkJpVUFjck9WeEhIWmN3UUlnNTVGRTR3WjRVRHJjYXMzZW5IcXh6QXhROTctbUk4TDhPNWJKMEg3XzhlcVRkc1ZxdnU4dmI1MlMtNnF2TVZJbFp6VlQxZTR5S3Z1TEt1bElzZEwyWTAwb2lVU3pyVWZPSzRR?oc=5",
-   "date": "2026-11-26T13:59:19Z",
-   "who": "PC Gamer",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "November 25 Hotfix Updates Balance Druid Talents for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYnZJMDBCdEoxUHptYV9lcWZIS0o4YkFKOTVPX3VzNlExeEZaYV85d0VfMVN2bWVsOGNmaW9MV3JoZTBSZ0tPbzlHUndGajBnRjM2U1dqQW4tVGpWZllWVXhYQnR3Y2VtOEdNZ1czQ1VzeFBSQVV3R3RZcFZtNXRPTTlEQzVRUXBMcWNCcg?oc=5",
-   "date": "2026-11-26T13:50:46Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "hotfix",
-    "classes"
-   ],
-   "classes": [
-    "druid"
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever's Worst Spec Officially Gets Buffs and Free Respec",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXFyRnRVVFAzYmhGX1dkZ2lkaWRqdTdCM0ZsOUJOMVJvdHY0R2RxemdEd04wdl9mazhkY09iaFQ3ZmVMc01hdmppalJsak9jZDVtOV9hRWhoekNXSG1lZUpjV3pmTHlVci1NUmVIbjRnbklQblNrN0otdjBXSnU3OGcxWUxqZlE4YjdqcVU4UDF6MFV3TUJPVzlLVW1oWTF6cVlPMFIwNFI1blVaQ2c?oc=5",
-   "date": "2026-11-26T12:21:37Z",
-   "who": "OpenCritic",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Blizzard Changes Alterac in World of Warcraft Forever to Combat Reputation Farming",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVkNVNzJKb1dWQUVFeXJ4YUZSLVZQYWVyUkVCU09WeWpsMGRPVjdLQ25zTHY1ZUhvcG12QzBQSENMQlJwNTBWUWZpWE1MWV82ZThNeDlFTUlYby1GSHc5ZDBiQ3BDTEJ6NjJPdmZhUENVVjZBeGpYd0lXSzFvTF9yZzAwOEc0bWpMREF0MHV2UVY2U3ZuVGVmMkY5aTFoSXhoMVJLS3p1eV9YZHRhTUtQbTF0NXhJRE5h?oc=5",
-   "date": "2026-11-26T11:37:33Z",
-   "who": "GameGPU",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "pvp"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRkRGbWp4UmdFQlRwb1NfSWdxbTh5TFAyV1FsLTJqYUFLZy1KcWxjX2lNMEFFTGxUU1ZENV9nX3poUEE5ajlfRGdOMU9keTJYLV94cXJPaVF2dk9ETEY3R25oNG5BbUdzOG91bjkzaG1hVUVKOTVKWURldkt2Qzh5c3llR3ZvZmNwMXFCbktIbzNqMVZkWHFfMWc3bFZNMFFyNWdibENvOW9MTmVUVDM4YW5zQUZnMTJPcWtNdWhRbDdmNkc1S3VjN2duMWJuSVRhVEE?oc=5",
-   "date": "2026-11-26T11:11:17Z",
-   "who": "PC Gamer",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {
@@ -5836,20 +5849,6 @@
    "tags": [
     "hotfix",
     "professions"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Dungeon Mobs Grant Zero Experience if Trivial to Anyone in Party in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383880/dungeon-mobs-grant-zero-experience-if-trivial-to-anyone-in-party",
-   "date": "2026-11-14T16:16:46Z",
-   "summary": "In last night's hotfixes, Blizzard announced that if any party member in a dungeon is too high-level, no one in the party will receive experience. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "hotfix",
-    "leveling"
    ],
    "classes": []
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:57:10Z",
+ "updated": "2026-11-29T02:07:12Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,42 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "[#Warcraft, #WoWForever] The DDOS attacks that we were monitoring have ended. If you are still unable to log in try…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3fpaizojk2g",
+   "date": "2026-11-28T22:00:10.902000Z",
+   "label": "social",
+   "source": "BlizzardCS on Bluesky",
+   "summary": "[#Warcraft, #WoWForever] The DDOS attacks that we were monitoring have ended. If you are still unable to log in try battle.net/support/arti...",
+   "who": "@support.blizzard.com",
+   "icon": "spell_holy_heal",
+   "id": "800a57ff58",
+   "first": "2026-11-28T22:00:10.902000Z",
+   "last": "2026-11-28T22:00:10.902000Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "[#Warcraft, #WoWForever] We are currently experiencing a DDoS attack, which may result in high latency and disconnections for some…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3fnqtutrf22",
+   "date": "2026-11-28T21:33:31.342000Z",
+   "label": "social",
+   "source": "BlizzardCS on Bluesky",
+   "summary": "[#Warcraft, #WoWForever] We are currently experiencing a DDoS attack, which may result in high latency and disconnections for some players. We are actively working to mitigate this issue.",
+   "who": "@support.blizzard.com",
+   "icon": "spell_holy_heal",
+   "id": "faaf7b8693",
+   "first": "2026-11-28T21:33:31.342000Z",
+   "last": "2026-11-28T21:33:31.342000Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "World of Warcraft: Forever Players Need to Circle December 9 on Their Calendars",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd0lOMVRGcmc4Z3FyY25LUXRXQ2RvU05tZUVNSG9jenFYZFR2QWxaRnpCb3Btb01tMUI5NnEwUjV4UVdJZjRoQ2hTcnJ2RjBGR2RaeVRSck50VUxDS1NESmx4RXZXenE5SHdITTN1Z2pjaHZTZm9wd2p4QV91WHktTVkxVDFTUWIydW9JT00zLWxJcFFKcmo1dFMzZk5RbW4ycWljT3lSWEs0MW9pVmwyNDNB?oc=5",
@@ -32,7 +68,24 @@
    "also": []
   },
   {
-   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
+   "title": "I can't play WoW Forever without this Razer Naga mouse, and it's 43% off",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWUJfUHN5ZWRsVXM0bHZZWlZFZ1BOeDhsV013clMxNGNFN3Uxem9xSXQweE9JZVhIWVdvSVQ4MDJDcWI1UXctcGZ6Z2ZtdExCU1pGN2RhU3lqSGh3NUFtYzRmS2MwdUYtcDlPQmhZTllYd29xWXF0b1ZJYkJpVUFjck9WeEhIWmN3UUlnNTVGRTR3WjRVRHJjYXMzZW5IcXh6QXhROTctbUk4TDhPNWJKMEg3XzhlcVRkc1ZxdnU4dmI1MlMtNnF2TVZJbFp6VlQxZTR5S3Z1TEt1bElzZEwyWTAwb2lVU3pyVWZPSzRR?oc=5",
+   "date": "2026-11-28T19:29:54Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "PC Gamer",
+   "icon": "inv_misc_spyglass_03",
+   "id": "23703d31c6",
+   "first": "2026-11-28T19:29:54Z",
+   "last": "2026-11-28T19:29:54Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Perplexity's Rogue PvP Guide",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
    "date": "2026-11-28T19:02:15Z",
    "label": "press",
@@ -81,6 +134,25 @@
    "first": "2026-11-28T17:29:33Z",
    "last": "2026-11-28T17:29:33Z",
    "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "As World of Warcraft Forever's raids approach, the MMORPG takes a firm stance against player logs, but only in China",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSGFiclAxX1I5Z1lpVWF5bUtFaTBfZWVwWGd4TDkxcS1icURqSTkxQXZMSTZuU3F6M1BGb1ZQbmdKNTQxOHQySFV5am5FNzZIRmRUNThiRUtCekJSYWRLdkhhNFcwNkctRmhGZ28wOElwMlhONHEyQ1JWaFhCQXoxR3J5ZmJiQQ?oc=5",
+   "date": "2026-11-28T16:37:11Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "PCGamesN",
+   "icon": "inv_misc_spyglass_03",
+   "id": "fcf1de1817",
+   "first": "2026-11-28T16:37:11Z",
+   "last": "2026-11-28T16:37:11Z",
+   "tags": [
+    "raids"
+   ],
    "classes": [],
    "n": 1,
    "official": false,
@@ -154,8 +226,8 @@
    "first": "2026-11-27T20:12:17Z",
    "last": "2026-11-27T20:12:17Z",
    "tags": [
-    "classes",
-    "economy"
+    "economy",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -174,9 +246,9 @@
    "first": "2026-11-27T19:57:12Z",
    "last": "2026-11-27T19:57:12Z",
    "tags": [
-    "classes",
+    "leveling",
     "items",
-    "leveling"
+    "classes"
    ],
    "classes": [
     "paladin"
@@ -405,8 +477,8 @@
    "first": "2026-11-27T01:02:23Z",
    "last": "2026-11-27T01:02:23Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [
     "hunter"
@@ -521,28 +593,6 @@
    "also": []
   },
   {
-   "title": "Mage Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mOV9qTTlvdElKanp4TkNBQ0lvZVhsc2w1TG44WjN2aVQ5MUZuc2dQMEpucHFkWUc3YkJnanVncmh1cTg5ckRWRzQzandSTWh0RXF5Uk11bWRkUmYyVjRxY1J2N2wxZ05xd2NTTUdn?oc=5",
-   "date": "2026-11-26T18:56:08Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "9a8d6dfccc",
-   "first": "2026-11-26T18:56:08Z",
-   "last": "2026-11-26T18:56:08Z",
-   "tags": [
-    "classes",
-    "leveling"
-   ],
-   "classes": [
-    "mage"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Survival Hunter | Staedt - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80M0taYUxrUHVPZzFtYy1OanE3UnhuaFlldHBlZ1JfbkEyYU9VSEUxTE5fOU9va2dqOHkwc1Y4UG1hMVFidmdHT19mWmVsMzJPUlRNR3d3WnRzTjhaYkZSUjN3eUt5RkZBQVZocHlkX3ZLNFJjZ2VOSktja3Y?oc=5",
    "date": "2026-11-26T18:03:59Z",
@@ -589,25 +639,6 @@
    ]
   },
   {
-   "title": "WoW Forever Raid Locations: How To Get To Every Raid",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8teVBIOC0tYWpzTDc1cFVvQ3FYNVdMUzdhT1paT2FXLXRLcmN1QVR5bDJ1VnNyNU42LURCc0J6MWpBMWU1S0Z0Z1hFQm00WV9ObnJjcUpoM1JVZTJERXJYRzRzY2t4Z01rV0JPdjd6STV3MThpbTM1T3NFS2VuOE0?oc=5",
-   "date": "2026-11-26T16:09:06Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Hotspawn",
-   "icon": "inv_misc_spyglass_03",
-   "id": "3a687ad87f",
-   "first": "2026-11-26T16:09:06Z",
-   "last": "2026-11-26T16:09:06Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Fixes for Legacy Points, Classes, and Quests - WoW: Forever Hotfixes for November 25th",
    "url": "https://www.wowhead.com/news=384000/fixes-for-legacy-points-classes-and-quests-wow-forever-hotfixes-for-november",
    "date": "2026-11-25T23:24:22Z",
@@ -639,8 +670,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "economy",
-    "professions"
+    "professions",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -659,9 +690,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
+    "story",
     "items",
-    "business",
-    "story"
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -920,9 +951,9 @@
    "first": "2026-11-24T02:10:52Z",
    "last": "2026-11-24T02:10:52Z",
    "tags": [
+    "professions",
     "classes",
-    "hotfix",
-    "professions"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -963,8 +994,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "classes",
-    "professions"
+    "professions",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1006,8 +1037,8 @@
     "classes"
    ],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 3,
    "official": true,
@@ -1206,8 +1237,8 @@
    "first": "2026-11-21T19:26:27Z",
    "last": "2026-11-21T19:26:27Z",
    "tags": [
-    "economy",
     "leveling",
+    "economy",
     "hotfix"
    ],
    "classes": [],
@@ -1274,8 +1305,8 @@
    "first": "2026-11-20T20:51:19Z",
    "last": "2026-11-20T20:51:19Z",
    "tags": [
-    "items",
     "raids",
+    "items",
     "hotfix"
    ],
    "classes": [],
@@ -1296,8 +1327,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T19:00:55Z",
    "tags": [
-    "ui",
     "realms",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -1325,9 +1356,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "classes",
+    "story",
     "items",
-    "story"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1496,8 +1527,8 @@
    "first": "2026-11-19T23:20:47Z",
    "last": "2026-11-19T23:20:47Z",
    "tags": [
-    "pvp",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -1566,8 +1597,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1645,8 +1676,8 @@
    "first": "2026-11-19T17:24:03Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "classes",
     "story",
+    "classes",
     "items"
    ],
    "classes": [],
@@ -1681,8 +1712,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:15:00Z",
    "tags": [
-    "classes",
-    "story"
+    "story",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2148,10 +2179,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "classes",
+    "professions",
     "items",
-    "hotfix",
-    "professions"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2190,9 +2221,9 @@
    "first": "2026-11-17T02:23:22Z",
    "last": "2026-11-17T02:23:22Z",
    "tags": [
-    "classes",
-    "items",
     "leveling",
+    "items",
+    "classes",
     "hotfix"
    ],
    "classes": [],
@@ -2769,8 +2800,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2863,8 +2894,8 @@
    "last": "2026-11-13T18:31:00Z",
    "tags": [
     "story",
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -3126,8 +3157,8 @@
    "first": "2026-11-10T02:05:13.558000Z",
    "last": "2026-11-10T02:05:13.558000Z",
    "tags": [
-    "pvp",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -3204,8 +3235,8 @@
    "first": "2026-11-07T01:07:59.018000Z",
    "last": "2026-11-07T01:07:59.018000Z",
    "tags": [
-    "classes",
     "ui",
+    "classes",
     "hotfix"
    ],
    "classes": [],
@@ -3226,8 +3257,8 @@
    "first": "2026-11-06T21:11:39.116000Z",
    "last": "2026-11-06T21:11:39.116000Z",
    "tags": [
-    "classes",
     "leveling",
+    "classes",
     "hotfix"
    ],
    "classes": [],
@@ -3264,8 +3295,8 @@
    "first": "2026-11-06T18:10:00Z",
    "last": "2026-11-06T18:10:00Z",
    "tags": [
-    "items",
-    "ui"
+    "ui",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3590,47 +3621,19 @@
    "also": []
   },
   {
-   "title": "Blizzard replied in “WoW Forever Beta Development Notes – Updated November 2”",
-   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/10",
-   "date": "2026-11-04T19:35:16.582000Z",
+   "title": "WoW Forever Beta Development Notes – Updated November 2",
+   "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2360696",
+   "date": "2026-11-04T19:35:27Z",
    "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "We’ve added this section to the previous post. User Interface and Accessibility Swing Timer bar will no longer fade out due to distance until the swing finishes. When combined bag is enabled, the background art of the inventory slots are updated to show…",
-   "who": "Kaivax (Community Manager)",
+   "source": "Wowhead Blue Tracker",
+   "summary": "Since the last full update to the Beta on October 15, we’ve continued to work to solve issues, refine classes, improve gameplay in all areas, and address feedback we received from Beta testers. What... By Kaivax on 2026/11/04 at 1:35 PM",
    "icon": "inv_scroll_03",
-   "id": "9226820445",
-   "first": "2026-11-04T19:35:16.582000Z",
+   "id": "b53e04c140",
+   "first": "2026-11-04T19:35:27Z",
    "last": "2026-11-04T19:35:27Z",
    "tags": [
-    "classes",
-    "ui"
+    "classes"
    ],
-   "classes": [],
-   "n": 2,
-   "official": true,
-   "also": [
-    {
-     "title": "WoW Forever Beta Development Notes – Updated November 2",
-     "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2360696",
-     "source": "Wowhead Blue Tracker",
-     "label": "official",
-     "date": "2026-11-04T19:35:27Z"
-    }
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever Launch Time",
-   "url": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-forever-launch-time/2400905/1",
-   "date": "2026-11-04T18:13:53.056000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "WoW Forever launches simultaneously in all regions today at 3:00 p.m. PST. That’s: Time Zone Location Time Date HST Honolulu 1:00 p.m. Nov. 4 AKST Juneau 2:00 p.m. Nov. 4 PST Los Angeles 3:00 p.m. Nov. 4 PCT Vancouver 4:00 p.m. Nov. 4 MST Denver 4:00 p.m.…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "678465f4a3",
-   "first": "2026-11-04T18:13:53.056000Z",
-   "last": "2026-11-04T18:13:53.056000Z",
-   "tags": [],
    "classes": [],
    "n": 1,
    "official": true,
@@ -3638,6 +3641,30 @@
   }
  ],
  "items": [
+  {
+   "title": "[#Warcraft, #WoWForever] The DDOS attacks that we were monitoring have ended. If you are still unable to log in try…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3fpaizojk2g",
+   "date": "2026-11-28T22:00:10.902000Z",
+   "summary": "[#Warcraft, #WoWForever] The DDOS attacks that we were monitoring have ended. If you are still unable to log in try battle.net/support/arti...",
+   "who": "@support.blizzard.com",
+   "source": "BlizzardCS on Bluesky",
+   "label": "social",
+   "icon": "spell_holy_heal",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "[#Warcraft, #WoWForever] We are currently experiencing a DDoS attack, which may result in high latency and disconnections for some…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3fnqtutrf22",
+   "date": "2026-11-28T21:33:31.342000Z",
+   "summary": "[#Warcraft, #WoWForever] We are currently experiencing a DDoS attack, which may result in high latency and disconnections for some players. We are actively working to mitigate this issue.",
+   "who": "@support.blizzard.com",
+   "source": "BlizzardCS on Bluesky",
+   "label": "social",
+   "icon": "spell_holy_heal",
+   "tags": [],
+   "classes": []
+  },
   {
    "title": "World of Warcraft: Forever Players Need to Circle December 9 on Their Calendars",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd0lOMVRGcmc4Z3FyY25LUXRXQ2RvU05tZUVNSG9jenFYZFR2QWxaRnpCb3Btb01tMUI5NnEwUjV4UVdJZjRoQ2hTcnJ2RjBGR2RaeVRSck50VUxDS1NESmx4RXZXenE5SHdITTN1Z2pjaHZTZm9wd2p4QV91WHktTVkxVDFTUWIydW9JT00zLWxJcFFKcmo1dFMzZk5RbW4ycWljT3lSWEs0MW9pVmwyNDNB?oc=5",
@@ -3650,7 +3677,18 @@
    "classes": []
   },
   {
-   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
+   "title": "I can't play WoW Forever without this Razer Naga mouse, and it's 43% off",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWUJfUHN5ZWRsVXM0bHZZWlZFZ1BOeDhsV013clMxNGNFN3Uxem9xSXQweE9JZVhIWVdvSVQ4MDJDcWI1UXctcGZ6Z2ZtdExCU1pGN2RhU3lqSGh3NUFtYzRmS2MwdUYtcDlPQmhZTllYd29xWXF0b1ZJYkJpVUFjck9WeEhIWmN3UUlnNTVGRTR3WjRVRHJjYXMzZW5IcXh6QXhROTctbUk4TDhPNWJKMEg3XzhlcVRkc1ZxdnU4dmI1MlMtNnF2TVZJbFp6VlQxZTR5S3Z1TEt1bElzZEwyWTAwb2lVU3pyVWZPSzRR?oc=5",
+   "date": "2026-11-28T19:29:54Z",
+   "who": "PC Gamer",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Perplexity's Rogue PvP Guide",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
    "date": "2026-11-28T19:02:15Z",
    "who": "Mobalytics",
@@ -3684,6 +3722,19 @@
    "label": "press",
    "icon": "inv_misc_spyglass_03",
    "tags": [],
+   "classes": []
+  },
+  {
+   "title": "As World of Warcraft Forever's raids approach, the MMORPG takes a firm stance against player logs, but only in China",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSGFiclAxX1I5Z1lpVWF5bUtFaTBfZWVwWGd4TDkxcS1icURqSTkxQXZMSTZuU3F6M1BGb1ZQbmdKNTQxOHQySFV5am5FNzZIRmRUNThiRUtCekJSYWRLdkhhNFcwNkctRmhGZ28wOElwMlhONHEyQ1JWaFhCQXoxR3J5ZmJiQQ?oc=5",
+   "date": "2026-11-28T16:37:11Z",
+   "who": "PCGamesN",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
    "classes": []
   },
   {
@@ -3937,22 +3988,6 @@
    "classes": []
   },
   {
-   "title": "Mage Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mOV9qTTlvdElKanp4TkNBQ0lvZVhsc2w1TG44WjN2aVQ5MUZuc2dQMEpucHFkWUc3YkJnanVncmh1cTg5ckRWRzQzandSTWh0RXF5Uk11bWRkUmYyVjRxY1J2N2wxZ05xd2NTTUdn?oc=5",
-   "date": "2026-11-26T18:56:08Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes"
-   ],
-   "classes": [
-    "mage"
-   ]
-  },
-  {
    "title": "Survival Hunter | Staedt - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80M0taYUxrUHVPZzFtYy1OanE3UnhuaFlldHBlZ1JfbkEyYU9VSEUxTE5fOU9va2dqOHkwc1Y4UG1hMVFidmdHT19mWmVsMzJPUlRNR3d3WnRzTjhaYkZSUjN3eUt5RkZBQVZocHlkX3ZLNFJjZ2VOSktja3Y?oc=5",
    "date": "2026-11-26T18:03:59Z",
@@ -3975,19 +4010,6 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [
     "pvp"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW Forever Raid Locations: How To Get To Every Raid",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8teVBIOC0tYWpzTDc1cFVvQ3FYNVdMUzdhT1paT2FXLXRLcmN1QVR5bDJ1VnNyNU42LURCc0J6MWpBMWU1S0Z0Z1hFQm00WV9ObnJjcUpoM1JVZTJERXJYRzRzY2t4Z01rV0JPdjd6STV3MThpbTM1T3NFS2VuOE0?oc=5",
-   "date": "2026-11-26T16:09:06Z",
-   "who": "Hotspawn",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
    ],
    "classes": []
   },
@@ -6541,32 +6563,6 @@
    "tags": [
     "classes"
    ],
-   "classes": []
-  },
-  {
-   "title": "Blizzard replied in “WoW Forever Beta Development Notes – Updated November 2”",
-   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/10",
-   "date": "2026-11-04T19:35:16.582000Z",
-   "summary": "We’ve added this section to the previous post. User Interface and Accessibility Swing Timer bar will no longer fade out due to distance until the swing finishes. When combined bag is enabled, the background art of the inventory slots are updated to show…",
-   "who": "Kaivax (Community Manager)",
-   "source": "Blizzard forums (US)",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [
-    "ui"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Launch Time",
-   "url": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-forever-launch-time/2400905/1",
-   "date": "2026-11-04T18:13:53.056000Z",
-   "summary": "WoW Forever launches simultaneously in all regions today at 3:00 p.m. PST. That’s: Time Zone Location Time Date HST Honolulu 1:00 p.m. Nov. 4 AKST Juneau 2:00 p.m. Nov. 4 PST Los Angeles 3:00 p.m. Nov. 4 PCT Vancouver 4:00 p.m. Nov. 4 MST Denver 4:00 p.m.…",
-   "who": "Kaivax (Community Manager)",
-   "source": "Blizzard forums (US)",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [],
    "classes": []
   }
  ]

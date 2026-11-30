@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:16:44Z",
+ "updated": "2026-11-30T01:28:38Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,6 +15,43 @@
  ],
  "stories": [
   {
+   "title": "Tarnished Undermine Real Guide - Farming, Vendor & Rewards",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92a1VhVlFPRmJYaW16YzhtSlBJNDROS0V1WnBNaFBCaEgzWHNzR0xscTA3N3VlRW5laE5HMmNrLVJ6R1dGUmxMNGhqY3FPbFNVT0xuTnU5dHdqa2VrWjJRaXlzVVl0RGNRRTdsRzh2U3l4N2M?oc=5",
+   "date": "2026-11-30T00:03:02Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "06c210a160",
+   "first": "2026-11-30T00:03:02Z",
+   "last": "2026-11-30T00:03:02Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "4 World of Warcraft: Forever Classes Are Secretly Nerfed in Dungeons",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG1sZG1CanFsOF9jbk41YWxfbjZsUFRzVlNpeFBXbE5RRXUtc1o1dnY5VXQ1VFhFdGxjWDV1SXEzMS0zcDU4bFY0Q2d3MmMzM2o5UkhyZzk1dTB0QktNMl9jY0owa3hwN2trQjRYVmFUajRCVDVwZldFZHdmRXFmQU5LdEpTODMweUtDd2Y3dkZpcDB3SUp2LS16cUoxb3VTajFV?oc=5",
+   "date": "2026-11-29T23:12:42Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "OpenCritic",
+   "icon": "inv_misc_spyglass_03",
+   "id": "33035b74ce",
+   "first": "2026-11-29T23:12:42Z",
+   "last": "2026-11-29T23:12:42Z",
+   "tags": [
+    "classes",
+    "leveling"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "World of Warcraft: Forever Profession is Completely Broken",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUDBZRXZ4VUNidFVWQmdGUHBLajI3dV82WDFIZmhzMDc1dm1BMFdjU2VDYkhZWXUwNURNRW9vZGY2ZTR5ekVQa2pEbTZ2T2NsVFFwbExSbDdMV2VZeG0xNjFPMUp0UXBjcHh0dmFhVDl5UHNUbl9oUUR0ZE5Mbk9WMEZJbkc0SllydDFYczVrOHVKZmRKWVE?oc=5",
    "date": "2026-11-29T18:12:30Z",
@@ -28,6 +65,23 @@
    "tags": [
     "professions"
    ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever Uldaman: Levels, Bosses and Quests",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXWUtvTWQyUmU3LXNwZC0wT2pBZTkxdDVEeWtKOEh2SmxUSTN6YVhsWDRxUTRCS04tbC1mOWR5MFhpaVdSQ0hvY1F6ZTJkd1NSTXMwbEFCbjhLN09kczVFYlpYSFUzSk5tYTNQNlgtQmI?oc=5",
+   "date": "2026-11-29T17:29:10Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "space4games",
+   "icon": "inv_misc_spyglass_03",
+   "id": "57f60fc98a",
+   "first": "2026-11-29T17:29:10Z",
+   "last": "2026-11-29T17:29:10Z",
+   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -80,27 +134,6 @@
    "last": "2026-11-29T12:37:35Z",
    "tags": [],
    "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Retribution Paladin Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRTVJ0ajk1TXA1WEVBbE1tNjFweHQtMEg2bjVESjZMb1FhMUJPNVdyYW5IZjRhU1hBMHM0RmZ4aVpFZGx0RUJ0WWxSUmtBSXNBdms5bExRYnBzYk02UGtTOTRjQzVQMk56eHZWUFlXS2d4SFY5a3c?oc=5",
-   "date": "2026-11-29T08:31:36Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "ebfb657fbd",
-   "first": "2026-11-29T08:31:36Z",
-   "last": "2026-11-29T08:31:36Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "paladin"
-   ],
    "n": 1,
    "official": false,
    "also": []
@@ -209,8 +242,8 @@
    "first": "2026-11-28T19:30:00Z",
    "last": "2026-11-28T19:30:00Z",
    "tags": [
-    "business",
-    "items"
+    "items",
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -366,6 +399,28 @@
    "also": []
   },
   {
+   "title": "1-60 Beast Mastery Hunter Leveling Guide (Pets, Weapons, Talents, Rotation, Macros)",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0RucjdhRlBRYVlsZnBlWVZTYW5YMEctRi15MWxzcDVmcW82R1ktblJJRWQ4OXpXN2psWFZHdXp6RDVscnk1c2ZfMUVHTnQxUDBLZXZ3VEtPRWsxbUpWV2tHcWNVY19oMU5wQmZVb0l4dmEzSXVvXzVsRTFLLUJfU3RvV0MyT3pRN1E?oc=5",
+   "date": "2026-11-27T23:10:53Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "4667ebcc9c",
+   "first": "2026-11-27T23:10:53Z",
+   "last": "2026-11-27T23:10:53Z",
+   "tags": [
+    "classes",
+    "leveling"
+   ],
+   "classes": [
+    "hunter"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "High latency in #WoWForever might be due to some account settings that you can update from in-game. Check out our article for steps that…",
    "url": "https://bsky.app/profile/support.blizzard.com/post/3n3d6rc32my2u",
    "date": "2026-11-27T22:00:00.423000Z",
@@ -415,9 +470,9 @@
    "first": "2026-11-27T19:57:12Z",
    "last": "2026-11-27T19:57:12Z",
    "tags": [
-    "leveling",
+    "items",
     "classes",
-    "items"
+    "leveling"
    ],
    "classes": [
     "paladin"
@@ -559,96 +614,6 @@
    ]
   },
   {
-   "title": "Most Popular World of Warcraft: Forever Class Officially Has 'One-Shot' Build",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ea0ZpV1hsWTlHVUhjVXZwRGxaekdlSlM5eDJiaFJZWnNJRmlMTXdpZkZWckVjNlJKQWNjRGVaS0ZHeldJZ1d2Tkh1N1AzeFBBVmQzRzItSHVIZkJQTnVDWGdXYzB6cDQ?oc=5",
-   "date": "2026-11-27T12:55:32Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "IMDb",
-   "icon": "inv_misc_spyglass_03",
-   "id": "9657b9ee81",
-   "first": "2026-11-27T12:55:32Z",
-   "last": "2026-11-27T12:55:32Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Are you a warlock tired of being summon-kicked in World of Warcraft: Forever? There's now a mod to fight back with",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV2tPdDVESW9YZS1DZEVtMmNZUndVMk9TUUN1bjAyS3hsbkxDTkdROUVuR0l1YXVUYkZrdzdhQmxTMHJMLXV6N2Q1eFRtSW5mRWdMU3BubFlfdjR6MS15a3k3WnFZMzlRdi1SX0VGZlQxaElvd2VFX1ZOR3JVLTdYUXo4RXozOWM?oc=5",
-   "date": "2026-11-27T12:09:10Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Eurogamer.net",
-   "icon": "inv_misc_spyglass_03",
-   "id": "00b95af9b3",
-   "first": "2026-11-27T12:09:10Z",
-   "last": "2026-11-27T12:09:10Z",
-   "tags": [],
-   "classes": [
-    "warlock"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Balance Druid Adjustments - November 25",
-   "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007/1",
-   "date": "2026-11-25T18:32:04.328000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance. Classes Druid Improved Wrath is now renamed Starlight Wrath. Starlight Wrath also reduces the cast time of…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "8fd5406c17",
-   "first": "2026-11-25T18:32:04.328000Z",
-   "last": "2026-11-27T09:43:06Z",
-   "tags": [
-    "classes",
-    "leveling"
-   ],
-   "classes": [
-    "druid"
-   ],
-   "n": 5,
-   "official": true,
-   "also": [
-    {
-     "title": "Balance Druid Talent Changes Now Live in WoW: Forever - 10% Damage Buff While in Moonkin Form",
-     "url": "https://www.wowhead.com/news=383992/balance-druid-talent-changes-now-live-buffs-to-moonkin-form",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-25T18:33:57Z"
-    },
-    {
-     "title": "Balance Druid Adjustments in WoW: Forever - November 25",
-     "url": "https://www.mmo-champion.com/content/14722-Balance-Druid-Adjustments-in-WoW-Forever-November-25",
-     "source": "MMO-Champion",
-     "label": "press",
-     "date": "2026-11-25T18:39:00Z"
-    },
-    {
-     "title": "Balance Druid Receives Surprise Update",
-     "url": "https://www.warcrafttavern.com/forever/news/balance-druid-receives-surprise-update/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-11-25T18:44:58Z"
-    },
-    {
-     "title": "WoW Forever News: Lockbox Change, World Buffs and Druid Talents",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84NGNpdjAzbFROQ0JCblpXYTA4clV2c2JUT2t4YXVwVGR5N2M5TTBGWWhfRHc5WmRPY2tJSGxRMzFBWHA3T3N0QnZlNU41WTZrVkhsajBTeUtpa0tKX3BOTGNBeDJ2S1pUcjBFV0RDU2tPQQ?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-11-27T09:43:06Z"
-    }
-   ]
-  },
-  {
    "title": "Fixes for Legacy Points, Classes, and Quests - WoW: Forever Hotfixes for November 25th",
    "url": "https://www.wowhead.com/news=384000/fixes-for-legacy-points-classes-and-quests-wow-forever-hotfixes-for-november",
    "date": "2026-11-25T23:24:22Z",
@@ -660,8 +625,8 @@
    "first": "2026-11-25T23:24:22Z",
    "last": "2026-11-25T23:24:22Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -708,6 +673,51 @@
    "also": []
   },
   {
+   "title": "Balance Druid Adjustments - November 25",
+   "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007/1",
+   "date": "2026-11-25T18:32:04.328000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance. Classes Druid Improved Wrath is now renamed Starlight Wrath. Starlight Wrath also reduces the cast time of…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "8fd5406c17",
+   "first": "2026-11-25T18:32:04.328000Z",
+   "last": "2026-11-25T18:44:58Z",
+   "tags": [
+    "classes",
+    "leveling"
+   ],
+   "classes": [
+    "druid"
+   ],
+   "n": 4,
+   "official": true,
+   "also": [
+    {
+     "title": "Balance Druid Talent Changes Now Live in WoW: Forever - 10% Damage Buff While in Moonkin Form",
+     "url": "https://www.wowhead.com/news=383992/balance-druid-talent-changes-now-live-buffs-to-moonkin-form",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-11-25T18:33:57Z"
+    },
+    {
+     "title": "Balance Druid Adjustments in WoW: Forever - November 25",
+     "url": "https://www.mmo-champion.com/content/14722-Balance-Druid-Adjustments-in-WoW-Forever-November-25",
+     "source": "MMO-Champion",
+     "label": "press",
+     "date": "2026-11-25T18:39:00Z"
+    },
+    {
+     "title": "Balance Druid Receives Surprise Update",
+     "url": "https://www.warcrafttavern.com/forever/news/balance-druid-receives-surprise-update/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-11-25T18:44:58Z"
+    }
+   ]
+  },
+  {
    "title": "WoW Celebration Pass, WoW Forever's \"Al'Aketh Rising\" Comic, December Trading Post, and More in WoW Weekly",
    "url": "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly",
    "date": "2026-11-25T18:15:00Z",
@@ -719,9 +729,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
+    "items",
     "story",
-    "business",
-    "items"
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -762,8 +772,8 @@
     "hotfix"
    ],
    "classes": [
-    "warlock",
     "druid",
+    "warlock",
     "mage"
    ],
    "n": 1,
@@ -952,8 +962,8 @@
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "items",
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -980,9 +990,9 @@
    "first": "2026-11-24T02:10:52Z",
    "last": "2026-11-24T02:10:52Z",
    "tags": [
-    "hotfix",
     "professions",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1023,8 +1033,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "professions",
-    "classes"
+    "classes",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1138,8 +1148,8 @@
    "last": "2026-11-23T16:26:25.715000Z",
    "tags": [
     "items",
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [
     "rogue"
@@ -1189,8 +1199,8 @@
    "first": "2026-11-23T01:00:37Z",
    "last": "2026-11-23T01:00:37Z",
    "tags": [
-    "economy",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1266,8 +1276,8 @@
    "first": "2026-11-21T19:26:27Z",
    "last": "2026-11-21T19:26:27Z",
    "tags": [
-    "hotfix",
     "economy",
+    "hotfix",
     "leveling"
    ],
    "classes": [],
@@ -1334,9 +1344,9 @@
    "first": "2026-11-20T20:51:19Z",
    "last": "2026-11-20T20:51:19Z",
    "tags": [
-    "hotfix",
+    "items",
     "raids",
-    "items"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1385,9 +1395,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
+    "items",
     "story",
-    "classes",
-    "items"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1509,8 +1519,8 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-20T00:42:07Z",
    "tags": [
-    "story",
     "items",
+    "story",
     "leveling"
    ],
    "classes": [],
@@ -1556,8 +1566,8 @@
    "first": "2026-11-19T23:20:47Z",
    "last": "2026-11-19T23:20:47Z",
    "tags": [
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -1596,8 +1606,8 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T19:19:21Z",
    "tags": [
-    "story",
     "items",
+    "story",
     "raids"
    ],
    "classes": [],
@@ -1626,8 +1636,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2074,8 +2084,8 @@
    "first": "2026-11-17T18:37:40Z",
    "last": "2026-11-17T18:37:40Z",
    "tags": [
-    "hotfix",
-    "items"
+    "items",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -2096,8 +2106,8 @@
    "first": "2026-11-17T14:54:56Z",
    "last": "2026-11-17T14:54:56Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2208,10 +2218,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "hotfix",
+    "items",
     "professions",
     "classes",
-    "items"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2250,10 +2260,10 @@
    "first": "2026-11-17T02:23:22Z",
    "last": "2026-11-17T02:23:22Z",
    "tags": [
-    "hotfix",
-    "leveling",
+    "items",
     "classes",
-    "items"
+    "hotfix",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2829,8 +2839,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2923,8 +2933,8 @@
    "last": "2026-11-13T18:31:00Z",
    "tags": [
     "story",
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -3075,8 +3085,8 @@
    "first": "2026-11-10T21:56:33Z",
    "last": "2026-11-10T21:56:33Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -3096,8 +3106,8 @@
    "first": "2026-11-10T21:56:23.698000Z",
    "last": "2026-11-10T21:56:33.192000Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 3,
@@ -3186,8 +3196,8 @@
    "first": "2026-11-10T02:05:13.558000Z",
    "last": "2026-11-10T02:05:13.558000Z",
    "tags": [
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -3264,9 +3274,9 @@
    "first": "2026-11-07T01:07:59.018000Z",
    "last": "2026-11-07T01:07:59.018000Z",
    "tags": [
-    "hotfix",
     "ui",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3286,9 +3296,9 @@
    "first": "2026-11-06T21:11:39.116000Z",
    "last": "2026-11-06T21:11:39.116000Z",
    "tags": [
+    "classes",
     "hotfix",
-    "leveling",
-    "classes"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -3324,8 +3334,8 @@
    "first": "2026-11-06T18:10:00Z",
    "last": "2026-11-06T18:10:00Z",
    "tags": [
-    "ui",
-    "items"
+    "items",
+    "ui"
    ],
    "classes": [],
    "n": 1,
@@ -3652,6 +3662,31 @@
  ],
  "items": [
   {
+   "title": "Tarnished Undermine Real Guide - Farming, Vendor & Rewards",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92a1VhVlFPRmJYaW16YzhtSlBJNDROS0V1WnBNaFBCaEgzWHNzR0xscTA3N3VlRW5laE5HMmNrLVJ6R1dGUmxMNGhqY3FPbFNVT0xuTnU5dHdqa2VrWjJRaXlzVVl0RGNRRTdsRzh2U3l4N2M?oc=5",
+   "date": "2026-11-30T00:03:02Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "4 World of Warcraft: Forever Classes Are Secretly Nerfed in Dungeons",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG1sZG1CanFsOF9jbk41YWxfbjZsUFRzVlNpeFBXbE5RRXUtc1o1dnY5VXQ1VFhFdGxjWDV1SXEzMS0zcDU4bFY0Q2d3MmMzM2o5UkhyZzk1dTB0QktNMl9jY0owa3hwN2trQjRYVmFUajRCVDVwZldFZHdmRXFmQU5LdEpTODMweUtDd2Y3dkZpcDB3SUp2LS16cUoxb3VTajFV?oc=5",
+   "date": "2026-11-29T23:12:42Z",
+   "who": "OpenCritic",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": []
+  },
+  {
    "title": "World of Warcraft: Forever Profession is Completely Broken",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUDBZRXZ4VUNidFVWQmdGUHBLajI3dV82WDFIZmhzMDc1dm1BMFdjU2VDYkhZWXUwNURNRW9vZGY2ZTR5ekVQa2pEbTZ2T2NsVFFwbExSbDdMV2VZeG0xNjFPMUp0UXBjcHh0dmFhVDl5UHNUbl9oUUR0ZE5Mbk9WMEZJbkc0SllydDFYczVrOHVKZmRKWVE?oc=5",
    "date": "2026-11-29T18:12:30Z",
@@ -3662,6 +3697,17 @@
    "tags": [
     "professions"
    ],
+   "classes": []
+  },
+  {
+   "title": "WoW Forever Uldaman: Levels, Bosses and Quests",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXWUtvTWQyUmU3LXNwZC0wT2pBZTkxdDVEeWtKOEh2SmxUSTN6YVhsWDRxUTRCS04tbC1mOWR5MFhpaVdSQ0hvY1F6ZTJkd1NSTXMwbEFCbjhLN09kczVFYlpYSFUzSk5tYTNQNlgtQmI?oc=5",
+   "date": "2026-11-29T17:29:10Z",
+   "who": "space4games",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
    "classes": []
   },
   {
@@ -3696,21 +3742,6 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [],
    "classes": []
-  },
-  {
-   "title": "Retribution Paladin Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRTVJ0ajk1TXA1WEVBbE1tNjFweHQtMEg2bjVESjZMb1FhMUJPNVdyYW5IZjRhU1hBMHM0RmZ4aVpFZGx0RUJ0WWxSUmtBSXNBdms5bExRYnBzYk02UGtTOTRjQzVQMk56eHZWUFlXS2d4SFY5a3c?oc=5",
-   "date": "2026-11-29T08:31:36Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "paladin"
-   ]
   },
   {
    "title": "Here you will find a list of hotfixes that address various issues related to #WoWForever. Please note that some hotfixes on the list are…",
@@ -3889,6 +3920,22 @@
    "classes": []
   },
   {
+   "title": "1-60 Beast Mastery Hunter Leveling Guide (Pets, Weapons, Talents, Rotation, Macros)",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0RucjdhRlBRYVlsZnBlWVZTYW5YMEctRi15MWxzcDVmcW82R1ktblJJRWQ4OXpXN2psWFZHdXp6RDVscnk1c2ZfMUVHTnQxUDBLZXZ3VEtPRWsxbUpWV2tHcWNVY19oMU5wQmZVb0l4dmEzSXVvXzVsRTFLLUJfU3RvV0MyT3pRN1E?oc=5",
+   "date": "2026-11-27T23:10:53Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "hunter"
+   ]
+  },
+  {
    "title": "High latency in #WoWForever might be due to some account settings that you can update from in-game. Check out our article for steps that…",
    "url": "https://bsky.app/profile/support.blizzard.com/post/3n3d6rc32my2u",
    "date": "2026-11-27T22:00:00.423000Z",
@@ -3989,47 +4036,6 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [
     "pvp"
-   ],
-   "classes": [
-    "druid"
-   ]
-  },
-  {
-   "title": "Most Popular World of Warcraft: Forever Class Officially Has 'One-Shot' Build",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ea0ZpV1hsWTlHVUhjVXZwRGxaekdlSlM5eDJiaFJZWnNJRmlMTXdpZkZWckVjNlJKQWNjRGVaS0ZHeldJZ1d2Tkh1N1AzeFBBVmQzRzItSHVIZkJQTnVDWGdXYzB6cDQ?oc=5",
-   "date": "2026-11-27T12:55:32Z",
-   "who": "IMDb",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Are you a warlock tired of being summon-kicked in World of Warcraft: Forever? There's now a mod to fight back with",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV2tPdDVESW9YZS1DZEVtMmNZUndVMk9TUUN1bjAyS3hsbkxDTkdROUVuR0l1YXVUYkZrdzdhQmxTMHJMLXV6N2Q1eFRtSW5mRWdMU3BubFlfdjR6MS15a3k3WnFZMzlRdi1SX0VGZlQxaElvd2VFX1ZOR3JVLTdYUXo4RXozOWM?oc=5",
-   "date": "2026-11-27T12:09:10Z",
-   "who": "Eurogamer.net",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "warlock"
-   ]
-  },
-  {
-   "title": "WoW Forever News: Lockbox Change, World Buffs and Druid Talents",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84NGNpdjAzbFROQ0JCblpXYTA4clV2c2JUT2t4YXVwVGR5N2M5TTBGWWhfRHc5WmRPY2tJSGxRMzFBWHA3T3N0QnZlNU41WTZrVkhsajBTeUtpa0tKX3BOTGNBeDJ2S1pUcjBFV0RDU2tPQQ?oc=5",
-   "date": "2026-11-27T09:43:06Z",
-   "who": "space4games",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
    ],
    "classes": [
     "druid"

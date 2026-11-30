@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:28:38Z",
+ "updated": "2026-11-30T11:40:39Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,27 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Retribution Paladin Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRTVJ0ajk1TXA1WEVBbE1tNjFweHQtMEg2bjVESjZMb1FhMUJPNVdyYW5IZjRhU1hBMHM0RmZ4aVpFZGx0RUJ0WWxSUmtBSXNBdms5bExRYnBzYk02UGtTOTRjQzVQMk56eHZWUFlXS2d4SFY5a3c?oc=5",
+   "date": "2026-11-30T08:51:55Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "ebfb657fbd",
+   "first": "2026-11-30T08:51:55Z",
+   "last": "2026-11-30T08:51:55Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "paladin"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Tarnished Undermine Real Guide - Farming, Vendor & Rewards",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92a1VhVlFPRmJYaW16YzhtSlBJNDROS0V1WnBNaFBCaEgzWHNzR0xscTA3N3VlRW5laE5HMmNrLVJ6R1dGUmxMNGhqY3FPbFNVT0xuTnU5dHdqa2VrWjJRaXlzVVl0RGNRRTdsRzh2U3l4N2M?oc=5",
@@ -47,6 +68,46 @@
     "leveling"
    ],
    "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "The Ultimate WoW Forever Controller UI Guide (No Addons Required)",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1iOFh6bm9vOXZqdkRZZk1pSVBGOWIyalZINDZIQXpfb1JxcURIdzBVYzBfbENkSzVLcDl0NHV5OWs2dw?oc=5",
+   "date": "2026-11-29T23:07:34Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "YouTube",
+   "icon": "inv_misc_spyglass_03",
+   "id": "7d4ebd656b",
+   "first": "2026-11-29T23:07:34Z",
+   "last": "2026-11-29T23:07:34Z",
+   "tags": [
+    "ui"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Elemental Shaman Level 60 Guide - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZRFRydFhqRkRpZzJqX2RKN3p5ZTlNa2s3dmF2aVZPcElfWVdyV3JIdjZnblNfbi1DZVZ2TTUydWc1YllUOE9KRlRTZ0dCYVdwQ09EQnktcXBhSTFLaXdZMjJkWHU5dWVETUp0OGJmQ3ZHZw?oc=5",
+   "date": "2026-11-29T21:56:07Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "ebfeead34b",
+   "first": "2026-11-29T21:56:07Z",
+   "last": "2026-11-29T21:56:07Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "shaman"
+   ],
    "n": 1,
    "official": false,
    "also": []
@@ -361,20 +422,20 @@
    "also": []
   },
   {
-   "title": "Survival Hunter | Staedt - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80M0taYUxrUHVPZzFtYy1OanE3UnhuaFlldHBlZ1JfbkEyYU9VSEUxTE5fOU9va2dqOHkwc1Y4UG1hMVFidmdHT19mWmVsMzJPUlRNR3d3WnRzTjhaYkZSUjN3eUt5RkZBQVZocHlkX3ZLNFJjZ2VOSktja3Y?oc=5",
-   "date": "2026-11-28T14:06:44Z",
+   "title": "World of Warcraft: Forever's Least Played Class is Officially Getting a Buff",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDYWFNNG5YSjZITVpGbHRBY2poR1pqVzVacWFaS0JZY1hydmJDbm5xajBobE5EUFVLT0V0YmNGSDMtMTViTVJpcU53dGNjT0dDMjlVbTJBT1RQR2t5Yk9zZ0RGQXY2NE0?oc=5",
+   "date": "2026-11-28T14:33:34Z",
    "label": "press",
    "source": "Google News",
-   "who": "Mobalytics",
+   "who": "IMDb",
    "icon": "inv_misc_spyglass_03",
-   "id": "a7775a7537",
-   "first": "2026-11-28T14:06:44Z",
-   "last": "2026-11-28T14:06:44Z",
-   "tags": [],
-   "classes": [
-    "hunter"
+   "id": "fe7219ccf6",
+   "first": "2026-11-28T14:33:34Z",
+   "last": "2026-11-28T14:33:34Z",
+   "tags": [
+    "classes"
    ],
+   "classes": [],
    "n": 1,
    "official": false,
    "also": []
@@ -399,22 +460,99 @@
    "also": []
   },
   {
-   "title": "1-60 Beast Mastery Hunter Leveling Guide (Pets, Weapons, Talents, Rotation, Macros)",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0RucjdhRlBRYVlsZnBlWVZTYW5YMEctRi15MWxzcDVmcW82R1ktblJJRWQ4OXpXN2psWFZHdXp6RDVscnk1c2ZfMUVHTnQxUDBLZXZ3VEtPRWsxbUpWV2tHcWNVY19oMU5wQmZVb0l4dmEzSXVvXzVsRTFLLUJfU3RvV0MyT3pRN1E?oc=5",
-   "date": "2026-11-27T23:10:53Z",
+   "title": "Marksmanship Hunter | Staedt - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOWtNd21EUjY3Mjl1ODhYWGhDckpQVGNoQ2dXMVlPTGdZekxFNE5Bal9zU2I3MzFZVEo3bVU0VkVDYnlRcm9pd0kzNmpPd3FNVHV0Yms4a2xZMU11b3pyMHBNeFh4cFJXei0yeDFRT1hYWS1teExQMl9NTGh5eUotVG93?oc=5",
+   "date": "2026-11-28T08:00:00Z",
    "label": "press",
    "source": "Google News",
    "who": "Mobalytics",
    "icon": "inv_misc_spyglass_03",
-   "id": "4667ebcc9c",
-   "first": "2026-11-27T23:10:53Z",
-   "last": "2026-11-27T23:10:53Z",
-   "tags": [
-    "classes",
-    "leveling"
-   ],
+   "id": "0ac2c8204a",
+   "first": "2026-11-28T08:00:00Z",
+   "last": "2026-11-28T08:00:00Z",
+   "tags": [],
    "classes": [
     "hunter"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Arcane Mage Guide | Avoid",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85MWhMQWtYVmIwdDNsYTNvU1N1Y0JENExSOVY3YjZnbFNuUmhQcEV5STlwRlpQaHYwR2cwa1RjVV9WekdScjFYMU9EZ2hPdnQ1WFljaGQteEtDbkYzcU9ZMTNGbDBjOVJnRDJDQlhQX21HbTc2NnpF?oc=5",
+   "date": "2026-11-28T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "3a7dd8f914",
+   "first": "2026-11-28T08:00:00Z",
+   "last": "2026-11-28T08:00:00Z",
+   "tags": [],
+   "classes": [
+    "mage"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Protection Paladin Guide | Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjQtRmk2akJWYldmOVdzSDA1cUl2NmZmNmJtWGgzM1hTOGJDQUJ1YjhUOEZTT2FBSkNoOXpTTWVDcldZbURMVHZ6cHJtTEhEcURuSVlEQ3hqbTBiQURxRmR6N1pGcWE4aXFDN2wtT211aTI1ZXBFYVdoUnpVbkZmeg?oc=5",
+   "date": "2026-11-28T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "a16d2a8882",
+   "first": "2026-11-28T08:00:00Z",
+   "last": "2026-11-28T08:00:00Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "paladin"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Shadow Priest Guide | Yam - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wN0MxVW5icVBNWF95dl9rUld5bGFBYzVFcFZtdjhCRTVrLTlxaW9aVkU4Qm9sU1hrSVItQ20zRXRvV2JydjR4U0gxVnhYSjkwOGF5TE5RSHRJQVhYX1V3Wk1oZDhyZTd5TmQzQWZsSmlFU29wYktra0Nn?oc=5",
+   "date": "2026-11-28T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "376d6e5d22",
+   "first": "2026-11-28T08:00:00Z",
+   "last": "2026-11-28T08:00:00Z",
+   "tags": [],
+   "classes": [
+    "priest"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Holy Priest Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15UkZjMUVYeTFlVG52dTktUUVrb2R4ZFhhR1kyeHl3c0xaTTlURXdJWGNVRDdId1ZLSXBhQktPX0N2UnRaRnQ2REJyalZWNVBiYzB2Rmh5UTJHRmlBbFRBYy1MeW1TZXFsUnpv?oc=5",
+   "date": "2026-11-28T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "5145b36a46",
+   "first": "2026-11-28T08:00:00Z",
+   "last": "2026-11-28T08:00:00Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "priest"
    ],
    "n": 1,
    "official": false,
@@ -439,181 +577,6 @@
    "also": []
   },
   {
-   "title": "New World of Warcraft: Forever Gold Exploit Only Works For One Race and Class Combo",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZmJJOG40NFNBNW56aXRkbVRzMFlYVGp5a294ZVl2WHdsVmhIZXN4eHhaTGpMdTVCS0Zld0pQUXV0S1FMSEZHN3dPUUNDMXRSVldBOUg2Sng2em5heTMyOExDcm1tWEZWQW8zcHo3TUxwWGF4cTJ2THFDMFlfVE85OW9kMVFjZVJFcnQ2NGZaU0NMOWljaFhOVFFuS0dfVGROcG1YYnlWMXJaT0pPSVA3RDJCQ2dBc2M?oc=5",
-   "date": "2026-11-27T20:12:17Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "OpenCritic",
-   "icon": "inv_misc_spyglass_03",
-   "id": "c07a8da36f",
-   "first": "2026-11-27T20:12:17Z",
-   "last": "2026-11-27T20:12:17Z",
-   "tags": [
-    "economy",
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Protection Paladin Leveling Guide 1-60 - Talents Rotation Tanking and BiS",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdllma2EtMmZ6QXo4N28yaXRtY3lMOWlTZ1ZDNGNlVmtVckFkTlJNUkx3SGRiLWZSdWprY3dwWnl3U0RRS05jRUxoXzA0d3JoMWpTZDRBc0VtaVg1My1hM0l0cGo4Qi1CZW5wdVhUaWhvMDQza016c0RaSnB1NGpSMVViX25yVWQ0ZlRsZ0N6NUdZR1otbHdBTlRLTTlCRTl4VGg4ZXRlQ0FtazNhYlZ6SnMtV28xVGF1WUpxNEpHTWZFbjFVdF9v?oc=5",
-   "date": "2026-11-27T19:57:12Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "744c715a34",
-   "first": "2026-11-27T19:57:12Z",
-   "last": "2026-11-27T19:57:12Z",
-   "tags": [
-    "items",
-    "classes",
-    "leveling"
-   ],
-   "classes": [
-    "paladin"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever is here, and these 8 gaming upgrades are already up to 46% off",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUHdzM0lLWFpPa0lrLTFscFRaWHpQb3Q1X2dSYVVJbXhUclF5M2JJVGltMER1VklBMUJVWU5RWlFUSEZqeTZ5dXZFRFpsVlJ2VzlOWDhYZnBQQWRkcWd5aDNfdVdldXgxSjVweEYxd0hXNTQ3RDBFTjkyTjA1aUkzXzBUckt6cGQtS1hUeERMZkd6Y2VlT19yMHBmUUhCcURHb2VTZlpQanhQb0JXenNkRG9CeC1JbWZXdFQtWmtna1lXalVoQWFETHZyQXd2Q3QxQTY2WGxtQnFoSmZLM1Z3MzloMWU1UQ?oc=5",
-   "date": "2026-11-27T19:11:33Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Windows Central",
-   "icon": "inv_misc_spyglass_03",
-   "id": "4259a48711",
-   "first": "2026-11-27T19:11:33Z",
-   "last": "2026-11-27T19:11:33Z",
-   "tags": [
-    "business"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "RestedXP Just Added FREE Endgame Guides in WoW Forever (Attunements, Keys & Tier 0.5)",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA0SENDWXNwb2dLTEE2SXo3R2gyYnF1VFR3WnBRS2t4LTRpdll2SG9pVzF3ZjhoYkU2MzRTbkVlZHByZw?oc=5",
-   "date": "2026-11-27T18:50:45Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "YouTube",
-   "icon": "inv_misc_spyglass_03",
-   "id": "eb751a8f65",
-   "first": "2026-11-27T18:50:45Z",
-   "last": "2026-11-27T18:50:45Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Get More from World of Warcraft with the WoW Celebration Pass",
-   "url": "https://news.blizzard.com/en-us/article/24315646/get-more-from-world-of-warcraft-with-the-wow-celebration-pass",
-   "date": "2026-11-25T18:00:00Z",
-   "label": "official",
-   "source": "Blizzard News",
-   "summary": "As a thank you for the incredible launch of WoW Forever, we’re offering a limited time discount for a full year of game time. Players can purchase the WoW Celebration Pass and open the portal to adventure in every version of the game, including the newly…",
-   "icon": "inv_letter_15",
-   "id": "cc8077d42c",
-   "first": "2026-11-25T18:00:00Z",
-   "last": "2026-11-27T18:06:32Z",
-   "tags": [
-    "business"
-   ],
-   "classes": [],
-   "n": 2,
-   "official": true,
-   "also": [
-    {
-     "title": "World of Warcraft Celebration Pass offers a WoW subscription for only $10/mo",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUWt6RVBWcDZyTlIwVDhvRnBJaEVia3VwSjdwbmF3cS1SZlRIUVFOU0RNWkFOcDhQekY0NDV0VUlKWVhzZ1VDTVRwNnVfazhwOEVkWnRpeU00VVh6ZWoxTEl5SWxXZXdBX2dIdnNKblBYSTk1NjVibkNXTi04X3VrZnd5dk96ZkJLU0lXV3BaZ3pjdEVVVTVEc3dJeml1aTBlS3BBYzhkWmlUR09y?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-11-27T18:06:32Z"
-    }
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever December 2026 and 2027 Roadmap Details",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0lLZ3BMdGFCMUQ3UzBuanQ3eUVlRktKYTQzTnRsTTRfbExlcGh5ZXhEWndWRnNRTDlFYjQ5SnBPQXpQd3h4Q2FMRXVDTGtKT3pSQXgxOTd3cXRlWVprN25WdVU4bHdiX2MyYzB3dExJNTl1MlVBTTJMcWplVVhlX19uMGlnQzF2M1ExR3lWUlA0VWtiY29Za0I1RmZ0Zw?oc=5",
-   "date": "2026-11-27T16:00:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "VICE",
-   "icon": "inv_misc_spyglass_03",
-   "id": "eeeaf365ee",
-   "first": "2026-11-27T16:00:00Z",
-   "last": "2026-11-27T16:00:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Alterac Valley Adjustments - November 25",
-   "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/1",
-   "date": "2026-11-25T19:42:28.736000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivize a focus on the objectives rather than rushing to kill the enemy faction’s General. The…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "3f8976cd97",
-   "first": "2026-11-25T19:42:28.736000Z",
-   "last": "2026-11-27T15:00:10Z",
-   "tags": [
-    "pvp",
-    "hotfix"
-   ],
-   "classes": [
-    "druid"
-   ],
-   "n": 5,
-   "official": true,
-   "also": [
-    {
-     "title": "Alterac Valley Zerg Strat Nerfed in WoW: Forever",
-     "url": "https://www.wowhead.com/news=383997/alterac-valley-zerg-strat-nerfed-in-wow-forever",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-25T19:44:07Z"
-    },
-    {
-     "title": "Alterac Valley Adjustments in WoW: Forever - November 25",
-     "url": "https://www.mmo-champion.com/content/14724-Alterac-Valley-Adjustments-in-WoW-Forever-November-25",
-     "source": "MMO-Champion",
-     "label": "press",
-     "date": "2026-11-25T19:55:00Z"
-    },
-    {
-     "title": "Alterac Valley Receives Surprise Tuning",
-     "url": "https://www.warcrafttavern.com/forever/news/alterac-valley-receives-surprise-tuning/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-11-25T20:08:37Z"
-    },
-    {
-     "title": "World of Warcraft Forever beefs up Alterac Valley’s security detail and buffs Balance Druids",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUjVsMnNMSkFjTEVfclNFMWtBdWF5UndwdmVqb2NKaDdPQlRkQkttQjQteUkzbGwtRzJSaWJzNmVRbmRvTUd4YTNLSXh4cFJwS3RESXNzaVJFaWstYmdzLTFjNFN1bmtjSTJURUItdHBxakhkV0FjSmRMVUxPOERuMDMwSWFVMGN5TmNuMnUwc3lkaWdwQ1JtNk93bjFrMjJtSGstNG5MVVBiSWRhSGE1NzZ2TXZwbHpYMWdERTNVdlZkVU9EbFE?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-11-27T15:00:10Z"
-    }
-   ]
-  },
-  {
    "title": "Fixes for Legacy Points, Classes, and Quests - WoW: Forever Hotfixes for November 25th",
    "url": "https://www.wowhead.com/news=384000/fixes-for-legacy-points-classes-and-quests-wow-forever-hotfixes-for-november",
    "date": "2026-11-25T23:24:22Z",
@@ -625,8 +588,8 @@
    "first": "2026-11-25T23:24:22Z",
    "last": "2026-11-25T23:24:22Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -671,6 +634,49 @@
    "n": 1,
    "official": false,
    "also": []
+  },
+  {
+   "title": "Alterac Valley Adjustments - November 25",
+   "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/1",
+   "date": "2026-11-25T19:42:28.736000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivize a focus on the objectives rather than rushing to kill the enemy faction’s General. The…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "3f8976cd97",
+   "first": "2026-11-25T19:42:28.736000Z",
+   "last": "2026-11-25T20:08:37Z",
+   "tags": [
+    "pvp",
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 4,
+   "official": true,
+   "also": [
+    {
+     "title": "Alterac Valley Zerg Strat Nerfed in WoW: Forever",
+     "url": "https://www.wowhead.com/news=383997/alterac-valley-zerg-strat-nerfed-in-wow-forever",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-11-25T19:44:07Z"
+    },
+    {
+     "title": "Alterac Valley Adjustments in WoW: Forever - November 25",
+     "url": "https://www.mmo-champion.com/content/14724-Alterac-Valley-Adjustments-in-WoW-Forever-November-25",
+     "source": "MMO-Champion",
+     "label": "press",
+     "date": "2026-11-25T19:55:00Z"
+    },
+    {
+     "title": "Alterac Valley Receives Surprise Tuning",
+     "url": "https://www.warcrafttavern.com/forever/news/alterac-valley-receives-surprise-tuning/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-11-25T20:08:37Z"
+    }
+   ]
   },
   {
    "title": "Balance Druid Adjustments - November 25",
@@ -739,6 +745,25 @@
    "also": []
   },
   {
+   "title": "Get More from World of Warcraft with the WoW Celebration Pass",
+   "url": "https://news.blizzard.com/en-us/article/24315646/get-more-from-world-of-warcraft-with-the-wow-celebration-pass",
+   "date": "2026-11-25T18:00:00Z",
+   "label": "official",
+   "source": "Blizzard News",
+   "summary": "As a thank you for the incredible launch of WoW Forever, we’re offering a limited time discount for a full year of game time. Players can purchase the WoW Celebration Pass and open the portal to adventure in every version of the game, including the newly…",
+   "icon": "inv_letter_15",
+   "id": "cc8077d42c",
+   "first": "2026-11-25T18:00:00Z",
+   "last": "2026-11-25T18:00:00Z",
+   "tags": [
+    "business"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": true,
+   "also": []
+  },
+  {
    "title": "Night Watchman's Torch Can Be Used While Mounted Again in WoW: Forever",
    "url": "https://www.wowhead.com/news=383988/players-can-once-again-use-night-watchmans-torch-while-mounted-in-wow-forever",
    "date": "2026-11-25T17:04:57Z",
@@ -772,9 +797,9 @@
     "hotfix"
    ],
    "classes": [
-    "druid",
+    "mage",
     "warlock",
-    "mage"
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -962,8 +987,8 @@
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "items",
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 2,
@@ -990,9 +1015,9 @@
    "first": "2026-11-24T02:10:52Z",
    "last": "2026-11-24T02:10:52Z",
    "tags": [
-    "professions",
+    "hotfix",
     "classes",
-    "hotfix"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1076,8 +1101,8 @@
     "classes"
    ],
    "classes": [
-    "warlock",
-    "paladin"
+    "paladin",
+    "warlock"
    ],
    "n": 3,
    "official": true,
@@ -1148,8 +1173,8 @@
    "last": "2026-11-23T16:26:25.715000Z",
    "tags": [
     "items",
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [
     "rogue"
@@ -1276,8 +1301,8 @@
    "first": "2026-11-21T19:26:27Z",
    "last": "2026-11-21T19:26:27Z",
    "tags": [
-    "economy",
     "hotfix",
+    "economy",
     "leveling"
    ],
    "classes": [],
@@ -1344,9 +1369,9 @@
    "first": "2026-11-20T20:51:19Z",
    "last": "2026-11-20T20:51:19Z",
    "tags": [
+    "hotfix",
     "items",
-    "raids",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1366,8 +1391,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T19:00:55Z",
    "tags": [
-    "realms",
     "ui",
+    "realms",
     "hotfix"
    ],
    "classes": [],
@@ -1566,8 +1591,8 @@
    "first": "2026-11-19T23:20:47Z",
    "last": "2026-11-19T23:20:47Z",
    "tags": [
-    "pvp",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -2084,8 +2109,8 @@
    "first": "2026-11-17T18:37:40Z",
    "last": "2026-11-17T18:37:40Z",
    "tags": [
-    "items",
-    "hotfix"
+    "hotfix",
+    "items"
    ],
    "classes": [
     "paladin"
@@ -2106,8 +2131,8 @@
    "first": "2026-11-17T14:54:56Z",
    "last": "2026-11-17T14:54:56Z",
    "tags": [
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2218,10 +2243,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
+    "hotfix",
     "items",
-    "professions",
     "classes",
-    "hotfix"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2260,9 +2285,9 @@
    "first": "2026-11-17T02:23:22Z",
    "last": "2026-11-17T02:23:22Z",
    "tags": [
+    "hotfix",
     "items",
     "classes",
-    "hotfix",
     "leveling"
    ],
    "classes": [],
@@ -2744,6 +2769,25 @@
    ]
   },
   {
+   "title": "Dungeon Mobs Now Grant Zero Experience When Highest Player is 13 Levels Above the Creature in WoW: Forever",
+   "url": "https://www.wowhead.com/news=383883/dungeon-mobs-now-grant-zero-experience-when-highest-player-is-13-levels-above",
+   "date": "2026-11-15T01:20:35Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "In a brand-new change, dungeon mobs will now grant zero experience when the highest-level player is more than 12 levels above the creature, instead of when the mob is grey! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "7c0b31e889",
+   "first": "2026-11-15T01:20:35Z",
+   "last": "2026-11-15T01:20:35Z",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Player-Level Dungeon XP Adjustment - November 14",
    "url": "https://us.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-november-14/2416343/1",
    "date": "2026-11-15T01:18:23.191000Z",
@@ -2754,13 +2798,13 @@
    "icon": "inv_scroll_03",
    "id": "f87c0b1c9f",
    "first": "2026-11-14T19:25:06Z",
-   "last": "2026-11-15T01:20:35Z",
+   "last": "2026-11-15T01:18:23.191000Z",
    "tags": [
     "leveling",
     "hotfix"
    ],
    "classes": [],
-   "n": 3,
+   "n": 2,
    "official": true,
    "also": [
     {
@@ -2769,13 +2813,6 @@
      "source": "Warcraft Tavern",
      "label": "press",
      "date": "2026-11-14T19:25:06Z"
-    },
-    {
-     "title": "Dungeon Mobs Now Grant Zero Experience When Highest Player is 13 Levels Above the Creature in WoW: Forever",
-     "url": "https://www.wowhead.com/news=383883/dungeon-mobs-now-grant-zero-experience-when-highest-player-is-13-levels-above",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-15T01:20:35Z"
     }
    ]
   },
@@ -2839,8 +2876,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3196,8 +3233,8 @@
    "first": "2026-11-10T02:05:13.558000Z",
    "last": "2026-11-10T02:05:13.558000Z",
    "tags": [
-    "pvp",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -3274,9 +3311,9 @@
    "first": "2026-11-07T01:07:59.018000Z",
    "last": "2026-11-07T01:07:59.018000Z",
    "tags": [
+    "hotfix",
     "ui",
-    "classes",
-    "hotfix"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3296,8 +3333,8 @@
    "first": "2026-11-06T21:11:39.116000Z",
    "last": "2026-11-06T21:11:39.116000Z",
    "tags": [
-    "classes",
     "hotfix",
+    "classes",
     "leveling"
    ],
    "classes": [],
@@ -3662,6 +3699,21 @@
  ],
  "items": [
   {
+   "title": "Retribution Paladin Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRTVJ0ajk1TXA1WEVBbE1tNjFweHQtMEg2bjVESjZMb1FhMUJPNVdyYW5IZjRhU1hBMHM0RmZ4aVpFZGx0RUJ0WWxSUmtBSXNBdms5bExRYnBzYk02UGtTOTRjQzVQMk56eHZWUFlXS2d4SFY5a3c?oc=5",
+   "date": "2026-11-30T08:51:55Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "paladin"
+   ]
+  },
+  {
    "title": "Tarnished Undermine Real Guide - Farming, Vendor & Rewards",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92a1VhVlFPRmJYaW16YzhtSlBJNDROS0V1WnBNaFBCaEgzWHNzR0xscTA3N3VlRW5laE5HMmNrLVJ6R1dGUmxMNGhqY3FPbFNVT0xuTnU5dHdqa2VrWjJRaXlzVVl0RGNRRTdsRzh2U3l4N2M?oc=5",
    "date": "2026-11-30T00:03:02Z",
@@ -3685,6 +3737,34 @@
     "classes"
    ],
    "classes": []
+  },
+  {
+   "title": "The Ultimate WoW Forever Controller UI Guide (No Addons Required)",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1iOFh6bm9vOXZqdkRZZk1pSVBGOWIyalZINDZIQXpfb1JxcURIdzBVYzBfbENkSzVLcDl0NHV5OWs2dw?oc=5",
+   "date": "2026-11-29T23:07:34Z",
+   "who": "YouTube",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "ui"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Elemental Shaman Level 60 Guide - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZRFRydFhqRkRpZzJqX2RKN3p5ZTlNa2s3dmF2aVZPcElfWVdyV3JIdjZnblNfbi1DZVZ2TTUydWc1YllUOE9KRlRTZ0dCYVdwQ09EQnktcXBhSTFLaXdZMjJkWHU5dWVETUp0OGJmQ3ZHZw?oc=5",
+   "date": "2026-11-29T21:56:07Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "shaman"
+   ]
   },
   {
    "title": "World of Warcraft: Forever Profession is Completely Broken",
@@ -3894,17 +3974,17 @@
    "classes": []
   },
   {
-   "title": "Survival Hunter | Staedt - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80M0taYUxrUHVPZzFtYy1OanE3UnhuaFlldHBlZ1JfbkEyYU9VSEUxTE5fOU9va2dqOHkwc1Y4UG1hMVFidmdHT19mWmVsMzJPUlRNR3d3WnRzTjhaYkZSUjN3eUt5RkZBQVZocHlkX3ZLNFJjZ2VOSktja3Y?oc=5",
-   "date": "2026-11-28T14:06:44Z",
-   "who": "Mobalytics",
+   "title": "World of Warcraft: Forever's Least Played Class is Officially Getting a Buff",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDYWFNNG5YSjZITVpGbHRBY2poR1pqVzVacWFaS0JZY1hydmJDbm5xajBobE5EUFVLT0V0YmNGSDMtMTViTVJpcU53dGNjT0dDMjlVbTJBT1RQR2t5Yk9zZ0RGQXY2NE0?oc=5",
+   "date": "2026-11-28T14:33:34Z",
+   "who": "IMDb",
    "source": "Google News",
    "label": "press",
    "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "hunter"
-   ]
+   "tags": [
+    "classes"
+   ],
+   "classes": []
   },
   {
    "title": "World of Warcraft: Forever Players Can Officially Get Huge Upgrades With Secret Quest",
@@ -3920,19 +4000,72 @@
    "classes": []
   },
   {
-   "title": "1-60 Beast Mastery Hunter Leveling Guide (Pets, Weapons, Talents, Rotation, Macros)",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0RucjdhRlBRYVlsZnBlWVZTYW5YMEctRi15MWxzcDVmcW82R1ktblJJRWQ4OXpXN2psWFZHdXp6RDVscnk1c2ZfMUVHTnQxUDBLZXZ3VEtPRWsxbUpWV2tHcWNVY19oMU5wQmZVb0l4dmEzSXVvXzVsRTFLLUJfU3RvV0MyT3pRN1E?oc=5",
-   "date": "2026-11-27T23:10:53Z",
+   "title": "Marksmanship Hunter | Staedt - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOWtNd21EUjY3Mjl1ODhYWGhDckpQVGNoQ2dXMVlPTGdZekxFNE5Bal9zU2I3MzFZVEo3bVU0VkVDYnlRcm9pd0kzNmpPd3FNVHV0Yms4a2xZMU11b3pyMHBNeFh4cFJXei0yeDFRT1hYWS1teExQMl9NTGh5eUotVG93?oc=5",
+   "date": "2026-11-28T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "hunter"
+   ]
+  },
+  {
+   "title": "Arcane Mage Guide | Avoid",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85MWhMQWtYVmIwdDNsYTNvU1N1Y0JENExSOVY3YjZnbFNuUmhQcEV5STlwRlpQaHYwR2cwa1RjVV9WekdScjFYMU9EZ2hPdnQ1WFljaGQteEtDbkYzcU9ZMTNGbDBjOVJnRDJDQlhQX21HbTc2NnpF?oc=5",
+   "date": "2026-11-28T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "mage"
+   ]
+  },
+  {
+   "title": "Protection Paladin Guide | Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjQtRmk2akJWYldmOVdzSDA1cUl2NmZmNmJtWGgzM1hTOGJDQUJ1YjhUOEZTT2FBSkNoOXpTTWVDcldZbURMVHZ6cHJtTEhEcURuSVlEQ3hqbTBiQURxRmR6N1pGcWE4aXFDN2wtT211aTI1ZXBFYVdoUnpVbkZmeg?oc=5",
+   "date": "2026-11-28T08:00:00Z",
    "who": "Mobalytics",
    "source": "Google News",
    "label": "press",
    "icon": "inv_misc_spyglass_03",
    "tags": [
-    "leveling",
     "classes"
    ],
    "classes": [
-    "hunter"
+    "paladin"
+   ]
+  },
+  {
+   "title": "Shadow Priest Guide | Yam - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wN0MxVW5icVBNWF95dl9rUld5bGFBYzVFcFZtdjhCRTVrLTlxaW9aVkU4Qm9sU1hrSVItQ20zRXRvV2JydjR4U0gxVnhYSjkwOGF5TE5RSHRJQVhYX1V3Wk1oZDhyZTd5TmQzQWZsSmlFU29wYktra0Nn?oc=5",
+   "date": "2026-11-28T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "priest"
+   ]
+  },
+  {
+   "title": "Holy Priest Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15UkZjMUVYeTFlVG52dTktUUVrb2R4ZFhhR1kyeHl3c0xaTTlURXdJWGNVRDdId1ZLSXBhQktPX0N2UnRaRnQ2REJyalZWNVBiYzB2Rmh5UTJHRmlBbFRBYy1MeW1TZXFsUnpv?oc=5",
+   "date": "2026-11-28T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "priest"
    ]
   },
   {
@@ -3946,100 +4079,6 @@
    "icon": "spell_holy_heal",
    "tags": [],
    "classes": []
-  },
-  {
-   "title": "New World of Warcraft: Forever Gold Exploit Only Works For One Race and Class Combo",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZmJJOG40NFNBNW56aXRkbVRzMFlYVGp5a294ZVl2WHdsVmhIZXN4eHhaTGpMdTVCS0Zld0pQUXV0S1FMSEZHN3dPUUNDMXRSVldBOUg2Sng2em5heTMyOExDcm1tWEZWQW8zcHo3TUxwWGF4cTJ2THFDMFlfVE85OW9kMVFjZVJFcnQ2NGZaU0NMOWljaFhOVFFuS0dfVGROcG1YYnlWMXJaT0pPSVA3RDJCQ2dBc2M?oc=5",
-   "date": "2026-11-27T20:12:17Z",
-   "who": "OpenCritic",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes",
-    "economy"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Protection Paladin Leveling Guide 1-60 - Talents Rotation Tanking and BiS",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdllma2EtMmZ6QXo4N28yaXRtY3lMOWlTZ1ZDNGNlVmtVckFkTlJNUkx3SGRiLWZSdWprY3dwWnl3U0RRS05jRUxoXzA0d3JoMWpTZDRBc0VtaVg1My1hM0l0cGo4Qi1CZW5wdVhUaWhvMDQza016c0RaSnB1NGpSMVViX25yVWQ0ZlRsZ0N6NUdZR1otbHdBTlRLTTlCRTl4VGg4ZXRlQ0FtazNhYlZ6SnMtV28xVGF1WUpxNEpHTWZFbjFVdF9v?oc=5",
-   "date": "2026-11-27T19:57:12Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes",
-    "items"
-   ],
-   "classes": [
-    "paladin"
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever is here, and these 8 gaming upgrades are already up to 46% off",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUHdzM0lLWFpPa0lrLTFscFRaWHpQb3Q1X2dSYVVJbXhUclF5M2JJVGltMER1VklBMUJVWU5RWlFUSEZqeTZ5dXZFRFpsVlJ2VzlOWDhYZnBQQWRkcWd5aDNfdVdldXgxSjVweEYxd0hXNTQ3RDBFTjkyTjA1aUkzXzBUckt6cGQtS1hUeERMZkd6Y2VlT19yMHBmUUhCcURHb2VTZlpQanhQb0JXenNkRG9CeC1JbWZXdFQtWmtna1lXalVoQWFETHZyQXd2Q3QxQTY2WGxtQnFoSmZLM1Z3MzloMWU1UQ?oc=5",
-   "date": "2026-11-27T19:11:33Z",
-   "who": "Windows Central",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "business"
-   ],
-   "classes": []
-  },
-  {
-   "title": "RestedXP Just Added FREE Endgame Guides in WoW Forever (Attunements, Keys & Tier 0.5)",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA0SENDWXNwb2dLTEE2SXo3R2gyYnF1VFR3WnBRS2t4LTRpdll2SG9pVzF3ZjhoYkU2MzRTbkVlZHByZw?oc=5",
-   "date": "2026-11-27T18:50:45Z",
-   "who": "YouTube",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft Celebration Pass offers a WoW subscription for only $10/mo",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUWt6RVBWcDZyTlIwVDhvRnBJaEVia3VwSjdwbmF3cS1SZlRIUVFOU0RNWkFOcDhQekY0NDV0VUlKWVhzZ1VDTVRwNnVfazhwOEVkWnRpeU00VVh6ZWoxTEl5SWxXZXdBX2dIdnNKblBYSTk1NjVibkNXTi04X3VrZnd5dk96ZkJLU0lXV3BaZ3pjdEVVVTVEc3dJeml1aTBlS3BBYzhkWmlUR09y?oc=5",
-   "date": "2026-11-27T18:06:32Z",
-   "who": "Pixelkin",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "business"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever December 2026 and 2027 Roadmap Details",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0lLZ3BMdGFCMUQ3UzBuanQ3eUVlRktKYTQzTnRsTTRfbExlcGh5ZXhEWndWRnNRTDlFYjQ5SnBPQXpQd3h4Q2FMRXVDTGtKT3pSQXgxOTd3cXRlWVprN25WdVU4bHdiX2MyYzB3dExJNTl1MlVBTTJMcWplVVhlX19uMGlnQzF2M1ExR3lWUlA0VWtiY29Za0I1RmZ0Zw?oc=5",
-   "date": "2026-11-27T16:00:00Z",
-   "who": "VICE",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft Forever beefs up Alterac Valley’s security detail and buffs Balance Druids",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUjVsMnNMSkFjTEVfclNFMWtBdWF5UndwdmVqb2NKaDdPQlRkQkttQjQteUkzbGwtRzJSaWJzNmVRbmRvTUd4YTNLSXh4cFJwS3RESXNzaVJFaWstYmdzLTFjNFN1bmtjSTJURUItdHBxakhkV0FjSmRMVUxPOERuMDMwSWFVMGN5TmNuMnUwc3lkaWdwQ1JtNk93bjFrMjJtSGstNG5MVVBiSWRhSGE1NzZ2TXZwbHpYMWdERTNVdlZkVU9EbFE?oc=5",
-   "date": "2026-11-27T15:00:10Z",
-   "who": "Massively Overpowered",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "pvp"
-   ],
-   "classes": [
-    "druid"
-   ]
   },
   {
    "title": "Fixes for Legacy Points, Classes, and Quests - WoW: Forever Hotfixes for November 25th",

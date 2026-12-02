@@ -515,17 +515,17 @@ WISP = {
     # poke tips, in order from the second poke. News first; refresh these when the news moves on (last: 18 Nov).
     # Keep the hunt's hints where they are: the guild's-middle-name hint is the 8th poke.
     "poke": [
-        "> blackmaw hold gold is being taken back. if a farm looks too good, it's a bug.",
-        "> paladin tanks want spell power now, not strength. blizzard said so on the 17th.",
-        "> gdkp isn't allowed in forever. we'll want our own loot rules by 9 december.",
+        "> first raids open 9 december: onyxia's lair, hyjal summit and the barrow deeps. flasks now, panic later.",
+        "> onyxia's fight is unchanged. same fire, same deep breath. bring a little fire resistance.",
+        "> onyxia still needs her attunement. start the drakkisath runs now. hyjal and barrow deeps only need 60.",
         "> ok, that's enough poking. (it isn't. keep going.)",
-        "> ubrs hits hard again since the 17th. bring a full group and a plan.",
+        "> the barrow deeps is 10 players and 8 bosses. some may need reputation. nobody knows which yet.",
         "> world buffs don't work in raids, and now they end when you die. so, don't.",
         "> tip: try typing a certain word anywhere on this page. it's the guild's middle name.",
-        "> casters: you can swap a blessed band of light for a channeler's ring until raids open. not after.",
+        "> the raid loot is previewed. epics bind to the looter and gdkp isn't allowed, so our loot rules matter.",
         "> salvation is gone. watch your own threat, dps. i believe in you.",
         "> sometimes, late at night, i hear typing behind the page. just left of the 1 key.",
-        "> nobody knows the loot yet. write down what drops. be the archive.",
+        "> a forever ptr showed up in the launcher. something's being tested. (i don't know what. honest.)",
         "> hit is one stat now. about 8% melee, 17% spells against bosses.",
         "> add-ons are locked down in combat, like midnight. learn the built-in cooldown manager.",
         "> i lost seven motes somewhere on this site. if you find them... i'd be very grateful.",

@@ -1,5 +1,6 @@
 /* Terminal Whimsy: the wisp's mind. Runs on every page, for everyone.
-   Three needs that drift (fed, fun, rest), a trust in you that builds over days, a small memory of what you did,
+   Three needs that drift (fed, fun, rest), a trust in you (the toybox minigame's alone: outside it nothing
+   changes it or shows it, and the wisp is simply friendly), a small memory of what you did,
    and every few seconds a choice about what to do next: nap, nibble the banner motes, look at something,
    show off, keep you company. It comments on what you do on the site, but rarely.
    The toybox (toybox.js, unlocked in the terminal) plugs into it through X.mind: its toys become things
@@ -42,21 +43,29 @@ flush();
 const STAND = [[95, "Exalted"], [80, "Revered"], [60, "Honored"], [40, "Friendly"], [20, "Neutral"], [10, "Unfriendly"], [0, "Hostile"]];
 // whether it flies about on its own (the footer switch, the terminal's wisp stay / wisp roam)
 const roams = () => !REDUCE && store.get("wispRoam", true) !== false;
-// how it feels about you shows on its face: half-shut eyes when Unfriendly, turned half away when Hostile
-function sour() { wisp.el.classList.toggle("grumpy", M.trust < 20 && M.trust >= 10); wisp.el.classList.toggle("sulk", M.trust < 10); }
+// trust belongs to the toybox minigame only (the GM, 1 Dec: "The wisps trust level should be exclusive to the
+// minigame, and never be referenced outside of that."). Outside it the wisp acts at a fixed friendly level:
+// it never sulks, dodges or goes quiet over trust, and nothing changes or shows its trust.
+const toy = () => store.get("toy", null);
+const game = () => { const t = toy(); return !!(t && t.unlocked && t.on !== false); };
+const FRIENDLY = 60;
+const trust = () => game() ? M.trust : FRIENDLY;
+// in the minigame, how it feels about you shows on its face: half-shut eyes when Unfriendly, turned half away when Hostile
+function sour() { const t = trust(); wisp.el.classList.toggle("grumpy", t < 20 && t >= 10); wisp.el.classList.toggle("sulk", t < 10); }
 const standing = (t = M.trust) => STAND.find(([n]) => t >= n)[1];
 function mood() {
   if (wisp.el.classList.contains("sleep")) return "asleep";
-  if (M.trust < 10) return "sulking";
-  if (M.trust < 20) return "wary";
+  if (trust() < 10) return "sulking";
+  if (trust() < 20) return "wary";
   if (M.fed < 30) return "peckish";
   if (M.rest < 25) return "sleepy";
   if (M.fun < 30) return "bored";
-  if (M.fun > 70 && M.trust > 55) return "delighted";
+  if (M.fun > 70 && trust() > 55) return "delighted";
   return "content";
 }
-// change how it feels. Trust moving into a new standing gets a WoW-style reputation note
+// change how it feels. In the minigame, trust moving into a new standing gets a WoW-style reputation note
 function feel(d = {}) {
+  if (d.trust && !game()) d = { ...d, trust: 0 };     // outside the minigame, nothing you do moves its trust
   const before = standing();
   for (const k of ["fed", "fun", "rest", "trust"]) if (d[k]) M[k] = clamp(M[k] + d[k]);
   const after = standing();
@@ -106,7 +115,7 @@ addEventListener("scroll", () => {
 }, { passive: true });
 const idleFor = () => now() - lastAct;
 
-// the eyes follow the pointer when it's close (and look away when it's wary of you)
+// the eyes follow the pointer when it's close (and, in the minigame, look away when it's wary of you)
 let lookRaf = 0, eyeLock = false;
 function look() {
   if (lookRaf || eyeLock) return;
@@ -114,9 +123,9 @@ function look() {
     lookRaf = 0;
     if (wisp.el.hidden || px < 0) return;
     const r = orb.getBoundingClientRect(), dx = px - (r.left + r.width / 2), dy = py - (r.top + r.height / 2), d = Math.hypot(dx, dy) || 1;
-    const k = d > 420 ? 0 : (M.trust < 20 ? -3 : 3);
+    const k = d > 420 ? 0 : (trust() < 20 ? -3 : 3);
     eyes.forEach(e => e.style.translate = k ? `${dx / d * k}px ${dy / d * k}px` : "");
-    if (M.trust < 20 && d < 80 && !act && roams() && now() - (M.mem._dodge || 0) > 8000) dodge(dx, dy);
+    if (trust() < 20 && d < 80 && !act && roams() && now() - (M.mem._dodge || 0) > 8000) dodge(dx, dy);
   });
 }
 function lookAt(x, y) {
@@ -229,7 +238,7 @@ OPTS.push(M => {
 });
 // inspect: float over to something on screen and have a look
 OPTS.push(M => {
-  if (!roams() || M.trust < 20 || !cool("inspect", 75e3) || idleFor() > 60e3 || !quiet() || !roomEl()) return null;
+  if (!roams() || trust() < 20 || !cool("inspect", 75e3) || idleFor() > 60e3 || !quiet() || !roomEl()) return null;
   return { name: "inspect", score: 14 + (M.fun < 50 ? 10 : 0), run: async c => {
     used("inspect");
     const s = osz(), list = $$("h2, h3, .ic, .cd, .door, .post, .slot.on", roomEl()).filter(el => { const r = el.getBoundingClientRect(); return r.width > 14 && r.top > 80 && r.bottom < innerHeight - 110 && r.left > 0 && r.right < innerWidth; });
@@ -247,8 +256,8 @@ OPTS.push(M => (REDUCE || M.fun < 65 || M.rest < 40 || !cool("trick", 110e3)) ? 
   used("trick"); wisp.el.classList.add("trick"); const o = box(); burst(o.left + o.width / 2, o.top + o.height / 2, 10, .6);
   await c.wait(1100); wisp.el.classList.remove("trick");
 } });
-// keep you company: when it trusts you and you've stopped to read
-OPTS.push(M => (!roams() || M.trust < 60 || px < 0 || !cool("company", 300e3) || idleFor() < 8e3 || idleFor() > 40e3 || !quiet()) ? null : { name: "company", score: 9, run: async c => {
+// keep you company: when you've stopped to read (and, in the minigame, when it trusts you)
+OPTS.push(M => (!roams() || trust() < 60 || px < 0 || !cool("company", 300e3) || idleFor() < 8e3 || idleFor() > 40e3 || !quiet()) ? null : { name: "company", score: 9, run: async c => {
   used("company"); const s = osz();
   if (!await c.fly(Math.min(innerWidth - s - 8, px + 34), Math.min(innerHeight - s - 8 - lift(), py + 20))) return;
   say(pick(L.company), { gap: 600e3, hold: 3000 }); await c.wait(5000);
@@ -256,7 +265,8 @@ OPTS.push(M => (!roams() || M.trust < 60 || px < 0 || !cool("company", 300e3) ||
 // bored: says so, now and then
 OPTS.push(M => M.fun > 25 || !cool("bored", 300e3) ? null : { name: "bored", score: 12, home: false, run: async () => { used("bored"); say(pick(L.bored), { gap: 120e3 }); } });
 
-OPTS.push(M => (M.trust >= 10 || !cool("sulk", 90e3)) ? null : { name: "sulk", score: 60, run: async c => {
+// sulk: only in the minigame, when it's Hostile
+OPTS.push(M => (trust() >= 10 || !cool("sulk", 90e3)) ? null : { name: "sulk", score: 60, run: async c => {
   used("sulk"); say(pick(L.sulk), { gap: 60e3, hold: 2500 });
   if (roams()) { const s = osz(), [x0] = homeXY(); await c.fly(x0 > innerWidth / 2 ? 16 : innerWidth - s - 16, innerHeight - s - 16 - lift()); }
   await c.wait(20000);
@@ -305,13 +315,13 @@ addEventListener("tw:wisp", e => {
   if (t === "hug") { feel({ trust: 3, fun: 3 }); face("happy", 2500); }
   if (t === "kill") feel({ trust: -2 });
 });
-M.mem._pokes = 0; M.mem._pokeTrust = 0; M.mem._scrollSaid = 0;        // pokes only build a little trust per visit
+M.mem._pokes = 0; M.mem._pokeTrust = 0; M.mem._scrollSaid = 0;        // pokes only build a little trust per visit (in the minigame)
 function goHomeIfIdle() { if (!act && canAct()) begin("home", async () => {}); }
 // picking a class
 let lastCls = null;
 document.addEventListener("click", e => {
   const b = e.target.closest && e.target.closest("#clsFilter [data-k], #gearPick [data-k]");
-  if (b && b.dataset.k && b.dataset.k !== lastCls) { lastCls = b.dataset.k; say(pick(M.trust < 10 ? L.sulk : (L.cls || {})[b.dataset.k]), { gap: 25e3, hold: 3500 }); }
+  if (b && b.dataset.k && b.dataset.k !== lastCls) { lastCls = b.dataset.k; say(pick(trust() < 10 ? L.sulk : (L.cls || {})[b.dataset.k]), { gap: 25e3, hold: 3500 }); }
   const a = e.target.closest && e.target.closest("a[target=_blank]");
   if (a && Math.random() < .3) say(pick(L.away), { gap: 180e3, hold: 2500 });
 });
@@ -323,7 +333,7 @@ document.addEventListener("input", e => {
   searchT = setTimeout(() => {
     const q = e.target.value.trim(); if (q.length < 3) return;
     const empty = roomEl() && $$(".empty", roomEl()).some(el => el.offsetParent);
-    if (M.trust < 10) return;
+    if (trust() < 10) return;
     if (empty) say(fill(pick(L.search_none), { q: q.slice(0, 24) }), { gap: 30e3, hold: 4000 });
     else if (Math.random() < .15) say(fill(pick(L.search), { q: q.slice(0, 24) }), { gap: 240e3, hold: 3000 });
   }, 1600);
@@ -343,7 +353,6 @@ function drawRoam() {
 }
 if ($("#roamToggle")) $("#roamToggle").addEventListener("click", () => setRoam(store.get("wispRoam", true) === false));
 drawRoam(); sour();
-const toy = () => store.get("toy", null);
 function loadToybox() {
   if (X.toybox) { X.toybox.enable(); return; }
   if ($("#toyboxScript")) return;
@@ -355,13 +364,14 @@ function setToybox(on) {
   const t = toy(); if (!t || !t.unlocked) return false;
   t.on = !!on; store.set("toy", t);
   if (on) loadToybox(); else if (X.toybox) X.toybox.disable();
-  drawToggle(); return true;
+  drawToggle(); sour(); return true;     // switching it off clears any minigame face
 }
 function unlockToybox() {
   const t = toy() || {};
   if (t.unlocked) return false;
   store.set("toy", { ...t, unlocked: now(), on: true });
-  loadToybox(); drawToggle(); return true;
+  M.trust = 30; save();     // trust starts with the minigame: Neutral, whatever happened before it was unlocked
+  loadToybox(); drawToggle(); sour(); return true;
 }
 // the footer switch, there once it's unlocked
 function drawToggle() {
@@ -390,8 +400,8 @@ Pid:     7
 Mood:    ${mood()}
 Fed:     ${bar(M.fed)} ${Math.round(M.fed)}%
 Fun:     ${bar(M.fun)} ${Math.round(M.fun)}%
-Rest:    ${bar(M.rest)} ${Math.round(M.rest)}%
-Trust:   ${standing()} (${Math.round(M.trust)}/100)
+Rest:    ${bar(M.rest)} ${Math.round(M.rest)}%${game() ? `
+Trust:   ${standing()} (${Math.round(M.trust)}/100)` : ""}
 Memory:  ${seals >= 7 ? "all 7 fragments restored" : `${7 - seals} of 7 fragments unreachable`}
 Sparkle: 100%`;
 }
@@ -399,7 +409,7 @@ Sparkle: 100%`;
 X.mind = { M, say, feel, face, mood, standing, remember, recall, fly, begin, stop, nudge, homeXY, osz, lookAt, idleFor, setRoam, get roams() { return roams(); }, lift,
   pointer: () => [px, py], get act() { return act; }, get napping() { return napping; }, hold(v) { holds = Math.max(0, holds + (v ? 1 : -1)); if (v) stop(false); },
   addOption: f => { OPTS.push(f); return f; }, removeOption: f => { const i = OPTS.indexOf(f); if (i >= 0) OPTS.splice(i, 1); }, cool, used, on, fire,
-  lines: L, fill, pick, status, unlockToybox, setToybox, drawToggle, get toyOn() { const t = toy(); return !!(t && t.unlocked && t.on !== false); } };
+  lines: L, fill, pick, status, unlockToybox, setToybox, drawToggle, get toyOn() { return game(); } };
 // when the night sleep or the oneko follow is on, leave it be
 const _follow = X.follow;
 if (_follow) X.follow = (...a) => { X.mind.hold(true); setTimeout(() => X.mind.hold(false), 15500); return _follow(...a); };

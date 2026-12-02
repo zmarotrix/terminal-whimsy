@@ -437,8 +437,8 @@ ACH = {
     # ---- the wisp's mind (always on) ----
     "graze": {"n": "Snack Break", "d": "The wisp nibbled the motes over a banner.", "i": "spell_nature_starfall", "cat": "Whimsy", "secret": True},
     "nap": {"n": "Do Not Disturb", "d": "Left the wisp alone long enough for three naps.", "i": "spell_nature_sleep", "cat": "Whimsy", "secret": True},
-    "friendly": {"n": "Friendly", "d": "Reached Friendly with the wisp.", "i": "achievement_reputation_01", "cat": "Whimsy", "secret": True},
-    "exalted": {"n": "Exalted", "d": "Reached Exalted with the wisp.", "i": "achievement_guildperk_everybodysfriend", "cat": "Whimsy", "secret": True},
+    "friendly": {"n": "Friendly", "d": "Reached Friendly with the wisp.", "i": "achievement_reputation_01", "cat": "Toybox", "secret": True},
+    "exalted": {"n": "Exalted", "d": "Reached Exalted with the wisp.", "i": "achievement_guildperk_everybodysfriend", "cat": "Toybox", "secret": True},
     # ---- the toybox (unlocked in the terminal) ----
     "toybox": {"n": "Some Assembly Required", "d": "Installed Fizzlewick's toybox.", "i": "trade_engineering", "cat": "Toybox", "secret": True},
     "toss": {"n": "Wisp Toss", "d": "Threw the wisp.", "i": "ability_rogue_sprint", "cat": "Toybox", "secret": True},
@@ -455,7 +455,7 @@ ACH = {
     "hattrick": {"n": "Hat Trick", "d": "Bought the wisp the tabard, the wizard hat and the crown.", "i": "inv_crown_01", "cat": "Toybox", "secret": True},
     "legendary": {"n": "By Fire Be Purged", "d": "Bought the wisp the Hand of Ragnaros.", "i": "inv_hammer_unique_sulfuras", "cat": "Toybox", "secret": True},
     "seven": {"n": "Seven Gold", "d": "Had 7 gold in your purse at once.", "i": "inv_misc_coin_17", "cat": "Toybox", "secret": True},
-    "hostile": {"n": "Unwelcome", "d": "Made the wisp turn its back on you.", "i": "spell_shadow_chilltouch", "cat": "Whimsy", "secret": True},
+    "hostile": {"n": "Unwelcome", "d": "Made the wisp turn its back on you.", "i": "spell_shadow_chilltouch", "cat": "Toybox", "secret": True},
     "fetch": {"n": "Good Wisp", "d": "The wisp fetched the ball back to you.", "i": "inv_misc_gem_pearl_04", "cat": "Toybox", "secret": True},
     "flattened": {"n": "Flat Wisp", "d": "Dropped an anvil on the wisp.", "i": "trade_blacksmithing", "cat": "Toybox", "secret": True},
     "bell": {"n": "Afraid of the Bell", "d": "Rang the bell. The wisp did not enjoy it.", "i": "inv_misc_bell_01", "cat": "Toybox", "secret": True},
@@ -590,7 +590,7 @@ WISP = {
         },
         "wake": ["> mm. i was resting my eyes.", "> oh! hi. i was guarding the page. with my eyes shut."],
         "hungry": ["> snack break. the motes up top look tasty.", "> a bit peckish. back in a second."],
-        "nom": ["> nom. banner motes taste like starlight.", "> crunchy. a bit arcane."],
+        "nom": ["> nom. banner sparkles taste like starlight.", "> crunchy. a bit arcane."],
         "bored": ["> i'm bored. poke me. or don't. (do.)", "> nothing's happening. i love it. (i don't.)"],
         "company": ["> just keeping you company.", "> don't mind me. i like this bit."],
         "wary": ["> not right now.", "> personal space, please."],

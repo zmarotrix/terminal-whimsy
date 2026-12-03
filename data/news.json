@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:11:50Z",
+ "updated": "2026-12-03T18:14:32Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,409 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "No Launch Raid Bosses Will Have Damage Immunities in WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/no-launch-raid-bosses-will-have-damage-immunities-in-wow-forever/",
+   "date": "2026-12-03T18:10:54Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "Rogues and Feral Druids rejoice: you won’t have to worry about raid bosses being immune to your Bleed effects in WoW Forever, at least for the first set of raids. In today’s episode of the WoW Forever Podcast, which is all about raids, the developers were…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "849205db25",
+   "first": "2026-12-03T18:10:54Z",
+   "last": "2026-12-03T18:10:54Z",
+   "tags": [
+    "raids",
+    "story"
+   ],
+   "classes": [
+    "druid",
+    "rogue"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW: Forever’s first Raids open up iconic locations and their loot 🪎 For our full preview of The Barrow Deeps, Hyjal Summit, and Onyxia’s…",
+   "url": "https://bsky.app/profile/worldofwarcraft.blizzard.com/post/3n3mv72v3222r",
+   "date": "2026-12-01T18:35:23.136000Z",
+   "label": "social",
+   "source": "World of Warcraft on Bluesky",
+   "summary": "WoW: Forever’s first Raids open up iconic locations and their loot 🪎 For our full preview of The Barrow Deeps, Hyjal Summit, and Onyxia’s Lair: blizz.ly/4zRV7Ne",
+   "who": "@worldofwarcraft.blizzard.com",
+   "icon": "inv_misc_horn_01",
+   "id": "e43ca09503",
+   "first": "2026-12-01T18:35:23.136000Z",
+   "last": "2026-12-03T18:02:31Z",
+   "tags": [
+    "raids",
+    "items"
+   ],
+   "classes": [],
+   "n": 5,
+   "official": false,
+   "also": [
+    {
+     "title": "Forever's First Raids Arrive on December 9",
+     "url": "https://www.mmo-champion.com/content/14737-Forever-s-First-Raids-Arrive-on-December-9",
+     "source": "MMO-Champion",
+     "label": "press",
+     "date": "2026-12-01T18:38:00Z"
+    },
+    {
+     "title": "The Barrow Deeps Raid Will Have Reputation Gated Bosses in WoW Forever",
+     "url": "https://www.warcrafttavern.com/forever/news/the-barrow-deeps-raid-will-have-reputation-gated-bosses-in-wow-forever/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-01T18:58:36Z"
+    },
+    {
+     "title": "WoW Forever New Raids Barrow Deeps & Hyjal Summit and Classic Onyxia's Lair: Release Date, Sizes, Bosses",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbnpUVENqWUwyX3hBalZZYjFFMlR4RDAxTl9VTnVXeE5PS3JYcEFod1Bmek5wc2xVMGF4d3NycVZ2Z2pHNndWR3NWaDhhVFhzQzU5bGpmeS1qaHhSZnJnRGMwSzVFeWZGRnpqd3dSOVl3YkVjQnhqLVRqVHNzb2l4MTJ4RHp4VmQ5cGFnY3Zxa1c4T29YMFE?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-03T14:27:34Z"
+    },
+    {
+     "title": "Blizzard Confirms Reputation Locked Bosses in New WoW: Forever Raid",
+     "url": "https://www.wowhead.com/news=384066/blizzard-confirms-reputation-locked-bosses-in-new-wow-forever-raid",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-12-03T18:02:31Z"
+    }
+   ]
+  },
+  {
+   "title": "Watch the WoW: Forever Podcast – Get Ready for Raiding",
+   "url": "https://news.blizzard.com/en-us/article/24317684/watch-the-wow-forever-podcast-get-ready-for-raiding",
+   "date": "2026-12-03T17:23:00Z",
+   "label": "official",
+   "source": "Blizzard News",
+   "summary": "Join WoW: Forever Podcast host Countdown To Classic and special guest Joardee as they dive into raiding with Lead Encounter Designer Michael Nuthals, Senior Game Designer Jay Hartman, and Senior Game Designer Rowan Ryder as they call for a Ready Check on the…",
+   "icon": "inv_letter_15",
+   "id": "0a2b4e9353",
+   "first": "2026-12-03T17:06:00Z",
+   "last": "2026-12-03T18:02:05.737000Z",
+   "tags": [
+    "story",
+    "raids"
+   ],
+   "classes": [],
+   "n": 3,
+   "official": true,
+   "also": [
+    {
+     "title": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
+     "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758/1",
+     "source": "Blizzard forums (US)",
+     "label": "official",
+     "date": "2026-12-03T18:02:05.737000Z"
+    },
+    {
+     "title": "WoW: Forever Podcast Episode 9: Get Ready for Raiding",
+     "url": "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-12-03T17:06:00Z"
+    }
+   ]
+  },
+  {
+   "title": "WoW Forever December 1 Hotfixes: What Changed Before The First Raid",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGZLakdqSzFPVWZwQnI3U0lkeHI2VWh2QURlNWFxZV8yVXJRLXgydkM5ajBWbVpUOGMzWnU5ZU1mRVR1TlZKUE5mVEVWWGVpUElWNzVxNHQwRklITEd3T3Q5MTg5RWw3QVJUNU9QUzk0aGNxRTRZeFNwanZXREpxNTBiV2UtWHpvMmVSRmJSQk9QU2hI?oc=5",
+   "date": "2026-12-03T10:49:40Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Journal Online",
+   "icon": "inv_misc_spyglass_03",
+   "id": "c64d46229e",
+   "first": "2026-12-03T10:49:40Z",
+   "last": "2026-12-03T17:38:04Z",
+   "tags": [
+    "raids",
+    "hotfix",
+    "story"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "Episode 9 of the WoW Forever Podcast Covers Raids",
+     "url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-03T17:38:04Z"
+    }
+   ]
+  },
+  {
+   "title": "Break Into Alcaz Prison: New Dungeon in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever",
+   "date": "2026-12-03T15:00:00Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Alcaz Prison is a new dungeon that challenges players in the Level 48-53 bracket in WoW: Forever - take a look at the quests and rewards you'll find inside! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "47edfd1145",
+   "first": "2026-12-03T15:00:00Z",
+   "last": "2026-12-03T15:00:00Z",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW: Forever PvP hotfix buffs stamina but hikes mob damage, hurting low-level PvE players",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZEtoWU96Sjdad1dsZGJzcDZaVjN6UUlsa1p1QkhHS01ScjZ4Y2dkUTlMbGNDWmlBYy13c1hEVXJJVHFsbGtuV0plWC1lZGxlR1ZMMTRZR2JXcGoxN3NRZHdNa3BRMm9rcWYzeGNsMGxUTENLYmoxemttRS15amlSd3BwbXJjdw?oc=5",
+   "date": "2026-12-03T14:01:42Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "MMOs.com",
+   "icon": "inv_misc_spyglass_03",
+   "id": "1415071fc4",
+   "first": "2026-12-03T14:01:42Z",
+   "last": "2026-12-03T14:01:42Z",
+   "tags": [
+    "hotfix",
+    "pvp"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever Officially Adds a New Secret Class Archetype",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0JZZmk3ZnhtMUllRkV6bWhJNllkLTQtaXlDVFpUMTVmMk5NZUhNTkVOUmQxRjk2cEJCUnNKUHhQaDdhNWFWYmpiU0xnOHVveGNsUmQtd2JnZjllQmtfUnVqQ0pRU29HRHhocVZJN2QwZ0paaVlzaDBTX05xTGJZTUxhMzBmclZSbVI3dmFwYms5R18tWlB0dDRGeDM?oc=5",
+   "date": "2026-12-03T13:00:15Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GameRant",
+   "icon": "inv_misc_spyglass_03",
+   "id": "d8329bfd9a",
+   "first": "2026-12-03T13:00:15Z",
+   "last": "2026-12-03T13:00:15Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Balance Druid Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoZFo1M3E4UVRZZ1NwWjZvNVFaSVFuOTZteDNfXzVJR2gzRUZGT0J0Z0JUZGpFX01yQl9ocHUzMFp3TFI5emdTeXFaWHVMNThfUVk3SjhQbkh5bHcyV2FQOXV4WVNWZnhyTEt2dnN3?oc=5",
+   "date": "2026-12-03T10:59:12Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "dd685bf91c",
+   "first": "2026-12-03T10:59:12Z",
+   "last": "2026-12-03T10:59:12Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "druid"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever Maraudon: Levels, Bosses and Quests",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KQ3YzaGhna1hGYlVZTG1kOHZmb0NKanAzdTRfR3NQME5aUnJ4WDBKRUlUZTlYQS1SWHltZlhNMFNVTjNDWENnMU1CZ1lOempMRDZHemFuMHdydFZqelBtYkw5cjNHdV85UWlwN0JBaHhKdw?oc=5",
+   "date": "2026-12-03T07:43:36Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "space4games",
+   "icon": "inv_misc_spyglass_03",
+   "id": "e720d318ce",
+   "first": "2026-12-03T07:43:36Z",
+   "last": "2026-12-03T07:43:36Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Protection Warrior Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Hemk5TlZ3OXRmbU1ucV9jMUZmZW1HVHBCclZfY2h5Y1hUWlktMHhsaHhlenhIYjFOOW9jUTdaWnFSa0tKT2VucFJMbjd6LWQxY1JuSUZVTTQ0NjZRWFk3TW9KNmtZbVcxRlI3aWFkZlAweXE4MzhZSXJ3VmR5QQ?oc=5",
+   "date": "2026-12-03T00:43:40Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "72458feea4",
+   "first": "2026-12-03T00:43:40Z",
+   "last": "2026-12-03T00:43:40Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "warrior"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "How to get the Paladin epic mount in WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUXUzNjZZUl9sOThkSGVCalFKWVNSRGItSXBVWElxQVZtQmdQR3dVVUJwZmVTclVFdHNLczF1RnZubk5LSWNjUGlrUE94M213QXdya2Z6UG5LVkNOOThnOVpFMzloWnZzOXBTVFc2N3p5MWJ6VkFWRXk3NTE1MlBjc1M1cw?oc=5",
+   "date": "2026-12-02T22:49:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Destructoid",
+   "icon": "inv_misc_spyglass_03",
+   "id": "663c82f743",
+   "first": "2026-12-02T22:49:00Z",
+   "last": "2026-12-02T22:49:00Z",
+   "tags": [],
+   "classes": [
+    "paladin"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "If the rulesets are greyed out, or you're receiving a \"No Server Available\" error when trying to log into #WoWForever, you may need to…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3pr3uxhbz2h",
+   "date": "2026-12-02T22:00:00.355000Z",
+   "label": "social",
+   "source": "BlizzardCS on Bluesky",
+   "summary": "If the rulesets are greyed out, or you're receiving a \"No Server Available\" error when trying to log into #WoWForever, you may need to patch your client, Instructions on how to do so can be found here: blizz.ly/48ZEXXa",
+   "who": "@support.blizzard.com",
+   "icon": "spell_holy_heal",
+   "id": "ce09481136",
+   "first": "2026-12-02T22:00:00.355000Z",
+   "last": "2026-12-02T22:00:00.355000Z",
+   "tags": [
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW: Forever Players Are Asking Blizzard To Revert The Recent Hotfix That Raised Health And Enemy Damage",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNkZMQkJsZF8waHVoSTQ5Sl90TUowRklNdWczRDRXS2oxQ25EV3IxTVZnYXZVbFVSRjYwbDllVGs1Q2FFSHpTZmQ0ZjJsQ3h4dFRBQ202YUVoZTl6MW5NMjBVU2lldmJQcW5SZ0JucUM0X1dOd1ZMR1BBOWJHaTlnQXJZUTJ1UUdjbHRPQXAyeDdmTmNDSnZkamNOY3MycFhxR051QUtER2d2Y1ZxUjVZTXhmWnU2N0lfblZwTHRuWk1EaXpNbGhjMWxYbTJzWWplNmVOTERjeTlZQ0U5azc4?oc=5",
+   "date": "2026-12-02T20:50:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GameFragger.com",
+   "icon": "inv_misc_spyglass_03",
+   "id": "f6cda9d5d5",
+   "first": "2026-12-02T20:50:00Z",
+   "last": "2026-12-02T20:50:00Z",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever Officially Nerfs Leveling For All Classes",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nMFV2UlY5UkdrRDM2bDdlRU9IelhZaDRwTVpSWU9TQkxObVVoN0Q1Unp1LTZGaTc4YThaV3k0OUE1T25ldjVSNWd1M3dUMkJMeTBwYnYxRElOUjBzS3J3dXBQSXFHVWtoa3JvclNDQloybFNKMnF2Vjg4NWotTFU?oc=5",
+   "date": "2026-12-02T20:02:10Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GameRant",
+   "icon": "inv_misc_spyglass_03",
+   "id": "0b7ee33eff",
+   "first": "2026-12-02T20:02:10Z",
+   "last": "2026-12-02T20:02:10Z",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever lead says he’s excited about Blizzard promotions: ‘High fives all around’",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaWt0NWdLalZPaFBkaUtyUTE4d1p4R09PbkRqbjVqNFFMeC05MHpyRlh4RjVFZklRQnQtSEpUR1JIZXFwaEdEbUpSanBSS1k5RXdYMUpDVzdYcEFMcmJyeUE5NTA0b0NCQ3kzNWlxWXVoZ2hySkNjb2stTG1iZ19pRktOX2RUX0dNRFBzVlhsWEwtTUhrMnhHV1pDTlVZRTJxVXpPZWgyTEJFWFZHZjZVQm14ZF9jVzR4?oc=5",
+   "date": "2026-12-02T18:30:50Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Massively Overpowered",
+   "icon": "inv_misc_spyglass_03",
+   "id": "eb23829cc4",
+   "first": "2026-12-02T18:30:50Z",
+   "last": "2026-12-02T18:30:50Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever December 1 Hotfix Is Showing the Cracks in Blizzard's Reboot",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRkI4MVdaMGhfRGNnQWdSVC1KTEVTTktmdmJlek1lR2REbmRuV1l2MlI5UXRqSWN3eklUZlVaajV5aUl0Q2haNFRub0ZpTVF5SFVxeWVXamVNT09rMDZiNW5ob1BEMGd5Q1lSakp6QmtfTTAxUmI0YmlHanBuVlJwZXhxVEhUc2xuczFNTzNsU3h0bmRnWWtfbnQ0Rm8tbGNQOGc?oc=5",
+   "date": "2026-12-02T17:31:42Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "IGN",
+   "icon": "inv_misc_spyglass_03",
+   "id": "b9791fae1d",
+   "first": "2026-12-02T17:31:42Z",
+   "last": "2026-12-02T17:31:42Z",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever Trick Earns Legacy Points Fast",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41ZkQ0WV9GelpfV09hd0tFaF94Yi1nakxYX0otUEgtcHUxVHR1bXhvc2U5NUZnX1k4UXFseHcyeTNKQ2N6bUNMUV81Y2FhWjdJTGM4NUk1bUNhXzAySDZOZExxSVZrTVBleTZBOE9rM004VDhsbzdxdERGQQ?oc=5",
+   "date": "2026-12-02T17:01:15Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GameRant",
+   "icon": "inv_misc_spyglass_03",
+   "id": "633f50a196",
+   "first": "2026-12-02T17:01:15Z",
+   "last": "2026-12-02T17:01:15Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Casually Classic: How WoW Forever retrains you to slow down in MMOs",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHpwYWRPdkZuZHowZE1rWkxDZklacHFMRExGbVMwSnVGQzdmZElyZV9QMTVEZThfRlZmLV9QZjFaUG5VM0ZRcUtYenM5RUF1cmdVbXBsX1UzUnBxWFEwVGx4VGxMUmhCNUM5cGM5QUFuMG5wMGdwUU9vOXlrV3NJYmJaTFh4eTRnZTc5TFhUN1hCMFQtSjVOejRRREZ0eHNFZzFiaQ?oc=5",
+   "date": "2026-12-02T17:00:37Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Massively Overpowered",
+   "icon": "inv_misc_spyglass_03",
+   "id": "b545ddcfb7",
+   "first": "2026-12-02T17:00:37Z",
+   "last": "2026-12-02T17:00:37Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Earn Azeroth Commerce/Durotar Supply Reputation Faster in WoW: Forever",
    "url": "https://www.wowhead.com/news=383976/earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever",
@@ -51,41 +454,24 @@
    "also": []
   },
   {
-   "title": "More Health from Stamina & More Powerful Food - WoW: Forever Hotfixes for December 1st",
-   "url": "https://www.wowhead.com/news=384039/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for",
-   "date": "2026-12-01T22:03:48Z",
+   "title": "December 1 Hotfix Adjusts Health, Damage, and PvP Balance for World of Warcraft: Forever",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVTZjNy14SWRFLTg5YkxFVl9lemRrX1FFX0lha3lsbDlIRGVzNmtpek5wOVhsSmp2Nlp1ekw0Ynk1QU9vSkVDY1hLYzh0TlZrME1NNGF4UlpRQWNiOUl2WGR3MXhZWm8wc2dIU1YwMXQ4bG5jV3J0MHc5RlNPc2VfeXh1T0hLdEhhTGR3MFBucjk3cGdzVWc?oc=5",
+   "date": "2026-12-02T15:21:09Z",
    "label": "press",
-   "source": "Wowhead",
-   "summary": "Blizzard has buffed the health gained from Stamina, while also increasing creature damage in WoW: Forever. In addition, eating or drinking food now restores 25% more health or mana. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "e4ecba5e19",
-   "first": "2026-12-01T22:03:48Z",
+   "source": "Google News",
+   "who": "Maxroll",
+   "icon": "inv_misc_spyglass_03",
+   "id": "1d9f5bdaa1",
+   "first": "2026-12-02T15:21:09Z",
    "last": "2026-12-02T15:21:09Z",
    "tags": [
     "hotfix",
-    "classes",
-    "pvp",
-    "professions"
+    "pvp"
    ],
    "classes": [],
-   "n": 3,
+   "n": 1,
    "official": false,
-   "also": [
-    {
-     "title": "Stamina Now Grants More Health Per Point: WoW Forever Hotfixes for December 1",
-     "url": "https://www.warcrafttavern.com/forever/news/stamina-now-grants-more-health-per-point-wow-forever-hotfixes-for-december-1/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-01T22:32:00Z"
-    },
-    {
-     "title": "December 1 Hotfix Adjusts Health, Damage, and PvP Balance for World of Warcraft: Forever",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVTZjNy14SWRFLTg5YkxFVl9lemRrX1FFX0lha3lsbDlIRGVzNmtpek5wOVhsSmp2Nlp1ekw0Ynk1QU9vSkVDY1hLYzh0TlZrME1NNGF4UlpRQWNiOUl2WGR3MXhZWm8wc2dIU1YwMXQ4bG5jV3J0MHc5RlNPc2VfeXh1T0hLdEhhTGR3MFBucjk3cGdzVWc?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-02T15:21:09Z"
-    }
-   ]
+   "also": []
   },
   {
    "title": "WoW Forever Zul'Farrak: Levels, Bosses and Quests",
@@ -117,8 +503,8 @@
    "last": "2026-12-02T14:28:24Z",
    "tags": [
     "hotfix",
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -181,6 +567,63 @@
    "also": []
   },
   {
+   "title": "World of Warcraft: Forever Players Want One Class to Get Emergency Nerfs",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aSmdHdm9qX25YelBYclgzUWtpWDFRQXA3enFSQW1FelZJSUpDSGZndVIwbWRlcC1lUDNvc25XWG9hOHUtUVZ1UHp6U0hqSUhVdXd1VlFhOEZ2NldYVFFTMjZlZTNtb1JWektnVy1NOXA?oc=5",
+   "date": "2026-12-02T12:00:16Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GameRant",
+   "icon": "inv_misc_spyglass_03",
+   "id": "f3701d454a",
+   "first": "2026-12-02T12:00:16Z",
+   "last": "2026-12-02T12:00:16Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "New World of Warcraft Forever patch notes rework health and damage across the entire MMORPG",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUGMwelpJYmlTNE9ZeGtFV1BUWGVBVGhkOUtod1JqOElHSWo1NW9leTFBMUNsLWpfZlpiUTVqMGM1OEh5S1ktVERnTURiSTF2dXlzN3R6WGxadHVnN2xXcWRzWUpfX2dla0hCM0l1dnU4TTQ4U012V01HanlqR21KSXc5dlpwa2lWVVV6QnVR?oc=5",
+   "date": "2026-12-02T11:55:48Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "PCGamesN",
+   "icon": "inv_misc_spyglass_03",
+   "id": "33715acf7d",
+   "first": "2026-12-02T11:55:48Z",
+   "last": "2026-12-02T11:55:48Z",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Blizzard tries to fix World of Warcraft: Forever PvP with health and damage buffs, ends up \"deeply affecting\" low-level PvE players instead: \"RIP casuals\"",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOaXNvRnVxcVV2eHRwMUR3ekVQZnR4bmtGYndNdXlUV2gyMjhHeFkzeTVfTWpvYlZ1akh0YlRHTmIyRnhtdnM1T0ZzV1MxWU9vdi01V1NRNjlvbzB6UVBiN3FLQW1Jdmw2bHBYd1oyakg0UVdPQWhVekNMb3NSd2pqS2t2YjZjRjFOUE03OGN1MXFPVnpZTUQxSnFnazNSQ2tCMko1c2dEeVNmTlZlS0RDYVlqTjlrdlRKdlRzZ2RKY1hiQWgzRlFTUTBsSXkzR0hfeGU1ekN1YkV4Q3FsY3c0cWwxWUt6RS1PQWVZck1sNWRFdGZ6enNyV0pQMndUZlFLaUpwWVdZbmszWl82eWNxbzhWbUJOT2YzaWowRTM1TVNfUERWZEE?oc=5",
+   "date": "2026-12-02T11:11:39Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GamesRadar+",
+   "icon": "inv_misc_spyglass_03",
+   "id": "7bc43f5d26",
+   "first": "2026-12-02T11:11:39Z",
+   "last": "2026-12-02T11:11:39Z",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "WoW Forever Razorfen Downs: Levels, Bosses and Quests",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEbUZZcU9yTEVIQTVKVm5haFFjWnpZZWFhUVNGVVJrVkVodmpWR1RtcGkwcmNycEpic0FEOEl2MlZKd2JmVS1NNExSWmVrY3F3akE4R0J1Z00tQlFnWEZHX0pGcmx0cDBua1hVb0hJdmctM2VYMXE4LUNB?oc=5",
    "date": "2026-12-02T09:30:09Z",
@@ -217,209 +660,20 @@
    "also": []
   },
   {
-   "title": "WoW Forever Fixes Class Abilities and Dungeon Mechanics",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQU1QcUlNVGRTVE5PamdPZHJlSFhLV0UxVXFDTlk5ZlNEdk1DUHFIdDM3RkF6X0liVnVuZ3FfMVF3dDBlUUMyRmtZNU9Pc1RGNGNlb0otWEF2TmFjNFFaTzRkdlQ1N0R5SjZIQVV6akhYOXU4WjJReFAyaG1CS0RQY3ktZw?oc=5",
-   "date": "2026-12-02T02:09:34Z",
+   "title": "More Health from Stamina & More Powerful Food - WoW: Forever Hotfixes for December 1st",
+   "url": "https://www.wowhead.com/news=384039/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for",
+   "date": "2026-12-01T22:03:48Z",
    "label": "press",
-   "source": "Google News",
-   "who": "bsinews.id",
-   "icon": "inv_misc_spyglass_03",
-   "id": "9aed47d9d1",
-   "first": "2026-12-02T02:09:34Z",
-   "last": "2026-12-02T02:09:34Z",
-   "tags": [
-    "classes",
-    "leveling"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Blizzard Boosts Player Health and Adjusts WoW Forever Combat",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83ZWVfLUVpdWtjaEU3Z1NkNEd1Q2xPXy1ZTWJTT09BVWV5N0NWYUNSaDhuZzIzYURfVjQxQ3g1WWNzWW5uTF81dDd2WjU5bGtzNGI1dUZ6N1VCNzlTZHBwWFd4WU96VTJ5?oc=5",
-   "date": "2026-12-02T02:08:13Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "cwibc.co.id",
-   "icon": "inv_misc_spyglass_03",
-   "id": "72fbb7c93d",
-   "first": "2026-12-02T02:08:13Z",
-   "last": "2026-12-02T02:08:13Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Demonology Warlock Guide - Talents, Rotations, Pre Raid BiS Gear & More",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOdHFSNlZHVGR4cDR3WkxTSW5KRnI4c2pIN19EUWxRSTdqczVLLWJCZVlqVjRtZ1FFdXlpZ29IYWhQOWxublp2OG9pMVhtcFFxYm11VUpuZDJWS3lsVUxBdjRaSDdjT0xNbld2WDVFaVluSU1m?oc=5",
-   "date": "2026-12-01T23:09:47Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "7650134c20",
-   "first": "2026-12-01T23:09:47Z",
-   "last": "2026-12-01T23:09:47Z",
-   "tags": [
-    "raids",
-    "classes",
-    "items"
-   ],
-   "classes": [
-    "warlock"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW Forever Raises Player Health and Adjusts Dungeon Difficulty",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZMi1zLTJpQWdkQTl3STZiUlJQX0dJLTFPaU16NXU4SU9fM05NbVZNMDhXdUxWOTRBdEktbUNNMEVzamhLc2RBUE5Gd3ExTkp3UkJPblc5amlERDE5cTVtemRXTkd0dkt1RUVuMg?oc=5",
-   "date": "2026-12-01T22:32:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "bsinews.id",
-   "icon": "inv_misc_spyglass_03",
-   "id": "34960f5aca",
-   "first": "2026-12-01T22:32:00Z",
+   "source": "Wowhead",
+   "summary": "Blizzard has buffed the health gained from Stamina, while also increasing creature damage in WoW: Forever. In addition, eating or drinking food now restores 25% more health or mana. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "e4ecba5e19",
+   "first": "2026-12-01T22:03:48Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "leveling"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft Forever Updates Classes and Dungeon Rules",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNWpqVXUtSENjZlJma1ZRUThBaG1sZElDWlhHSmNobHJyQU1tOHhBTjNHQjY1T2EtRDkxLXN3OEN0VVV0R25QaEg1NzRVdEZGaDVsMDFuVXF2QVYxS0t2ZHdoTlhubXhFRVE?oc=5",
-   "date": "2026-12-01T22:28:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Demokratis.co.id",
-   "icon": "inv_misc_spyglass_03",
-   "id": "86974515ed",
-   "first": "2026-12-01T22:28:00Z",
-   "last": "2026-12-01T22:28:00Z",
-   "tags": [
+    "hotfix",
+    "professions",
     "classes",
-    "leveling"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "How to get Sageblade in WoW Forever (and why Prot Paladins want it)",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNejBSeHVZd1JsbDNWOEN4eDVob3hpbVB4T3dkSjNEVHBITXBXdEExUkRvZzVhOXctb1cwcUk5QW5ZcEZud202R1NwbURUYkZEdng3Vk9EeFdab19BU2hwaHJRRll2OHhpaVl0M2JQQWx6bE1KRG1LYUp0VzFpQng2dzNoeGxJMlJQaU5uSW4zY3k3bksyQTRMalB3?oc=5",
-   "date": "2026-12-01T20:52:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Destructoid",
-   "icon": "inv_misc_spyglass_03",
-   "id": "0c1ca5fa1e",
-   "first": "2026-12-01T20:52:00Z",
-   "last": "2026-12-01T20:52:00Z",
-   "tags": [],
-   "classes": [
-    "paladin"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Blizzard Confirms New World of Warcraft: Forever Raid Details",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUE9CUW1uQnFxa0EyWkh1MkZkTVdkOXZ5OWlIVzd6VjhxMURyeXVhZTJoM2NoejdhX0RUNFpJQkZibWVaVENVT3ZsNlNwQUp6X0VtRzBiSlVPanZORVozR1BLUE1YUC1OLURKWEJTZG1RQVdOc3V5bHVHZG9GMjI1ZG1HS2pUcnVESXNUVnoyRDg?oc=5",
-   "date": "2026-12-01T20:11:20Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "709dfc0d07",
-   "first": "2026-12-01T20:11:20Z",
-   "last": "2026-12-01T20:11:20Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever's Most Popular Races, Classes, and Specs Are Official",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVm5vWllOR015UFhsQy1TRmkwcDQ0SHBxR1BNMXBsQVEzMmUwQVhITXJYYmVnZ0x1cUpESXFOeFp4YktpeVpNbnUyOXlXcFZFQWJBVlFLSWYyelhvX0RqYW9fbTQzZG56TDlwdHI1eVJvVjRPbnBlUC1YbC01cnJmQWlnZ0ZaNHNDV2hGMDliWV8?oc=5",
-   "date": "2026-12-01T19:34:54Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "baa2b360dc",
-   "first": "2026-12-01T19:34:54Z",
-   "last": "2026-12-01T19:34:54Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Forever’s First Raids | World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE11U1BQVjR5bDY3cHVZekZscVpjWktzcll3TUl0MVkza2N6ZXUzRURrYkxQZ3RtOERGNUow?oc=5",
-   "date": "2026-12-01T18:00:37Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Howl.Link",
-   "icon": "inv_misc_spyglass_03",
-   "id": "1f6f838ef6",
-   "first": "2026-12-01T18:00:37Z",
-   "last": "2026-12-01T18:58:36Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 3,
-   "official": false,
-   "also": [
-    {
-     "title": "No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser for WoW: Forever",
-     "url": "https://www.wowhead.com/news=384036/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-12-01T18:20:52Z"
-    },
-    {
-     "title": "The Barrow Deeps Raid Will Have Reputation Gated Bosses in WoW Forever",
-     "url": "https://www.warcrafttavern.com/forever/news/the-barrow-deeps-raid-will-have-reputation-gated-bosses-in-wow-forever/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-01T18:58:36Z"
-    }
-   ]
-  },
-  {
-   "title": "WoW: Forever’s first Raids open up iconic locations and their loot 🪎 For our full preview of The Barrow Deeps, Hyjal Summit, and Onyxia’s…",
-   "url": "https://bsky.app/profile/worldofwarcraft.blizzard.com/post/3n3mv72v3222r",
-   "date": "2026-12-01T18:35:23.136000Z",
-   "label": "social",
-   "source": "World of Warcraft on Bluesky",
-   "summary": "WoW: Forever’s first Raids open up iconic locations and their loot 🪎 For our full preview of The Barrow Deeps, Hyjal Summit, and Onyxia’s Lair: blizz.ly/4zRV7Ne",
-   "who": "@worldofwarcraft.blizzard.com",
-   "icon": "inv_misc_horn_01",
-   "id": "e43ca09503",
-   "first": "2026-12-01T18:35:23.136000Z",
-   "last": "2026-12-01T18:38:00Z",
-   "tags": [
-    "raids",
     "items"
    ],
    "classes": [],
@@ -427,79 +681,28 @@
    "official": false,
    "also": [
     {
-     "title": "Forever's First Raids Arrive on December 9",
-     "url": "https://www.mmo-champion.com/content/14737-Forever-s-First-Raids-Arrive-on-December-9",
-     "source": "MMO-Champion",
+     "title": "Stamina Now Grants More Health Per Point: WoW Forever Hotfixes for December 1",
+     "url": "https://www.warcrafttavern.com/forever/news/stamina-now-grants-more-health-per-point-wow-forever-hotfixes-for-december-1/",
+     "source": "Warcraft Tavern",
      "label": "press",
-     "date": "2026-12-01T18:38:00Z"
+     "date": "2026-12-01T22:32:00Z"
     }
    ]
   },
   {
-   "title": "Forever Promise",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zYy1PYVB4SGtYTmpxLWNmT1Q5TTI2M2NoZjg3SFhMdF9IUURRQzJuSFpNc2hjOFVoWUlLbm5pdWlYS001dU83a0xhanhNUUM4ekJqWnNZbmxoVVg0bXU3QzF0X1N5ckZ0S2daVQ?oc=5",
-   "date": "2026-12-01T18:30:05Z",
+   "title": "No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser for WoW: Forever",
+   "url": "https://www.wowhead.com/news=384036/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser",
+   "date": "2026-12-01T18:20:52Z",
    "label": "press",
-   "source": "Google News",
-   "who": "Giant Bomb",
-   "icon": "inv_misc_spyglass_03",
-   "id": "5fdc6a57f0",
-   "first": "2026-12-01T18:30:05Z",
-   "last": "2026-12-01T18:30:05Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "A wife got WoW: Forever players to kill her husband's character to stop his late-night gaming sessions",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTERmSVBkbF9ndi1RTTZndnd1VXdzbzBPOTZQdXZDbVBzSG4tOWZ5c1lzbXl4VnMxZ0RWWjQ4anNxVk9GMGxwSU4zYk9BY2ZrNmY3OThPVTlDY1VwQlMzVkJWSmlKckZzLTVMcHZNNy1nSDlmMzdJUU9JbXJvVC0zOVFVRWJVVkhZam9nM1VVRDdLaVhLSWMtZg?oc=5",
-   "date": "2026-12-01T17:36:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "TechSpot",
-   "icon": "inv_misc_spyglass_03",
-   "id": "2106419167",
-   "first": "2026-12-01T17:36:00Z",
-   "last": "2026-12-01T17:36:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Popular AI-Powered WoW: Forever Add-On Is Making A Big Change To Avoid Legal Trouble",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUR0RGg1ZDRPYnBoQVVTYU8za05ENk1NMzRPNE1xUEtQQm5XdHBwOERPM3F4aHRFSW1YTWdKRVF4RFloUkF3QkU1YkU5emZfYVhQMmtYVVVXRVB3TlE1QUFmTHZiYnpLdnhvZkxOTS1vUjNOeVNVbUVIRkFGME41aHhuQ2UzMEJOaUU2QTR5eE45Q1htV2lzYVA5MFNlTWZpMlAxbHY1dU04OXZUQ2NsTlhTRnpVSjZJaEE?oc=5",
-   "date": "2026-12-01T17:19:59Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameSpot",
-   "icon": "inv_misc_spyglass_03",
-   "id": "68c457bea4",
-   "first": "2026-12-01T17:19:59Z",
-   "last": "2026-12-01T17:19:59Z",
+   "source": "Wowhead",
+   "summary": "In a new Blizzard video, Blizzard provides an overview of WoW: Forever's first raids, which includes no Onyxia changes and possible rep-locked bosses. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "027c3ce05c",
+   "first": "2026-12-01T18:20:52Z",
+   "last": "2026-12-01T18:20:52Z",
    "tags": [
-    "ui"
+    "raids"
    ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft Gets a Roguelite Game Mode Today",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVHhfVFZpTFpyZTMyVEhtamliQTR5WFN0ODFYblVqcVYzQ1ZkcEF3UlhjNnZwODlsRC1oa09RVEFMbkh6S0ptdEM3N29idU5IOHdrMDNJZmJMRENPUDFsQ0VyTnVZbmFBWjg2U3JEd1dzTHRNMlBpQTlzVlYwTXJqZm9LWUNJUHRyWFRrNXFvYnJna1pEUDhrakhsM0x1Zw?oc=5",
-   "date": "2026-12-01T17:08:31Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "IGN",
-   "icon": "inv_misc_spyglass_03",
-   "id": "b7620abe46",
-   "first": "2026-12-01T17:08:31Z",
-   "last": "2026-12-01T17:08:31Z",
-   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -544,57 +747,6 @@
    "also": []
   },
   {
-   "title": "World of Warcraft Forever Expands Classic With Skyborn Race",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmbXNRbzBzMDlPY01GdlpWUnB0TjZRQWs3dHRseWI1cFV6d0l0eDFETHBUcF9reXY1VUlfYWJqUzlfWlp1MGFWS0NBQnJ1MGxWX1BrZnZTbzByMDdzTVNSMFI1aVQ3OEhlc1gyMEtHbWNsSDFpZEVN?oc=5",
-   "date": "2026-12-01T16:28:27Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Demokratis.co.id",
-   "icon": "inv_misc_spyglass_03",
-   "id": "7510b5e12d",
-   "first": "2026-12-01T16:28:27Z",
-   "last": "2026-12-01T16:28:27Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft Forever Expands Classic With New Skyborn Race",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CbnM3NUJYRVZjMFFlQW12blp1OVJ5ZTd1eUN0UlNnbEpwVks4UWJHbnA2aXJDRmUtY1J5RjRxODJqc19RSDFuV1p6U01rVW91c0QzblNGSU1CMzlvN0g5M3RuVG9HU3RicjBxWV9iWlc?oc=5",
-   "date": "2026-12-01T16:28:09Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "cwibc.co.id",
-   "icon": "inv_misc_spyglass_03",
-   "id": "c41671befe",
-   "first": "2026-12-01T16:28:09Z",
-   "last": "2026-12-01T16:28:09Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Blizzard Shakeup Suggests Diablo and StarCraft Will Get the WoW: Forever Treatment",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM0YwVkROdzhJV05FVXIyR2xxQW5GN3lVZTA2T3B5YmFQbjBFUlpnY3k0amJVV2tIMXBWX0lUdXREeVBVRjA2LWd4WFp6Qkx3LUZ3VFYzMnUyN0NIcmVUNkJmUTBsRC1XajV2dVRfS0ZPMHBNVV81UEo2eW1nRWpURTlXbw?oc=5",
-   "date": "2026-12-01T16:26:28Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Polygon.com",
-   "icon": "inv_misc_spyglass_03",
-   "id": "dbad70282a",
-   "first": "2026-12-01T16:26:28Z",
-   "last": "2026-12-01T16:26:28Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "[#WoWForever] Current maintenance has been extended until 9:00 AM (PST), we apologize for any disruption",
    "url": "https://bsky.app/profile/support.blizzard.com/post/3n3mmnoom5q2d",
    "date": "2026-12-01T16:02:29.823000Z",
@@ -633,25 +785,6 @@
    "also": []
   },
   {
-   "title": "World of Warcraft: Forever Players Find S-Tier Paladin Farming Build",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOWdkTWE3VEZpVkhHNmRjU2NtdXlxV0hSNnlLeE5SZTRHclA0RjhGeUFvRXhkODJSaXR4QUIwRmlTZkp3bDBlbkpVbXUtYmxpaDlqQUN4QTB1dy0ybFkxdW1fejVkZzVSV0F4YXNqOHprbEFUbG1vX0xxX0xEYzdzbFBNQXNDd2Nla01QTUlOX25EcEtLVHBYZ19Ob2lvMTBsMWhF?oc=5",
-   "date": "2026-12-01T14:57:43Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "OpenCritic",
-   "icon": "inv_misc_spyglass_03",
-   "id": "4546f25514",
-   "first": "2026-12-01T14:57:43Z",
-   "last": "2026-12-01T14:57:43Z",
-   "tags": [],
-   "classes": [
-    "paladin"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "WoW: Forever Nominated for Players' Voice Award for The Game Awards",
    "url": "https://www.wowhead.com/news=384025/wow-forever-nominated-for-players-voice-award-for-the-game-awards",
    "date": "2026-11-30T22:51:51Z",
@@ -680,8 +813,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "economy",
-    "classes"
+    "classes",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -717,8 +850,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -869,8 +1002,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "economy",
-    "professions"
+    "professions",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -978,8 +1111,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "business",
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1040,8 +1173,8 @@
    ],
    "classes": [
     "druid",
-    "mage",
-    "warlock"
+    "warlock",
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -1246,8 +1379,8 @@
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "items",
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 2,
@@ -1275,8 +1408,8 @@
    "last": "2026-11-24T02:10:52Z",
    "tags": [
     "hotfix",
-    "classes",
-    "professions"
+    "professions",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1317,8 +1450,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "classes",
-    "professions"
+    "professions",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1432,8 +1565,8 @@
    "last": "2026-11-23T16:26:25.715000Z",
    "tags": [
     "items",
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [
     "rogue"
@@ -1560,9 +1693,9 @@
    "first": "2026-11-21T19:26:27Z",
    "last": "2026-11-21T19:26:27Z",
    "tags": [
-    "economy",
     "hotfix",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1628,8 +1761,8 @@
    "first": "2026-11-20T20:51:19Z",
    "last": "2026-11-20T20:51:19Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "items"
    ],
    "classes": [],
@@ -1650,8 +1783,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T19:00:55Z",
    "tags": [
-    "ui",
     "realms",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -1679,9 +1812,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "story",
     "classes",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1803,8 +1936,8 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-20T00:42:07Z",
    "tags": [
-    "story",
     "items",
+    "story",
     "leveling"
    ],
    "classes": [],
@@ -1890,8 +2023,8 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T19:19:21Z",
    "tags": [
-    "story",
     "items",
+    "story",
     "raids"
    ],
    "classes": [],
@@ -1920,8 +2053,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1987,43 +2120,6 @@
    "also": []
   },
   {
-   "title": "The WoW Forever Podcast: Episode 8 - Catching Up On Classes",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-8-catching-up-on-classes/2422535/1",
-   "date": "2026-11-19T17:35:02.043000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "[Catching Up On Classes | Episode 8 - The WoW: Forever Podcast]",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "b245a4c13d",
-   "first": "2026-11-19T17:24:03Z",
-   "last": "2026-11-19T17:35:02.043000Z",
-   "tags": [
-    "story",
-    "classes",
-    "items"
-   ],
-   "classes": [],
-   "n": 3,
-   "official": true,
-   "also": [
-    {
-     "title": "WoW: Forever Podcast Episode 8: Classes, Itemization, and BiS",
-     "url": "https://www.wowhead.com/news=383926/wow-forever-podcast-episode-8-classes-itemization-and-bis",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-19T17:24:03Z"
-    },
-    {
-     "title": "Episode 8 of the WoW Forever Podcast Returns to Classes",
-     "url": "https://www.warcrafttavern.com/forever/news/episode-8-of-the-wow-forever-podcast-returns-to-classes/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-11-19T17:30:08Z"
-    }
-   ]
-  },
-  {
    "title": "Watch the WoW: Forever Podcast – Catching up on Classes",
    "url": "https://news.blizzard.com/en-us/article/24317086/watch-the-wow-forever-podcast-catching-up-on-classes",
    "date": "2026-11-19T17:15:00Z",
@@ -2033,15 +2129,52 @@
    "icon": "inv_letter_15",
    "id": "cf95f097fd",
    "first": "2026-11-19T17:15:00Z",
-   "last": "2026-11-19T17:15:00Z",
+   "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "story",
-    "classes"
+    "classes",
+    "story"
    ],
    "classes": [],
-   "n": 1,
+   "n": 2,
    "official": true,
-   "also": []
+   "also": [
+    {
+     "title": "The WoW Forever Podcast: Episode 8 - Catching Up On Classes",
+     "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-8-catching-up-on-classes/2422535/1",
+     "source": "Blizzard forums (US)",
+     "label": "official",
+     "date": "2026-11-19T17:35:02.043000Z"
+    }
+   ]
+  },
+  {
+   "title": "WoW: Forever Podcast Episode 8: Classes, Itemization, and BiS",
+   "url": "https://www.wowhead.com/news=383926/wow-forever-podcast-episode-8-classes-itemization-and-bis",
+   "date": "2026-11-19T17:24:03Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "The latest episode of the WoW: Forever podcast has been released, and this week it covers classes, itemization, BiS, and more! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "6bcfce7e3c",
+   "first": "2026-11-19T17:24:03Z",
+   "last": "2026-11-19T17:30:08Z",
+   "tags": [
+    "classes",
+    "story",
+    "items"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "Episode 8 of the WoW Forever Podcast Returns to Classes",
+     "url": "https://www.warcrafttavern.com/forever/news/episode-8-of-the-wow-forever-podcast-returns-to-classes/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-11-19T17:30:08Z"
+    }
+   ]
   },
   {
    "title": "Earn a Free 16-Slot Bag from a Former SoD Questline in WoW: Forever",
@@ -2275,15 +2408,14 @@
    "also": []
   },
   {
-   "title": "Actions For Blackmaw Hold Abuse - November 17",
-   "url": "https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757/1",
-   "date": "2026-11-17T18:38:11.984000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "As players continue their journey into WoW Forever’s higher-level content, we are closely monitoring the game economy to ensure that gold sources and costs are well balanced. Finding efficient farming spots has always been part of the game, and is how most…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "47d328b08c",
+   "title": "Blizzard Removing Gold and Applying Account Suspensions to Significant Abusers of Blackmaw Hold Farm",
+   "url": "https://www.wowhead.com/news=383910/blizzard-applying-account-suspensions-to-significant-abusers-of-blackmaw-hold",
+   "date": "2026-11-17T18:39:41Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Blizzard will be removing all gold earned from the Blackmaw Hold farm and applying account suspensions to significant abusers! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "761f6b15a2",
    "first": "2026-11-17T07:04:34Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
@@ -2291,23 +2423,9 @@
     "hotfix"
    ],
    "classes": [],
-   "n": 5,
-   "official": true,
+   "n": 3,
+   "official": false,
    "also": [
-    {
-     "title": "WoW: Forever Post Hits #1 on r/all - Many Players Are Very Upset About the Blackmaw Hold Gold Farm",
-     "url": "https://www.wowhead.com/news=383906/many-players-are-very-upset-about-the-blackmaw-hold-gold-farm",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-17T15:38:22Z"
-    },
-    {
-     "title": "Account Actions For Blackmaw Hold Abuse in WoW: Forever - November 17",
-     "url": "https://www.mmo-champion.com/content/14702-Account-Actions-For-Blackmaw-Hold-Abuse-in-WoW-Forever-November-17",
-     "source": "MMO-Champion",
-     "label": "press",
-     "date": "2026-11-17T19:03:00Z"
-    },
     {
      "title": "Blizzard Suspending Accounts Over Blackmaw Hold Exploit in WoW Forever",
      "url": "https://www.warcrafttavern.com/forever/news/blizzard-suspending-accounts-over-blackmaw-hold-exploit-in-wow-forever/",
@@ -2325,65 +2443,32 @@
    ]
   },
   {
-   "title": "Blizzard Removing Gold and Applying Account Suspensions to Significant Abusers of Blackmaw Hold Farm",
-   "url": "https://www.wowhead.com/news=383910/blizzard-applying-account-suspensions-to-significant-abusers-of-blackmaw-hold",
-   "date": "2026-11-17T18:39:41Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Blizzard will be removing all gold earned from the Blackmaw Hold farm and applying account suspensions to significant abusers! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "761f6b15a2",
-   "first": "2026-11-17T18:39:41Z",
-   "last": "2026-11-17T18:39:41Z",
+   "title": "Actions For Blackmaw Hold Abuse - November 17",
+   "url": "https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757/1",
+   "date": "2026-11-17T18:38:11.984000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "As players continue their journey into WoW Forever’s higher-level content, we are closely monitoring the game economy to ensure that gold sources and costs are well balanced. Finding efficient farming spots has always been part of the game, and is how most…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "47d328b08c",
+   "first": "2026-11-17T18:38:11.984000Z",
+   "last": "2026-11-17T19:03:00Z",
    "tags": [
     "economy"
    ],
    "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Spell Power Added to Soulforge Paladin Armor - Item Hotfixes in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383909/spell-power-added-to-soulforge-paladin-armor-item-hotfixes-in-wow-forever",
-   "date": "2026-11-17T18:37:40Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "The latest hotfixes have changed the stats of some items in WoW: Forever, including adding spell power to the Soulforge Paladin Armor! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "01141b9576",
-   "first": "2026-11-17T18:37:40Z",
-   "last": "2026-11-17T18:37:40Z",
-   "tags": [
-    "hotfix",
-    "items"
-   ],
-   "classes": [
-    "paladin"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "NA WoW: Forever Servers Down for Scheduled Maintenance for 1 Hour",
-   "url": "https://www.wowhead.com/news=383905/na-wow-forever-servers-down-for-scheduled-maintenance-for-1-hour",
-   "date": "2026-11-17T14:54:56Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "WoW: Forever is down for 1 hour on NA realms for scheduled maintenance. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "c8f9f862c9",
-   "first": "2026-11-17T14:54:56Z",
-   "last": "2026-11-17T14:54:56Z",
-   "tags": [
-    "hotfix",
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
+   "n": 2,
+   "official": true,
+   "also": [
+    {
+     "title": "Account Actions For Blackmaw Hold Abuse in WoW: Forever - November 17",
+     "url": "https://www.mmo-champion.com/content/14702-Account-Actions-For-Blackmaw-Hold-Abuse-in-WoW-Forever-November-17",
+     "source": "MMO-Champion",
+     "label": "press",
+     "date": "2026-11-17T19:03:00Z"
+    }
+   ]
   },
   {
    "title": "Blizzard, here's an easy win for Forever:",
@@ -2490,9 +2575,9 @@
    "last": "2026-11-17T02:36:53Z",
    "tags": [
     "hotfix",
+    "professions",
     "classes",
-    "items",
-    "professions"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3047,8 +3132,8 @@
    "last": "2026-11-13T18:31:00Z",
    "tags": [
     "story",
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -3199,8 +3284,8 @@
    "first": "2026-11-10T21:56:33Z",
    "last": "2026-11-10T21:56:33Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -3220,8 +3305,8 @@
    "first": "2026-11-10T21:56:23.698000Z",
    "last": "2026-11-10T21:56:33.192000Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 3,
@@ -3388,8 +3473,8 @@
    "first": "2026-11-07T01:07:59.018000Z",
    "last": "2026-11-07T01:07:59.018000Z",
    "tags": [
-    "ui",
     "hotfix",
+    "ui",
     "classes"
    ],
    "classes": [],
@@ -3411,8 +3496,8 @@
    "last": "2026-11-06T21:11:39.116000Z",
    "tags": [
     "hotfix",
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3556,90 +3641,304 @@
      "date": "2026-11-05T15:51:58Z"
     }
    ]
-  },
-  {
-   "title": "Known Issues - WoW Forever - Updated Nov. 5",
-   "url": "https://us.forums.blizzard.com/en/wow/t/known-issues-wow-forever-updated-nov-5/2402363/1",
-   "date": "2026-11-05T15:42:52.385000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "In this thread, we will discuss issues that the WoW Forever team have determined to be notable, impactful, and already tracked with plans to fix in the future. This is not a comprehensive list of issues, and it will be updated regularly. Known Issues…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "d2ff204204",
-   "first": "2026-11-05T15:42:52.385000Z",
-   "last": "2026-11-05T15:42:52.385000Z",
-   "tags": [
-    "hotfix"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": true,
-   "also": []
-  },
-  {
-   "title": "WoW Forever Bug Report Forum Guidelines",
-   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-bug-report-forum-guidelines/2402319/1",
-   "date": "2026-11-05T15:22:45.960000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "Welcome! Please read this before posting in this forum. What follows are guidelines for how this forum should and shouldn’t be used. WoW Forever Bug Report Forum Guidelines: Please do not post off-topic banter or discussions. The purpose of this forum is to…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "69112207ea",
-   "first": "2026-11-05T15:22:45.960000Z",
-   "last": "2026-11-05T15:22:45.960000Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": true,
-   "also": []
-  },
-  {
-   "title": "About the WoW Forever Bug Report category",
-   "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2402289",
-   "date": "2026-11-05T15:11:18Z",
-   "label": "official",
-   "source": "Wowhead Blue Tracker",
-   "summary": "(Replace this first paragraph with a brief description of your new category. This guidance will appear in the category selection area, so try to keep it below 200 characters.) Use the following paragraphs... By Kaivax on 2026/11/05 at 9:11 AM",
-   "icon": "inv_scroll_03",
-   "id": "cdabe8e5e6",
-   "first": "2026-11-05T15:11:18Z",
-   "last": "2026-11-05T15:11:18Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": true,
-   "also": []
-  },
-  {
-   "title": "Blizzard replied in “Zeppelins broken?”",
-   "url": "https://us.forums.blizzard.com/en/wow/t/zeppelins-broken/2401777/15",
-   "date": "2026-11-05T06:39:29.532000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "Hi There, We are aware of some issues with transports such as boats and zeppelins becoming lost in the maelstrom for extended periods of time. As a temporary fix, we’ve spawned portals near most transport docks or inside of the zeppelin towers to help you…",
-   "who": "Aggrend (WoW Game Developer)",
-   "icon": "inv_scroll_03",
-   "id": "c97c386ba7",
-   "first": "2026-11-05T06:39:29.532000Z",
-   "last": "2026-11-05T06:39:29Z",
-   "tags": [],
-   "classes": [],
-   "n": 2,
-   "official": true,
-   "also": [
-    {
-     "title": "Zeppelins broken?",
-     "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2401777",
-     "source": "Wowhead Blue Tracker",
-     "label": "official",
-     "date": "2026-11-05T06:39:29Z"
-    }
-   ]
   }
  ],
  "items": [
+  {
+   "title": "No Launch Raid Bosses Will Have Damage Immunities in WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/no-launch-raid-bosses-will-have-damage-immunities-in-wow-forever/",
+   "date": "2026-12-03T18:10:54Z",
+   "summary": "Rogues and Feral Druids rejoice: you won’t have to worry about raid bosses being immune to your Bleed effects in WoW Forever, at least for the first set of raids. In today’s episode of the WoW Forever Podcast, which is all about raids, the developers were…",
+   "who": "Luxrah",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [
+    "raids",
+    "story"
+   ],
+   "classes": [
+    "rogue",
+    "druid"
+   ]
+  },
+  {
+   "title": "Blizzard Confirms Reputation Locked Bosses in New WoW: Forever Raid",
+   "url": "https://www.wowhead.com/news=384066/blizzard-confirms-reputation-locked-bosses-in-new-wow-forever-raid",
+   "date": "2026-12-03T18:02:31Z",
+   "summary": "Lead Encounter Designer Michael Nuthals has confirmed that it will probably take more than a week to unlock the door to the final raid bosses in the Barrow Deeps raid. Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758/1",
+   "date": "2026-12-03T18:02:05.737000Z",
+   "summary": "[Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast]",
+   "who": "Kaivax (Community Manager)",
+   "source": "Blizzard forums (US)",
+   "label": "official",
+   "icon": "inv_scroll_03",
+   "tags": [
+    "story"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Episode 9 of the WoW Forever Podcast Covers Raids",
+   "url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/",
+   "date": "2026-12-03T17:38:04Z",
+   "summary": "The official WoW Forever Podcast has returned after its holiday hiatus with Episode 9, diving into the game’s first raids which will be opening next week on December 9th. Host CountdowntoClassic is joined this week by Senior Game Designers Jay Hartman and…",
+   "who": "Luxrah",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [
+    "raids",
+    "story"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Watch the WoW: Forever Podcast – Get Ready for Raiding",
+   "url": "https://news.blizzard.com/en-us/article/24317684/watch-the-wow-forever-podcast-get-ready-for-raiding",
+   "date": "2026-12-03T17:23:00Z",
+   "summary": "Join WoW: Forever Podcast host Countdown To Classic and special guest Joardee as they dive into raiding with Lead Encounter Designer Michael Nuthals, Senior Game Designer Jay Hartman, and Senior Game Designer Rowan Ryder as they call for a Ready Check on the…",
+   "source": "Blizzard News",
+   "label": "official",
+   "icon": "inv_letter_15",
+   "tags": [
+    "story"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW: Forever Podcast Episode 9: Get Ready for Raiding",
+   "url": "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding",
+   "date": "2026-12-03T17:06:00Z",
+   "summary": "The latest episode of the WoW: Forever podcast has been released, covering everything about raids! Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "raids",
+    "story"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Break Into Alcaz Prison: New Dungeon in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever",
+   "date": "2026-12-03T15:00:00Z",
+   "summary": "Alcaz Prison is a new dungeon that challenges players in the Level 48-53 bracket in WoW: Forever - take a look at the quests and rewards you'll find inside! Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "leveling"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW Forever New Raids Barrow Deeps & Hyjal Summit and Classic Onyxia's Lair: Release Date, Sizes, Bosses",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbnpUVENqWUwyX3hBalZZYjFFMlR4RDAxTl9VTnVXeE5PS3JYcEFod1Bmek5wc2xVMGF4d3NycVZ2Z2pHNndWR3NWaDhhVFhzQzU5bGpmeS1qaHhSZnJnRGMwSzVFeWZGRnpqd3dSOVl3YkVjQnhqLVRqVHNzb2l4MTJ4RHp4VmQ5cGFnY3Zxa1c4T29YMFE?oc=5",
+   "date": "2026-12-03T14:27:34Z",
+   "who": "EGamersWorld",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW: Forever PvP hotfix buffs stamina but hikes mob damage, hurting low-level PvE players",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZEtoWU96Sjdad1dsZGJzcDZaVjN6UUlsa1p1QkhHS01ScjZ4Y2dkUTlMbGNDWmlBYy13c1hEVXJJVHFsbGtuV0plWC1lZGxlR1ZMMTRZR2JXcGoxN3NRZHdNa3BRMm9rcWYzeGNsMGxUTENLYmoxemttRS15amlSd3BwbXJjdw?oc=5",
+   "date": "2026-12-03T14:01:42Z",
+   "who": "MMOs.com",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix",
+    "pvp"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever Officially Adds a New Secret Class Archetype",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0JZZmk3ZnhtMUllRkV6bWhJNllkLTQtaXlDVFpUMTVmMk5NZUhNTkVOUmQxRjk2cEJCUnNKUHhQaDdhNWFWYmpiU0xnOHVveGNsUmQtd2JnZjllQmtfUnVqQ0pRU29HRHhocVZJN2QwZ0paaVlzaDBTX05xTGJZTUxhMzBmclZSbVI3dmFwYms5R18tWlB0dDRGeDM?oc=5",
+   "date": "2026-12-03T13:00:15Z",
+   "who": "GameRant",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Balance Druid Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoZFo1M3E4UVRZZ1NwWjZvNVFaSVFuOTZteDNfXzVJR2gzRUZGT0J0Z0JUZGpFX01yQl9ocHUzMFp3TFI5emdTeXFaWHVMNThfUVk3SjhQbkh5bHcyV2FQOXV4WVNWZnhyTEt2dnN3?oc=5",
+   "date": "2026-12-03T10:59:12Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "druid"
+   ]
+  },
+  {
+   "title": "WoW Forever December 1 Hotfixes: What Changed Before The First Raid",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGZLakdqSzFPVWZwQnI3U0lkeHI2VWh2QURlNWFxZV8yVXJRLXgydkM5ajBWbVpUOGMzWnU5ZU1mRVR1TlZKUE5mVEVWWGVpUElWNzVxNHQwRklITEd3T3Q5MTg5RWw3QVJUNU9QUzk0aGNxRTRZeFNwanZXREpxNTBiV2UtWHpvMmVSRmJSQk9QU2hI?oc=5",
+   "date": "2026-12-03T10:49:40Z",
+   "who": "Journal Online",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix",
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW Forever Maraudon: Levels, Bosses and Quests",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KQ3YzaGhna1hGYlVZTG1kOHZmb0NKanAzdTRfR3NQME5aUnJ4WDBKRUlUZTlYQS1SWHltZlhNMFNVTjNDWENnMU1CZ1lOempMRDZHemFuMHdydFZqelBtYkw5cjNHdV85UWlwN0JBaHhKdw?oc=5",
+   "date": "2026-12-03T07:43:36Z",
+   "who": "space4games",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Protection Warrior Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Hemk5TlZ3OXRmbU1ucV9jMUZmZW1HVHBCclZfY2h5Y1hUWlktMHhsaHhlenhIYjFOOW9jUTdaWnFSa0tKT2VucFJMbjd6LWQxY1JuSUZVTTQ0NjZRWFk3TW9KNmtZbVcxRlI3aWFkZlAweXE4MzhZSXJ3VmR5QQ?oc=5",
+   "date": "2026-12-03T00:43:40Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "warrior"
+   ]
+  },
+  {
+   "title": "How to get the Paladin epic mount in WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUXUzNjZZUl9sOThkSGVCalFKWVNSRGItSXBVWElxQVZtQmdQR3dVVUJwZmVTclVFdHNLczF1RnZubk5LSWNjUGlrUE94M213QXdya2Z6UG5LVkNOOThnOVpFMzloWnZzOXBTVFc2N3p5MWJ6VkFWRXk3NTE1MlBjc1M1cw?oc=5",
+   "date": "2026-12-02T22:49:00Z",
+   "who": "Destructoid",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "paladin"
+   ]
+  },
+  {
+   "title": "If the rulesets are greyed out, or you're receiving a \"No Server Available\" error when trying to log into #WoWForever, you may need to…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3pr3uxhbz2h",
+   "date": "2026-12-02T22:00:00.355000Z",
+   "summary": "If the rulesets are greyed out, or you're receiving a \"No Server Available\" error when trying to log into #WoWForever, you may need to patch your client, Instructions on how to do so can be found here: blizz.ly/48ZEXXa",
+   "who": "@support.blizzard.com",
+   "source": "BlizzardCS on Bluesky",
+   "label": "social",
+   "icon": "spell_holy_heal",
+   "tags": [
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW: Forever Players Are Asking Blizzard To Revert The Recent Hotfix That Raised Health And Enemy Damage",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNkZMQkJsZF8waHVoSTQ5Sl90TUowRklNdWczRDRXS2oxQ25EV3IxTVZnYXZVbFVSRjYwbDllVGs1Q2FFSHpTZmQ0ZjJsQ3h4dFRBQ202YUVoZTl6MW5NMjBVU2lldmJQcW5SZ0JucUM0X1dOd1ZMR1BBOWJHaTlnQXJZUTJ1UUdjbHRPQXAyeDdmTmNDSnZkamNOY3MycFhxR051QUtER2d2Y1ZxUjVZTXhmWnU2N0lfblZwTHRuWk1EaXpNbGhjMWxYbTJzWWplNmVOTERjeTlZQ0U5azc4?oc=5",
+   "date": "2026-12-02T20:50:00Z",
+   "who": "GameFragger.com",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever Officially Nerfs Leveling For All Classes",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nMFV2UlY5UkdrRDM2bDdlRU9IelhZaDRwTVpSWU9TQkxObVVoN0Q1Unp1LTZGaTc4YThaV3k0OUE1T25ldjVSNWd1M3dUMkJMeTBwYnYxRElOUjBzS3J3dXBQSXFHVWtoa3JvclNDQloybFNKMnF2Vjg4NWotTFU?oc=5",
+   "date": "2026-12-02T20:02:10Z",
+   "who": "GameRant",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW Forever lead says he’s excited about Blizzard promotions: ‘High fives all around’",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaWt0NWdLalZPaFBkaUtyUTE4d1p4R09PbkRqbjVqNFFMeC05MHpyRlh4RjVFZklRQnQtSEpUR1JIZXFwaEdEbUpSanBSS1k5RXdYMUpDVzdYcEFMcmJyeUE5NTA0b0NCQ3kzNWlxWXVoZ2hySkNjb2stTG1iZ19pRktOX2RUX0dNRFBzVlhsWEwtTUhrMnhHV1pDTlVZRTJxVXpPZWgyTEJFWFZHZjZVQm14ZF9jVzR4?oc=5",
+   "date": "2026-12-02T18:30:50Z",
+   "who": "Massively Overpowered",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "WoW Forever December 1 Hotfix Is Showing the Cracks in Blizzard's Reboot",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRkI4MVdaMGhfRGNnQWdSVC1KTEVTTktmdmJlek1lR2REbmRuV1l2MlI5UXRqSWN3eklUZlVaajV5aUl0Q2haNFRub0ZpTVF5SFVxeWVXamVNT09rMDZiNW5ob1BEMGd5Q1lSakp6QmtfTTAxUmI0YmlHanBuVlJwZXhxVEhUc2xuczFNTzNsU3h0bmRnWWtfbnQ0Rm8tbGNQOGc?oc=5",
+   "date": "2026-12-02T17:31:42Z",
+   "who": "IGN",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever Trick Earns Legacy Points Fast",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41ZkQ0WV9GelpfV09hd0tFaF94Yi1nakxYX0otUEgtcHUxVHR1bXhvc2U5NUZnX1k4UXFseHcyeTNKQ2N6bUNMUV81Y2FhWjdJTGM4NUk1bUNhXzAySDZOZExxSVZrTVBleTZBOE9rM004VDhsbzdxdERGQQ?oc=5",
+   "date": "2026-12-02T17:01:15Z",
+   "who": "GameRant",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Casually Classic: How WoW Forever retrains you to slow down in MMOs",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHpwYWRPdkZuZHowZE1rWkxDZklacHFMRExGbVMwSnVGQzdmZElyZV9QMTVEZThfRlZmLV9QZjFaUG5VM0ZRcUtYenM5RUF1cmdVbXBsX1UzUnBxWFEwVGx4VGxMUmhCNUM5cGM5QUFuMG5wMGdwUU9vOXlrV3NJYmJaTFh4eTRnZTc5TFhUN1hCMFQtSjVOejRRREZ0eHNFZzFiaQ?oc=5",
+   "date": "2026-12-02T17:00:37Z",
+   "who": "Massively Overpowered",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
   {
    "title": "Earn Azeroth Commerce/Durotar Supply Reputation Faster in WoW: Forever",
    "url": "https://www.wowhead.com/news=383976/earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever",
@@ -3742,6 +4041,45 @@
    "classes": []
   },
   {
+   "title": "World of Warcraft: Forever Players Want One Class to Get Emergency Nerfs",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aSmdHdm9qX25YelBYclgzUWtpWDFRQXA3enFSQW1FelZJSUpDSGZndVIwbWRlcC1lUDNvc25XWG9hOHUtUVZ1UHp6U0hqSUhVdXd1VlFhOEZ2NldYVFFTMjZlZTNtb1JWektnVy1NOXA?oc=5",
+   "date": "2026-12-02T12:00:16Z",
+   "who": "GameRant",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": []
+  },
+  {
+   "title": "New World of Warcraft Forever patch notes rework health and damage across the entire MMORPG",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUGMwelpJYmlTNE9ZeGtFV1BUWGVBVGhkOUtod1JqOElHSWo1NW9leTFBMUNsLWpfZlpiUTVqMGM1OEh5S1ktVERnTURiSTF2dXlzN3R6WGxadHVnN2xXcWRzWUpfX2dla0hCM0l1dnU4TTQ4U012V01HanlqR21KSXc5dlpwa2lWVVV6QnVR?oc=5",
+   "date": "2026-12-02T11:55:48Z",
+   "who": "PCGamesN",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Blizzard tries to fix World of Warcraft: Forever PvP with health and damage buffs, ends up \"deeply affecting\" low-level PvE players instead: \"RIP casuals\"",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOaXNvRnVxcVV2eHRwMUR3ekVQZnR4bmtGYndNdXlUV2gyMjhHeFkzeTVfTWpvYlZ1akh0YlRHTmIyRnhtdnM1T0ZzV1MxWU9vdi01V1NRNjlvbzB6UVBiN3FLQW1Jdmw2bHBYd1oyakg0UVdPQWhVekNMb3NSd2pqS2t2YjZjRjFOUE03OGN1MXFPVnpZTUQxSnFnazNSQ2tCMko1c2dEeVNmTlZlS0RDYVlqTjlrdlRKdlRzZ2RKY1hiQWgzRlFTUTBsSXkzR0hfeGU1ekN1YkV4Q3FsY3c0cWwxWUt6RS1PQWVZck1sNWRFdGZ6enNyV0pQMndUZlFLaUpwWVdZbmszWl82eWNxbzhWbUJOT2YzaWowRTM1TVNfUERWZEE?oc=5",
+   "date": "2026-12-02T11:11:39Z",
+   "who": "GamesRadar+",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "pvp"
+   ],
+   "classes": []
+  },
+  {
    "title": "WoW Forever Razorfen Downs: Levels, Bosses and Quests",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEbUZZcU9yTEVIQTVKVm5haFFjWnpZZWFhUVNGVVJrVkVodmpWR1RtcGkwcmNycEpic0FEOEl2MlZKd2JmVS1NNExSWmVrY3F3akE4R0J1Z00tQlFnWEZHX0pGcmx0cDBua1hVb0hJdmctM2VYMXE4LUNB?oc=5",
    "date": "2026-12-02T09:30:09Z",
@@ -3766,48 +4104,6 @@
    "classes": []
   },
   {
-   "title": "WoW Forever Fixes Class Abilities and Dungeon Mechanics",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQU1QcUlNVGRTVE5PamdPZHJlSFhLV0UxVXFDTlk5ZlNEdk1DUHFIdDM3RkF6X0liVnVuZ3FfMVF3dDBlUUMyRmtZNU9Pc1RGNGNlb0otWEF2TmFjNFFaTzRkdlQ1N0R5SjZIQVV6akhYOXU4WjJReFAyaG1CS0RQY3ktZw?oc=5",
-   "date": "2026-12-02T02:09:34Z",
-   "who": "bsinews.id",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Blizzard Boosts Player Health and Adjusts WoW Forever Combat",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83ZWVfLUVpdWtjaEU3Z1NkNEd1Q2xPXy1ZTWJTT09BVWV5N0NWYUNSaDhuZzIzYURfVjQxQ3g1WWNzWW5uTF81dDd2WjU5bGtzNGI1dUZ6N1VCNzlTZHBwWFd4WU96VTJ5?oc=5",
-   "date": "2026-12-02T02:08:13Z",
-   "who": "cwibc.co.id",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Demonology Warlock Guide - Talents, Rotations, Pre Raid BiS Gear & More",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOdHFSNlZHVGR4cDR3WkxTSW5KRnI4c2pIN19EUWxRSTdqczVLLWJCZVlqVjRtZ1FFdXlpZ29IYWhQOWxublp2OG9pMVhtcFFxYm11VUpuZDJWS3lsVUxBdjRaSDdjT0xNbld2WDVFaVluSU1m?oc=5",
-   "date": "2026-12-01T23:09:47Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids",
-    "classes",
-    "items"
-   ],
-   "classes": [
-    "warlock"
-   ]
-  },
-  {
    "title": "Stamina Now Grants More Health Per Point: WoW Forever Hotfixes for December 1",
    "url": "https://www.warcrafttavern.com/forever/news/stamina-now-grants-more-health-per-point-wow-forever-hotfixes-for-december-1/",
    "date": "2026-12-01T22:32:00Z",
@@ -3825,33 +4121,6 @@
    "classes": []
   },
   {
-   "title": "WoW Forever Raises Player Health and Adjusts Dungeon Difficulty",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZMi1zLTJpQWdkQTl3STZiUlJQX0dJLTFPaU16NXU4SU9fM05NbVZNMDhXdUxWOTRBdEktbUNNMEVzamhLc2RBUE5Gd3ExTkp3UkJPblc5amlERDE5cTVtemRXTkd0dkt1RUVuMg?oc=5",
-   "date": "2026-12-01T22:32:00Z",
-   "who": "bsinews.id",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft Forever Updates Classes and Dungeon Rules",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNWpqVXUtSENjZlJma1ZRUThBaG1sZElDWlhHSmNobHJyQU1tOHhBTjNHQjY1T2EtRDkxLXN3OEN0VVV0R25QaEg1NzRVdEZGaDVsMDFuVXF2QVYxS0t2ZHdoTlhubXhFRVE?oc=5",
-   "date": "2026-12-01T22:28:00Z",
-   "who": "Demokratis.co.id",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes"
-   ],
-   "classes": []
-  },
-  {
    "title": "More Health from Stamina & More Powerful Food - WoW: Forever Hotfixes for December 1st",
    "url": "https://www.wowhead.com/news=384039/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for",
    "date": "2026-12-01T22:03:48Z",
@@ -3861,45 +4130,6 @@
    "icon": "inv_misc_book_09",
    "tags": [
     "hotfix"
-   ],
-   "classes": []
-  },
-  {
-   "title": "How to get Sageblade in WoW Forever (and why Prot Paladins want it)",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNejBSeHVZd1JsbDNWOEN4eDVob3hpbVB4T3dkSjNEVHBITXBXdEExUkRvZzVhOXctb1cwcUk5QW5ZcEZud202R1NwbURUYkZEdng3Vk9EeFdab19BU2hwaHJRRll2OHhpaVl0M2JQQWx6bE1KRG1LYUp0VzFpQng2dzNoeGxJMlJQaU5uSW4zY3k3bksyQTRMalB3?oc=5",
-   "date": "2026-12-01T20:52:00Z",
-   "who": "Destructoid",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "paladin"
-   ]
-  },
-  {
-   "title": "Blizzard Confirms New World of Warcraft: Forever Raid Details",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUE9CUW1uQnFxa0EyWkh1MkZkTVdkOXZ5OWlIVzd6VjhxMURyeXVhZTJoM2NoejdhX0RUNFpJQkZibWVaVENVT3ZsNlNwQUp6X0VtRzBiSlVPanZORVozR1BLUE1YUC1OLURKWEJTZG1RQVdOc3V5bHVHZG9GMjI1ZG1HS2pUcnVESXNUVnoyRDg?oc=5",
-   "date": "2026-12-01T20:11:20Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever's Most Popular Races, Classes, and Specs Are Official",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVm5vWllOR015UFhsQy1TRmkwcDQ0SHBxR1BNMXBsQVEzMmUwQVhITXJYYmVnZ0x1cUpESXFOeFp4YktpeVpNbnUyOXlXcFZFQWJBVlFLSWYyelhvX0RqYW9fbTQzZG56TDlwdHI1eVJvVjRPbnBlUC1YbC01cnJmQWlnZ0ZaNHNDV2hGMDliWV8?oc=5",
-   "date": "2026-12-01T19:34:54Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
    ],
    "classes": []
   },
@@ -3946,17 +4176,6 @@
    "classes": []
   },
   {
-   "title": "Forever Promise",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zYy1PYVB4SGtYTmpxLWNmT1Q5TTI2M2NoZjg3SFhMdF9IUURRQzJuSFpNc2hjOFVoWUlLbm5pdWlYS001dU83a0xhanhNUUM4ekJqWnNZbmxoVVg0bXU3QzF0X1N5ckZ0S2daVQ?oc=5",
-   "date": "2026-12-01T18:30:05Z",
-   "who": "Giant Bomb",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
    "title": "No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser for WoW: Forever",
    "url": "https://www.wowhead.com/news=384036/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser",
    "date": "2026-12-01T18:20:52Z",
@@ -3967,54 +4186,6 @@
    "tags": [
     "raids"
    ],
-   "classes": []
-  },
-  {
-   "title": "Forever’s First Raids | World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE11U1BQVjR5bDY3cHVZekZscVpjWktzcll3TUl0MVkza2N6ZXUzRURrYkxQZ3RtOERGNUow?oc=5",
-   "date": "2026-12-01T18:00:37Z",
-   "who": "Howl.Link",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "A wife got WoW: Forever players to kill her husband's character to stop his late-night gaming sessions",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTERmSVBkbF9ndi1RTTZndnd1VXdzbzBPOTZQdXZDbVBzSG4tOWZ5c1lzbXl4VnMxZ0RWWjQ4anNxVk9GMGxwSU4zYk9BY2ZrNmY3OThPVTlDY1VwQlMzVkJWSmlKckZzLTVMcHZNNy1nSDlmMzdJUU9JbXJvVC0zOVFVRWJVVkhZam9nM1VVRDdLaVhLSWMtZg?oc=5",
-   "date": "2026-12-01T17:36:00Z",
-   "who": "TechSpot",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Popular AI-Powered WoW: Forever Add-On Is Making A Big Change To Avoid Legal Trouble",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUR0RGg1ZDRPYnBoQVVTYU8za05ENk1NMzRPNE1xUEtQQm5XdHBwOERPM3F4aHRFSW1YTWdKRVF4RFloUkF3QkU1YkU5emZfYVhQMmtYVVVXRVB3TlE1QUFmTHZiYnpLdnhvZkxOTS1vUjNOeVNVbUVIRkFGME41aHhuQ2UzMEJOaUU2QTR5eE45Q1htV2lzYVA5MFNlTWZpMlAxbHY1dU04OXZUQ2NsTlhTRnpVSjZJaEE?oc=5",
-   "date": "2026-12-01T17:19:59Z",
-   "who": "GameSpot",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "ui"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft Gets a Roguelite Game Mode Today",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVHhfVFZpTFpyZTMyVEhtamliQTR5WFN0ODFYblVqcVYzQ1ZkcEF3UlhjNnZwODlsRC1oa09RVEFMbkh6S0ptdEM3N29idU5IOHdrMDNJZmJMRENPUDFsQ0VyTnVZbmFBWjg2U3JEd1dzTHRNMlBpQTlzVlYwTXJqZm9LWUNJUHRyWFRrNXFvYnJna1pEUDhrakhsM0x1Zw?oc=5",
-   "date": "2026-12-01T17:08:31Z",
-   "who": "IGN",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {
@@ -4044,39 +4215,6 @@
    "classes": []
   },
   {
-   "title": "World of Warcraft Forever Expands Classic With Skyborn Race",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmbXNRbzBzMDlPY01GdlpWUnB0TjZRQWs3dHRseWI1cFV6d0l0eDFETHBUcF9reXY1VUlfYWJqUzlfWlp1MGFWS0NBQnJ1MGxWX1BrZnZTbzByMDdzTVNSMFI1aVQ3OEhlc1gyMEtHbWNsSDFpZEVN?oc=5",
-   "date": "2026-12-01T16:28:27Z",
-   "who": "Demokratis.co.id",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft Forever Expands Classic With New Skyborn Race",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CbnM3NUJYRVZjMFFlQW12blp1OVJ5ZTd1eUN0UlNnbEpwVks4UWJHbnA2aXJDRmUtY1J5RjRxODJqc19RSDFuV1p6U01rVW91c0QzblNGSU1CMzlvN0g5M3RuVG9HU3RicjBxWV9iWlc?oc=5",
-   "date": "2026-12-01T16:28:09Z",
-   "who": "cwibc.co.id",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Blizzard Shakeup Suggests Diablo and StarCraft Will Get the WoW: Forever Treatment",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM0YwVkROdzhJV05FVXIyR2xxQW5GN3lVZTA2T3B5YmFQbjBFUlpnY3k0amJVV2tIMXBWX0lUdXREeVBVRjA2LWd4WFp6Qkx3LUZ3VFYzMnUyN0NIcmVUNkJmUTBsRC1XajV2dVRfS0ZPMHBNVV81UEo2eW1nRWpURTlXbw?oc=5",
-   "date": "2026-12-01T16:26:28Z",
-   "who": "Polygon.com",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
    "title": "[#WoWForever] Current maintenance has been extended until 9:00 AM (PST), we apologize for any disruption",
    "url": "https://bsky.app/profile/support.blizzard.com/post/3n3mmnoom5q2d",
    "date": "2026-12-01T16:02:29.823000Z",
@@ -4101,19 +4239,6 @@
     "items"
    ],
    "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Players Find S-Tier Paladin Farming Build",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOWdkTWE3VEZpVkhHNmRjU2NtdXlxV0hSNnlLeE5SZTRHclA0RjhGeUFvRXhkODJSaXR4QUIwRmlTZkp3bDBlbkpVbXUtYmxpaDlqQUN4QTB1dy0ybFkxdW1fejVkZzVSV0F4YXNqOHprbEFUbG1vX0xxX0xEYzdzbFBNQXNDd2Nla01QTUlOX25EcEtLVHBYZ19Ob2lvMTBsMWhF?oc=5",
-   "date": "2026-12-01T14:57:43Z",
-   "who": "OpenCritic",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "paladin"
-   ]
   },
   {
    "title": "WoW: Forever Nominated for Players' Voice Award for The Game Awards",
@@ -5508,49 +5633,6 @@
    "classes": []
   },
   {
-   "title": "Spell Power Added to Soulforge Paladin Armor - Item Hotfixes in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383909/spell-power-added-to-soulforge-paladin-armor-item-hotfixes-in-wow-forever",
-   "date": "2026-11-17T18:37:40Z",
-   "summary": "The latest hotfixes have changed the stats of some items in WoW: Forever, including adding spell power to the Soulforge Paladin Armor! Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "hotfix",
-    "items"
-   ],
-   "classes": [
-    "paladin"
-   ]
-  },
-  {
-   "title": "WoW: Forever Post Hits #1 on r/all - Many Players Are Very Upset About the Blackmaw Hold Gold Farm",
-   "url": "https://www.wowhead.com/news=383906/many-players-are-very-upset-about-the-blackmaw-hold-gold-farm",
-   "date": "2026-11-17T15:38:22Z",
-   "summary": "Players are very upset about the recent gold farm in Blackmaw Hold and how this injection of gold can affect the economy. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "economy"
-   ],
-   "classes": []
-  },
-  {
-   "title": "NA WoW: Forever Servers Down for Scheduled Maintenance for 1 Hour",
-   "url": "https://www.wowhead.com/news=383905/na-wow-forever-servers-down-for-scheduled-maintenance-for-1-hour",
-   "date": "2026-11-17T14:54:56Z",
-   "summary": "WoW: Forever is down for 1 hour on NA realms for scheduled maintenance. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "hotfix",
-    "realms"
-   ],
-   "classes": []
-  },
-  {
    "title": "Blizzard, here's an easy win for Forever:",
    "url": "https://www.reddit.com/r/wowforever/comments/1xyj9ec/blizzard_heres_an_easy_win_for_forever/",
    "date": "2026-11-17T12:32:06Z",
@@ -6501,66 +6583,6 @@
    "date": "2026-11-05T15:51:58.058000Z",
    "summary": "Questions! After you accept the group invite and join your friend’s party, do you see the message in blue (lower-right here)? [image] Can you click on it? Does clicking on it result in a pop-up that offers you the “Refresh Now” button? [image] Can you click…",
    "who": "Kaivax (Community Manager)",
-   "source": "Blizzard forums (US)",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Known Issues - WoW Forever - Updated Nov. 5",
-   "url": "https://us.forums.blizzard.com/en/wow/t/known-issues-wow-forever-updated-nov-5/2402363/1",
-   "date": "2026-11-05T15:42:52.385000Z",
-   "summary": "In this thread, we will discuss issues that the WoW Forever team have determined to be notable, impactful, and already tracked with plans to fix in the future. This is not a comprehensive list of issues, and it will be updated regularly. Known Issues…",
-   "who": "Kaivax (Community Manager)",
-   "source": "Blizzard forums (US)",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [
-    "hotfix"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW Forever Bug Report Forum Guidelines",
-   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-bug-report-forum-guidelines/2402319/1",
-   "date": "2026-11-05T15:22:45.960000Z",
-   "summary": "Welcome! Please read this before posting in this forum. What follows are guidelines for how this forum should and shouldn’t be used. WoW Forever Bug Report Forum Guidelines: Please do not post off-topic banter or discussions. The purpose of this forum is to…",
-   "who": "Kaivax (Community Manager)",
-   "source": "Blizzard forums (US)",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "About the WoW Forever Bug Report category",
-   "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2402289",
-   "date": "2026-11-05T15:11:18Z",
-   "summary": "(Replace this first paragraph with a brief description of your new category. This guidance will appear in the category selection area, so try to keep it below 200 characters.) Use the following paragraphs... By Kaivax on 2026/11/05 at 9:11 AM",
-   "source": "Wowhead Blue Tracker",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Zeppelins broken?",
-   "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2401777",
-   "date": "2026-11-05T06:39:29Z",
-   "summary": "Hi There, We are aware of some issues with transports such as boats and zeppelins becoming lost in the maelstrom for extended periods of time. As a temporary fix, we’ve spawned portals near most... By Aggrend on 2026/11/05 at 12:39 AM",
-   "source": "Wowhead Blue Tracker",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Blizzard replied in “Zeppelins broken?”",
-   "url": "https://us.forums.blizzard.com/en/wow/t/zeppelins-broken/2401777/15",
-   "date": "2026-11-05T06:39:29.532000Z",
-   "summary": "Hi There, We are aware of some issues with transports such as boats and zeppelins becoming lost in the maelstrom for extended periods of time. As a temporary fix, we’ve spawned portals near most transport docks or inside of the zeppelin towers to help you…",
-   "who": "Aggrend (WoW Game Developer)",
    "source": "Blizzard forums (US)",
    "label": "official",
    "icon": "inv_scroll_03",

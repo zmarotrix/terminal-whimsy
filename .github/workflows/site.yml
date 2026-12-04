@@ -1,5 +1,5 @@
-# Every hour: refreshes The Wire (data/news.json), the hotfix log (data/hotfixes.json) and source health
-# (data/health.json), opens or closes an issue if a source breaks, and deploys the site to GitHub Pages.
+# Every hour: refreshes The Wire (data/news.json), the hotfix log (data/hotfixes.json), the archive of Blizzard's
+# own posts (data/blizzard.json) and source health (data/health.json), opens or closes an issue if a source breaks, and deploys the site to GitHub Pages.
 # A failed fetch keeps the last good news file, so the site never goes blank.
 # GitHub runs schedules on a best-effort basis and skips many slots when busy (every 3 hours gave gaps of up
 # to 13 hours), so this asks hourly to keep the real gaps short.
@@ -49,7 +49,7 @@ jobs:
           if ! git diff --quiet -- data/; then
             git config user.name "whimsy-wire[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/news.json data/hotfixes.json data/health.json
+            git add data/news.json data/hotfixes.json data/health.json data/blizzard.json
             git commit -m "Refresh The Wire"
             git push || echo "::warning::Couldn't save news to the repo; the site still deploys with it"
           fi

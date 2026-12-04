@@ -23,7 +23,9 @@ A guild guide to World of Warcraft: Forever: everything Blizzard has said, every
 - `library.js`: the Library, the guild's knowledge base. Each guide is a book on the shelf; opening it shows the steps with tick boxes (saved in the visitor's browser) and a "Copy for Discord" button per part.
 - `icons.js`: every icon the page uses, inlined. Built by the same script from `img/icons/`.
 - `data/news.json`: The Wire. `tools/fetch_news.py` reads the sources in `tools/feeds.json`, keeps Forever stories, and merges them with the last run.
-- `data/hotfixes.json`: the hotfix log. `tools/hotfixes.py` reads Blizzard's hotfix thread on the forums and splits every post into one line per change, with its section, class and developer notes.
+- `data/hotfixes.json`: the hotfix log. `tools/hotfixes.py` reads Blizzard's hotfix thread on the forums and splits each post into one line per change, with its section, class and developer notes. It also reads Blizzard's class tuning and adjustment threads (found on the blue tracker), whose lines carry `src`, the thread's title, until a hotfix post lists the same change.
+- `data/blizzard.json`: Blizzard's own posts from The Wire, kept for good (news.json drops old ones).
+- "Blizzard said" is `official.json` plus, in the browser, each hotfix or tuning post from the log and each post in `blizzard.json` that it doesn't have yet, marked "unchecked". Forum posts are matched by post, so a hand-written entry can list extra posts it covers in `also`.
 - `data/health.json`: when each source last worked. `tools/health_issue.py` opens a GitHub issue (label `wire-health`) when a source fails 3 runs in a row or gives nothing for 2 days, and closes it when they all work again.
 - Stories: `tools/stories.py` tags every post by topic and class (word lists in `tools/taxonomy.json`) and groups posts about the same event, headed by Blizzard's own post when there is one.
 - `.github/workflows/site.yml`: hourly (GitHub skips some runs), and on every push, runs all of the above, commits `data/` if it changed, and deploys to GitHub Pages.

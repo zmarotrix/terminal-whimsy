@@ -381,6 +381,13 @@ footer b{color:var(--ink)}
 .hmeta .newpill{margin:0;vertical-align:0}
 .hhead .hsrc{margin-left:auto;padding:.38rem .65rem;border:1px solid rgba(242,197,107,.32);border-radius:999px;font:600 .72rem/1 var(--f-mono);color:var(--gold);text-decoration:none;white-space:nowrap;transition:background .15s,border-color .15s}
 .hhead .hsrc:hover{background:rgba(242,197,107,.1);border-color:var(--gold)}
+.hhead .hsrcname{font:700 .92rem/1.25 var(--f-sans);color:var(--ink)}
+.hday.tune{border-style:dashed;border-color:rgba(242,197,107,.4)}
+.hday{scroll-margin-top:5rem}
+.hday.flash{animation:hflash 2.2s ease-out}
+@keyframes hflash{0%,30%{box-shadow:0 0 0 2px var(--gold),0 0 34px -6px rgba(242,197,107,.6)}100%{box-shadow:none}}
+@media (prefers-reduced-motion:reduce){.hday.flash{animation:none;outline:2px solid var(--gold)}}
+.stm .body .hotgo{display:inline-flex;margin:.1rem 0 .2rem}
 .hbody{padding:.2rem .6rem .7rem}
 .hgrp{padding:.75rem .4rem .2rem}
 .hgrp+.hgrp{border-top:1px solid rgba(37,43,61,.7)}

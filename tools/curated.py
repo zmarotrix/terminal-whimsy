@@ -4,8 +4,8 @@ Edit here, then run: python tools/build_data.py"""
 HERO_CMD = "whimsy --brief forever --raid-night 2026-12-09"
 
 COUNTDOWNS = [
-    # Time still unannounced. Blizzard's Korean pages say 10 Dec, so not before 00:00 KST, which is 7 a.m. PST on 9 Dec
-    {"label": "Raids open", "sub": "9 Dec, time TBA · counting to 7 a.m. PST", "at": "2026-12-09T15:00:00Z", "i": "achievement_boss_onyxia",
+    # Blizzard, 3 Dec: 3:00 p.m. PST on 9 December in all regions (news.blizzard.com article 24320506)
+    {"label": "Raids open", "sub": "9 Dec, 3 p.m. PST", "at": "2026-12-09T23:00:00Z", "i": "achievement_boss_onyxia",
      "from": "2026-11-04T23:00:00Z", "cast": "Summoning the raid"},
     {"label": "Since launch", "sub": "Live since 4 Nov, 3 p.m. PST", "at": "2026-11-04T23:00:00Z", "since": True, "i": "spell_arcane_portaldalaran"},
     # weekly: worked out in the browser each time (Tuesday 7 a.m. in Los Angeles, so it follows PST/PDT); "Now" during the hour
@@ -232,8 +232,9 @@ ROAD = [
     {"date": "2026-11-17", "when": "17 Nov", "t": "Auction House deposit change due", "d": "Blizzard moved the 1 copper minimum deposit to this maintenance. The day's hotfix notes don't mention it, but players report smaller deposits since.", "i": ["inv_misc_coin_01"],
      "src": [{"name": "Blizzard forums", "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-11-2026/2403040/7"},
              {"name": "Player report", "url": "https://us.forums.blizzard.com/en/wow/t/auction-house-minimum-deposit-still-1-silver-after-nov-10-hotfix/2411315/16"}]},
-    {"date": "2026-12-09", "when": "9 Dec", "t": "Raids open", "d": "Barrow Deeps, Hyjal Summit and Onyxia's Lair, weekly resets. No opening time yet. Swapping a Blessed Band of Light for a Channeler's Ring only works until then.", "i": ["inv_misc_head_dwarf_01", "spell_nature_regeneration", "inv_misc_head_dragon_black"],
-     "src": [{"name": "Blizzard raid overview", "url": "https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement"},
+    {"date": "2026-12-09", "when": "9 Dec", "t": "Raids open", "d": "Barrow Deeps, Hyjal Summit and Onyxia's Lair open at 3 p.m. PST in all regions, with weekly resets. Swapping a Blessed Band of Light for a Channeler's Ring only works until then.", "i": ["inv_misc_head_dwarf_01", "spell_nature_regeneration", "inv_misc_head_dragon_black"],
+     "src": [{"name": "Blizzard: raids go live 9 December", "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"},
+             {"name": "Blizzard raid overview", "url": "https://news.blizzard.com/en-gb/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement"},
              {"name": "Blizzard forums: Blessed Band swap", "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-13-2026/2403040/10"}]},
     {"date": None, "when": "Winter 2026–27", "t": "Hardcore", "d": "Blizzard confirms Hardcore after launch. Fan sites say this winter.", "i": ["spell_holy_resurrection"]},
     {"date": None, "when": "Early 2027", "t": "Skyborne visual update", "d": "Updated Skyborne models and druid forms.", "i": ["spell_nature_polymorph"],

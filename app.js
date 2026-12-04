@@ -333,8 +333,9 @@ function secretTabs() {
 const visited = new Set(store.get("rooms", []));
 let room = null;
 function go(hash, scroll = true) {
-  let id = (hash || "").replace(/^#/, ""), item = null;
+  let id = (hash || "").replace(/^#/, ""), item = null, hot = null;
   if (id.startsWith("c-")) { item = id; id = "changes"; }
+  if (/^h-\d+-\d+$/.test(id)) { hot = id.slice(2); id = "changes"; }
   if (id.startsWith("kb-")) id = "library";          // a book on the shelf; library.js opens it
   if (!ROOMS.includes(id) && !SECRET[id]) id = id && SECRET.nether ? "nether" : "brief";
   if (SECRET[id] && !SECRET[id].open()) id = SECRET[id].locked || "nether";
@@ -344,13 +345,14 @@ function go(hash, scroll = true) {
     room = id;
     secretTabs();
     if (SECRET[id] && SECRET[id].onShow) SECRET[id].onShow();
-    if (scroll && !item) scrollTo({ top: 0, behavior: "instant" });
+    if (scroll && !item && !hot) scrollTo({ top: 0, behavior: "instant" });
     if (!visited.has(id)) { visited.add(id); store.set("rooms", [...visited]); setTimeout(() => wisp.talk(D.WISP.sections[id]), 600); }
     if (["brief", "changes", "gear", "said", "wire", "library"].every(r => visited.has(r))) award("end");
     hideTip();
     emit("room", id);
   }
   if (item) openChange(item);
+  if (hot) openHot(hot);
 }
 addEventListener("hashchange", () => go(location.hash));
 
@@ -487,7 +489,9 @@ function drawChanges() {
 
 /* ---------------- hotfix log (data/hotfixes.json, split from Blizzard's hotfix posts) ---------------- */
 let HOT = [], mode = "diff";
-const hstate = { area: "all", q: "", days: 4 };
+const hstate = { area: "all", q: "", days: 4 };      // days: how many post cards are drawn
+let HOTPOSTS = new Set(), hotWant = null;            // "2403040-13" for each Blizzard post in the log; a post to open once it loads
+const hotId = url => { const m = String(url).match(/\/(\d+)\/(\d+)(?:[?#].*)?$/); return m ? m[1] + "-" + m[2] : null; };
 const devNote = n => n.replace(/^developers?['’]?\s*notes?:\s*/i, "");
 const hotLine = (l, withDate) => `<div class="hline"><div class="ht">${withDate ? `<span class="hd">${esc(fmtDate(l.date, { day: "numeric", month: "short" }))}</span>` : ""}${l.path.length > 1 ? `<span class="hp">${esc(l.path.slice(1).join(" › "))}</span>` : ""}${esc(l.text)}</div>${l.subs ? `<ul class="hs">${l.subs.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${l.note ? `<p class="hn"><b>Developers' note</b>${esc(devNote(l.note))}</p>` : ""}</div>`;
 // each section of a hotfix post gets an icon; a class section gets the class's icon and colour
@@ -511,31 +515,48 @@ function setMode(m) {
 }
 function hotfixLog(lines) {
   HOT = lines || [];
+  HOTPOSTS = new Set(HOT.map(l => hotId(l.url)));
   $("#hotCount").textContent = HOT.length;
   if (!HOT.length) { $("#hotList").innerHTML = `<div class="empty">> the hotfix log hasn't loaded yet.</div>`; return; }
   const counts = {}; HOT.forEach(l => counts[l.area] = (counts[l.area] || 0) + 1);
   $("#hotChips").innerHTML = `<button class="chip" data-a="all" aria-pressed="true">Everything <span class="n">${HOT.length}</span></button>` +
     Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<button class="chip" data-a="${esc(k)}" aria-pressed="false">${esc(k)} <span class="n">${n}</span></button>`).join("");
   drawChanges();
+  if (hotWant) openHot(hotWant);
 }
 function drawHot() {
   const q = hstate.q, cls = cstate.cls;
   const L = HOT.filter(l => (hstate.area === "all" || l.area === hstate.area) && (!cls || !l.classes.length || l.classes.includes(cls)) &&
     (!q || (l.path.join(" ") + " " + l.text + " " + (l.note || "")).toLowerCase().includes(q)));
-  const days = [...new Set(L.map(l => l.date))];
+  const days = [...new Set(L.map(l => l.date + " " + l.post))];
   let html = "";
-  for (const d of days.slice(0, hstate.days)) {
-    const dayLines = L.filter(l => l.date === d), byPath = new Map();
+  for (const dp of days.slice(0, hstate.days)) {
+    const dayLines = L.filter(l => l.date + " " + l.post === dp), d = dayLines[0].date, src = dayLines[0].src, byPath = new Map();
     dayLines.forEach(l => { const k = l.path.slice(0, 2).join(" › ") || "General"; if (!byPath.has(k)) byPath.set(k, []); byPath.get(k).push(l); });
     // one card per Blizzard post: the date, whether it's new to you, how many fixes, then each section
     const fresh = dayLines.some(isNew), who = dayLines[0].who;
-    html += `<section class="hday${fresh ? " new" : ""}"><header class="hhead"><span class="hdate">${esc(fmtDate(d, { weekday: "long", day: "numeric", month: "long" }))}</span>` +
-      `<span class="hmeta">${fresh ? `<span class="newpill" data-tip="New since your last visit">new</span>` : ""}<span>${dayLines.length} fix${dayLines.length === 1 ? "" : "es"}${who ? ` · ${esc(who)}` : ""}</span></span>` +
+    html += `<section class="hday${fresh ? " new" : ""}${src ? " tune" : ""}" id="h-${hotId(dayLines[0].url)}"><header class="hhead"><span class="hdate">${esc(fmtDate(d, { weekday: "long", day: "numeric", month: "long" }))}</span>` +
+      (src ? `<span class="hsrcname" data-tip="Blizzard posted these in their own thread. Once a hotfix post lists one, it moves to that day.">${esc(src)}</span>` : "") +
+      `<span class="hmeta">${fresh ? `<span class="newpill" data-tip="New since your last visit">new</span>` : ""}<span>${dayLines.length} ${src ? "change" : "fix"}${dayLines.length === 1 ? "" : src ? "s" : "es"}${who ? ` · ${esc(who)}` : ""}</span></span>` +
       `<a class="hsrc" href="${esc(dayLines[0].url)}" target="_blank" rel="noopener">Blizzard's post ↗</a></header><div class="hbody">` +
       [...byPath].map(([, ls]) => `<div class="hgrp">${hotHead(ls[0].path.slice(0, 2), ls.length)}${ls.map(l => hotLine({ ...l, path: l.path.length > 2 ? ["", ...l.path.slice(2)] : [] })).join("")}</div>`).join("") + `</div></section>`;
   }
   $("#hotList").innerHTML = html || `<div class="empty">> no hotfixes match. try clearing a filter.</div>`;
   $("#hotMore").hidden = days.length <= hstate.days;
+}
+// open one Blizzard post's card ("2403040-13"), clearing the area and search filters so it shows
+function openHot(k) {
+  if (!HOT.length) { hotWant = k; return; }
+  hotWant = null;
+  if (mode !== "hot") setMode("hot");
+  hstate.area = "all"; hstate.q = ""; $("#hotSearch").value = "";
+  $$("#hotChips .chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.a === "all"));
+  const cls = cstate.cls, posts = [...new Set(HOT.filter(l => !cls || !l.classes.length || l.classes.includes(cls)).map(l => hotId(l.url)))];
+  hstate.days = Math.max(4, posts.indexOf(k) + 1);
+  drawHot();
+  const el = document.getElementById("h-" + k);
+  requestAnimationFrame(() => (el || $("#chgMode")).scrollIntoView({ behavior: REDUCE ? "auto" : "smooth", block: "start" }));
+  if (el) { el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 2200); }
 }
 const grp = (i, name, list) => `<div class="grp"><h3><img src="${ICON(i)}" alt="">${esc(name)} <span class="n">${list.length}</span></h3>${list.map(changeRow).join("")}</div>`;
 function openChange(id) {
@@ -619,7 +640,7 @@ function said() {
       const t = T[s.topic] || T.other;
       const blue = s.kind === "blue-post" || s.kind === "blue-reply";
       html += `<details class="stm${isNew(s) ? " new" : ""}"><summary><span class="d">${esc(fmtDate(s.date, { day: "numeric", month: "short" }))}</span>${icon(t.i, "", t.n)}<h4>${esc(s.title)}${isNew(s) ? ` <span class="newpill" data-tip="New since your last visit">new</span>` : ""}${s.auto ? ` <span class="stk community" data-tip="Picked up automatically from Blizzard's own news and forum posts. Not checked by hand yet.">unchecked</span>` : ""}</h4><span class="kind k-${esc(s.kind)}">${esc(KIND[s.kind] || s.kind)}</span></summary>
-        <div class="body">${s.summary ? `<p>${esc(s.summary)}</p>` : ""}<p class="srcline">${s.who ? `<span class="who${blue ? " blue" : ""}">${esc(s.who)}</span> · ` : ""}<a href="${esc(s.url)}" target="_blank" rel="noopener">Read it on ${esc(host(s.url))} ↗</a>${s.via ? ` · <a href="${esc(s.via)}" target="_blank" rel="noopener">reported via ↗</a>` : ""}</p></div></details>`;
+        <div class="body">${s.summary ? `<p>${esc(s.summary)}</p>` : ""}${hotLink(s)}<p class="srcline">${s.who ? `<span class="who${blue ? " blue" : ""}">${esc(s.who)}</span> · ` : ""}<a href="${esc(s.url)}" target="_blank" rel="noopener">Read it on ${esc(host(s.url))} ↗</a>${s.via ? ` · <a href="${esc(s.via)}" target="_blank" rel="noopener">reported via ↗</a>` : ""}</p></div></details>`;
     }
     $("#saidList").innerHTML = html || `<div class="empty">> nothing on that yet.</div>`;
     $("#saidMore").hidden = L.length <= shown;
@@ -630,12 +651,50 @@ function said() {
   $("#saidMore").addEventListener("click", () => { shown += 30; draw(); award("archive"); });
   chips(); draw();
 }
+const hotLink = s => { const k = [s.url, ...(s.also || [])].map(hotId).find(k => HOTPOSTS.has(k)); return k ? `<p><a class="btn hotgo" href="#h-${k}">See each change in the hotfix log</a></p>` : ""; };
 // Blizzard's own posts on The Wire that the hand-written archive doesn't have yet
 const TAG2TOPIC = { hotfix: "hotfix", raids: "raids", leveling: "leveling", classes: "classes", items: "gear", pvp: "pvp", economy: "economy", professions: "professions", realms: "realms", ui: "ui-addons", story: "lore", business: "business" };
-const postKey = u => { let m = u.match(/\/t\/[^/]+\/(\d+)/); if (m) return "t" + m[1]; m = u.match(/\/article\/(\d+)/); if (m) return "a" + m[1]; m = u.match(/blue-tracker\/topic\/\w+\/(\d+)/); if (m) return "t" + m[1]; return u.replace(/[?#].*$/, ""); };
+// one key per forum post (a reply in a thread is its own statement), per news article, or per page
+const postKey = u => { let m = u.match(/\/t\/(?:[^/]*[^\d/][^/]*\/)?(\d+)(?:\/(\d+))?/); if (m) return "t" + m[1] + "/" + (m[2] || 1); m = u.match(/\/article\/(\d+)/); if (m) return "a" + m[1]; m = u.match(/blue-tracker\/topic\/\w+\/(\d+)/); if (m) return "t" + m[1] + "/1"; return u.replace(/[?#].*$/, ""); };
+const saidKeys = () => new Set(SAIDALL.flatMap(s => [s.url, ...(s.also || [])].map(postKey)));
+// each Blizzard hotfix or tuning post in the hotfix log that the archive doesn't have yet
+function addHotSaid(lines) {
+  const keys = saidKeys(), by = new Map(), add = [];
+  for (const l of lines || []) { const k = postKey(l.url); if (!keys.has(k)) { if (!by.has(k)) by.set(k, []); by.get(k).push(l); } }
+  for (const ls of by.values()) {
+    const l = ls[0], areas = {};
+    ls.forEach(x => areas[x.area] = (areas[x.area] || 0) + 1);
+    const a = Object.entries(areas).sort((x, y) => y[1] - x[1])[0][0];
+    add.push({ date: l.date, at: l.posted, url: l.url, who: l.who, auto: true, kind: l.src ? "patch-notes" : "hotfix",
+      title: l.src || "Hotfixes for " + fmtDate(l.date, { day: "numeric", month: "long" }),
+      topic: !l.src ? "hotfix" : a === "Classes" ? "classes" : a === "Player versus Player" ? "pvp" : "hotfix",
+      summary: hotSummary(ls) });
+  }
+  if (add.length) SAIDALL = SAIDALL.concat(add).sort((x, y) => (y.date > x.date) - (y.date < x.date));
+  saidRedraw();        // also draws the hotfix-log links, now that the log has loaded
+}
+// "45 fixes. Classes has the most, then Dungeons."
+function hotSummary(ls) {
+  const n = ls.length, what = ls[0].src ? "change" : "fix", areas = {};
+  ls.forEach(x => areas[x.area] = (areas[x.area] || 0) + 1);
+  const [a, b] = Object.entries(areas).sort((x, y) => y[1] - x[1]).map(([k]) => k);
+  return `${n} ${what}${n === 1 ? "" : what === "fix" ? "es" : "s"}${b ? `. ${a} has the most, then ${b}.` : ` to ${a}.`}`;
+}
+// Blizzard adds each hotfix day to one long thread, which The Wire only picks up once: each post in the log as a story
+function hotStories(lines) {
+  const by = new Map();
+  (lines || []).forEach(l => { const k = postKey(l.url); if (!by.has(k)) by.set(k, []); by.get(k).push(l); });
+  return [...by.values()].map(ls => {
+    const l = ls[0];
+    return { id: "h" + hotId(l.url), title: l.src || "Hotfixes for " + fmtDate(l.date, { day: "numeric", month: "long" }), url: l.url,
+      date: l.posted, last: l.posted, label: "official", official: true, source: "Blizzard forums (US)", icon: "inv_misc_wrench_01",
+      summary: hotSummary(ls), tags: ls.filter(x => x.area === "Classes").length * 2 > ls.length ? ["classes", "hotfix"] : ["hotfix"],
+      classes: [...new Set(ls.flatMap(x => x.classes || []))], also: [], src: l.src };
+  });
+}
 const titleKey = t => t.toLowerCase().replace(/blizzard replied in/g, "").replace(/(january|february|march|april|may|june|july|august|september|october|november|december)/g, "").replace(/[^a-z]+/g, "");
 function addAutoSaid(items) {
-  const keys = new Set(SAIDALL.map(s => postKey(s.url))), titles = new Set(SAIDALL.map(s => titleKey(s.title)));
+  const keys = saidKeys(), titles = new Set(SAIDALL.map(s => titleKey(s.title)));
   const add = [];
   for (const i of items) {
     if (i.label !== "official" || i.source === "Wowhead Blue Tracker") continue;
@@ -686,15 +745,20 @@ function health(h) {
   }).join("");
 }
 async function wire() {
-  const [NEWS, HOTF, HEALTH] = await Promise.all([loadJSON("data/news.json"), loadJSON("data/hotfixes.json"), loadJSON("data/health.json")]);
+  const [NEWS, HOTF, HEALTH, BLIZ] = await Promise.all([loadJSON("data/news.json"), loadJSON("data/hotfixes.json"), loadJSON("data/health.json"), loadJSON("data/blizzard.json")]);
   hotfixLog(HOTF && HOTF.lines);
+  addHotSaid(HOTF && HOTF.lines);
+  if (BLIZ && BLIZ.items) addAutoSaid(BLIZ.items);
   health(HEALTH);
   const box = $("#wireList");
   if (!NEWS || !NEWS.items || !NEWS.items.length) { box.innerHTML = `<div class="empty">> the wire is quiet. couldn't load news right now; try again in a minute.</div>`; $("#freshList").innerHTML = box.innerHTML; window.TWX.news = { stories: [] }; emit("news", { stories: [] }); return; }
   addAutoSaid(NEWS.items);
   // older news files have no stories yet: show each item as its own story
-  const stories = (NEWS.stories || NEWS.items.map(i => ({ ...i, id: i.url.length + "" + i.title.length, last: i.date, n: 1, also: [], official: i.label === "official" })))
-    .slice().sort((a, b) => new Date(b.last) - new Date(a.last));
+  const stories = (NEWS.stories || NEWS.items.map(i => ({ ...i, id: i.url.length + "" + i.title.length, last: i.date, n: 1, also: [], official: i.label === "official" }))).slice();
+  // a hotfix post is matched to The Wire by post (they share one thread); a tuning thread by thread, whichever post The Wire kept
+  const onWire = new Set(stories.filter(s => s.official).flatMap(s => { const k = postKey(s.url); return [k, k.split("/")[0]]; }));
+  hotStories(HOTF && HOTF.lines).forEach(s => { const k = postKey(s.url); if (!onWire.has(s.src ? k.split("/")[0] : k)) stories.push(s); });
+  stories.sort((a, b) => new Date(b.last) - new Date(a.last));
   if (window.TWX) window.TWX.newsTop = n => stories.slice(0, n);
   const f = $(".fresh");
   $(".ft", f).textContent = `Refreshed ${ago(NEWS.updated)} · ${NEWS.items.length} posts grouped into ${stories.length} stories · ${new Set(NEWS.items.map(i => i.source)).size} sources`;

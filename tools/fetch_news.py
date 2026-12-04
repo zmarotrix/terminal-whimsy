@@ -317,6 +317,26 @@ def merge(old, new, feeds):
     return capped[:KEEP]
 
 
+def archive_blizzard(path, items):
+    """Blizzard's own posts, kept for good. news.json drops items after 120 days or once 220 newer ones push them out,
+    and the site's "Blizzard said" page fills its gaps from here, so it mustn't lose them."""
+    try:
+        doc = json.load(open(path, encoding="utf-8"))
+    except (OSError, ValueError):
+        doc = {"items": []}
+    keep = ("title", "url", "date", "who", "source", "summary", "tags")
+    by = {norm_url(i["url"]): i for i in doc.get("items", [])}
+    for i in items:
+        if i.get("label") == "official" and norm_url(i["url"]) not in by:
+            by[norm_url(i["url"])] = dict({k: i[k] for k in keep if i.get(k)}, label="official")
+    out = sorted(by.values(), key=lambda i: i["date"], reverse=True)
+    if out != doc.get("items"):
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            json.dump({"items": out}, f, ensure_ascii=False, indent=1)
+            f.write("\n")
+    return len(out)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=os.path.join(HERE, "..", "data", "news.json"))
@@ -348,6 +368,8 @@ def main():
         print("every source failed: keeping the old news file", file=sys.stderr)
         return 0
     items = merge(old, new, live)
+    if not a.dry:
+        archive_blizzard(os.path.join(data_dir, "blizzard.json"), items)
     import stories
     st = stories.build(items)
     print("%d items (%d new since last run) in %d stories, from %d/%d sources" % (

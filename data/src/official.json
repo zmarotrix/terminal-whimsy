@@ -1,5 +1,169 @@
 [
  {
+  "date": "2026-12-04",
+  "title": "Class tuning on 4 and 7 December: Hunters down, Rogues up",
+  "summary": "With more players reaching 60, Blizzard is tuning the classes furthest out of line. It goes live in two parts, on 4 December and Monday 7 December. Hunters lose about 30% of Arcane Shot's damage and some attack power from Hunter's Mark and Trueshot Aura. Rogue poisons and finishers hit harder. Druid tanks get more dodge and armor but less threat from Maul and Lacerate, while Righteous Fury's threat bonus for Paladins goes up to 80% (was 33%). Smaller buffs go to Holy Paladins, Shadow Priests and Shamans.",
+  "topic": "classes",
+  "kind": "patch-notes",
+  "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+  "who": "Kaivax",
+  "also": [
+   "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/537"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Raids open 9 December at 3:00 p.m. PST",
+  "summary": "Barrow Deeps (10 players, eight bosses), Hyjal Summit (20 players, 13 bosses) and Onyxia's Lair (40 players) open to level 60 players on 9 December at 3:00 p.m. PST in all regions. All three reset weekly, on Tuesdays at 7:00 a.m. PST in North America and Wednesdays at 5:00 a.m. CET in Europe. Each player needs the Drakefire Amulet in their bags to enter Onyxia's Lair, and Blizzard says to build up fire resistance first.",
+  "topic": "raids",
+  "kind": "article",
+  "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9",
+  "who": "Blizzard Entertainment"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Hotfixes: Eye for an Eye fixed, Tribute buffs end at death",
+  "summary": "Eye for an Eye now hits whoever struck the Paladin instead of the Paladin's target, and no longer goes off when a heal over time crits on them. Dire Maul Tribute buffs had been lasting through death and now don't. In Stratholme, Baron Rivendare opens the outer portcullis when he dies or resets.",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "WoW: Forever Podcast episode 9: getting ready to raid",
+  "summary": "The host, Countdown To Classic, and guest Joardee talk raiding with Lead Encounter Designer Michael Nuthals and Senior Game Designers Jay Hartman and Rowan Ryder.",
+  "topic": "raids",
+  "kind": "interview",
+  "url": "https://news.blizzard.com/en-us/article/24317684/watch-the-wow-forever-podcast-get-ready-for-raiding",
+  "who": "Blizzard Entertainment",
+  "also": [
+   "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758/1",
+   "https://news.blizzard.com/en-us/article/24316574/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow-weekly"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Hotfixes: more health per Stamina, enemies hit harder",
+  "summary": "Each point of Stamina above 20 now gives 15 health instead of 10, and bandages, food and healing potions heal 25% more. Blizzard expects about 25% more health while leveling and about 35% more at 60 in dungeon or honor gear. To match, outdoor enemies deal 20% more damage and enemies in level 50+ dungeons deal 10% more. Drinks give 25% more mana too.",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/17",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "Hotfixes: Balance Druid rework, Alterac Valley rewards objectives",
+  "summary": "60 changes, including the Balance Druid talents and the Alterac Valley changes Blizzard posted about separately that day. Rogue poisons and Blinding Powder are bind-on-pickup for now while Blizzard fixes a bug. Paladins and Warlocks now get Journeyman Riding from their epic mount quest, and anyone who already finished it can learn it free from an NPC Blizzard names for their class.",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/16",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "Balance Druid talents reworked",
+  "summary": "Improved Starfire now takes 2 points instead of 5, and Moonkin Form adds 10% Arcane and Nature damage. Eclipse now also raises Wrath's critical strike chance at all times, and Moonfury is replaced by Dreamstate, which gives you some of Innervate's benefit when you cast it on someone else. Druids with 3 or more points in Improved Starfire had their talents reset. Blizzard wants Balance to need fewer points for a working Starfire build, leaving more for utility talents.",
+  "topic": "classes",
+  "kind": "blue-post",
+  "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007/1",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "Alterac Valley rewards objectives over the General",
+  "summary": "Too many Alterac Valley games ended in a rush to kill the General. Killing him now gives much less reputation and honor, and towers, graveyards and mines give more. Enemy NPCs have more health and deal more damage, and the Generals and their Warmasters or Marshals get stronger while objectives are still standing. A follow-up that day raised the reputation for Lieutenants and cut the long-match bonus threshold to 20 minutes (was 60).",
+  "topic": "pvp",
+  "kind": "blue-post",
+  "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/1",
+  "who": "Kaivax",
+  "also": [
+   "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/567"
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "title": "Celebration Pass: 365 days of game time on sale until 7 December",
+  "summary": "Blizzard is selling 365 days of WoW game time at a discount to mark Forever's launch. It also covers Classic and modern WoW except the newest expansion, Midnight. The offer ends on 7 December.",
+  "topic": "business",
+  "kind": "article",
+  "url": "https://news.blizzard.com/en-us/article/24315646/get-more-from-world-of-warcraft-with-the-wow-celebration-pass",
+  "who": "Blizzard Entertainment",
+  "also": [
+   "https://news.blizzard.com/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "title": "Motion comic 'Al'Aketh Rising' released",
+  "summary": "A new motion comic follows Constable Aonda of the Skyborne into a remote settlement under strict control. Sam Slade reads it, Robert Brooks wrote it, and there's a PDF to download.",
+  "topic": "lore",
+  "kind": "article",
+  "url": "https://news.blizzard.com/en-us/article/24317680/dont-miss-the-world-of-warcraft-forever-comic-al-aketh-rising",
+  "who": "Blizzard Entertainment"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "Hotfixes: world buffs survive zoning, Darkmoon and Fengus' buffs fixed",
+  "summary": "World buffs no longer fall off when you change zones, though they still do when you enter a raid. Darkmoon Faire buffs and Fengus' Ferocity had been giving twice what they should and now give the intended amount. Warriors without the talent can no longer use Mortal Strike, and the Obsidian Sentinel in Uldaman drops loot as intended.",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/15",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "Lockboxes changed for now after an exploit",
+  "summary": "Blizzard confirmed it changed how lockboxes work on 22 November as a temporary measure. It was working on a proper fix that brings back peeking into a lockbox and looting only part of it, with no date yet.",
+  "topic": "economy",
+  "kind": "blue-reply",
+  "url": "https://us.forums.blizzard.com/en/wow/t/lockbox-exploit-and-economy-hold-heuristic/2426335/4",
+  "who": "Kaivax",
+  "also": [
+   "https://eu.forums.blizzard.com/en/wow/t/another-exploit/645296/2"
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "title": "Riding skill bug for Paladin and Warlock epic mounts found",
+  "summary": "Blizzard found the bug that left Paladins and Warlocks without their riding skill after the epic mount quest, and said the fix would take a day or two. It went out with the 25 November hotfixes.",
+  "topic": "hotfix",
+  "kind": "blue-reply",
+  "url": "https://eu.forums.blizzard.com/en/wow/t/epic-mount-bug-riding-skill/642667/11",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-11-20",
+  "title": "Hotfixes: dungeon resets cut to 5 an hour, more groups in the finder",
+  "summary": "You can now enter each dungeon at most 5 times an hour (was 10). A bug that hid some groups when looking for a group is fixed, so you should see more of them. Stormshroud Armor's 3-piece bonus now has a 3% chance to restore 18 energy (was 4% and 30).",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/14",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "Hotfixes: Seed Hybridizer back, Retribution two-hander fix",
+  "summary": "The Seed Hybridizer is back on, with new values and a chance to fail when you combine seeds, and Scarce Herb Seeds can't go in it any more. Retribution's Two-Handed Weapon Specialization now raises all your Holy damage with a two-hander, as intended. Tauren Cultivation works more reliably on herbs you can gather, Purple Lotus included.",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/13",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "WoW: Forever Podcast episode 8: classes",
+  "summary": "The host, Countdown To Classic, talks class design with Senior Game Designer Aidan Moon and Principal Game Designer Kris Zierhut.",
+  "topic": "classes",
+  "kind": "interview",
+  "url": "https://news.blizzard.com/en-us/article/24317086/watch-the-wow-forever-podcast-catching-up-on-classes",
+  "who": "Blizzard Entertainment",
+  "also": [
+   "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-8-catching-up-on-classes/2422535/1",
+   "https://news.blizzard.com/en-us/article/24317681/wow-forever-class-design-echoes-of-the-worldcore-and-more-in-wow-weekly"
+  ]
+ },
+ {
   "date": "2026-11-17",
   "title": "Hotfixes: UBRS back to full strength, Soulforge set gets Spell Power",
   "summary": "Upper Blackrock Spire enemies had far less health and damage than intended. That's fixed, and Blizzard says UBRS again needs a full group of careful players. The Soulforge Armor tank set now has Spell Power instead of Strength, because Blizzard wants tank Paladins using Spell Power for damage. The Cozy Sleeping Bag can now be placed at a chosen spot like a hunter trap and shows a Resting aura, Battle for Alterac Valley quests need level 58, and several Shen'dralas quests now share progress and drops with the party.",
@@ -96,7 +260,11 @@
   "topic": "other",
   "kind": "interview",
   "url": "https://news.blizzard.com/en-us/article/24316981/watch-the-wow-forever-podcast-the-lore-episode",
-  "who": "Blizzard Entertainment"
+  "who": "Blizzard Entertainment",
+  "also": [
+   "https://news.blizzard.com/en-us/article/24315205/wow-weekly-highlights-the-wow-forever-podcast-a-new-short-story-this-weeks-videos-and-more",
+   "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-7-turbo-nerds-lore-ing-out-ft-nobbel87-platinum-wow/2412856/1"
+  ]
  },
  {
   "date": "2026-11-12",
@@ -258,7 +426,10 @@
   "topic": "hotfix",
   "kind": "hotfix",
   "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-5-2026",
-  "who": "Blizzard Entertainment"
+  "who": "Blizzard Entertainment",
+  "also": [
+   "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/1"
+  ]
  },
  {
   "date": "2026-11-05",

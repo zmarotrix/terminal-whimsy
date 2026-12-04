@@ -2,7 +2,677 @@
  "topics": [
   2403040
  ],
+ "posts": [
+  {
+   "id": 31062986,
+   "topic": 2429074,
+   "n": 1,
+   "title": "Alterac Valley Adjustments - November 25"
+  },
+  {
+   "id": 31066214,
+   "topic": 2429074,
+   "n": 567,
+   "title": "Alterac Valley Adjustments - November 25"
+  },
+  {
+   "id": 31181612,
+   "topic": 2438971,
+   "n": 1,
+   "title": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": 31184124,
+   "topic": 2438971,
+   "n": 537,
+   "title": "Class Tuning Incoming – December 4, 7"
+  }
+ ],
  "lines": [
+  {
+   "id": "b41a0888bc2e",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "text": "Natural Reaction Dodge bonus increased to 2/4/6/8/10% (was 1/2/3/4/5%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "druid"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "a7f9f91a45e0",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "text": "Thick Hide armor per level increased to 1/2/3 (was 0.66/1.33/2).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "druid"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "4a6b8903cefc",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "text": "Lacerate weapon damage per stack increased to 20% (was 10%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "druid"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "a90e3293f97d",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "text": "Maul threat generated is now on a multiplier of 1.2 (was 1.75).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "druid"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "97db61c26fec",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "text": "Lacerate weapon damage threat generated is now on a multiplier of 1.5 (was 3.33).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "druid"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "85ab7039f7b6",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "text": "Lacerate damage-over-time threat generated is now on a multiplier of 2.3 (was 3.33).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "druid"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "4997e91f4cf6",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Druid"
+   ],
+   "text": "Primal Bite threat generated is now on a multiplier of 2.1 (was 3).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "druid"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "06275c02609c",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "text": "Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "hunter"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "note": "Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "f5860c50132b",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "text": "Damage on all ranks of Arcane Shot reduced by approximately 30%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "hunter"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "e1cb63111732",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "text": "Hunter’s Mark now grants 90 Ranged Attack Power at max rank (was 143), with lower ranks reduced proportionately.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "hunter"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "48c13dd27d6a",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "text": "Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100), with lower ranks reduced proportionately.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "hunter"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "b0e361760551",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "text": "Lone Wolf now increases damage done while the Hunter has no pet by 15% (was 20%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "hunter"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "afeaee41c04a",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "text": "Volley now has a 30 second cooldown.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "hunter"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "8361c13eb815",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "text": "Summon Hawk damage reduced by approximately 25%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "hunter"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "note": "Developers’ notes: This change accounts for an unintended increase to pet damage that was part of a previous fix.",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "d179f44384bd",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "text": "Righteous Fury bonus to all threat generated increased to 80% (was 33%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "paladin"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "c6b14f1bbc64",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "text": "Damage from Seal of Fury, Judgement of Fury, and Holy Shield reduced by approximately 18%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "paladin"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "fde380486201",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "text": "Seal of Fury will now convert 100% of the damage it deals into an absorb (was 50%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "paladin"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "398d3c3f7038",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "text": "Improved Righteous Fury now reduces damage taken while Righteous Fury is active by 4/8/12% (was 3/6/9%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "paladin"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "fd716d1e79f2",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Paladin",
+    "Holy"
+   ],
+   "text": "Holy Shock base healing value before modifiers increased by 20%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "paladin"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "f9d125d75ed2",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Paladin",
+    "Holy"
+   ],
+   "text": "Oath of Light’s benefits increased by approximately 50%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "paladin"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "605bbf11e043",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Priest",
+    "Shadow"
+   ],
+   "text": "Shadow Weaving now increases the Priest’s Shadow damage by 3% per stack (was 2% per stack).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "priest"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "6f1ecc74a478",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Priest",
+    "Shadow"
+   ],
+   "text": "Improved Mind Flay now increases Mind Flay damage per subsequent tick by 18/25% (was 10/20%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "priest"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "7ca5c34175cc",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "text": "Eviscerate damage increased by 11%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "rogue"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "ccad73d2d5f0",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "text": "Deadly Poison damage increased by 35%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "rogue"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "d43e630e46e6",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "text": "Instant Poison damage increased by 20%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "rogue"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "726746075d8b",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "text": "Garrote damage increased by 18%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "rogue"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "75d80540790b",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Rogue"
+   ],
+   "text": "Rupture damage increased by 18%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "rogue"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "813dbf029c19",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Rogue",
+    "Assassination"
+   ],
+   "text": "Mutilate damage increased to 100% weapon damage (was 90%) and now deals 50% increased damage to Poisoned targets (was 20%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "rogue"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "3a5beba73353",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Rogue",
+    "Combat"
+   ],
+   "text": "Aggression now increases Eviscerate and Sinister Strike damage by 10/20/30% (was 5/10/15%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "rogue"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "33fd779ece24",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Rogue",
+    "Subtlety"
+   ],
+   "text": "Hemorrhage now deals 145% weapon damage (was 100%), increased to 210% with a dagger equipped (was 145%), and increases Rupture and Garrote damage done by the Rogue by 40% (was 15%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "rogue"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "a74e7b85ddce",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Rogue",
+    "Subtlety"
+   ],
+   "text": "Boot Knife now also decreases the cost of your next Finishing Move by 10 Energy when it triggers.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "rogue"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "4b60028cdc19",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Rogue",
+    "Subtlety"
+   ],
+   "text": "Death Mark’s cap on stored damage has been increased by 50%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "rogue"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "52d9c6ad672b",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Shaman",
+    "Elemental"
+   ],
+   "text": "Call of Thunder talent now also reduces the mana cost of Lightning Bolt and Chain Lightning by 50%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "1e9fcdd0591f",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Shaman",
+    "Elemental"
+   ],
+   "text": "Lightning Mastery cooldown reduced to 2 minutes (was 3 minutes).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
+  {
+   "id": "76ee78f4c2c7",
+   "post": "2438971/1",
+   "date": "2026-12-04",
+   "posted": "2026-12-04T19:36:21.017Z",
+   "path": [
+    "Classes",
+    "Shaman",
+    "Enhancement"
+   ],
+   "text": "Maelstrom Weapon now also increases Spell Hit chance by 1/3/5/7/9% and increases damage done by Lightning Bolt per stack of Maelstrom by 3/6/9/12/15%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Class Tuning Incoming – December 4, 7"
+  },
   {
    "id": "b728fed0aadb",
    "post": "2403040/18",
@@ -4843,149 +5513,464 @@
    "who": "Kaivax"
   },
   {
-   "id": "81d900a9d03c",
+   "id": "f1aac88c195d",
    "post": "2403040/6",
    "date": "2026-11-10",
    "posted": "2026-11-11T03:27:33.720Z",
    "path": [
-    "Classes"
+    "Classes",
+    "Druid"
    ],
-   "text": "Druid",
+   "text": "Fixed an issue where Omen of Clarity could not activate after swapping specializations.",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
    "classes": [
     "druid"
    ],
    "area": "Classes",
-   "who": "Kaivax",
-   "subs": [
-    "Fixed an issue where Omen of Clarity could not activate after swapping specializations.",
-    "Restoration Nature’s Swiftness now also makes Wild Growth instant."
-   ]
+   "who": "Kaivax"
   },
   {
-   "id": "43abf937f31d",
+   "id": "3afe554e012b",
    "post": "2403040/6",
    "date": "2026-11-10",
    "posted": "2026-11-11T03:27:33.720Z",
    "path": [
-    "Classes"
+    "Classes",
+    "Druid",
+    "Restoration"
    ],
-   "text": "Hunter",
+   "text": "Nature’s Swiftness now also makes Wild Growth instant.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "druid"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "e80b5cae04d3",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "text": "Fixed a bug where Pets erroneously had 150% of their normal health. This is now corrected to 115% of their normal health.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "hunter"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "16a4dc640709",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Hunter"
+   ],
+   "text": "Arcane Shot mana cost changed to 11% of base Mana for all ranks of Arcane Shot.",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
    "classes": [
     "hunter"
    ],
    "area": "Classes",
    "who": "Kaivax",
-   "subs": [
-    "Fixed a bug where Pets erroneously had 150% of their normal health. This is now corrected to 115% of their normal health.",
-    "Arcane Shot mana cost changed to 11% of base Mana for all ranks of Arcane Shot. Developers’ notes: This means the Mana cost on all ranks will always be the same and rise gradually with level. Overall Mana cost at levels 6 and 60 are nearly identical to before this change, and slightly lower for levels in-between.",
-    "Beast Mastery Summon Hawk Mana cost changed to 11% of base Mana for all ranks of Summon Hawk, same as Arcane Shot. Melee damage dealt by the Hawk pet increased by about 80%."
-   ]
+   "note": "Developers’ notes: This means the Mana cost on all ranks will always be the same and rise gradually with level. Overall Mana cost at levels 6 and 60 are nearly identical to before this change, and slightly lower for levels in-between."
   },
   {
-   "id": "2764c355e959",
+   "id": "9a93d346c8f7",
    "post": "2403040/6",
    "date": "2026-11-10",
    "posted": "2026-11-11T03:27:33.720Z",
    "path": [
-    "Classes"
+    "Classes",
+    "Hunter",
+    "Beast Mastery"
    ],
-   "text": "Paladin",
+   "text": "Summon Hawk Mana cost changed to 11% of base Mana for all ranks of Summon Hawk, same as Arcane Shot.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "hunter"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "8c6968fc2ad4",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Hunter",
+    "Beast Mastery"
+   ],
+   "text": "Melee damage dealt by the Hawk pet increased by about 80%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "hunter"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "839e57a2b73f",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "text": "Redoubt can now be tracked in the Cooldown Manager.",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
    "classes": [
     "paladin"
    ],
    "area": "Classes",
-   "who": "Kaivax",
-   "subs": [
-    "Redoubt can now be tracked in the Cooldown Manager."
-   ]
+   "who": "Kaivax"
   },
   {
-   "id": "f3ca3a0fdaf4",
+   "id": "2c8b4e84207a",
    "post": "2403040/6",
    "date": "2026-11-10",
    "posted": "2026-11-11T03:27:33.720Z",
    "path": [
-    "Classes"
+    "Classes",
+    "Priest"
    ],
-   "text": "Priest",
+   "text": "Fixed an issue where the Revelation enchant was activated by Vampiric Embrace healing.",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
    "classes": [
     "priest"
    ],
    "area": "Classes",
-   "who": "Kaivax",
-   "subs": [
-    "Fixed an issue where the Revelation enchant was activated by Vampiric Embrace healing.",
-    "Holy Fixed an issue where Holy Nova was not correctly unlearend when untalenting from the spell."
-   ]
+   "who": "Kaivax"
   },
   {
-   "id": "eaca442f253e",
+   "id": "a2c913c43f74",
    "post": "2403040/6",
    "date": "2026-11-10",
    "posted": "2026-11-11T03:27:33.720Z",
    "path": [
-    "Classes"
+    "Classes",
+    "Priest",
+    "Holy"
    ],
-   "text": "Shaman",
+   "text": "Fixed an issue where Holy Nova was not correctly unlearend when untalenting from the spell.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "priest"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "41a6e70da1d8",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "text": "Maelstrom Weapon can now be tracked in the Cooldown Manager.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "b7c7879ea8f7",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "text": "Weapon imbues and Weapon totems can now be used at the same time.",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
    "classes": [
     "shaman"
    ],
    "area": "Classes",
    "who": "Kaivax",
-   "subs": [
-    "Maelstrom Weapon can now be tracked in the Cooldown Manager.",
-    "Weapon imbues and Weapon totems can now be used at the same time. Developers’ notes: For example, this means the Shaman can benefit from Windfury Weapon and Windfury Totem at the same time, granting their attacks a chance to activate both.",
-    "Enhancement Stormstrike damage reduced to 100% weapon damage (was 150%), and cooldown increased to 8 seconds (was 6 seconds). Mental Dexterity: Intellect to Attack Power conversion ratio reduced to 33/66/100% (was 50/100/150%). Maelstrom Weapon now grants 20% reduced cast time and Mana cost per application at all ranks (was 4/8/12/16/20% reduced cast time and Mana cost), and chance to activate now increases with rank and activates 6/7/8/9/10 times per minute (was 20 times per minute regardless of rank). Maelstrom Weapon tooltip updated to display the Shaman’s % chance to activate it based on their Main Hand Weapon’s speed. For example, if the Shaman has the 5 points into Maelstrom Weapon and has a 3.6 speed weapon it will display a 60% chance to activate on swing, compared to if the Shaman is wielding a 2.0 speed weapon it will display a 33% chance to activate on swing. Developers’ notes: Beta changes to Enhancement Shaman, alongside the Shock and Lightning Bolt changes aimed at Elemental Shaman, caused Enhancement to favor Spell Power and Intellect gear too heavily. While that gearing direction is not inherently a problem, it also pushed Enhancement away from Windfury, which we believe should remain at the heart of the specialization’s fantasy and gameplay. We want to make this adjustment now because it has significant implications for gearing in the upcoming raid. Addressing it before the raid opens will help prevent players from pursuing and winning highly contested items that could become much less valuable after a later change. With that in mind, many of these changes reverse the Beta adjustments aimed specifically at Enhancement and move the specialization in a more Windfury-friendly direction. We believe this better serves both Enhancement’s core fantasy and its intended gearing."
-   ]
+   "note": "Developers’ notes: For example, this means the Shaman can benefit from Windfury Weapon and Windfury Totem at the same time, granting their attacks a chance to activate both."
   },
   {
-   "id": "ac555f31f345",
+   "id": "932b5ad3d681",
    "post": "2403040/6",
    "date": "2026-11-10",
    "posted": "2026-11-11T03:27:33.720Z",
    "path": [
-    "Classes"
+    "Classes",
+    "Shaman",
+    "Enhancement"
    ],
-   "text": "Warlock",
+   "text": "Stormstrike damage reduced to 100% weapon damage (was 150%), and cooldown increased to 8 seconds (was 6 seconds).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "5cc3f2b902f2",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Shaman",
+    "Enhancement"
+   ],
+   "text": "Mental Dexterity: Intellect to Attack Power conversion ratio reduced to 33/66/100% (was 50/100/150%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "c97ad43fc8a8",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Shaman",
+    "Enhancement"
+   ],
+   "text": "Maelstrom Weapon now grants 20% reduced cast time and Mana cost per application at all ranks (was 4/8/12/16/20% reduced cast time and Mana cost), and chance to activate now increases with rank and activates 6/7/8/9/10 times per minute (was 20 times per minute regardless of rank).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "e8a74f80e8ef",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Shaman",
+    "Enhancement"
+   ],
+   "text": "Maelstrom Weapon tooltip updated to display the Shaman’s % chance to activate it based on their Main Hand Weapon’s speed. For example, if the Shaman has the 5 points into Maelstrom Weapon and has a 3.6 speed weapon it will display a 60% chance to activate on swing, compared to if the Shaman is wielding a 2.0 speed weapon it will display a 33% chance to activate on swing.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "note": "Developers’ notes: Beta changes to Enhancement Shaman, alongside the Shock and Lightning Bolt changes aimed at Elemental Shaman, caused Enhancement to favor Spell Power and Intellect gear too heavily. While that gearing direction is not inherently a problem, it also pushed Enhancement away from Windfury, which we believe should remain at the heart of the specialization’s fantasy and gameplay. We want to make this adjustment now because it has significant implications for gearing in the upcoming raid. Addressing it before the raid opens will help prevent players from pursuing and winning highly contested items that could become much less valuable after a later change. With that in mind, many of these changes reverse the Beta adjustments aimed specifically at Enhancement and move the specialization in a more Windfury-friendly direction. We believe this better serves both Enhancement’s core fantasy and its intended gearing."
+  },
+  {
+   "id": "0c9fa46edcae",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Warlock"
+   ],
+   "text": "Fixed a bug causing the Succubus whip sound to play much too often.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "warlock"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "14c7712348b1",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Warlock"
+   ],
+   "text": "Imp base damage of the first 4 Ranks of Imp’s Firebolt increased, and base Imp Health increased by ~15%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "warlock"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "f49140eea20f",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Warlock"
+   ],
+   "text": "Voidwalker base Health increased by ~15%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "warlock"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "3e2a993e56cd",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Warlock"
+   ],
+   "text": "Incubus base Health increased by ~15%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "warlock"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "40ddc950c56e",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Warlock"
+   ],
+   "text": "Succubus base Health increased by ~15%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "warlock"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "35aa7624589e",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Warlock",
+    "Affliction"
+   ],
+   "text": "Soul Siphon now grants increased effect to your Drain Life, Drain Soul, and Wrack spells by 4/8/12% per each of your Corruption, Siphon Life, and Bane of Agony spells active on the target, up to a maximum of 36% (was any Affliction spell).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "warlock"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "64413235b01a",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Warlock",
+    "Affliction"
+   ],
+   "text": "Wrack damage reduced by 30%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "warlock"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "c1e29ba3d4fd",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Warlock",
+    "Affliction"
+   ],
+   "text": "Wrack no longer increases the damage of the Warlock’s periodic effects on the target.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "warlock"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "df0659d560ae",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Warlock",
+    "Affliction"
+   ],
+   "text": "Wrack tears the target apart from within for 6 seconds, inflicting Shadow damage every 1 second. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster.",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
    "classes": [
     "warlock"
    ],
    "area": "Classes",
    "who": "Kaivax",
-   "subs": [
-    "Fixed a bug causing the Succubus whip sound to play much too often.",
-    "Imp base damage of the first 4 Ranks of Imp’s Firebolt increased, and base Imp Health increased by ~15%.",
-    "Voidwalker base Health increased by ~15%.",
-    "Incubus base Health increased by ~15%.",
-    "Succubus base Health increased by ~15%.",
-    "Affliction Soul Siphon now grants increased effect to your Drain Life, Drain Soul, and Wrack spells by 4/8/12% per each of your Corruption, Siphon Life, and Bane of Agony spells active on the target, up to a maximum of 36% (was any Affliction spell). Wrack damage reduced by 30%. Wrack no longer increases the damage of the Warlock’s periodic effects on the target. Wrack tears the target apart from within for 6 seconds, inflicting Shadow damage every 1 second. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster. Developers’ notes: Wrack speeds up how often your periodic effects deal damage, not how long they last. Bane of Agony still lasts its full 24 seconds, but while Wrack is channeled on the target, it deals damage twice as often. Why this change? Besides being unique, interesting, and more viscerally satisfying to see numbers pop up more often as Affliction - it fixes an issue that the previous design of Wrack had. Previously, Wrack increased periodic damage by a percentage, so if you stopped channeling just before a periodic effect dealt damage, that effect gained 0 benefit from the Wrack you just ended. Now Wrack speeds up your periodic effects while channeled, and the time it skips is kept after Wrack’s channel ends or is interrupted. For example, if you channel Wrack for 1 second during a 3-second Corruption tick, Corruption advances 2 seconds instead of 1, so its next tick lands 1 second later instead of 2, even if you stopped channeling Wrack.",
-    "Destruction Bane of Havoc - fixed a bug where this ability was not incurring a global cooldown."
-   ]
+   "note": "Developers’ notes: Wrack speeds up how often your periodic effects deal damage, not how long they last. Bane of Agony still lasts its full 24 seconds, but while Wrack is channeled on the target, it deals damage twice as often. Why this change? Besides being unique, interesting, and more viscerally satisfying to see numbers pop up more often as Affliction - it fixes an issue that the previous design of Wrack had. Previously, Wrack increased periodic damage by a percentage, so if you stopped channeling just before a periodic effect dealt damage, that effect gained 0 benefit from the Wrack you just ended. Now Wrack speeds up your periodic effects while channeled, and the time it skips is kept after Wrack’s channel ends or is interrupted. For example, if you channel Wrack for 1 second during a 3-second Corruption tick, Corruption advances 2 seconds instead of 1, so its next tick lands 1 second later instead of 2, even if you stopped channeling Wrack."
   },
   {
-   "id": "60acedfa5bfc",
+   "id": "b7ee12fe78cf",
    "post": "2403040/6",
    "date": "2026-11-10",
    "posted": "2026-11-11T03:27:33.720Z",
    "path": [
-    "Classes"
+    "Classes",
+    "Warlock",
+    "Destruction"
    ],
-   "text": "Warrior",
+   "text": "Bane of Havoc - fixed a bug where this ability was not incurring a global cooldown.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
+   "classes": [
+    "warlock"
+   ],
+   "area": "Classes",
+   "who": "Kaivax"
+  },
+  {
+   "id": "175b2a5ac043",
+   "post": "2403040/6",
+   "date": "2026-11-10",
+   "posted": "2026-11-11T03:27:33.720Z",
+   "path": [
+    "Classes",
+    "Warrior",
+    "Arms"
+   ],
+   "text": "Sweeping Strikes no longer loses charges if no second target is hit.",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/6",
    "classes": [
     "warrior"
    ],
    "area": "Classes",
-   "who": "Kaivax",
-   "subs": [
-    "Arms Sweeping Strikes no longer loses charges if no second target is hit."
-   ]
+   "who": "Kaivax"
   },
   {
    "id": "dd03d6b527ac",

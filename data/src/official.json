@@ -318,7 +318,10 @@
   "topic": "economy",
   "kind": "blue-post",
   "url": "https://us.forums.blizzard.com/en/wow/t/gold-at-60-for-quests/2405161/165",
-  "who": "Kaivax"
+  "who": "Kaivax",
+  "also": [
+   "https://eu.forums.blizzard.com/en/wow/t/no-gold-from-quests-at-lvl-60-seriously/640380/93"
+  ]
  },
  {
   "date": "2026-11-10",
@@ -327,7 +330,10 @@
   "topic": "other",
   "kind": "blue-post",
   "url": "https://us.forums.blizzard.com/en/wow/t/the-majority-wants-increased-dungeon-xp/2406555/254",
-  "who": "Kaivax"
+  "who": "Kaivax",
+  "also": [
+   "https://eu.forums.blizzard.com/en/wow/t/dungeon-xp-still-not-enough/640969/30"
+  ]
  },
  {
   "date": "2026-11-10",
@@ -501,7 +507,10 @@
   "topic": "launch",
   "kind": "article",
   "url": "https://news.blizzard.com/en-us/article/24315820/world-of-warcraft-forever-now-live",
-  "who": "Blizzard Entertainment"
+  "who": "Blizzard Entertainment",
+  "also": [
+   "https://us.forums.blizzard.com/en/wow/t/prepare-for-forever-try-midnight%E2%80%99s-talebound-and-discover-sweet-treats-in-wow-weekly/2408668/1"
+  ]
  },
  {
   "date": "2026-11-04",

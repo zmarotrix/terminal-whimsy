@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:48:07Z",
+ "updated": "2026-12-04T21:56:32Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -46,8 +46,8 @@
    "last": "2026-12-04T19:59:09Z",
    "tags": [
     "hotfix",
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "hunter",
@@ -97,8 +97,8 @@
    "first": "2026-12-04T19:39:58Z",
    "last": "2026-12-04T19:39:58Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "rogue"
@@ -120,8 +120,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-04T19:36:21.017000Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -285,9 +285,9 @@
    "first": "2026-12-04T15:44:17Z",
    "last": "2026-12-04T15:44:17Z",
    "tags": [
-    "classes",
     "hotfix",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -326,6 +326,25 @@
    "last": "2026-12-04T15:00:00Z",
    "tags": [
     "leveling"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "4 World of Warcraft: Forever Classes Officially Get New Secret Options",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVBqc2U5cXFIZk1CR25KbzR3SlZPYmY4V2FLcy1RRlA2VllnLWNmMjZhSGZJdl8wamdwNTBIdExGeHRJakxYRHM4MVZBY1BEb0o3eUhodUNvTDFkRmxIRDhhUm1ZSzJTNTJSTXoyUXI5bjVrSmlkaWlSWGkza3QySzFSWGloN1dmU3JBcjRCWHBKNWd3V0t2RWxHOA?oc=5",
+   "date": "2026-12-04T14:30:14Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GameRant",
+   "icon": "inv_misc_spyglass_03",
+   "id": "5cb7e7a3ff",
+   "first": "2026-12-04T14:30:14Z",
+   "last": "2026-12-04T14:30:14Z",
+   "tags": [
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -380,12 +399,12 @@
    "first": "2026-12-04T11:05:01Z",
    "last": "2026-12-04T11:05:01Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
-    "paladin",
-    "rogue"
+    "rogue",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -421,8 +440,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -504,8 +523,8 @@
    "first": "2026-12-04T00:10:01Z",
    "last": "2026-12-04T00:10:01Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "paladin"
@@ -707,8 +726,8 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "classes",
     "raids",
+    "classes",
     "story"
    ],
    "classes": [],
@@ -906,27 +925,6 @@
    "also": []
   },
   {
-   "title": "Protection Warrior Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Hemk5TlZ3OXRmbU1ucV9jMUZmZW1HVHBCclZfY2h5Y1hUWlktMHhsaHhlenhIYjFOOW9jUTdaWnFSa0tKT2VucFJMbjd6LWQxY1JuSUZVTTQ0NjZRWFk3TW9KNmtZbVcxRlI3aWFkZlAweXE4MzhZSXJ3VmR5QQ?oc=5",
-   "date": "2026-12-03T00:43:40Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "72458feea4",
-   "first": "2026-12-03T00:43:40Z",
-   "last": "2026-12-03T00:43:40Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "warrior"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "If the rulesets are greyed out, or you're receiving a \"No Server Available\" error when trying to log into #WoWForever, you may need to…",
    "url": "https://bsky.app/profile/support.blizzard.com/post/3n3pr3uxhbz2h",
    "date": "2026-12-02T22:00:00.355000Z",
@@ -994,8 +992,8 @@
    "tags": [
     "hotfix",
     "professions",
-    "classes",
-    "items"
+    "items",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -1134,8 +1132,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "classes",
-    "economy"
+    "economy",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1273,6 +1271,29 @@
    "also": []
   },
   {
+   "title": "Blizzard replied in “WoW: Forever Hotfixes - December 3, 2026”",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/16",
+   "date": "2026-11-25T23:25:08.237000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "November 25, 2026 Classes Druid Hurricane now correctly lands its final hit. Balance Improved Wrath is now renamed Starlight Wrath. Starlight Wrath also reduces the cast time of Starfire by 0.1/0.2/0.3/0.4/0.5 seconds. Improved Moonfire is now renamed Moon…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "9ecdff9f74",
+   "first": "2026-11-25T23:25:08.237000Z",
+   "last": "2026-11-25T23:25:08.237000Z",
+   "tags": [
+    "hotfix",
+    "classes"
+   ],
+   "classes": [
+    "druid"
+   ],
+   "n": 1,
+   "official": true,
+   "also": []
+  },
+  {
    "title": "Fixes for Legacy Points, Classes, and Quests - WoW: Forever Hotfixes for November 25th",
    "url": "https://www.wowhead.com/news=384000/fixes-for-legacy-points-classes-and-quests-wow-forever-hotfixes-for-november",
    "date": "2026-11-25T23:24:22Z",
@@ -1284,8 +1305,8 @@
    "first": "2026-11-25T23:24:22Z",
    "last": "2026-11-25T23:24:22Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1431,8 +1452,8 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "business",
     "items",
+    "business",
     "story"
    ],
    "classes": [],
@@ -1493,9 +1514,9 @@
     "hotfix"
    ],
    "classes": [
+    "druid",
     "mage",
-    "warlock",
-    "druid"
+    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -1748,8 +1769,8 @@
    "last": "2026-11-24T02:10:52Z",
    "tags": [
     "professions",
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1852,8 +1873,8 @@
     "classes"
    ],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 3,
    "official": true,
@@ -2032,9 +2053,9 @@
    "first": "2026-11-21T19:26:27Z",
    "last": "2026-11-21T19:26:27Z",
    "tags": [
+    "economy",
     "hotfix",
-    "leveling",
-    "economy"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2100,9 +2121,9 @@
    "first": "2026-11-20T20:51:19Z",
    "last": "2026-11-20T20:51:19Z",
    "tags": [
-    "items",
+    "raids",
     "hotfix",
-    "raids"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2122,8 +2143,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T19:00:55Z",
    "tags": [
-    "realms",
     "ui",
+    "realms",
     "hotfix"
    ],
    "classes": [],
@@ -2151,8 +2172,8 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "classes",
     "items",
+    "classes",
     "story"
    ],
    "classes": [],
@@ -2362,8 +2383,8 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T19:19:21Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "raids"
    ],
    "classes": [],
@@ -2760,9 +2781,9 @@
    "last": "2026-11-17T02:36:53Z",
    "tags": [
     "professions",
-    "classes",
+    "items",
     "hotfix",
-    "items"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3483,8 +3504,8 @@
    "first": "2026-11-10T21:56:33Z",
    "last": "2026-11-10T21:56:33Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -3504,8 +3525,8 @@
    "first": "2026-11-10T21:56:23.698000Z",
    "last": "2026-11-10T21:56:33.192000Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 3,
@@ -3597,24 +3618,6 @@
     "pvp",
     "realms"
    ],
-   "classes": [],
-   "n": 1,
-   "official": true,
-   "also": []
-  },
-  {
-   "title": "Prepare for Forever, Try Midnight’s Talebound, and Discover Sweet Treats in WoW Weekly",
-   "url": "https://us.forums.blizzard.com/en/wow/t/prepare-for-forever-try-midnight%E2%80%99s-talebound-and-discover-sweet-treats-in-wow-weekly/2408668/1",
-   "date": "2026-11-10T00:26:57.074000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "[Prepare for Forever, Try Midnight’s Talebound, and Discover Sweet Treats in WoW Weekly] From the global launch of World of Warcraft: Forever on November 4 to the eerie adventures of Midnight’s Talebound demo and November’s sweet-themed Trading Post, this…",
-   "who": "BlizzardEntertainment (Blizzard News)",
-   "icon": "inv_scroll_03",
-   "id": "5caee56e3c",
-   "first": "2026-11-10T00:26:57.074000Z",
-   "last": "2026-11-10T00:26:57.074000Z",
-   "tags": [],
    "classes": [],
    "n": 1,
    "official": true,
@@ -3851,6 +3854,19 @@
    "icon": "inv_misc_book_09",
    "tags": [
     "leveling"
+   ],
+   "classes": []
+  },
+  {
+   "title": "4 World of Warcraft: Forever Classes Officially Get New Secret Options",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVBqc2U5cXFIZk1CR25KbzR3SlZPYmY4V2FLcy1RRlA2VllnLWNmMjZhSGZJdl8wamdwNTBIdExGeHRJakxYRHM4MVZBY1BEb0o3eUhodUNvTDFkRmxIRDhhUm1ZSzJTNTJSTXoyUXI5bjVrSmlkaWlSWGkza3QySzFSWGloN1dmU3JBcjRCWHBKNWd3V0t2RWxHOA?oc=5",
+   "date": "2026-12-04T14:30:14Z",
+   "who": "GameRant",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
    ],
    "classes": []
   },
@@ -4335,21 +4351,6 @@
    ]
   },
   {
-   "title": "Protection Warrior Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Hemk5TlZ3OXRmbU1ucV9jMUZmZW1HVHBCclZfY2h5Y1hUWlktMHhsaHhlenhIYjFOOW9jUTdaWnFSa0tKT2VucFJMbjd6LWQxY1JuSUZVTTQ0NjZRWFk3TW9KNmtZbVcxRlI3aWFkZlAweXE4MzhZSXJ3VmR5QQ?oc=5",
-   "date": "2026-12-03T00:43:40Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "warrior"
-   ]
-  },
-  {
    "title": "If the rulesets are greyed out, or you're receiving a \"No Server Available\" error when trying to log into #WoWForever, you may need to…",
    "url": "https://bsky.app/profile/support.blizzard.com/post/3n3pr3uxhbz2h",
    "date": "2026-12-02T22:00:00.355000Z",
@@ -4634,6 +4635,23 @@
    "icon": "spell_holy_heal",
    "tags": [],
    "classes": []
+  },
+  {
+   "title": "Blizzard replied in “WoW: Forever Hotfixes - December 3, 2026”",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/16",
+   "date": "2026-11-25T23:25:08.237000Z",
+   "summary": "November 25, 2026 Classes Druid Hurricane now correctly lands its final hit. Balance Improved Wrath is now renamed Starlight Wrath. Starlight Wrath also reduces the cast time of Starfire by 0.1/0.2/0.3/0.4/0.5 seconds. Improved Moonfire is now renamed Moon…",
+   "who": "Kaivax (Community Manager)",
+   "source": "Blizzard forums (US)",
+   "label": "official",
+   "icon": "inv_scroll_03",
+   "tags": [
+    "hotfix",
+    "classes"
+   ],
+   "classes": [
+    "druid"
+   ]
   },
   {
    "title": "Fixes for Legacy Points, Classes, and Quests - WoW: Forever Hotfixes for November 25th",
@@ -6584,18 +6602,6 @@
     "pvp",
     "realms"
    ],
-   "classes": []
-  },
-  {
-   "title": "Prepare for Forever, Try Midnight’s Talebound, and Discover Sweet Treats in WoW Weekly",
-   "url": "https://us.forums.blizzard.com/en/wow/t/prepare-for-forever-try-midnight%E2%80%99s-talebound-and-discover-sweet-treats-in-wow-weekly/2408668/1",
-   "date": "2026-11-10T00:26:57.074000Z",
-   "summary": "[Prepare for Forever, Try Midnight’s Talebound, and Discover Sweet Treats in WoW Weekly] From the global launch of World of Warcraft: Forever on November 4 to the eerie adventures of Midnight’s Talebound demo and November’s sweet-themed Trading Post, this…",
-   "who": "BlizzardEntertainment (Blizzard News)",
-   "source": "Blizzard forums (US)",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [],
    "classes": []
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:56:32Z",
+ "updated": "2026-12-04T21:57:48Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -46,8 +46,8 @@
    "last": "2026-12-04T19:59:09Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "hunter",
@@ -97,8 +97,8 @@
    "first": "2026-12-04T19:39:58Z",
    "last": "2026-12-04T19:39:58Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "rogue"
@@ -120,8 +120,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-04T19:36:21.017000Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -285,9 +285,9 @@
    "first": "2026-12-04T15:44:17Z",
    "last": "2026-12-04T15:44:17Z",
    "tags": [
+    "classes",
     "hotfix",
-    "leveling",
-    "classes"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -399,12 +399,12 @@
    "first": "2026-12-04T11:05:01Z",
    "last": "2026-12-04T11:05:01Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [
-    "rogue",
-    "paladin"
+    "paladin",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -440,8 +440,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -523,8 +523,8 @@
    "first": "2026-12-04T00:10:01Z",
    "last": "2026-12-04T00:10:01Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -726,8 +726,8 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "raids",
     "classes",
+    "raids",
     "story"
    ],
    "classes": [],
@@ -991,9 +991,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
+    "classes",
     "professions",
-    "items",
-    "classes"
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1283,8 +1283,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -1305,8 +1305,8 @@
    "first": "2026-11-25T23:24:22Z",
    "last": "2026-11-25T23:24:22Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1452,9 +1452,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
+    "story",
     "items",
-    "business",
-    "story"
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -1514,9 +1514,9 @@
     "hotfix"
    ],
    "classes": [
+    "warlock",
     "druid",
-    "mage",
-    "warlock"
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -1654,6 +1654,23 @@
    "also": []
   },
   {
+   "title": "Prepare for Forever, Try Midnight’s Talebound, and Discover Sweet Treats in WoW Weekly",
+   "url": "https://www.wowhead.com/forever/blue-tracker/news/us/24316094",
+   "date": "2026-11-24T19:47:12Z",
+   "label": "official",
+   "source": "Wowhead Blue Tracker",
+   "summary": "From the global launch of World of Warcraft: Forever on November 4 to the eerie adventures of Midnight’s Talebound demo and November’s sweet-themed Trading Post, this week’s news is packed with... By Blizzard Entertainment on 2026/11/24 at 1:47 PM",
+   "icon": "inv_scroll_03",
+   "id": "a413a107db",
+   "first": "2026-11-24T19:47:12Z",
+   "last": "2026-11-24T19:47:12Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": true,
+   "also": []
+  },
+  {
    "title": "Explore WoW: Forever with a Gamepad",
    "url": "https://www.wowhead.com/forever/blue-tracker/news/us/24316974",
    "date": "2026-11-24T19:47:11Z",
@@ -1739,8 +1756,8 @@
    "first": "2026-11-23T01:00:37Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
-    "items",
     "economy",
+    "items",
     "hotfix"
    ],
    "classes": [],
@@ -1768,9 +1785,9 @@
    "first": "2026-11-24T02:10:52Z",
    "last": "2026-11-24T02:10:52Z",
    "tags": [
+    "classes",
     "professions",
-    "hotfix",
-    "classes"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1945,8 +1962,8 @@
    "last": "2026-11-23T16:26:25.715000Z",
    "tags": [
     "items",
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [
     "rogue"
@@ -2121,8 +2138,8 @@
    "first": "2026-11-20T20:51:19Z",
    "last": "2026-11-20T20:51:19Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "items"
    ],
    "classes": [],
@@ -2172,9 +2189,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "items",
     "classes",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2383,8 +2400,8 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T19:19:21Z",
    "tags": [
-    "story",
     "items",
+    "story",
     "raids"
    ],
    "classes": [],
@@ -2413,8 +2430,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2622,8 +2639,8 @@
    "first": "2026-11-17T19:05:15Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2780,10 +2797,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
+    "classes",
     "professions",
-    "items",
     "hotfix",
-    "classes"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3600,27 +3617,6 @@
    "classes": [],
    "n": 1,
    "official": false,
-   "also": []
-  },
-  {
-   "title": "PvP Faction Balance Updates - November 10",
-   "url": "https://us.forums.blizzard.com/en/wow/t/pvp-faction-balance-updates-november-10/2408781/1",
-   "date": "2026-11-10T02:05:13.558000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "It’s vitally important that the PvP rulesets in WoW: Forever have balanced factions where both factions vie for supremacy, creating memories of epic victories and stunning defeats that we all remember for years to come. While even the most extreme case in a…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "3d78bc19e2",
-   "first": "2026-11-10T02:05:13.558000Z",
-   "last": "2026-11-10T02:05:13.558000Z",
-   "tags": [
-    "pvp",
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": true,
    "also": []
   }
  ],
@@ -4939,6 +4935,17 @@
    "url": "https://www.wowhead.com/forever/blue-tracker/news/us/24315821",
    "date": "2026-11-24T19:47:12Z",
    "summary": "From a well-fought battle to a look that feels uniquely yours, the moments that matter in WoW are personal. World of Warcraft: Forever gives you another setting for those interests, whether you play... By Blizzard Entertainment on 2026/11/24 at 1:47 PM",
+   "source": "Wowhead Blue Tracker",
+   "label": "official",
+   "icon": "inv_scroll_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Prepare for Forever, Try Midnight’s Talebound, and Discover Sweet Treats in WoW Weekly",
+   "url": "https://www.wowhead.com/forever/blue-tracker/news/us/24316094",
+   "date": "2026-11-24T19:47:12Z",
+   "summary": "From the global launch of World of Warcraft: Forever on November 4 to the eerie adventures of Midnight’s Talebound demo and November’s sweet-themed Trading Post, this week’s news is packed with... By Blizzard Entertainment on 2026/11/24 at 1:47 PM",
    "source": "Wowhead Blue Tracker",
    "label": "official",
    "icon": "inv_scroll_03",
@@ -6587,21 +6594,6 @@
    "label": "social",
    "icon": "inv_misc_horn_01",
    "tags": [],
-   "classes": []
-  },
-  {
-   "title": "PvP Faction Balance Updates - November 10",
-   "url": "https://us.forums.blizzard.com/en/wow/t/pvp-faction-balance-updates-november-10/2408781/1",
-   "date": "2026-11-10T02:05:13.558000Z",
-   "summary": "It’s vitally important that the PvP rulesets in WoW: Forever have balanced factions where both factions vie for supremacy, creating memories of epic victories and stunning defeats that we all remember for years to come. While even the most extreme case in a…",
-   "who": "Kaivax (Community Manager)",
-   "source": "Blizzard forums (US)",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [
-    "pvp",
-    "realms"
-   ],
    "classes": []
   }
  ]

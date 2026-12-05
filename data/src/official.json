@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-05",
+  "title": "Game time purchases were delayed on 4 December",
+  "summary": "For a few hours on 4 December, some game time purchases took a long while to show up on accounts. Blizzard says it's fixed and new purchases apply normally again.",
+  "topic": "business",
+  "kind": "blue-post",
+  "url": "https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601/1",
+  "who": "Kaivax"
+ },
+ {
   "date": "2026-12-04",
   "title": "Class tuning on 4 and 7 December: Hunters down, Rogues up",
   "summary": "With more players reaching 60, Blizzard is tuning the classes furthest out of line. It goes live in two parts, on 4 December and Monday 7 December. Hunters lose about 30% of Arcane Shot's damage and some attack power from Hunter's Mark and Trueshot Aura. Rogue poisons and finishers hit harder. Druid tanks get more dodge and armor but less threat from Maul and Lacerate, while Righteous Fury's threat bonus for Paladins goes up to 80% (was 33%). Smaller buffs go to Holy Paladins, Shadow Priests and Shamans.",
@@ -10,6 +19,15 @@
   "also": [
    "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/537"
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Hotfixes: Hunter damage cut, Strider Kick shares Aimed Shot's cooldown",
+  "summary": "Hunters took the planned cuts. Arcane Shot hits about 30% softer, Hunter's Mark drops to 90 ranged attack power (from 143) and Trueshot Aura to 90 (from 100). Lone Wolf is now 15% (was 20%), Volley gets a 30 second cooldown and Summon Hawk does about 25% less damage. Elder Bloodmane in Blackmaw Hold can no longer purge player buffs.",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040/19",
+  "who": "Kaivax"
  },
  {
   "date": "2026-12-03",

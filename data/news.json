@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:57:48Z",
+ "updated": "2026-12-05T01:50:43Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,167 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "[#WoWForever] Shop issues have been resolved. Thanks for your patience and apologies for any disruption.",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3v2w6mo6s2y",
+   "date": "2026-12-05T00:39:05.423000Z",
+   "label": "social",
+   "source": "BlizzardCS on Bluesky",
+   "who": "@support.blizzard.com",
+   "icon": "spell_holy_heal",
+   "id": "673957a2a8",
+   "first": "2026-12-05T00:39:05.423000Z",
+   "last": "2026-12-05T00:39:05.423000Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Blizzard Reveals WoW Forever Raid Details and Class Fixes",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CTnljMjV0OHFERGdUOTJYZi1Qc3ROTVFTTFVWUVRxVTRka0EyU3Bhd1poRTlMRGowb1IzY0lzRWRJYUJfRWNnbTJ1VHU0RU9XdGRFdlQtb2pteHowempvc2I0SERZeXYz?oc=5",
+   "date": "2026-12-05T00:04:13Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "www.suaralandak.co.id",
+   "icon": "inv_misc_spyglass_03",
+   "id": "2cb9957d3f",
+   "first": "2026-12-05T00:04:13Z",
+   "last": "2026-12-05T00:04:13Z",
+   "tags": [
+    "classes",
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Want to know if your computer will run #WoWForever? This article provides the information you need: blizz.ly/4kU4qJ4",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3uyqclshl2a",
+   "date": "2026-12-05T00:00:00.337000Z",
+   "label": "social",
+   "source": "BlizzardCS on Bluesky",
+   "who": "@support.blizzard.com",
+   "icon": "spell_holy_heal",
+   "id": "d3df195295",
+   "first": "2026-12-05T00:00:00.337000Z",
+   "last": "2026-12-05T00:00:00.337000Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Warrior Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9meDdFWlE1NW1BdWZaTGpMZ25RdjhmMFlOdWtYZFRpTGhtTG0yRWk0ejdGbTFNX3JWUmdPdkwyWVJqRE9iVHJNMUNwbG92ZUZ3WGExeUI5cVJGdFZwcWJ5dmpMNW1MVERCdUNTQnZ0ZnpOQQ?oc=5",
+   "date": "2026-12-04T23:34:05Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "59e25fb230",
+   "first": "2026-12-04T23:34:05Z",
+   "last": "2026-12-04T23:34:05Z",
+   "tags": [
+    "classes",
+    "leveling"
+   ],
+   "classes": [
+    "warrior"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFlvaHB0dTR1aVNCUkNsZk1GOU5NSkFoLWlOcFo3bDlCQ09zdlBGekt5WmpTTUhnQWZ5ai1WRVNod21sUWhXLThibzB5anljaE9TVXpfUS1RckxfX0lHeUtHOTltU2R1ajJiWDNnVjB1My1iV29xYnpLR3U5TmdFRFdxOEotR3ZJWFd6Mndnc0FxYTNMM1BtcGhYWHpSZw?oc=5",
+   "date": "2026-12-04T23:02:16Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Kotaku",
+   "icon": "inv_misc_spyglass_03",
+   "id": "35fc302df2",
+   "first": "2026-12-04T23:02:16Z",
+   "last": "2026-12-04T23:02:16Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "[#WoWForever] We're aware that some players are having difficulty making purchases in our online or in-game shops.",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3uvc6kuah2d",
+   "date": "2026-12-04T22:58:25.401000Z",
+   "label": "social",
+   "source": "BlizzardCS on Bluesky",
+   "who": "@support.blizzard.com",
+   "icon": "spell_holy_heal",
+   "id": "4eab6b9cee",
+   "first": "2026-12-04T22:58:25.401000Z",
+   "last": "2026-12-04T22:58:25.401000Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Blizzard Health Changes Trigger WoW Forever Backlash",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMEx4MjRTX256SDFfYy1wRzE4a21UX29rLVliZHR3TlotbXlCS2hTR29kTGF5X3E4eUU3MzM3ZGpEeFYtWmFxa2F1YThYR283NVo5M1BwbGEtZVlWMjdDcmpWNXh3S2pGYTRWdGUzbWt2a0tkRTRJ?oc=5",
+   "date": "2026-12-04T22:36:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "www.suaralandak.co.id",
+   "icon": "inv_misc_spyglass_03",
+   "id": "0d597405cd",
+   "first": "2026-12-04T22:36:00Z",
+   "last": "2026-12-04T22:36:00Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Rogue Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
+   "url": "https://www.wowhead.com/news=384100/rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever",
+   "date": "2026-12-04T19:39:58Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Blizzard has posted upcoming class tuning before the WoW: Forever raid launch, buffing rogues and tuning Tank Threat! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "901c7e84e6",
+   "first": "2026-12-04T19:39:58Z",
+   "last": "2026-12-04T22:34:12Z",
+   "tags": [
+    "classes",
+    "raids"
+   ],
+   "classes": [
+    "rogue",
+    "shaman",
+    "priest"
+   ],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "New WoW Forever class tuning revealed by Blizzard: Rogues, shadow priests, and shamans buffed",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMHZPcDBEVFFqZmdqUmczeldNcUVrUVBpRFd3alJVbVZWbnkxcm9WeWlRODExS1Ytc1ZZTnZhdDFQY3JRbmpXRmlUaHIzVWd6NkJHcXdab3VUcjdBQno0LXNVMUM3ektnd2tyVWVUdVI5TEJLeHRjT3Q1djJad2lBX0p3V0tTbm1WSkpERE5adDlrSE9lek90OElfRzM1MngxMldoc1dMc1lnZy1oc2VlVGktSUdJeS1Ta2ViNjg1aGRZZEtWelpKNG81Q1dJd2l1X1V3bVlB?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-04T22:34:12Z"
+    }
+   ]
+  },
   {
    "title": "World of Warcraft: Forever’s Best Class Just Got a Massive Nerf",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMHdGcUlXWXladnFkem9tY0d1TkI4NUNzQVlHdVdSODFFYW9uRVd1T3ZRNElVM0dxbDhMdFViOEtQU2R6RTg2bHRvdzhaNmVhckhELUVmQUNoR1l2Mk9mX1pzY0prck9Pdi1ZN1JGVElZMEZaaDdXNGJTN053TkE5cHpYNnNpY3pWSjRUeTd1YWZWMjI2RFc4NnBIWk8?oc=5",
@@ -51,8 +212,8 @@
    ],
    "classes": [
     "hunter",
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 2,
    "official": false,
@@ -81,28 +242,6 @@
     "classes"
    ],
    "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Rogues Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
-   "url": "https://www.wowhead.com/news=384100/rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever",
-   "date": "2026-12-04T19:39:58Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Blizzard has posted upcoming class tuning before the WoW: Forever raid launch, buffing rogues and tuning Tank Threat! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "901c7e84e6",
-   "first": "2026-12-04T19:39:58Z",
-   "last": "2026-12-04T19:39:58Z",
-   "tags": [
-    "classes",
-    "raids"
-   ],
-   "classes": [
-    "rogue"
-   ],
    "n": 1,
    "official": false,
    "also": []
@@ -286,8 +425,8 @@
    "last": "2026-12-04T15:44:17Z",
    "tags": [
     "classes",
-    "hotfix",
-    "leveling"
+    "leveling",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -403,8 +542,8 @@
     "raids"
    ],
    "classes": [
-    "paladin",
-    "rogue"
+    "rogue",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -600,8 +739,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -727,8 +866,8 @@
    "last": "2026-12-03T18:23:56Z",
    "tags": [
     "classes",
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -736,36 +875,28 @@
    "also": []
   },
   {
-   "title": "WoW Forever December 1 Hotfixes: What Changed Before The First Raid",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGZLakdqSzFPVWZwQnI3U0lkeHI2VWh2QURlNWFxZV8yVXJRLXgydkM5ajBWbVpUOGMzWnU5ZU1mRVR1TlZKUE5mVEVWWGVpUElWNzVxNHQwRklITEd3T3Q5MTg5RWw3QVJUNU9QUzk0aGNxRTRZeFNwanZXREpxNTBiV2UtWHpvMmVSRmJSQk9QU2hI?oc=5",
-   "date": "2026-12-03T10:49:40Z",
+   "title": "No Launch Raid Bosses Will Have Damage Immunities in WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/no-launch-raid-bosses-will-have-damage-immunities-in-wow-forever/",
+   "date": "2026-12-03T18:10:54Z",
    "label": "press",
-   "source": "Google News",
-   "who": "Journal Online",
-   "icon": "inv_misc_spyglass_03",
-   "id": "c64d46229e",
-   "first": "2026-12-03T10:49:40Z",
+   "source": "Warcraft Tavern",
+   "summary": "Rogues and Feral Druids rejoice: you won’t have to worry about raid bosses being immune to your Bleed effects in WoW Forever, at least for the first set of raids. In today’s episode of the WoW Forever Podcast, which is all about raids, the developers were…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "849205db25",
+   "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "hotfix",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
-   "n": 2,
+   "n": 1,
    "official": false,
-   "also": [
-    {
-     "title": "No Launch Raid Bosses Will Have Damage Immunities in WoW Forever",
-     "url": "https://www.warcrafttavern.com/forever/news/no-launch-raid-bosses-will-have-damage-immunities-in-wow-forever/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-03T18:10:54Z"
-    }
-   ]
+   "also": []
   },
   {
    "title": "Watch the WoW: Forever Podcast – Get Ready for Raiding",
@@ -844,82 +975,6 @@
     "hotfix"
    ],
    "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever's Most Used Dungeon Builds Officially Revealed",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OSVd0dVFwZXpaSHdodEZwLUJZdldwdEpUekc0QzNVNzRxdkRJS095eFNrRGpOVmc2Z3ZBYkJMcnJXUThCQkdRV1hCaGxXWjE1Y19RY2Q3NlQzWGIzQ3F1X2lPY3lOQlU?oc=5",
-   "date": "2026-12-03T13:49:31Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "IMDb",
-   "icon": "inv_misc_spyglass_03",
-   "id": "3ac4a19f17",
-   "first": "2026-12-03T13:49:31Z",
-   "last": "2026-12-03T13:49:31Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever Officially Adds a New Secret Class Archetype",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0JZZmk3ZnhtMUllRkV6bWhJNllkLTQtaXlDVFpUMTVmMk5NZUhNTkVOUmQxRjk2cEJCUnNKUHhQaDdhNWFWYmpiU0xnOHVveGNsUmQtd2JnZjllQmtfUnVqQ0pRU29HRHhocVZJN2QwZ0paaVlzaDBTX05xTGJZTUxhMzBmclZSbVI3dmFwYms5R18tWlB0dDRGeDM?oc=5",
-   "date": "2026-12-03T13:00:15Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "d8329bfd9a",
-   "first": "2026-12-03T13:00:15Z",
-   "last": "2026-12-03T13:00:15Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW Forever Maraudon guide: levels, bosses and quests",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KQ3YzaGhna1hGYlVZTG1kOHZmb0NKanAzdTRfR3NQME5aUnJ4WDBKRUlUZTlYQS1SWHltZlhNMFNVTjNDWENnMU1CZ1lOempMRDZHemFuMHdydFZqelBtYkw5cjNHdV85UWlwN0JBaHhKdw?oc=5",
-   "date": "2026-12-03T07:43:36Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "space4games",
-   "icon": "inv_misc_spyglass_03",
-   "id": "e720d318ce",
-   "first": "2026-12-03T07:43:36Z",
-   "last": "2026-12-03T07:43:36Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Balance Druid Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoZFo1M3E4UVRZZ1NwWjZvNVFaSVFuOTZteDNfXzVJR2gzRUZGT0J0Z0JUZGpFX01yQl9ocHUzMFp3TFI5emdTeXFaWHVMNThfUVk3SjhQbkh5bHcyV2FQOXV4WVNWZnhyTEt2dnN3?oc=5",
-   "date": "2026-12-03T05:05:59Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "dd685bf91c",
-   "first": "2026-12-03T05:05:59Z",
-   "last": "2026-12-03T05:05:59Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "druid"
-   ],
    "n": 1,
    "official": false,
    "also": []
@@ -1132,8 +1187,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "economy",
-    "classes"
+    "classes",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1314,23 +1369,33 @@
    "also": []
   },
   {
-   "title": "Alterac Valley Reputation Increased Again in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383999/alterac-valley-reputation-increased-again-in-wow-forever",
-   "date": "2026-11-25T23:11:07Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Blizzard has increased Alterac Valley reputation again in WoW: Forever! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "cd51e2194c",
-   "first": "2026-11-25T23:11:07Z",
+   "title": "Blizzard replied in “Alterac Valley Adjustments - November 25”",
+   "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/567",
+   "date": "2026-11-25T23:04:33.801000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "With additional hotfixes that are now live, we have further increased the amount of reputation gained from defeating Lieutenants and holding graveyards and mines at the end of long matches, and we’ve shortened the threshold for a “long match” bonus…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "4c0dab1d86",
+   "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:11:07Z",
    "tags": [
-    "pvp"
+    "pvp",
+    "hotfix"
    ],
    "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
+   "n": 2,
+   "official": true,
+   "also": [
+    {
+     "title": "Alterac Valley Reputation Increased Again in WoW: Forever",
+     "url": "https://www.wowhead.com/news=383999/alterac-valley-reputation-increased-again-in-wow-forever",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-11-25T23:11:07Z"
+    }
+   ]
   },
   {
    "title": "Take Advantage of Profession Cooldowns for Goldmaking in WoW: Forever",
@@ -1344,8 +1409,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "professions",
-    "economy"
+    "economy",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1453,8 +1518,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "items",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1515,8 +1580,8 @@
    ],
    "classes": [
     "warlock",
-    "druid",
-    "mage"
+    "mage",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -1786,8 +1851,8 @@
    "last": "2026-11-24T02:10:52Z",
    "tags": [
     "classes",
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1828,8 +1893,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "professions",
-    "classes"
+    "classes",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1962,8 +2027,8 @@
    "last": "2026-11-23T16:26:25.715000Z",
    "tags": [
     "items",
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [
     "rogue"
@@ -2070,9 +2135,9 @@
    "first": "2026-11-21T19:26:27Z",
    "last": "2026-11-21T19:26:27Z",
    "tags": [
-    "economy",
+    "leveling",
     "hotfix",
-    "leveling"
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2313,8 +2378,8 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-20T00:42:07Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "leveling"
    ],
    "classes": [],
@@ -2400,8 +2465,8 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T19:19:21Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "raids"
    ],
    "classes": [],
@@ -2639,8 +2704,8 @@
    "first": "2026-11-17T19:05:15Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2798,8 +2863,8 @@
    "last": "2026-11-17T02:36:53Z",
    "tags": [
     "classes",
-    "professions",
     "hotfix",
+    "professions",
     "items"
    ],
    "classes": [],
@@ -3261,8 +3326,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3521,8 +3586,8 @@
    "first": "2026-11-10T21:56:33Z",
    "last": "2026-11-10T21:56:33Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -3542,8 +3607,8 @@
    "first": "2026-11-10T21:56:23.698000Z",
    "last": "2026-11-10T21:56:33.192000Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 3,
@@ -3564,63 +3629,113 @@
      "date": "2026-11-10T21:56:33.192000Z"
     }
    ]
-  },
-  {
-   "title": "Blizzard replied in “The majority WANTS increased dungeon XP”",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-majority-wants-increased-dungeon-xp/2406555/254",
-   "date": "2026-11-10T21:35:22.464000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "We’ve tracked this very carefully, and the hotfix that we deployed on Sunday, November 8 took dungeon kill XP from 40% of the values in Classic Era to 60% of the values in Classic Era. We have subsequently felt that the adjustment is working well to produce…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "bfd609932f",
-   "first": "2026-11-10T21:35:22.464000Z",
-   "last": "2026-11-10T21:35:31Z",
-   "tags": [
-    "hotfix",
-    "leveling"
-   ],
-   "classes": [],
-   "n": 3,
-   "official": true,
-   "also": [
-    {
-     "title": "Blizzard replied in “Dungeon xp still not enough”",
-     "url": "https://eu.forums.blizzard.com/en/wow/t/dungeon-xp-still-not-enough/640969/30",
-     "source": "Blizzard forums (EU)",
-     "label": "official",
-     "date": "2026-11-10T21:35:31.740000Z"
-    },
-    {
-     "title": "Dungeon xp still not enough",
-     "url": "https://www.wowhead.com/forever/blue-tracker/topic/eu/640969",
-     "source": "Wowhead Blue Tracker",
-     "label": "official",
-     "date": "2026-11-10T21:35:31Z"
-    }
-   ]
-  },
-  {
-   "title": "Whether you haven’t logged in for a while or this is your first time ever in Azeroth, here’s a quickstart guide to WoW: Forever 📖…",
-   "url": "https://bsky.app/profile/worldofwarcraft.blizzard.com/post/3mzydrc7ppu2v",
-   "date": "2026-11-10T21:05:01.044000Z",
-   "label": "social",
-   "source": "World of Warcraft on Bluesky",
-   "summary": "Whether you haven’t logged in for a while or this is your first time ever in Azeroth, here’s a quickstart guide to WoW: Forever 📖 blizz.ly/4sWKTcW",
-   "who": "@worldofwarcraft.blizzard.com",
-   "icon": "inv_misc_horn_01",
-   "id": "9a3a03802d",
-   "first": "2026-11-10T21:05:01.044000Z",
-   "last": "2026-11-10T21:05:01.044000Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
   }
  ],
  "items": [
+  {
+   "title": "[#WoWForever] Shop issues have been resolved. Thanks for your patience and apologies for any disruption.",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3v2w6mo6s2y",
+   "date": "2026-12-05T00:39:05.423000Z",
+   "who": "@support.blizzard.com",
+   "source": "BlizzardCS on Bluesky",
+   "label": "social",
+   "icon": "spell_holy_heal",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Blizzard Reveals WoW Forever Raid Details and Class Fixes",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CTnljMjV0OHFERGdUOTJYZi1Qc3ROTVFTTFVWUVRxVTRka0EyU3Bhd1poRTlMRGowb1IzY0lzRWRJYUJfRWNnbTJ1VHU0RU9XdGRFdlQtb2pteHowempvc2I0SERZeXYz?oc=5",
+   "date": "2026-12-05T00:04:13Z",
+   "who": "www.suaralandak.co.id",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids",
+    "classes"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Want to know if your computer will run #WoWForever? This article provides the information you need: blizz.ly/4kU4qJ4",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3uyqclshl2a",
+   "date": "2026-12-05T00:00:00.337000Z",
+   "who": "@support.blizzard.com",
+   "source": "BlizzardCS on Bluesky",
+   "label": "social",
+   "icon": "spell_holy_heal",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Warrior Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9meDdFWlE1NW1BdWZaTGpMZ25RdjhmMFlOdWtYZFRpTGhtTG0yRWk0ejdGbTFNX3JWUmdPdkwyWVJqRE9iVHJNMUNwbG92ZUZ3WGExeUI5cVJGdFZwcWJ5dmpMNW1MVERCdUNTQnZ0ZnpOQQ?oc=5",
+   "date": "2026-12-04T23:34:05Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "warrior"
+   ]
+  },
+  {
+   "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFlvaHB0dTR1aVNCUkNsZk1GOU5NSkFoLWlOcFo3bDlCQ09zdlBGekt5WmpTTUhnQWZ5ai1WRVNod21sUWhXLThibzB5anljaE9TVXpfUS1RckxfX0lHeUtHOTltU2R1ajJiWDNnVjB1My1iV29xYnpLR3U5TmdFRFdxOEotR3ZJWFd6Mndnc0FxYTNMM1BtcGhYWHpSZw?oc=5",
+   "date": "2026-12-04T23:02:16Z",
+   "who": "Kotaku",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "[#WoWForever] We're aware that some players are having difficulty making purchases in our online or in-game shops.",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3uvc6kuah2d",
+   "date": "2026-12-04T22:58:25.401000Z",
+   "who": "@support.blizzard.com",
+   "source": "BlizzardCS on Bluesky",
+   "label": "social",
+   "icon": "spell_holy_heal",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Blizzard Health Changes Trigger WoW Forever Backlash",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMEx4MjRTX256SDFfYy1wRzE4a21UX29rLVliZHR3TlotbXlCS2hTR29kTGF5X3E4eUU3MzM3ZGpEeFYtWmFxa2F1YThYR283NVo5M1BwbGEtZVlWMjdDcmpWNXh3S2pGYTRWdGUzbWt2a0tkRTRJ?oc=5",
+   "date": "2026-12-04T22:36:00Z",
+   "who": "www.suaralandak.co.id",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "New WoW Forever class tuning revealed by Blizzard: Rogues, shadow priests, and shamans buffed",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMHZPcDBEVFFqZmdqUmczeldNcUVrUVBpRFd3alJVbVZWbnkxcm9WeWlRODExS1Ytc1ZZTnZhdDFQY3JRbmpXRmlUaHIzVWd6NkJHcXdab3VUcjdBQno0LXNVMUM3ektnd2tyVWVUdVI5TEJLeHRjT3Q1djJad2lBX0p3V0tTbm1WSkpERE5adDlrSE9lek90OElfRzM1MngxMldoc1dMc1lnZy1oc2VlVGktSUdJeS1Ta2ViNjg1aGRZZEtWelpKNG81Q1dJd2l1X1V3bVlB?oc=5",
+   "date": "2026-12-04T22:34:12Z",
+   "who": "TweakTown",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "rogue",
+    "priest",
+    "shaman"
+   ]
+  },
   {
    "title": "World of Warcraft: Forever’s Best Class Just Got a Massive Nerf",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMHdGcUlXWXladnFkem9tY0d1TkI4NUNzQVlHdVdSODFFYW9uRVd1T3ZRNElVM0dxbDhMdFViOEtQU2R6RTg2bHRvdzhaNmVhckhELUVmQUNoR1l2Mk9mX1pzY0prck9Pdi1ZN1JGVElZMEZaaDdXNGJTN053TkE5cHpYNnNpY3pWSjRUeTd1YWZWMjI2RFc4NnBIWk8?oc=5",
@@ -3668,7 +3783,7 @@
    "classes": []
   },
   {
-   "title": "Rogues Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
+   "title": "Rogue Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
    "url": "https://www.wowhead.com/news=384100/rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever",
    "date": "2026-12-04T19:39:58Z",
    "summary": "Blizzard has posted upcoming class tuning before the WoW: Forever raid launch, buffing rogues and tuning Tank Threat! Continue reading »",
@@ -4281,72 +4396,6 @@
    "classes": []
   },
   {
-   "title": "World of Warcraft: Forever's Most Used Dungeon Builds Officially Revealed",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OSVd0dVFwZXpaSHdodEZwLUJZdldwdEpUekc0QzNVNzRxdkRJS095eFNrRGpOVmc2Z3ZBYkJMcnJXUThCQkdRV1hCaGxXWjE1Y19RY2Q3NlQzWGIzQ3F1X2lPY3lOQlU?oc=5",
-   "date": "2026-12-03T13:49:31Z",
-   "who": "IMDb",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Officially Adds a New Secret Class Archetype",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0JZZmk3ZnhtMUllRkV6bWhJNllkLTQtaXlDVFpUMTVmMk5NZUhNTkVOUmQxRjk2cEJCUnNKUHhQaDdhNWFWYmpiU0xnOHVveGNsUmQtd2JnZjllQmtfUnVqQ0pRU29HRHhocVZJN2QwZ0paaVlzaDBTX05xTGJZTUxhMzBmclZSbVI3dmFwYms5R18tWlB0dDRGeDM?oc=5",
-   "date": "2026-12-03T13:00:15Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW Forever December 1 Hotfixes: What Changed Before The First Raid",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGZLakdqSzFPVWZwQnI3U0lkeHI2VWh2QURlNWFxZV8yVXJRLXgydkM5ajBWbVpUOGMzWnU5ZU1mRVR1TlZKUE5mVEVWWGVpUElWNzVxNHQwRklITEd3T3Q5MTg5RWw3QVJUNU9QUzk0aGNxRTRZeFNwanZXREpxNTBiV2UtWHpvMmVSRmJSQk9QU2hI?oc=5",
-   "date": "2026-12-03T10:49:40Z",
-   "who": "Journal Online",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "hotfix",
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW Forever Maraudon guide: levels, bosses and quests",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KQ3YzaGhna1hGYlVZTG1kOHZmb0NKanAzdTRfR3NQME5aUnJ4WDBKRUlUZTlYQS1SWHltZlhNMFNVTjNDWENnMU1CZ1lOempMRDZHemFuMHdydFZqelBtYkw5cjNHdV85UWlwN0JBaHhKdw?oc=5",
-   "date": "2026-12-03T07:43:36Z",
-   "who": "space4games",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Balance Druid Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoZFo1M3E4UVRZZ1NwWjZvNVFaSVFuOTZteDNfXzVJR2gzRUZGT0J0Z0JUZGpFX01yQl9ocHUzMFp3TFI5emdTeXFaWHVMNThfUVk3SjhQbkh5bHcyV2FQOXV4WVNWZnhyTEt2dnN3?oc=5",
-   "date": "2026-12-03T05:05:59Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "druid"
-   ]
-  },
-  {
    "title": "If the rulesets are greyed out, or you're receiving a \"No Server Available\" error when trying to log into #WoWForever, you may need to…",
    "url": "https://bsky.app/profile/support.blizzard.com/post/3n3pr3uxhbz2h",
    "date": "2026-12-02T22:00:00.355000Z",
@@ -4672,6 +4721,21 @@
    "label": "press",
    "icon": "inv_misc_book_09",
    "tags": [
+    "pvp"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Blizzard replied in “Alterac Valley Adjustments - November 25”",
+   "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/567",
+   "date": "2026-11-25T23:04:33.801000Z",
+   "summary": "With additional hotfixes that are now live, we have further increased the amount of reputation gained from defeating Lieutenants and holding graveyards and mines at the end of long matches, and we’ve shortened the threshold for a “long match” bonus…",
+   "who": "Kaivax (Community Manager)",
+   "source": "Blizzard forums (US)",
+   "label": "official",
+   "icon": "inv_scroll_03",
+   "tags": [
+    "hotfix",
     "pvp"
    ],
    "classes": []
@@ -6538,62 +6602,6 @@
     "leveling",
     "economy"
    ],
-   "classes": []
-  },
-  {
-   "title": "Dungeon xp still not enough",
-   "url": "https://www.wowhead.com/forever/blue-tracker/topic/eu/640969",
-   "date": "2026-11-10T21:35:31Z",
-   "summary": "Ravali: We’ve tracked this very carefully, and the hotfix that we deployed on Sunday, November 8 took dungeon kill XP from 40% of the values in Classic Era to 60% of the values in Classic Era. We have... By Kaivax on 2026/11/10 at 3:35 PM",
-   "source": "Wowhead Blue Tracker",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [
-    "hotfix",
-    "leveling"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Blizzard replied in “Dungeon xp still not enough”",
-   "url": "https://eu.forums.blizzard.com/en/wow/t/dungeon-xp-still-not-enough/640969/30",
-   "date": "2026-11-10T21:35:31.740000Z",
-   "summary": "We’ve tracked this very carefully, and the hotfix that we deployed on Sunday, November 8 took dungeon kill XP from 40% of the values in Classic Era to 60% of the values in Classic Era. We have subsequently felt that the adjustment is working well to produce…",
-   "who": "Kaivax (Community Manager)",
-   "source": "Blizzard forums (EU)",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [
-    "hotfix",
-    "leveling"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Blizzard replied in “The majority WANTS increased dungeon XP”",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-majority-wants-increased-dungeon-xp/2406555/254",
-   "date": "2026-11-10T21:35:22.464000Z",
-   "summary": "We’ve tracked this very carefully, and the hotfix that we deployed on Sunday, November 8 took dungeon kill XP from 40% of the values in Classic Era to 60% of the values in Classic Era. We have subsequently felt that the adjustment is working well to produce…",
-   "who": "Kaivax (Community Manager)",
-   "source": "Blizzard forums (US)",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [
-    "hotfix",
-    "leveling"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Whether you haven’t logged in for a while or this is your first time ever in Azeroth, here’s a quickstart guide to WoW: Forever 📖…",
-   "url": "https://bsky.app/profile/worldofwarcraft.blizzard.com/post/3mzydrc7ppu2v",
-   "date": "2026-11-10T21:05:01.044000Z",
-   "summary": "Whether you haven’t logged in for a while or this is your first time ever in Azeroth, here’s a quickstart guide to WoW: Forever 📖 blizz.ly/4sWKTcW",
-   "who": "@worldofwarcraft.blizzard.com",
-   "source": "World of Warcraft on Bluesky",
-   "label": "social",
-   "icon": "inv_misc_horn_01",
-   "tags": [],
    "classes": []
   }
  ]

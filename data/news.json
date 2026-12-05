@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:03:11Z",
+ "updated": "2026-12-05T10:46:22Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,6 +15,61 @@
  ],
  "stories": [
   {
+   "title": "Blizzard Raises WoW Forever Health and Enemy Damage",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mZ0x6QnMwRVM1TlpVSHZwSU1ublpEeUtpeTB1UlVDT1NMaGx1a0QxY1VKck1ZczdYSGdQZEY0alpNeG1IN2ZIb2hUdmNldlUzN3JIMU82aVNHMldaaU92blFR?oc=5",
+   "date": "2026-12-05T07:42:07Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "cwibc.co.id",
+   "icon": "inv_misc_spyglass_03",
+   "id": "e79047f582",
+   "first": "2026-12-05T07:42:07Z",
+   "last": "2026-12-05T07:42:07Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever Cuts Hunter Damage and Adjusts Class Balance",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42R2lLTGlCbVRWWVg3aXV3a3hnTS1XMGxpNEd1YWs3YmRZV3ItUGEtQ0JDbWc3ZUwwaTd1M0xrdjl6QjIyTmRRUFJHRnYyaUZNNzJZQlRySXQ1OHhBTHlMeXJleEtxckpwNEZR?oc=5",
+   "date": "2026-12-05T07:36:52Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "bsinews.id",
+   "icon": "inv_misc_spyglass_03",
+   "id": "5f5e264ec6",
+   "first": "2026-12-05T07:36:52Z",
+   "last": "2026-12-05T07:36:52Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "hunter"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever Raises Player Health and Toughens Enemies",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVLUd6ODJuWThiRzBhamN6aUZkTHJkOVFyN1k5TGV2T3lTcFdGYzVkREViQUlfSXpsaXNWMmJOcVNMZ3E5VEJzYU1pQkFsenluOVdjdGFMb21COEp5WUhMZFJDa1RNVXg1RkJUMkZ6Y3BVQQ?oc=5",
+   "date": "2026-12-05T07:22:51Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Demokratis.co.id",
+   "icon": "inv_misc_spyglass_03",
+   "id": "12d78b8e03",
+   "first": "2026-12-05T07:22:51Z",
+   "last": "2026-12-05T07:22:51Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Class Tuning Incoming – December 4, 7",
    "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/1",
    "date": "2026-12-04T19:36:21.017000Z",
@@ -27,8 +82,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -209,8 +264,8 @@
    "first": "2026-12-04T23:34:05Z",
    "last": "2026-12-04T23:34:05Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [
     "warrior"
@@ -289,8 +344,8 @@
    ],
    "classes": [
     "rogue",
-    "shaman",
-    "priest"
+    "priest",
+    "shaman"
    ],
    "n": 2,
    "official": false,
@@ -358,8 +413,8 @@
    ],
    "classes": [
     "hunter",
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 2,
    "official": false,
@@ -533,8 +588,8 @@
    "last": "2026-12-04T15:44:17Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -663,12 +718,12 @@
    "first": "2026-12-04T11:05:01Z",
    "last": "2026-12-04T11:05:01Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
-    "paladin",
-    "rogue"
+    "rogue",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -692,23 +747,6 @@
    "also": []
   },
   {
-   "title": "Waylaid Crates Explained - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12VlFvTEFUa1RDX0RuZ09Vb2l0RDlBVVpoU2x6RVFtT2NFNUJmcEFoa0VqRXVTalBJSm5va29lWGw0NkRUOF9wNEdBcmJ2TEtjQzlqdVdjSHhaeXNzbHhUY2xHcVZBOVZjWWQwRHlTYlA2RFU?oc=5",
-   "date": "2026-12-04T03:02:04Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "178b7a1ef3",
-   "first": "2026-12-04T03:02:04Z",
-   "last": "2026-12-04T03:02:04Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Dire Maul Tribute Buffs No Longer Persist Through Death",
    "url": "https://www.wowhead.com/news=384088/dire-maul-tribute-buffs-no-longer-persist-through-death",
    "date": "2026-12-03T21:34:53Z",
@@ -721,8 +759,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -757,42 +795,6 @@
    "also": []
   },
   {
-   "title": "WoW Forever’s First Legendary, Taldramir, is a Healer Staff",
-   "url": "https://www.warcrafttavern.com/forever/news/wow-forevers-first-legendary-taldramir-is-a-healer-staff/",
-   "date": "2026-12-03T19:07:16Z",
-   "label": "press",
-   "source": "Warcraft Tavern",
-   "summary": "WoW Forever’s first legendary weapon – Taldramir, the Whispering Wood – was revealed in a livestream right before WoW Forever went live. In this week’s episode of the WoW Forever Podcast, the developers confirmed that the staff is designed specifically for…",
-   "who": "Luxrah",
-   "icon": "inv_misc_food_15",
-   "id": "21372ea076",
-   "first": "2026-12-03T19:07:16Z",
-   "last": "2026-12-04T00:36:11Z",
-   "tags": [
-    "items",
-    "story"
-   ],
-   "classes": [],
-   "n": 3,
-   "official": false,
-   "also": [
-    {
-     "title": "WoW: Forever's First Legendary Weapon Confirmed to Be Healer Staff",
-     "url": "https://www.wowhead.com/news=384072/wow-forevers-first-legendary-weapon-confirmed-to-be-healer-staff",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-12-03T19:30:16Z"
-    },
-    {
-     "title": "WoW Forever's new healer legendary Taldramir the Whispering Wood requires players to 'do lots of stuff' to unlock",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOc1RtYVlXNHF4d3NEcnoyS192ZjhCVHplR3p6aWhOVl9ZdlFGNVlWT2hpcjVsWTVDN1g3TzYwUGV0MWFTNnBTeWpUeTJ3RzNwMWdGSXh1aDA2X0l1WUpnWWtHeWpJM1pKQkp1cF9lX3B0ODZHeV83dEZlcFdYTGVxM0FtdURtNkJiYmdobE5qVzhlNmtHUXpjU3dkLXB1SlNHWmJfWHlqTnRJeGRBSG9OOVJnSUdJd1cxVFRoYzlrTnE5SnlWbUxrSC0xczhHS1ItTG9WYy1HSHE3WHFaTDlDRTBPbFdyZk5wZzROb09DMG8?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-04T00:36:11Z"
-    }
-   ]
-  },
-  {
    "title": "Eye for an Eye Talent Fix - WoW: Forever Hotfixes for December 3rd",
    "url": "https://www.wowhead.com/news=384091/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd",
    "date": "2026-12-04T00:10:01Z",
@@ -815,23 +817,6 @@
    "also": []
   },
   {
-   "title": "World of Warcraft Forever Makes Major Change to High-Level Quest Rewards",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tWWFYUnM3WEJVVW9NT093UVBNOWhnWlk0Z0lmaWVDTXBfVlgyaDdNYjJsRVN0dC0zWUV1Z2xZRDYwM2xmSEpZYTc0dXFvMkVFZjBxcE5ZanZlU0RSc0hnbzNWQ01WbzQ?oc=5",
-   "date": "2026-12-03T23:53:49Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "IMDb",
-   "icon": "inv_misc_spyglass_03",
-   "id": "7a00ea11ff",
-   "first": "2026-12-03T23:53:49Z",
-   "last": "2026-12-03T23:53:49Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Blizzard Clarifies Onyxia Encounter in Latest WoW: Forever Podcast",
    "url": "https://www.wowhead.com/news=384076/blizzard-clarifies-onyixia-encounter-in-latest-wow-forever-podcast",
    "date": "2026-12-03T20:47:19Z",
@@ -843,8 +828,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -930,6 +915,35 @@
    ]
   },
   {
+   "title": "WoW Forever’s First Legendary, Taldramir, is a Healer Staff",
+   "url": "https://www.warcrafttavern.com/forever/news/wow-forevers-first-legendary-taldramir-is-a-healer-staff/",
+   "date": "2026-12-03T19:07:16Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "WoW Forever’s first legendary weapon – Taldramir, the Whispering Wood – was revealed in a livestream right before WoW Forever went live. In this week’s episode of the WoW Forever Podcast, the developers confirmed that the staff is designed specifically for…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "21372ea076",
+   "first": "2026-12-03T19:07:16Z",
+   "last": "2026-12-03T19:30:16Z",
+   "tags": [
+    "items",
+    "story"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "WoW: Forever's First Legendary Weapon Confirmed to Be Healer Staff",
+     "url": "https://www.wowhead.com/news=384072/wow-forevers-first-legendary-weapon-confirmed-to-be-healer-staff",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-12-03T19:30:16Z"
+    }
+   ]
+  },
+  {
    "title": "Reputation Gated Bosses Won’t Be Accessible Week 1 of WoW Forever Raids",
    "url": "https://www.warcrafttavern.com/forever/news/reputation-gated-bosses-wont-be-accessible-week-1-of-wow-forever-raids/",
    "date": "2026-12-03T18:50:51Z",
@@ -962,9 +976,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
     "raids",
-    "classes"
+    "classes",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -984,12 +998,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -1486,8 +1500,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "professions",
-    "economy"
+    "economy",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1595,8 +1609,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "items",
-    "business",
-    "story"
+    "story",
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -2104,8 +2118,8 @@
    "last": "2026-11-23T16:26:25.715000Z",
    "tags": [
     "items",
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [
     "rogue"
@@ -2281,8 +2295,8 @@
    "last": "2026-11-20T20:51:19Z",
    "tags": [
     "items",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2302,8 +2316,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T19:00:55Z",
    "tags": [
-    "realms",
     "ui",
+    "realms",
     "hotfix"
    ],
    "classes": [],
@@ -2502,8 +2516,8 @@
    "first": "2026-11-19T23:20:47Z",
    "last": "2026-11-19T23:20:47Z",
    "tags": [
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -3364,8 +3378,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3629,6 +3643,43 @@
   }
  ],
  "items": [
+  {
+   "title": "Blizzard Raises WoW Forever Health and Enemy Damage",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mZ0x6QnMwRVM1TlpVSHZwSU1ublpEeUtpeTB1UlVDT1NMaGx1a0QxY1VKck1ZczdYSGdQZEY0alpNeG1IN2ZIb2hUdmNldlUzN3JIMU82aVNHMldaaU92blFR?oc=5",
+   "date": "2026-12-05T07:42:07Z",
+   "who": "cwibc.co.id",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "WoW Forever Cuts Hunter Damage and Adjusts Class Balance",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42R2lLTGlCbVRWWVg3aXV3a3hnTS1XMGxpNEd1YWs3YmRZV3ItUGEtQ0JDbWc3ZUwwaTd1M0xrdjl6QjIyTmRRUFJHRnYyaUZNNzJZQlRySXQ1OHhBTHlMeXJleEtxckpwNEZR?oc=5",
+   "date": "2026-12-05T07:36:52Z",
+   "who": "bsinews.id",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "hunter"
+   ]
+  },
+  {
+   "title": "WoW Forever Raises Player Health and Toughens Enemies",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVLUd6ODJuWThiRzBhamN6aUZkTHJkOVFyN1k5TGV2T3lTcFdGYzVkREViQUlfSXpsaXNWMmJOcVNMZ3E5VEJzYU1pQkFsenluOVdjdGFMb21COEp5WUhMZFJDa1RNVXg1RkJUMkZ6Y3BVQQ?oc=5",
+   "date": "2026-12-05T07:22:51Z",
+   "who": "Demokratis.co.id",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
   {
    "title": "WoW: Forever Class Tuning - December 4-7",
    "url": "https://www.mmo-champion.com/content/14757-WoW-Forever-Class-Tuning-December-4-7",
@@ -4126,17 +4177,6 @@
    "classes": []
   },
   {
-   "title": "Waylaid Crates Explained - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12VlFvTEFUa1RDX0RuZ09Vb2l0RDlBVVpoU2x6RVFtT2NFNUJmcEFoa0VqRXVTalBJSm5va29lWGw0NkRUOF9wNEdBcmJ2TEtjQzlqdVdjSHhaeXNzbHhUY2xHcVZBOVZjWWQwRHlTYlA2RFU?oc=5",
-   "date": "2026-12-04T03:02:04Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
    "title": "Class Fixes & Tastyfish Schools: WoW Forever Hotfixes for December 3",
    "url": "https://www.warcrafttavern.com/forever/news/class-fixes-tastyfish-schools-wow-forever-hotfixes-for-december-3/",
    "date": "2026-12-04T01:23:56Z",
@@ -4166,19 +4206,6 @@
    "classes": []
   },
   {
-   "title": "WoW Forever's new healer legendary Taldramir the Whispering Wood requires players to 'do lots of stuff' to unlock",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOc1RtYVlXNHF4d3NEcnoyS192ZjhCVHplR3p6aWhOVl9ZdlFGNVlWT2hpcjVsWTVDN1g3TzYwUGV0MWFTNnBTeWpUeTJ3RzNwMWdGSXh1aDA2X0l1WUpnWWtHeWpJM1pKQkp1cF9lX3B0ODZHeV83dEZlcFdYTGVxM0FtdURtNkJiYmdobE5qVzhlNmtHUXpjU3dkLXB1SlNHWmJfWHlqTnRJeGRBSG9OOVJnSUdJd1cxVFRoYzlrTnE5SnlWbUxrSC0xczhHS1ItTG9WYy1HSHE3WHFaTDlDRTBPbFdyZk5wZzROb09DMG8?oc=5",
-   "date": "2026-12-04T00:36:11Z",
-   "who": "TweakTown",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "items"
-   ],
-   "classes": []
-  },
-  {
    "title": "Eye for an Eye Talent Fix - WoW: Forever Hotfixes for December 3rd",
    "url": "https://www.wowhead.com/news=384091/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd",
    "date": "2026-12-04T00:10:01Z",
@@ -4193,17 +4220,6 @@
    "classes": [
     "paladin"
    ]
-  },
-  {
-   "title": "World of Warcraft Forever Makes Major Change to High-Level Quest Rewards",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tWWFYUnM3WEJVVW9NT093UVBNOWhnWlk0Z0lmaWVDTXBfVlgyaDdNYjJsRVN0dC0zWUV1Z2xZRDYwM2xmSEpZYTc0dXFvMkVFZjBxcE5ZanZlU0RSc0hnbzNWQ01WbzQ?oc=5",
-   "date": "2026-12-03T23:53:49Z",
-   "who": "IMDb",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
   },
   {
    "title": "Dire Maul Tribute Buffs No Longer Persist Through Death",

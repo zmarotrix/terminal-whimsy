@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:03:08Z",
+ "updated": "2026-12-05T19:17:28Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,67 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQk8wZzViMHdrdEYzWWhBSXdaeG9qYWNIalVUM2F2dkkxUHlsZldSSUxvV2tyanVKNXhMMVhxUHNob2dqeF9SanBrbGxUa3ZPMHZ1bHhiajc2dTdoZ3Fod1d6eVlZM1dsb3pCN0IxcDhkN0ZiSERlaXhrbERkV25tM1ZQSzRlbE5GUE1jVW54bjJaSERmQXFZT0lhdVR6Z3cxNTVoX1JIVXBzTW9JNmRjQk1Eem9GOUhlcHA4YTFHQ25pRTlsNEVjTXp4VDM?oc=5",
+   "date": "2026-12-05T18:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "PC Gamer",
+   "icon": "inv_misc_spyglass_03",
+   "id": "4337c29900",
+   "first": "2026-12-05T18:00:00Z",
+   "last": "2026-12-05T18:00:00Z",
+   "tags": [
+    "professions"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Discover the Shapers' Terrace: New Dungeon in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever",
+   "date": "2026-12-05T17:00:00Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "The Shapers' Terrace is a new dungeon that challenges players in the Level 57-60 bracket in WoW: Forever - take a look at the quests and rewards you'll find inside! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "d4cba183c6",
+   "first": "2026-12-05T17:00:00Z",
+   "last": "2026-12-05T17:00:00Z",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Mage PvP Gear: Items, Costs and Upgrades - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qcnh0a20xTEpZQTROcVBnWE9MRkFDbWRobjRhZGJTTlRFX1BabW82YUVpbHBnYVBCQUpqN21YZkNRMTFERzBuZk96MG5nV3VCbUdfaGRhMlZjdF9qd29HLWdpU1dBdw?oc=5",
+   "date": "2026-12-05T16:20:05Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "2f8656446f",
+   "first": "2026-12-05T16:20:05Z",
+   "last": "2026-12-05T16:20:05Z",
+   "tags": [
+    "business",
+    "pvp",
+    "items"
+   ],
+   "classes": [
+    "mage"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "World of Warcraft: Forever Just Dropped a Huge Nerf on a DPS Class",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQVZHWmJFQmQxamhTNzZEUnotaXBrVWdhcDBJQUhtVjNlbUJwbFBVNTdOVE82ckFfUDVRSWpVNmZyUzRId1FmdkNQQmxkVUJHTTdfZ0VudDZGYkVpWGhYNmtsTzdicW9CTm11aEtSSDFzLWR6ZkMxX0U3V1hfMnFNZk1EOTQ2MWFwTEc3ekQ5OW5pc3Y4N01idjFRUS1kcnM?oc=5",
@@ -145,44 +206,25 @@
    "also": []
   },
   {
-   "title": "Hunter Nerfed in WoW: Forever Hotfixes",
-   "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
-   "date": "2026-12-04T19:35:20Z",
+   "title": "WoW Forever Cuts Hunter Damage and Adjusts Class Balance",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42R2lLTGlCbVRWWVg3aXV3a3hnTS1XMGxpNEd1YWs3YmRZV3ItUGEtQ0JDbWc3ZUwwaTd1M0xrdjl6QjIyTmRRUFJHRnYyaUZNNzJZQlRySXQ1OHhBTHlMeXJleEtxckpwNEZR?oc=5",
+   "date": "2026-12-05T07:36:52Z",
    "label": "press",
-   "source": "Wowhead",
-   "summary": "With new hotfixes on live servers, Hunters have been nerfed! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "08c385a88b",
-   "first": "2026-12-04T19:35:20Z",
+   "source": "Google News",
+   "who": "bsinews.id",
+   "icon": "inv_misc_spyglass_03",
+   "id": "5f5e264ec6",
+   "first": "2026-12-05T07:36:52Z",
    "last": "2026-12-05T07:36:52Z",
    "tags": [
-    "classes",
-    "hotfix",
-    "raids"
+    "classes"
    ],
    "classes": [
-    "hunter",
-    "rogue",
-    "druid"
+    "hunter"
    ],
-   "n": 3,
+   "n": 1,
    "official": false,
-   "also": [
-    {
-     "title": "Hunter Nerfs, Rogue Buffs: WoW Forever Class Tuning for December 4 & 7",
-     "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-04T19:59:09Z"
-    },
-    {
-     "title": "WoW Forever Cuts Hunter Damage and Adjusts Class Balance",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42R2lLTGlCbVRWWVg3aXV3a3hnTS1XMGxpNEd1YWs3YmRZV3ItUGEtQ0JDbWc3ZUwwaTd1M0xrdjl6QjIyTmRRUFJHRnYyaUZNNzJZQlRySXQ1OHhBTHlMeXJleEtxckpwNEZR?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-05T07:36:52Z"
-    }
-   ]
+   "also": []
   },
   {
    "title": "WoW Forever Raises Player Health and Toughens Enemies",
@@ -197,6 +239,25 @@
    "last": "2026-12-05T07:22:51Z",
    "tags": [],
    "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Blizzard Cuts Hunter Damage and Boosts Player Health in WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BM253Y193Q2p0aTBpWHpYWC16bEZkVTJ1aHFGeW5GM1ZqTW9BTlA4TlRMZnRrYXdPaUt6TEpBeGhEemstZGh3Y2lrUGxqX3Jtb3hqYng1VlNJZ01YbGtJbFhPTGJ1MUhsVE9sMzgzSGliLXNiZnc?oc=5",
+   "date": "2026-12-05T07:20:34Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Peradaban.id",
+   "icon": "inv_misc_spyglass_03",
+   "id": "7b227fb0de",
+   "first": "2026-12-05T07:20:34Z",
+   "last": "2026-12-05T07:20:34Z",
+   "tags": [],
+   "classes": [
+    "hunter"
+   ],
    "n": 1,
    "official": false,
    "also": []
@@ -310,6 +371,26 @@
    "also": []
   },
   {
+   "title": "World of Warcraft: Forever Players Can Officially Get Two Huge Gear Upgrades For Free",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NWi1LRXBfTFEydXcwdTN0UHJhM0x1UWN0UHBvcjFHWFdhWlRaaXR2MGhUVXZ6UWdPektDVE04dG5hMDU5b3FBN2twLU43SWFaajg3bHNzc1o2T0NoOUpHeVg0Y0dnWEk?oc=5",
+   "date": "2026-12-05T00:49:51Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "IMDb",
+   "icon": "inv_misc_spyglass_03",
+   "id": "34df263b28",
+   "first": "2026-12-05T00:49:51Z",
+   "last": "2026-12-05T00:49:51Z",
+   "tags": [
+    "business",
+    "items"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "[#WoWForever] Shop issues have been resolved. Thanks for your patience and apologies for any disruption.",
    "url": "https://bsky.app/profile/support.blizzard.com/post/3n3v2w6mo6s2y",
    "date": "2026-12-05T00:39:05.423000Z",
@@ -321,6 +402,25 @@
    "first": "2026-12-05T00:39:05.423000Z",
    "last": "2026-12-05T00:39:05.423000Z",
    "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever is Banning Players for Gold Exploit",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qRTBsYzZ5cEpJS3dZTUpQdDQ3dWRnVWVMZ09JT3FzYTJ2RGdfU1hxSGVKMi1zVGVlVkNHbHVUN3pVZC1xVkh1YjJDNDFWM2NuVG95ZmdIYlFRNWdsVHdjdm9wbzJiNEE?oc=5",
+   "date": "2026-12-05T00:32:34Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "IMDb",
+   "icon": "inv_misc_spyglass_03",
+   "id": "e86da7f7e5",
+   "first": "2026-12-05T00:32:34Z",
+   "last": "2026-12-05T00:32:34Z",
+   "tags": [
+    "economy"
+   ],
    "classes": [],
    "n": 1,
    "official": false,
@@ -455,8 +555,8 @@
    ],
    "classes": [
     "rogue",
-    "shaman",
-    "priest"
+    "priest",
+    "shaman"
    ],
    "n": 2,
    "official": false,
@@ -505,6 +605,39 @@
    "n": 1,
    "official": false,
    "also": []
+  },
+  {
+   "title": "Hunter Nerfed in WoW: Forever Hotfixes",
+   "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
+   "date": "2026-12-04T19:35:20Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "With new hotfixes on live servers, Hunters have been nerfed! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "08c385a88b",
+   "first": "2026-12-04T19:35:20Z",
+   "last": "2026-12-04T19:59:09Z",
+   "tags": [
+    "hotfix",
+    "classes",
+    "raids"
+   ],
+   "classes": [
+    "hunter",
+    "rogue",
+    "druid"
+   ],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "Hunter Nerfs, Rogue Buffs: WoW Forever Class Tuning for December 4 & 7",
+     "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-04T19:59:09Z"
+    }
+   ]
   },
   {
    "title": "World of Warcraft: Forever's Most Popular Races, Classes, and Specs Are Official",
@@ -654,46 +787,6 @@
    ]
   },
   {
-   "title": "World of Warcraft: Forever – All Class and Dungeon Updates in December 3 Hotfix",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjhFMWM5N1FOUWZFLVY3dHFIT05mLXNBUUFlWTRwVFl6UzZCbnNvNnVLZDB2bUVHYXBwUFhrdDhsYkRzOTNlSTQ5andqY2VRRjZybjk2Wl9NRFB4MTFGQUI4LXU5LUdKdWVuUzQ1ckFNbm9PSUZ5Nk9PWkVLMUhhWnFVczRyMjZvZ2JycGIxcnVwX2pwSWgyLTFrN2ItQzAtWDVpaXFFX0J4eWJGYkE?oc=5",
-   "date": "2026-12-04T15:44:17Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "VICE",
-   "icon": "inv_misc_spyglass_03",
-   "id": "c851a7fc72",
-   "first": "2026-12-04T15:44:17Z",
-   "last": "2026-12-04T15:44:17Z",
-   "tags": [
-    "classes",
-    "hotfix",
-    "leveling"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTFNFdl96VmJERERfNFZLb0UweHhzNUlRUkhMRW81NUJLVVdnN3ZuSGVjS1pTMnp5ckQtQS1wLS1CTFJQVzluVmNRQ2VvUW5LNDd1d1E3MGx0YXgtazhmVGtpR0VtT3BVTzh1cW1MSHltYjNZOXA4eE1qRkw4dDhwR09mQnllSUhPS1FGY0RBcUdIYVNEcm1aUzBYbWxod2pDNjNISk1RenU0alpIVkZDQjBCZlJRLThqeElRZzF3TmlNR2dHRzY2MFItODNPN19KR1U1UjZNYVJsUVZ4TnFQZW9YQ2RnY3Z4SFZ5SXY4em5vRks3TW1la2VUblJtWURXRERSdHJFd1BWRWR6a1NISlh5am9oUmttSlNvYg?oc=5",
-   "date": "2026-12-04T15:21:24Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "PC Gamer",
-   "icon": "inv_misc_spyglass_03",
-   "id": "f19c93fd6e",
-   "first": "2026-12-04T15:21:24Z",
-   "last": "2026-12-04T15:21:24Z",
-   "tags": [
-    "hotfix"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Burrow Into Blackmaw Hold: New Dungeon in WoW: Forever",
    "url": "https://www.wowhead.com/news=384056/burrow-into-blackmaw-hold-new-dungeon-in-wow-forever",
    "date": "2026-12-04T15:00:00Z",
@@ -707,59 +800,6 @@
    "tags": [
     "leveling"
    ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever Review – A Slow Climb That Rewards Patience",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdU43bElDM3B4aXZIZTBZV1Q5LUlpbkpUOHU1LVhCMmN1UTN6Z1FXb1lZR3NDT2FiS1BGbHBIT2piTHhlSW1PRTRFbGFVWHN0bDhndW1RSVF1akJYT3hveVVXd19OTHpMSFV2NkVYWkNGVThjN0NhRE82eDA0Si1vS3lCY05naW9tOE9pdFpKSk5jdDE5aDRSOERxNEo?oc=5",
-   "date": "2026-12-04T14:59:06Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GamerBraves",
-   "icon": "inv_misc_spyglass_03",
-   "id": "30fe29dae9",
-   "first": "2026-12-04T14:59:06Z",
-   "last": "2026-12-04T14:59:06Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "4 World of Warcraft: Forever Classes Officially Get New Secret Options",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVBqc2U5cXFIZk1CR25KbzR3SlZPYmY4V2FLcy1RRlA2VllnLWNmMjZhSGZJdl8wamdwNTBIdExGeHRJakxYRHM4MVZBY1BEb0o3eUhodUNvTDFkRmxIRDhhUm1ZSzJTNTJSTXoyUXI5bjVrSmlkaWlSWGkza3QySzFSWGloN1dmU3JBcjRCWHBKNWd3V0t2RWxHOA?oc=5",
-   "date": "2026-12-04T14:30:14Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "5cb7e7a3ff",
-   "first": "2026-12-04T14:30:14Z",
-   "last": "2026-12-04T14:30:14Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Waylaid Crates Explained - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12VlFvTEFUa1RDX0RuZ09Vb2l0RDlBVVpoU2x6RVFtT2NFNUJmcEFoa0VqRXVTalBJSm5va29lWGw0NkRUOF9wNEdBcmJ2TEtjQzlqdVdjSHhaeXNzbHhUY2xHcVZBOVZjWWQwRHlTYlA2RFU?oc=5",
-   "date": "2026-12-04T13:47:28Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "178b7a1ef3",
-   "first": "2026-12-04T13:47:28Z",
-   "last": "2026-12-04T13:47:28Z",
-   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -1470,8 +1510,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "economy",
-    "professions"
+    "professions",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1578,8 +1618,8 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "business",
     "story",
+    "business",
     "items"
    ],
    "classes": [],
@@ -1641,8 +1681,8 @@
    ],
    "classes": [
     "druid",
-    "warlock",
-    "mage"
+    "mage",
+    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -1882,8 +1922,8 @@
    "first": "2026-11-23T01:00:37Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
-    "economy",
     "items",
+    "economy",
     "hotfix"
    ],
    "classes": [],
@@ -1912,8 +1952,8 @@
    "last": "2026-11-24T02:10:52Z",
    "tags": [
     "classes",
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2016,8 +2056,8 @@
     "classes"
    ],
    "classes": [
-    "warlock",
-    "paladin"
+    "paladin",
+    "warlock"
    ],
    "n": 3,
    "official": true,
@@ -2088,8 +2128,8 @@
    "last": "2026-11-23T16:26:25.715000Z",
    "tags": [
     "items",
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [
     "rogue"
@@ -2196,9 +2236,9 @@
    "first": "2026-11-21T19:26:27Z",
    "last": "2026-11-21T19:26:27Z",
    "tags": [
-    "economy",
+    "leveling",
     "hotfix",
-    "leveling"
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2264,9 +2304,9 @@
    "first": "2026-11-20T20:51:19Z",
    "last": "2026-11-20T20:51:19Z",
    "tags": [
-    "hotfix",
     "raids",
-    "items"
+    "items",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2524,24 +2564,16 @@
    "icon": "inv_misc_food_15",
    "id": "7db3cb1f61",
    "first": "2026-11-19T18:58:48Z",
-   "last": "2026-11-19T19:19:21Z",
+   "last": "2026-11-19T18:58:48Z",
    "tags": [
+    "raids",
     "story",
-    "items",
-    "raids"
+    "items"
    ],
    "classes": [],
-   "n": 2,
+   "n": 1,
    "official": false,
-   "also": [
-    {
-     "title": "Blizzard Wants to Get Rid of BiS in WoW: Forever",
-     "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-19T19:19:21Z"
-    }
-   ]
+   "also": []
   },
   {
    "title": "Fun Over Optimization: Flavor Items are Here to Stay in WoW Forever",
@@ -2727,8 +2759,8 @@
    "first": "2026-11-17T19:05:15Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2886,9 +2918,9 @@
    "last": "2026-11-17T02:36:53Z",
    "tags": [
     "classes",
-    "hotfix",
     "professions",
-    "items"
+    "items",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3348,8 +3380,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3595,8 +3627,8 @@
    "first": "2026-11-10T21:56:33.192000Z",
    "last": "2026-11-10T21:56:33Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 2,
@@ -3613,6 +3645,49 @@
   }
  ],
  "items": [
+  {
+   "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQk8wZzViMHdrdEYzWWhBSXdaeG9qYWNIalVUM2F2dkkxUHlsZldSSUxvV2tyanVKNXhMMVhxUHNob2dqeF9SanBrbGxUa3ZPMHZ1bHhiajc2dTdoZ3Fod1d6eVlZM1dsb3pCN0IxcDhkN0ZiSERlaXhrbERkV25tM1ZQSzRlbE5GUE1jVW54bjJaSERmQXFZT0lhdVR6Z3cxNTVoX1JIVXBzTW9JNmRjQk1Eem9GOUhlcHA4YTFHQ25pRTlsNEVjTXp4VDM?oc=5",
+   "date": "2026-12-05T18:00:00Z",
+   "who": "PC Gamer",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "professions"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Discover the Shapers' Terrace: New Dungeon in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever",
+   "date": "2026-12-05T17:00:00Z",
+   "summary": "The Shapers' Terrace is a new dungeon that challenges players in the Level 57-60 bracket in WoW: Forever - take a look at the quests and rewards you'll find inside! Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "leveling"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Mage PvP Gear: Items, Costs and Upgrades - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qcnh0a20xTEpZQTROcVBnWE9MRkFDbWRobjRhZGJTTlRFX1BabW82YUVpbHBnYVBCQUpqN21YZkNRMTFERzBuZk96MG5nV3VCbUdfaGRhMlZjdF9qd29HLWdpU1dBdw?oc=5",
+   "date": "2026-12-05T16:20:05Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items",
+    "pvp",
+    "business"
+   ],
+   "classes": [
+    "mage"
+   ]
+  },
   {
    "title": "World of Warcraft: Forever Just Dropped a Huge Nerf on a DPS Class",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQVZHWmJFQmQxamhTNzZEUnotaXBrVWdhcDBJQUhtVjNlbUJwbFBVNTdOVE82ckFfUDVRSWpVNmZyUzRId1FmdkNQQmxkVUJHTTdfZ0VudDZGYkVpWGhYNmtsTzdicW9CTm11aEtSSDFzLWR6ZkMxX0U3V1hfMnFNZk1EOTQ2MWFwTEc3ekQ5OW5pc3Y4N01idjFRUS1kcnM?oc=5",
@@ -3703,6 +3778,19 @@
    "classes": []
   },
   {
+   "title": "Blizzard Cuts Hunter Damage and Boosts Player Health in WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BM253Y193Q2p0aTBpWHpYWC16bEZkVTJ1aHFGeW5GM1ZqTW9BTlA4TlRMZnRrYXdPaUt6TEpBeGhEemstZGh3Y2lrUGxqX3Jtb3hqYng1VlNJZ01YbGtJbFhPTGJ1MUhsVE9sMzgzSGliLXNiZnc?oc=5",
+   "date": "2026-12-05T07:20:34Z",
+   "who": "Peradaban.id",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "hunter"
+   ]
+  },
+  {
    "title": "WoW: Forever Class Tuning - December 4-7",
    "url": "https://www.mmo-champion.com/content/14757-WoW-Forever-Class-Tuning-December-4-7",
    "date": "2026-12-05T04:02:00Z",
@@ -3772,6 +3860,20 @@
    "classes": []
   },
   {
+   "title": "World of Warcraft: Forever Players Can Officially Get Two Huge Gear Upgrades For Free",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NWi1LRXBfTFEydXcwdTN0UHJhM0x1UWN0UHBvcjFHWFdhWlRaaXR2MGhUVXZ6UWdPektDVE04dG5hMDU5b3FBN2twLU43SWFaajg3bHNzc1o2T0NoOUpHeVg0Y0dnWEk?oc=5",
+   "date": "2026-12-05T00:49:51Z",
+   "who": "IMDb",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items",
+    "business"
+   ],
+   "classes": []
+  },
+  {
    "title": "[#WoWForever] Shop issues have been resolved. Thanks for your patience and apologies for any disruption.",
    "url": "https://bsky.app/profile/support.blizzard.com/post/3n3v2w6mo6s2y",
    "date": "2026-12-05T00:39:05.423000Z",
@@ -3780,6 +3882,19 @@
    "label": "social",
    "icon": "spell_holy_heal",
    "tags": [],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever is Banning Players for Gold Exploit",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qRTBsYzZ5cEpJS3dZTUpQdDQ3dWRnVWVMZ09JT3FzYTJ2RGdfU1hxSGVKMi1zVGVlVkNHbHVUN3pVZC1xVkh1YjJDNDFWM2NuVG95ZmdIYlFRNWdsVHdjdm9wbzJiNEE?oc=5",
+   "date": "2026-12-05T00:32:34Z",
+   "who": "IMDb",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "economy"
+   ],
    "classes": []
   },
   {
@@ -4067,34 +4182,6 @@
    "classes": []
   },
   {
-   "title": "World of Warcraft: Forever – All Class and Dungeon Updates in December 3 Hotfix",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjhFMWM5N1FOUWZFLVY3dHFIT05mLXNBUUFlWTRwVFl6UzZCbnNvNnVLZDB2bUVHYXBwUFhrdDhsYkRzOTNlSTQ5andqY2VRRjZybjk2Wl9NRFB4MTFGQUI4LXU5LUdKdWVuUzQ1ckFNbm9PSUZ5Nk9PWkVLMUhhWnFVczRyMjZvZ2JycGIxcnVwX2pwSWgyLTFrN2ItQzAtWDVpaXFFX0J4eWJGYkE?oc=5",
-   "date": "2026-12-04T15:44:17Z",
-   "who": "VICE",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "hotfix",
-    "leveling",
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTFNFdl96VmJERERfNFZLb0UweHhzNUlRUkhMRW81NUJLVVdnN3ZuSGVjS1pTMnp5ckQtQS1wLS1CTFJQVzluVmNRQ2VvUW5LNDd1d1E3MGx0YXgtazhmVGtpR0VtT3BVTzh1cW1MSHltYjNZOXA4eE1qRkw4dDhwR09mQnllSUhPS1FGY0RBcUdIYVNEcm1aUzBYbWxod2pDNjNISk1RenU0alpIVkZDQjBCZlJRLThqeElRZzF3TmlNR2dHRzY2MFItODNPN19KR1U1UjZNYVJsUVZ4TnFQZW9YQ2RnY3Z4SFZ5SXY4em5vRks3TW1la2VUblJtWURXRERSdHJFd1BWRWR6a1NISlh5am9oUmttSlNvYg?oc=5",
-   "date": "2026-12-04T15:21:24Z",
-   "who": "PC Gamer",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "hotfix"
-   ],
-   "classes": []
-  },
-  {
    "title": "Burrow Into Blackmaw Hold: New Dungeon in WoW: Forever",
    "url": "https://www.wowhead.com/news=384056/burrow-into-blackmaw-hold-new-dungeon-in-wow-forever",
    "date": "2026-12-04T15:00:00Z",
@@ -4105,41 +4192,6 @@
    "tags": [
     "leveling"
    ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Review – A Slow Climb That Rewards Patience",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdU43bElDM3B4aXZIZTBZV1Q5LUlpbkpUOHU1LVhCMmN1UTN6Z1FXb1lZR3NDT2FiS1BGbHBIT2piTHhlSW1PRTRFbGFVWHN0bDhndW1RSVF1akJYT3hveVVXd19OTHpMSFV2NkVYWkNGVThjN0NhRE82eDA0Si1vS3lCY05naW9tOE9pdFpKSk5jdDE5aDRSOERxNEo?oc=5",
-   "date": "2026-12-04T14:59:06Z",
-   "who": "GamerBraves",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "4 World of Warcraft: Forever Classes Officially Get New Secret Options",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVBqc2U5cXFIZk1CR25KbzR3SlZPYmY4V2FLcy1RRlA2VllnLWNmMjZhSGZJdl8wamdwNTBIdExGeHRJakxYRHM4MVZBY1BEb0o3eUhodUNvTDFkRmxIRDhhUm1ZSzJTNTJSTXoyUXI5bjVrSmlkaWlSWGkza3QySzFSWGloN1dmU3JBcjRCWHBKNWd3V0t2RWxHOA?oc=5",
-   "date": "2026-12-04T14:30:14Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Waylaid Crates Explained - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12VlFvTEFUa1RDX0RuZ09Vb2l0RDlBVVpoU2x6RVFtT2NFNUJmcEFoa0VqRXVTalBJSm5va29lWGw0NkRUOF9wNEdBcmJ2TEtjQzlqdVdjSHhaeXNzbHhUY2xHcVZBOVZjWWQwRHlTYlA2RFU?oc=5",
-   "date": "2026-12-04T13:47:28Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {
@@ -5661,20 +5713,6 @@
    "icon": "inv_misc_book_09",
    "tags": [
     "economy"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Blizzard Wants to Get Rid of BiS in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383931/blizzard-wants-to-get-rid-of-bis-in-wow-forever",
-   "date": "2026-11-19T19:19:21Z",
-   "summary": "In the latest episode of the WoW: Forever Podcast, Senior Game Designer Aidan Moon says he wants to get rid of the idea of BiS in WoW: Forever. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "items",
-    "story"
    ],
    "classes": []
   },

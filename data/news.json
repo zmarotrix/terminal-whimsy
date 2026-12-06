@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:17:28Z",
+ "updated": "2026-12-06T01:43:20Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,69 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Hunter Nerfed in WoW: Forever Hotfixes",
+   "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
+   "date": "2026-12-04T19:35:20Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "With new hotfixes on live servers, Hunters have been nerfed! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "08c385a88b",
+   "first": "2026-12-04T19:35:20Z",
+   "last": "2026-12-06T01:30:00Z",
+   "tags": [
+    "hotfix",
+    "raids",
+    "classes"
+   ],
+   "classes": [
+    "hunter",
+    "rogue",
+    "druid"
+   ],
+   "n": 3,
+   "official": false,
+   "also": [
+    {
+     "title": "Hunter Nerfs, Rogue Buffs: WoW Forever Class Tuning for December 4 & 7",
+     "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-04T19:59:09Z"
+    },
+    {
+     "title": "WoW Forever Hunter Nerf Lands Right Before Raid Day",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd1g5dUgzM0RXWGQ3TkFvWmlNQ1RqejBfcnA3aVBHOWhIRHRMZ2t2N1FmUXVheTBVaUlBdXliZHNmNk04WHhmX3A5eWxYRkF6d2ZNY2pSUTJYWmFfUUNMdUd6TG1XaUtaQ1phcDZyUHBWSXRDUi1weHoxdUZ1VnVtTWVXenVMZzMtbFhUZlVWSUxCVk0?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-06T01:30:00Z"
+    }
+   ]
+  },
+  {
+   "title": "Shaman PvP Gear: Items, Costs and Upgrades - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TUnBqeEhhdjMzNVE2Y0duY2wyS24zZ2R4SWNkY3FXTFhkZy1WbFJEYlhaZmxmU05BekZnX0lNZWFHLXM5LTBhQ3VYc0JaeHo5Z3hsLV85UlhFelhtZDdia3k1S2VPNFha?oc=5",
+   "date": "2026-12-06T00:08:37Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "9cdedf9faf",
+   "first": "2026-12-06T00:08:37Z",
+   "last": "2026-12-06T00:08:37Z",
+   "tags": [
+    "items",
+    "business",
+    "pvp"
+   ],
+   "classes": [
+    "shaman"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQk8wZzViMHdrdEYzWWhBSXdaeG9qYWNIalVUM2F2dkkxUHlsZldSSUxvV2tyanVKNXhMMVhxUHNob2dqeF9SanBrbGxUa3ZPMHZ1bHhiajc2dTdoZ3Fod1d6eVlZM1dsb3pCN0IxcDhkN0ZiSERlaXhrbERkV25tM1ZQSzRlbE5GUE1jVW54bjJaSERmQXFZT0lhdVR6Z3cxNTVoX1JIVXBzTW9JNmRjQk1Eem9GOUhlcHA4YTFHQ25pRTlsNEVjTXp4VDM?oc=5",
@@ -64,9 +127,9 @@
    "first": "2026-12-05T16:20:05Z",
    "last": "2026-12-05T16:20:05Z",
    "tags": [
+    "items",
     "business",
-    "pvp",
-    "items"
+    "pvp"
    ],
    "classes": [
     "mage"
@@ -161,7 +224,7 @@
      "date": "2026-12-03T18:02:31Z"
     },
     {
-     "title": "WoW Forever Raids December 9: Unlock Times, Sizes and Onyxia Attunement",
+     "title": "WoW Forever Raids Open December 9: Barrow Deeps, Hyjal Summit and a 40-Player Onyxia",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXFXdWJaeVphWkRxYzh3NklkS2hzWEZsaGp1WVRsMHphZGdNdVVtSjdhZnNrWUdhNUpiN2Q1cEFoTWdsMDE2WW85Q0w2ZV9RRUtWQlctM3JxZHRxT2Z4NWlvTndKWW0zcTlfd3R3N2l6WDlacGhHcVVCbHpKS3U3Q2JFVV9HVWt3MnVuSXdlbGNOR0Fz?oc=5",
      "source": "Google News",
      "label": "press",
@@ -275,8 +338,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -382,8 +445,8 @@
    "first": "2026-12-05T00:49:51Z",
    "last": "2026-12-05T00:49:51Z",
    "tags": [
-    "business",
-    "items"
+    "items",
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -438,8 +501,8 @@
    "first": "2026-12-05T00:04:13Z",
    "last": "2026-12-05T00:04:13Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -475,8 +538,8 @@
    "first": "2026-12-04T23:34:05Z",
    "last": "2026-12-04T23:34:05Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [
     "warrior"
@@ -486,23 +549,49 @@
    "also": []
   },
   {
-   "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFlvaHB0dTR1aVNCUkNsZk1GOU5NSkFoLWlOcFo3bDlCQ09zdlBGekt5WmpTTUhnQWZ5ai1WRVNod21sUWhXLThibzB5anljaE9TVXpfUS1RckxfX0lHeUtHOTltU2R1ajJiWDNnVjB1My1iV29xYnpLR3U5TmdFRFdxOEotR3ZJWFd6Mndnc0FxYTNMM1BtcGhYWHpSZw?oc=5",
-   "date": "2026-12-04T23:02:16Z",
+   "title": "Waylaid Crates Explained - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12VlFvTEFUa1RDX0RuZ09Vb2l0RDlBVVpoU2x6RVFtT2NFNUJmcEFoa0VqRXVTalBJSm5va29lWGw0NkRUOF9wNEdBcmJ2TEtjQzlqdVdjSHhaeXNzbHhUY2xHcVZBOVZjWWQwRHlTYlA2RFU?oc=5",
+   "date": "2026-12-04T23:32:25Z",
    "label": "press",
    "source": "Google News",
-   "who": "Kotaku",
+   "who": "Mobalytics",
    "icon": "inv_misc_spyglass_03",
-   "id": "35fc302df2",
-   "first": "2026-12-04T23:02:16Z",
-   "last": "2026-12-04T23:02:16Z",
-   "tags": [
-    "raids"
-   ],
+   "id": "178b7a1ef3",
+   "first": "2026-12-04T23:32:25Z",
+   "last": "2026-12-04T23:32:25Z",
+   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
    "also": []
+  },
+  {
+   "title": "New Pirate-Themed 10-Player Raid Teased in Forever Podcast",
+   "url": "https://www.wowhead.com/news=384074/new-pirate-themed-10-player-raid-teased-in-forever-podcast",
+   "date": "2026-12-03T18:55:41Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "In the latest WoW: Forever Podcast, developers have teased a new 10 Player Pirate-themed raid coming in the future! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "187e26f16a",
+   "first": "2026-12-03T18:55:41Z",
+   "last": "2026-12-04T23:02:16Z",
+   "tags": [
+    "raids",
+    "story"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFlvaHB0dTR1aVNCUkNsZk1GOU5NSkFoLWlOcFo3bDlCQ09zdlBGekt5WmpTTUhnQWZ5ai1WRVNod21sUWhXLThibzB5anljaE9TVXpfUS1RckxfX0lHeUtHOTltU2R1ajJiWDNnVjB1My1iV29xYnpLR3U5TmdFRFdxOEotR3ZJWFd6Mndnc0FxYTNMM1BtcGhYWHpSZw?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-04T23:02:16Z"
+    }
+   ]
   },
   {
    "title": "[#WoWForever] We're aware that some players are having difficulty making purchases in our online or in-game shops.",
@@ -607,39 +696,6 @@
    "also": []
   },
   {
-   "title": "Hunter Nerfed in WoW: Forever Hotfixes",
-   "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
-   "date": "2026-12-04T19:35:20Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "With new hotfixes on live servers, Hunters have been nerfed! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "08c385a88b",
-   "first": "2026-12-04T19:35:20Z",
-   "last": "2026-12-04T19:59:09Z",
-   "tags": [
-    "hotfix",
-    "classes",
-    "raids"
-   ],
-   "classes": [
-    "hunter",
-    "rogue",
-    "druid"
-   ],
-   "n": 2,
-   "official": false,
-   "also": [
-    {
-     "title": "Hunter Nerfs, Rogue Buffs: WoW Forever Class Tuning for December 4 & 7",
-     "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-04T19:59:09Z"
-    }
-   ]
-  },
-  {
    "title": "World of Warcraft: Forever's Most Popular Races, Classes, and Specs Are Official",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wc3FDTE90d2Z1NThKNXRPeGlxc1V5amN5bWQwUV92S3VydEdwMk92aWRJblRQUmp3N3JUbDN2ODNfc0FDSGczZ01FMmxCTXJYOGxRRGRXMV9tb0VhRDJQbGlfaW1rcmM?oc=5",
    "date": "2026-12-04T19:49:23Z",
@@ -723,70 +779,6 @@
    "also": []
   },
   {
-   "title": "5 Games That Need Their Own Re-Do Like World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb2NveXpCcVBjVXZZeVhnM0hnRHNaai05MTVNa3VaaHd5TkN4c1loM3JfUFQ5dW9MZTFpOTJfRDROVHN4eFFGSWJVUTNBYXZ2bmhTM0lvdGVUajRNdnlBZTlPeGdMVEZMMUdmajZrT09zbWJWajVmZi1yUkVZQzNDdy0zVDAzT2hq?oc=5",
-   "date": "2026-12-04T17:40:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameTyrant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "9d2bbfe6c4",
-   "first": "2026-12-04T17:40:00Z",
-   "last": "2026-12-04T17:40:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Slideshow: World of Warcraft Forever – Pirate Raid Screenshots",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWFwMUY0ajNiWmt2MDc4OUpWWnNfWl90SkhZX1RpZERpLWFmSnFuRlJBc1NpZU9vcm9Mam9YSTFENWtWcjkzZkFqZHZ3RUJKcVp0OWVQelQ5VGJGX3ZScEc4X3MxLVV3LXF2YkVRbTBvc3llcGc5dURKTnpYbjItYU5iWEdVN0FPQUFtZ2kwNjhiUXdDOXRpRjczVUpodHNjMlFybkZJVXo?oc=5",
-   "date": "2026-12-04T17:21:16Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "IGN Nordic",
-   "icon": "inv_misc_spyglass_03",
-   "id": "349c78fa54",
-   "first": "2026-12-04T17:21:16Z",
-   "last": "2026-12-04T17:21:16Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "New Pirate-Themed 10-Player Raid Teased in Forever Podcast",
-   "url": "https://www.wowhead.com/news=384074/new-pirate-themed-10-player-raid-teased-in-forever-podcast",
-   "date": "2026-12-03T18:55:41Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "In the latest WoW: Forever Podcast, developers have teased a new 10 Player Pirate-themed raid coming in the future! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "187e26f16a",
-   "first": "2026-12-03T18:55:41Z",
-   "last": "2026-12-04T16:56:35Z",
-   "tags": [
-    "raids",
-    "story"
-   ],
-   "classes": [],
-   "n": 2,
-   "official": false,
-   "also": [
-    {
-     "title": "Blizzard Just Revealed a First Look at an Upcoming Pirate Raid for WoW Forever",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2FSbXlzU3ZQWDZuUjlCYkl2S2EzT2c1akhJak5vbGk4TkpYQmxoamlQWHJVQXY0ZmNMMlVuVy1EVWZXNFVUa1BHOWtkaWJYbHk5TjhFcEljcWc4QklrQl9Fb0pLaHprckRuUGUwNmNEQTg2Z3RmSTNaMF82V2JTMmFPQlFGQWl0bWNDMi11UUQ?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-04T16:56:35Z"
-    }
-   ]
-  },
-  {
    "title": "Burrow Into Blackmaw Hold: New Dungeon in WoW: Forever",
    "url": "https://www.wowhead.com/news=384056/burrow-into-blackmaw-hold-new-dungeon-in-wow-forever",
    "date": "2026-12-04T15:00:00Z",
@@ -818,8 +810,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -865,8 +857,8 @@
    "first": "2026-12-04T00:10:01Z",
    "last": "2026-12-04T00:10:01Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "paladin"
@@ -887,8 +879,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -986,9 +978,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "classes",
+    "story",
     "raids",
-    "story"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1008,8 +1000,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "rogue",
@@ -1147,9 +1139,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
-    "classes",
     "professions",
-    "items"
+    "items",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -1288,8 +1280,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "classes",
-    "economy"
+    "economy",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1325,8 +1317,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1439,8 +1431,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "druid"
@@ -1461,8 +1453,8 @@
    "first": "2026-11-25T23:24:22Z",
    "last": "2026-11-25T23:24:22Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1510,8 +1502,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "professions",
-    "economy"
+    "economy",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1618,9 +1610,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
+    "items",
     "story",
-    "business",
-    "items"
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -1911,20 +1903,20 @@
    "also": []
   },
   {
-   "title": "Uldaman Boss No Longer Drops Loot - Nerf to Gold Farming Strategy",
-   "url": "https://www.wowhead.com/news=383955/uldaman-boss-no-longer-drops-loot-nerf-targets-gold-farming-strategy",
-   "date": "2026-11-23T01:00:37Z",
+   "title": "Uldaman Boss Drops Loot Again But Item Vendor Price Nerfed",
+   "url": "https://www.wowhead.com/news=383968/uldaman-boss-drops-loot-again-but-item-vendor-price-nerfed",
+   "date": "2026-11-23T21:20:40Z",
    "label": "press",
    "source": "Wowhead",
-   "summary": "The loot from one of the bosses in Uldaman has been completely removed, likely due to an efficient gold farm. Continue reading »",
+   "summary": "The Obsidian Golem boss in Uldaman drops loot again, but the vendor cost of the items has been nerfed. Continue reading »",
    "icon": "inv_misc_book_09",
-   "id": "e850d26fbc",
-   "first": "2026-11-23T01:00:37Z",
+   "id": "b01312ac57",
+   "first": "2026-11-23T21:20:40Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "items",
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 2,
@@ -1951,9 +1943,9 @@
    "first": "2026-11-24T02:10:52Z",
    "last": "2026-11-24T02:10:52Z",
    "tags": [
-    "classes",
+    "hotfix",
     "professions",
-    "hotfix"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1994,27 +1986,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "classes",
-    "professions"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Uldaman Boss Drops Loot Again But Item Vendor Price Nerfed",
-   "url": "https://www.wowhead.com/news=383968/uldaman-boss-drops-loot-again-but-item-vendor-price-nerfed",
-   "date": "2026-11-23T21:20:40Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "The Obsidian Golem boss in Uldaman drops loot again, but the vendor cost of the items has been nerfed. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "b01312ac57",
-   "first": "2026-11-23T21:20:40Z",
-   "last": "2026-11-23T21:20:40Z",
-   "tags": [
-    "items"
+    "professions",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2168,6 +2141,26 @@
    ]
   },
   {
+   "title": "Uldaman Boss No Longer Drops Loot - Nerf to Gold Farming Strategy",
+   "url": "https://www.wowhead.com/news=383955/uldaman-boss-no-longer-drops-loot-nerf-targets-gold-farming-strategy",
+   "date": "2026-11-23T01:00:37Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "The loot from one of the bosses in Uldaman has been completely removed, likely due to an efficient gold farm. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "e850d26fbc",
+   "first": "2026-11-23T01:00:37Z",
+   "last": "2026-11-23T01:00:37Z",
+   "tags": [
+    "items",
+    "economy"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Aidan Moon Announces That World Buffs Dropping on Loading Screen is Bug",
    "url": "https://www.wowhead.com/news=383959/aidan-moon-announces-that-world-buffs-dropping-on-loading-screen-is-bug",
    "date": "2026-11-22T23:06:59Z",
@@ -2236,9 +2229,9 @@
    "first": "2026-11-21T19:26:27Z",
    "last": "2026-11-21T19:26:27Z",
    "tags": [
-    "leveling",
     "hotfix",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2304,9 +2297,9 @@
    "first": "2026-11-20T20:51:19Z",
    "last": "2026-11-20T20:51:19Z",
    "tags": [
-    "raids",
+    "hotfix",
     "items",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2326,8 +2319,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T19:00:55Z",
    "tags": [
-    "realms",
     "ui",
+    "realms",
     "hotfix"
    ],
    "classes": [],
@@ -2355,9 +2348,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "classes",
+    "items",
     "story",
-    "items"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2479,8 +2472,8 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-20T00:42:07Z",
    "tags": [
-    "story",
     "items",
+    "story",
     "leveling"
    ],
    "classes": [],
@@ -2526,8 +2519,8 @@
    "first": "2026-11-19T23:20:47Z",
    "last": "2026-11-19T23:20:47Z",
    "tags": [
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2566,9 +2559,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "raids",
+    "items",
     "story",
-    "items"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2588,8 +2581,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2628,8 +2621,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "classes",
-    "story"
+    "story",
+    "classes"
    ],
    "classes": [],
    "n": 3,
@@ -2917,10 +2910,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "classes",
+    "hotfix",
     "professions",
     "items",
-    "hotfix"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3380,8 +3373,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3474,8 +3467,8 @@
    "last": "2026-11-13T18:31:00Z",
    "tags": [
     "story",
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -3627,8 +3620,8 @@
    "first": "2026-11-10T21:56:33.192000Z",
    "last": "2026-11-10T21:56:33Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -3645,6 +3638,38 @@
   }
  ],
  "items": [
+  {
+   "title": "WoW Forever Hunter Nerf Lands Right Before Raid Day",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd1g5dUgzM0RXWGQ3TkFvWmlNQ1RqejBfcnA3aVBHOWhIRHRMZ2t2N1FmUXVheTBVaUlBdXliZHNmNk04WHhmX3A5eWxYRkF6d2ZNY2pSUTJYWmFfUUNMdUd6TG1XaUtaQ1phcDZyUHBWSXRDUi1weHoxdUZ1VnVtTWVXenVMZzMtbFhUZlVWSUxCVk0?oc=5",
+   "date": "2026-12-06T01:30:00Z",
+   "who": "Hotspawn",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": [
+    "hunter"
+   ]
+  },
+  {
+   "title": "Shaman PvP Gear: Items, Costs and Upgrades - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TUnBqeEhhdjMzNVE2Y0duY2wyS24zZ2R4SWNkY3FXTFhkZy1WbFJEYlhaZmxmU05BekZnX0lNZWFHLXM5LTBhQ3VYc0JaeHo5Z3hsLV85UlhFelhtZDdia3k1S2VPNFha?oc=5",
+   "date": "2026-12-06T00:08:37Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items",
+    "pvp",
+    "business"
+   ],
+   "classes": [
+    "shaman"
+   ]
+  },
   {
    "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQk8wZzViMHdrdEYzWWhBSXdaeG9qYWNIalVUM2F2dkkxUHlsZldSSUxvV2tyanVKNXhMMVhxUHNob2dqeF9SanBrbGxUa3ZPMHZ1bHhiajc2dTdoZ3Fod1d6eVlZM1dsb3pCN0IxcDhkN0ZiSERlaXhrbERkV25tM1ZQSzRlbE5GUE1jVW54bjJaSERmQXFZT0lhdVR6Z3cxNTVoX1JIVXBzTW9JNmRjQk1Eem9GOUhlcHA4YTFHQ25pRTlsNEVjTXp4VDM?oc=5",
@@ -3715,7 +3740,7 @@
    "classes": []
   },
   {
-   "title": "WoW Forever Raids December 9: Unlock Times, Sizes and Onyxia Attunement",
+   "title": "WoW Forever Raids Open December 9: Barrow Deeps, Hyjal Summit and a 40-Player Onyxia",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXFXdWJaeVphWkRxYzh3NklkS2hzWEZsaGp1WVRsMHphZGdNdVVtSjdhZnNrWUdhNUpiN2Q1cEFoTWdsMDE2WW85Q0w2ZV9RRUtWQlctM3JxZHRxT2Z4NWlvTndKWW0zcTlfd3R3N2l6WDlacGhHcVVCbHpKS3U3Q2JFVV9HVWt3MnVuSXdlbGNOR0Fz?oc=5",
    "date": "2026-12-05T10:50:00Z",
    "who": "Shane the Gamer",
@@ -3939,6 +3964,17 @@
    ]
   },
   {
+   "title": "Waylaid Crates Explained - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12VlFvTEFUa1RDX0RuZ09Vb2l0RDlBVVpoU2x6RVFtT2NFNUJmcEFoa0VqRXVTalBJSm5va29lWGw0NkRUOF9wNEdBcmJ2TEtjQzlqdVdjSHhaeXNzbHhUY2xHcVZBOVZjWWQwRHlTYlA2RFU?oc=5",
+   "date": "2026-12-04T23:32:25Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
    "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFlvaHB0dTR1aVNCUkNsZk1GOU5NSkFoLWlOcFo3bDlCQ09zdlBGekt5WmpTTUhnQWZ5ai1WRVNod21sUWhXLThibzB5anljaE9TVXpfUS1RckxfX0lHeUtHOTltU2R1ajJiWDNnVjB1My1iV29xYnpLR3U5TmdFRFdxOEotR3ZJWFd6Mndnc0FxYTNMM1BtcGhYWHpSZw?oc=5",
    "date": "2026-12-04T23:02:16Z",
@@ -4142,43 +4178,6 @@
    "label": "press",
    "icon": "inv_misc_food_15",
    "tags": [],
-   "classes": []
-  },
-  {
-   "title": "5 Games That Need Their Own Re-Do Like World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb2NveXpCcVBjVXZZeVhnM0hnRHNaai05MTVNa3VaaHd5TkN4c1loM3JfUFQ5dW9MZTFpOTJfRDROVHN4eFFGSWJVUTNBYXZ2bmhTM0lvdGVUajRNdnlBZTlPeGdMVEZMMUdmajZrT09zbWJWajVmZi1yUkVZQzNDdy0zVDAzT2hq?oc=5",
-   "date": "2026-12-04T17:40:00Z",
-   "who": "GameTyrant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Slideshow: World of Warcraft Forever – Pirate Raid Screenshots",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWFwMUY0ajNiWmt2MDc4OUpWWnNfWl90SkhZX1RpZERpLWFmSnFuRlJBc1NpZU9vcm9Mam9YSTFENWtWcjkzZkFqZHZ3RUJKcVp0OWVQelQ5VGJGX3ZScEc4X3MxLVV3LXF2YkVRbTBvc3llcGc5dURKTnpYbjItYU5iWEdVN0FPQUFtZ2kwNjhiUXdDOXRpRjczVUpodHNjMlFybkZJVXo?oc=5",
-   "date": "2026-12-04T17:21:16Z",
-   "who": "IGN Nordic",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Blizzard Just Revealed a First Look at an Upcoming Pirate Raid for WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2FSbXlzU3ZQWDZuUjlCYkl2S2EzT2c1akhJak5vbGk4TkpYQmxoamlQWHJVQXY0ZmNMMlVuVy1EVWZXNFVUa1BHOWtkaWJYbHk5TjhFcEljcWc4QklrQl9Fb0pLaHprckRuUGUwNmNEQTg2Z3RmSTNaMF82V2JTMmFPQlFGQWl0bWNDMi11UUQ?oc=5",
-   "date": "2026-12-04T16:56:35Z",
-   "who": "IGN",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
    "classes": []
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:02:15Z",
+ "updated": "2026-12-06T10:26:42Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,6 +15,40 @@
  ],
  "stories": [
   {
+   "title": "Horde's worst enemy is gravity, not the Alliance: WoW Forever's HP scaling leads to major uptick in fall deaths",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQlZnUVd2WVFPTW5SSHBDQ1ZKbjBwTE9tU18yVVROcW1td1Z6VnZPTkxzaDd5dkJoMEVPYW82czhMaVZKZ01NbXROcERxY3BQZ0xHZnR2akdkY1NXU29FaEVsTEpDaEJNZUV5R09oeDJuTEp6eGhTLXFGbjlCRkd3eFVqbGdURHZLdnBtcU9RMHZFWVlQNUpNT1Z0aGJQQXZyWUNHSHFBeXVneWF2RGN4TVRDSHZaWW5wZEpjNVlnLURvNF8wbU5vbElxUnJxcHUtWlpsb2lmaEdKc0VkUzFPQi1WVzZCRFVJZmFHaQ?oc=5",
+   "date": "2026-12-06T05:11:14Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "TweakTown",
+   "icon": "inv_misc_spyglass_03",
+   "id": "b06148ea7a",
+   "first": "2026-12-06T05:11:14Z",
+   "last": "2026-12-06T05:11:14Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever - health and combat changes",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXZiVGpjbFhsMFQ2dzItRVdZUE9qNmpIVEstUFExaVZzdEVCRzZOUUpzSFpMSVZaQTQ2ZjJleFgwbTNvZEt3UzhJSGxnN3gxQTZBa2U0ZWs1MjMxOGdMQUZlR1FFWjRUUHFKdl9Nb19hMGF0M2RfQzJLb2RFY21rNVZ2MHRzdjNzazNsQ0k5RjVGaG9RU2xEd0FOemJvdnpUUW9hNXRVRmhmd0FacWR5ZzBiS0tfRjJfcVZEdC1B?oc=5",
+   "date": "2026-12-06T02:11:17Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "KarloBag.eu",
+   "icon": "inv_misc_spyglass_03",
+   "id": "083a887564",
+   "first": "2026-12-06T02:11:17Z",
+   "last": "2026-12-06T02:11:17Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
    "url": "https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december",
    "date": "2026-12-05T02:16:01Z",
@@ -26,8 +60,8 @@
    "first": "2026-12-05T02:16:01Z",
    "last": "2026-12-06T01:30:00Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
     "hunter"
@@ -56,8 +90,8 @@
    "first": "2026-12-06T00:08:37Z",
    "last": "2026-12-06T00:08:37Z",
    "tags": [
-    "business",
     "items",
+    "business",
     "pvp"
    ],
    "classes": [
@@ -79,9 +113,9 @@
    "first": "2026-12-04T19:35:20Z",
    "last": "2026-12-06T00:08:00Z",
    "tags": [
+    "raids",
     "hotfix",
-    "classes",
-    "raids"
+    "classes"
    ],
    "classes": [
     "hunter",
@@ -157,8 +191,8 @@
    "first": "2026-12-05T16:20:05Z",
    "last": "2026-12-05T16:20:05Z",
    "tags": [
-    "business",
     "items",
+    "business",
     "pvp"
    ],
    "classes": [
@@ -475,8 +509,8 @@
    "first": "2026-12-05T00:49:51Z",
    "last": "2026-12-05T00:49:51Z",
    "tags": [
-    "business",
-    "items"
+    "items",
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -531,8 +565,8 @@
    "first": "2026-12-05T00:04:13Z",
    "last": "2026-12-05T00:04:13Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -690,44 +724,6 @@
    "also": []
   },
   {
-   "title": "World of Warcraft: Forever’s Best Class Just Got a Massive Nerf",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMHdGcUlXWXladnFkem9tY0d1TkI4NUNzQVlHdVdSODFFYW9uRVd1T3ZRNElVM0dxbDhMdFViOEtQU2R6RTg2bHRvdzhaNmVhckhELUVmQUNoR1l2Mk9mX1pzY0prck9Pdi1ZN1JGVElZMEZaaDdXNGJTN053TkE5cHpYNnNpY3pWSjRUeTd1YWZWMjI2RFc4NnBIWk8?oc=5",
-   "date": "2026-12-04T21:10:04Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "OpenCritic",
-   "icon": "inv_misc_spyglass_03",
-   "id": "9dda4a5580",
-   "first": "2026-12-04T21:10:04Z",
-   "last": "2026-12-04T21:10:04Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever's Most Popular Races, Classes, and Specs Are Official",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wc3FDTE90d2Z1NThKNXRPeGlxc1V5amN5bWQwUV92S3VydEdwMk92aWRJblRQUmp3N3JUbDN2ODNfc0FDSGczZ01FMmxCTXJYOGxRRGRXMV9tb0VhRDJQbGlfaW1rcmM?oc=5",
-   "date": "2026-12-04T19:49:23Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "IMDb",
-   "icon": "inv_misc_spyglass_03",
-   "id": "176b2035da",
-   "first": "2026-12-04T19:49:23Z",
-   "last": "2026-12-04T19:49:23Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly",
    "url": "https://news.blizzard.com/en-us/article/24316574/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow-weekly",
    "date": "2026-12-04T18:00:00Z",
@@ -873,8 +869,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -972,9 +968,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
+    "raids",
     "classes",
-    "story",
-    "raids"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -994,8 +990,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "druid",
@@ -1133,9 +1129,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
+    "items",
     "professions",
-    "classes",
-    "items"
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -1274,8 +1270,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "economy",
-    "classes"
+    "classes",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1311,8 +1307,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1604,9 +1600,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
+    "items",
     "business",
-    "story",
-    "items"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2146,8 +2142,8 @@
    "first": "2026-11-23T01:00:37Z",
    "last": "2026-11-23T01:00:37Z",
    "tags": [
-    "economy",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2291,9 +2287,9 @@
    "first": "2026-11-20T20:51:19Z",
    "last": "2026-11-20T20:51:19Z",
    "tags": [
-    "hotfix",
+    "items",
     "raids",
-    "items"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2342,9 +2338,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
+    "items",
     "classes",
-    "story",
-    "items"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2466,8 +2462,8 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-20T00:42:07Z",
    "tags": [
-    "story",
     "items",
+    "story",
     "leveling"
    ],
    "classes": [],
@@ -2513,8 +2509,8 @@
    "first": "2026-11-19T23:20:47Z",
    "last": "2026-11-19T23:20:47Z",
    "tags": [
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2553,9 +2549,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "story",
+    "items",
     "raids",
-    "items"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2575,8 +2571,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2904,10 +2900,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
+    "items",
     "professions",
     "hotfix",
-    "classes",
-    "items"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3461,8 +3457,8 @@
    "last": "2026-11-13T18:31:00Z",
    "tags": [
     "story",
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -3632,6 +3628,28 @@
   }
  ],
  "items": [
+  {
+   "title": "Horde's worst enemy is gravity, not the Alliance: WoW Forever's HP scaling leads to major uptick in fall deaths",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQlZnUVd2WVFPTW5SSHBDQ1ZKbjBwTE9tU18yVVROcW1td1Z6VnZPTkxzaDd5dkJoMEVPYW82czhMaVZKZ01NbXROcERxY3BQZ0xHZnR2akdkY1NXU29FaEVsTEpDaEJNZUV5R09oeDJuTEp6eGhTLXFGbjlCRkd3eFVqbGdURHZLdnBtcU9RMHZFWVlQNUpNT1Z0aGJQQXZyWUNHSHFBeXVneWF2RGN4TVRDSHZaWW5wZEpjNVlnLURvNF8wbU5vbElxUnJxcHUtWlpsb2lmaEdKc0VkUzFPQi1WVzZCRFVJZmFHaQ?oc=5",
+   "date": "2026-12-06T05:11:14Z",
+   "who": "TweakTown",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever - health and combat changes",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXZiVGpjbFhsMFQ2dzItRVdZUE9qNmpIVEstUFExaVZzdEVCRzZOUUpzSFpMSVZaQTQ2ZjJleFgwbTNvZEt3UzhJSGxnN3gxQTZBa2U0ZWs1MjMxOGdMQUZlR1FFWjRUUHFKdl9Nb19hMGF0M2RfQzJLb2RFY21rNVZ2MHRzdjNzazNsQ0k5RjVGaG9RU2xEd0FOemJvdnpUUW9hNXRVRmhmd0FacWR5ZzBiS0tfRjJfcVZEdC1B?oc=5",
+   "date": "2026-12-06T02:11:17Z",
+   "who": "KarloBag.eu",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
   {
    "title": "WoW Forever Hunter Nerf Lands Right Before Raid Day",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd1g5dUgzM0RXWGQ3TkFvWmlNQ1RqejBfcnA3aVBHOWhIRHRMZ2t2N1FmUXVheTBVaUlBdXliZHNmNk04WHhmX3A5eWxYRkF6d2ZNY2pSUTJYWmFfUUNMdUd6TG1XaUtaQ1phcDZyUHBWSXRDUi1weHoxdUZ1VnVtTWVXenVMZzMtbFhUZlVWSUxCVk0?oc=5",
@@ -4052,19 +4070,6 @@
    "classes": []
   },
   {
-   "title": "World of Warcraft: Forever’s Best Class Just Got a Massive Nerf",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMHdGcUlXWXladnFkem9tY0d1TkI4NUNzQVlHdVdSODFFYW9uRVd1T3ZRNElVM0dxbDhMdFViOEtQU2R6RTg2bHRvdzhaNmVhckhELUVmQUNoR1l2Mk9mX1pzY0prck9Pdi1ZN1JGVElZMEZaaDdXNGJTN053TkE5cHpYNnNpY3pWSjRUeTd1YWZWMjI2RFc4NnBIWk8?oc=5",
-   "date": "2026-12-04T21:10:04Z",
-   "who": "OpenCritic",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": []
-  },
-  {
    "title": "Hunter Nerfs, Rogue Buffs: WoW Forever Class Tuning for December 4 & 7",
    "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/",
    "date": "2026-12-04T19:59:09Z",
@@ -4083,19 +4088,6 @@
     "rogue",
     "druid"
    ]
-  },
-  {
-   "title": "World of Warcraft: Forever's Most Popular Races, Classes, and Specs Are Official",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wc3FDTE90d2Z1NThKNXRPeGlxc1V5amN5bWQwUV92S3VydEdwMk92aWRJblRQUmp3N3JUbDN2ODNfc0FDSGczZ01FMmxCTXJYOGxRRGRXMV9tb0VhRDJQbGlfaW1rcmM?oc=5",
-   "date": "2026-12-04T19:49:23Z",
-   "who": "IMDb",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": []
   },
   {
    "title": "Rogue Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",

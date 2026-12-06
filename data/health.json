@@ -24,8 +24,8 @@
   "lastOk": "2026-12-06"
  },
  "Google News": {
-  "error": "HTTP Error 429: Too Many Requests",
-  "fails": 1,
+  "error": null,
+  "fails": 0,
   "lastItems": "2026-12-06",
   "lastOk": "2026-12-06"
  },
@@ -67,7 +67,7 @@
  },
  "r/wowforever": {
   "error": "HTTP Error 404: Not Found",
-  "fails": 99,
+  "fails": 100,
   "lastItems": "2026-11-17",
   "lastOk": "2026-11-17"
  }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:26:42Z",
+ "updated": "2026-12-06T19:18:33Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,25 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "World of Warcraft: Forever Officially Adds a New Secret Class Archetype",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YQUhPRUpVbVVzeU03SHVIcV9fU3AwdGViTDJhVnJNZDFxVF92c3JBVWptajJ1Ykd1OWg3cnE2cVNndVVjdnJObkV3Z25ueTB3ZGZvQzBOVGFSSTYzeU51Nw?oc=5",
+   "date": "2026-12-06T15:51:40Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "IMDb",
+   "icon": "inv_misc_spyglass_03",
+   "id": "2b4bc702ea",
+   "first": "2026-12-06T15:51:40Z",
+   "last": "2026-12-06T15:51:40Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Horde's worst enemy is gravity, not the Alliance: WoW Forever's HP scaling leads to major uptick in fall deaths",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQlZnUVd2WVFPTW5SSHBDQ1ZKbjBwTE9tU18yVVROcW1td1Z6VnZPTkxzaDd5dkJoMEVPYW82czhMaVZKZ01NbXROcERxY3BQZ0xHZnR2akdkY1NXU29FaEVsTEpDaEJNZUV5R09oeDJuTEp6eGhTLXFGbjlCRkd3eFVqbGdURHZLdnBtcU9RMHZFWVlQNUpNT1Z0aGJQQXZyWUNHSHFBeXVneWF2RGN4TVRDSHZaWW5wZEpjNVlnLURvNF8wbU5vbElxUnJxcHUtWlpsb2lmaEdKc0VkUzFPQi1WVzZCRFVJZmFHaQ?oc=5",
@@ -60,8 +79,8 @@
    "first": "2026-12-05T02:16:01Z",
    "last": "2026-12-06T01:30:00Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [
     "hunter"
@@ -90,9 +109,9 @@
    "first": "2026-12-06T00:08:37Z",
    "last": "2026-12-06T00:08:37Z",
    "tags": [
-    "items",
     "business",
-    "pvp"
+    "pvp",
+    "items"
    ],
    "classes": [
     "shaman"
@@ -113,9 +132,9 @@
    "first": "2026-12-04T19:35:20Z",
    "last": "2026-12-06T00:08:00Z",
    "tags": [
-    "raids",
+    "classes",
     "hotfix",
-    "classes"
+    "raids"
    ],
    "classes": [
     "hunter",
@@ -191,9 +210,9 @@
    "first": "2026-12-05T16:20:05Z",
    "last": "2026-12-05T16:20:05Z",
    "tags": [
-    "items",
     "business",
-    "pvp"
+    "pvp",
+    "items"
    ],
    "classes": [
     "mage"
@@ -419,25 +438,6 @@
    ]
   },
   {
-   "title": "Blizzard dates WoW: Forever’s first raids for December 9",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JS0F5VGxNWjFsN25UcC1pQ0k4eEhSbVJKOTRFcHRvMHJXZzZXUUYzTk9hc3JYLVdwb0tYLVpNaDY3c1FZbEFV?oc=5",
-   "date": "2026-12-05T02:36:05Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Digg",
-   "icon": "inv_misc_spyglass_03",
-   "id": "f292b29dc4",
-   "first": "2026-12-05T02:36:05Z",
-   "last": "2026-12-05T02:36:05Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Blizzard Fixed Game Time Purchasing Issue",
    "url": "https://www.wowhead.com/news=384109/blizzard-fixed-game-time-purchasing-issue",
    "date": "2026-12-05T02:07:51Z",
@@ -509,8 +509,8 @@
    "first": "2026-12-05T00:49:51Z",
    "last": "2026-12-05T00:49:51Z",
    "tags": [
-    "items",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -565,8 +565,8 @@
    "first": "2026-12-05T00:04:13Z",
    "last": "2026-12-05T00:04:13Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -968,8 +968,8 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "raids",
     "classes",
+    "raids",
     "story"
    ],
    "classes": [],
@@ -1129,9 +1129,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
-    "items",
     "professions",
-    "classes"
+    "classes",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1270,8 +1270,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "classes",
-    "economy"
+    "economy",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1307,8 +1307,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1492,8 +1492,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "professions",
-    "economy"
+    "economy",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1600,9 +1600,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "items",
     "business",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1662,9 +1662,9 @@
     "hotfix"
    ],
    "classes": [
-    "druid",
     "warlock",
-    "mage"
+    "mage",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -1933,9 +1933,9 @@
    "first": "2026-11-24T02:10:52Z",
    "last": "2026-11-24T02:10:52Z",
    "tags": [
-    "professions",
     "hotfix",
-    "classes"
+    "classes",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1976,8 +1976,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "professions",
-    "classes"
+    "classes",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2142,8 +2142,8 @@
    "first": "2026-11-23T01:00:37Z",
    "last": "2026-11-23T01:00:37Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2287,9 +2287,9 @@
    "first": "2026-11-20T20:51:19Z",
    "last": "2026-11-20T20:51:19Z",
    "tags": [
-    "items",
+    "hotfix",
     "raids",
-    "hotfix"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2338,9 +2338,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "items",
+    "story",
     "classes",
-    "story"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2462,8 +2462,8 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-20T00:42:07Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "leveling"
    ],
    "classes": [],
@@ -2549,9 +2549,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "items",
+    "story",
     "raids",
-    "story"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2571,8 +2571,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2900,10 +2900,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "items",
-    "professions",
     "hotfix",
-    "classes"
+    "professions",
+    "classes",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3363,8 +3363,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3457,8 +3457,8 @@
    "last": "2026-11-13T18:31:00Z",
    "tags": [
     "story",
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -3628,6 +3628,19 @@
   }
  ],
  "items": [
+  {
+   "title": "World of Warcraft: Forever Officially Adds a New Secret Class Archetype",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YQUhPRUpVbVVzeU03SHVIcV9fU3AwdGViTDJhVnJNZDFxVF92c3JBVWptajJ1Ykd1OWg3cnE2cVNndVVjdnJObkV3Z25ueTB3ZGZvQzBOVGFSSTYzeU51Nw?oc=5",
+   "date": "2026-12-06T15:51:40Z",
+   "who": "IMDb",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": []
+  },
   {
    "title": "Horde's worst enemy is gravity, not the Alliance: WoW Forever's HP scaling leads to major uptick in fall deaths",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQlZnUVd2WVFPTW5SSHBDQ1ZKbjBwTE9tU18yVVROcW1td1Z6VnZPTkxzaDd5dkJoMEVPYW82czhMaVZKZ01NbXROcERxY3BQZ0xHZnR2akdkY1NXU29FaEVsTEpDaEJNZUV5R09oeDJuTEp6eGhTLXFGbjlCRkd3eFVqbGdURHZLdnBtcU9RMHZFWVlQNUpNT1Z0aGJQQXZyWUNHSHFBeXVneWF2RGN4TVRDSHZaWW5wZEpjNVlnLURvNF8wbU5vbElxUnJxcHUtWlpsb2lmaEdKc0VkUzFPQi1WVzZCRFVJZmFHaQ?oc=5",
@@ -3854,19 +3867,6 @@
    "tags": [
     "leveling",
     "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Blizzard dates WoW: Forever’s first raids for December 9",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JS0F5VGxNWjFsN25UcC1pQ0k4eEhSbVJKOTRFcHRvMHJXZzZXUUYzTk9hc3JYLVdwb0tYLVpNaDY3c1FZbEFV?oc=5",
-   "date": "2026-12-05T02:36:05Z",
-   "who": "Digg",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
    ],
    "classes": []
   },

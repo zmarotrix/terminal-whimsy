@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:43:20Z",
+ "updated": "2026-12-06T05:02:15Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,36 +15,26 @@
  ],
  "stories": [
   {
-   "title": "Hunter Nerfed in WoW: Forever Hotfixes",
-   "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
-   "date": "2026-12-04T19:35:20Z",
+   "title": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
+   "url": "https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december",
+   "date": "2026-12-05T02:16:01Z",
    "label": "press",
    "source": "Wowhead",
-   "summary": "With new hotfixes on live servers, Hunters have been nerfed! Continue reading »",
+   "summary": "Blizzard has posted hotfixes for today, which includes the Hunter nerfs from earlier and a small change to Blackmaw Hold. Continue reading »",
    "icon": "inv_misc_book_09",
-   "id": "08c385a88b",
-   "first": "2026-12-04T19:35:20Z",
+   "id": "9a38ce0b2e",
+   "first": "2026-12-05T02:16:01Z",
    "last": "2026-12-06T01:30:00Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "raids"
    ],
    "classes": [
-    "hunter",
-    "rogue",
-    "druid"
+    "hunter"
    ],
-   "n": 3,
+   "n": 2,
    "official": false,
    "also": [
-    {
-     "title": "Hunter Nerfs, Rogue Buffs: WoW Forever Class Tuning for December 4 & 7",
-     "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-04T19:59:09Z"
-    },
     {
      "title": "WoW Forever Hunter Nerf Lands Right Before Raid Day",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd1g5dUgzM0RXWGQ3TkFvWmlNQ1RqejBfcnA3aVBHOWhIRHRMZ2t2N1FmUXVheTBVaUlBdXliZHNmNk04WHhmX3A5eWxYRkF6d2ZNY2pSUTJYWmFfUUNMdUd6TG1XaUtaQ1phcDZyUHBWSXRDUi1weHoxdUZ1VnVtTWVXenVMZzMtbFhUZlVWSUxCVk0?oc=5",
@@ -66,8 +56,8 @@
    "first": "2026-12-06T00:08:37Z",
    "last": "2026-12-06T00:08:37Z",
    "tags": [
-    "items",
     "business",
+    "items",
     "pvp"
    ],
    "classes": [
@@ -76,6 +66,46 @@
    "n": 1,
    "official": false,
    "also": []
+  },
+  {
+   "title": "Hunter Nerfed in WoW: Forever Hotfixes",
+   "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
+   "date": "2026-12-04T19:35:20Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "With new hotfixes on live servers, Hunters have been nerfed! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "08c385a88b",
+   "first": "2026-12-04T19:35:20Z",
+   "last": "2026-12-06T00:08:00Z",
+   "tags": [
+    "hotfix",
+    "classes",
+    "raids"
+   ],
+   "classes": [
+    "hunter",
+    "druid",
+    "rogue"
+   ],
+   "n": 3,
+   "official": false,
+   "also": [
+    {
+     "title": "Hunter Nerfs, Rogue Buffs: WoW Forever Class Tuning for December 4 & 7",
+     "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-04T19:59:09Z"
+    },
+    {
+     "title": "WoW: Forever Raids Open Next Week After A Hunter Nerf, Class Tuning And A Locked Door In Barrow Deeps",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZnZQVXRtVVdfVEV5WVVtSGVfZHVyVTRFckIxSDFhanhDelo1RUlvZmg4SVhqaEFQZ2tXM0hmWlByR1VEMXBHMUpBZWZuVDhMeWpWSVNtQmVjUFZfc19KeUNuWDF6X1E4S3ZIYVh4NkJtVG54emUwZUl2eXZFVnBOaWRwMlhLUWpGQWQ3WXBHMTBBeEZMU3Vjb2lRdjY0bmdpTi1XaUJVTXl3QjlFQWUxUVVRV01pOGQxemN0NlRYTDNOdnhzOGNxUTk3UXhJZEVSaF90bnF6RFhCZw?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-06T00:08:00Z"
+    }
+   ]
   },
   {
    "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
@@ -127,8 +157,8 @@
    "first": "2026-12-05T16:20:05Z",
    "last": "2026-12-05T16:20:05Z",
    "tags": [
-    "items",
     "business",
+    "items",
     "pvp"
    ],
    "classes": [
@@ -374,27 +404,6 @@
    "also": []
   },
   {
-   "title": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
-   "url": "https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december",
-   "date": "2026-12-05T02:16:01Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Blizzard has posted hotfixes for today, which includes the Hunter nerfs from earlier and a small change to Blackmaw Hold. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "9a38ce0b2e",
-   "first": "2026-12-05T02:16:01Z",
-   "last": "2026-12-05T02:16:01Z",
-   "tags": [
-    "hotfix"
-   ],
-   "classes": [
-    "hunter"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Blizzard Fixed Game Time Purchasing Issue",
    "url": "https://www.wowhead.com/news=384109/blizzard-fixed-game-time-purchasing-issue",
    "date": "2026-12-05T02:07:51Z",
@@ -434,6 +443,27 @@
    "also": []
   },
   {
+   "title": "Retribution Paladin Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRTVJ0ajk1TXA1WEVBbE1tNjFweHQtMEg2bjVESjZMb1FhMUJPNVdyYW5IZjRhU1hBMHM0RmZ4aVpFZGx0RUJ0WWxSUmtBSXNBdms5bExRYnBzYk02UGtTOTRjQzVQMk56eHZWUFlXS2d4SFY5a3c?oc=5",
+   "date": "2026-12-05T01:51:07Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "ebfb657fbd",
+   "first": "2026-12-05T01:51:07Z",
+   "last": "2026-12-05T01:51:07Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "paladin"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "World of Warcraft: Forever Players Can Officially Get Two Huge Gear Upgrades For Free",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NWi1LRXBfTFEydXcwdTN0UHJhM0x1UWN0UHBvcjFHWFdhWlRaaXR2MGhUVXZ6UWdPektDVE04dG5hMDU5b3FBN2twLU43SWFaajg3bHNzc1o2T0NoOUpHeVg0Y0dnWEk?oc=5",
    "date": "2026-12-05T00:49:51Z",
@@ -445,8 +475,8 @@
    "first": "2026-12-05T00:49:51Z",
    "last": "2026-12-05T00:49:51Z",
    "tags": [
-    "items",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -501,8 +531,8 @@
    "first": "2026-12-05T00:04:13Z",
    "last": "2026-12-05T00:04:13Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -544,23 +574,6 @@
    "classes": [
     "warrior"
    ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Waylaid Crates Explained - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12VlFvTEFUa1RDX0RuZ09Vb2l0RDlBVVpoU2x6RVFtT2NFNUJmcEFoa0VqRXVTalBJSm5va29lWGw0NkRUOF9wNEdBcmJ2TEtjQzlqdVdjSHhaeXNzbHhUY2xHcVZBOVZjWWQwRHlTYlA2RFU?oc=5",
-   "date": "2026-12-04T23:32:25Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "178b7a1ef3",
-   "first": "2026-12-04T23:32:25Z",
-   "last": "2026-12-04T23:32:25Z",
-   "tags": [],
-   "classes": [],
    "n": 1,
    "official": false,
    "also": []
@@ -708,25 +721,6 @@
    "last": "2026-12-04T19:49:23Z",
    "tags": [
     "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW Forever prepares to open up its endgame next week with three challenging raids",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemlVZlhITXRwaWtlb0dBWldtQjk5NkRUR05zbjZCaEVDWVI1dV9scGpTVXFXSE5GM2JfaGF5ZFpvcmlSQkE4TWVvTEFZTXV5RXNKTU05TDRYSGJUeEJOWWllNGdFYnBKSEEtTFhIWXplX3hPVHYzc3FRREVOeUZJOEZXMkliOGk0UEhQeTZvSTUyM2JObDZ3T3NpbzNDdzNyQnNqSU1YN0RDdDN6NW1tc1JxREI3ZmNCWmc?oc=5",
-   "date": "2026-12-04T19:00:03Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Massively Overpowered",
-   "icon": "inv_misc_spyglass_03",
-   "id": "92db844cec",
-   "first": "2026-12-04T19:00:03Z",
-   "last": "2026-12-04T19:00:03Z",
-   "tags": [
-    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -978,9 +972,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
+    "classes",
     "story",
-    "raids",
-    "classes"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1004,8 +998,8 @@
     "raids"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -1140,8 +1134,8 @@
    "tags": [
     "hotfix",
     "professions",
-    "items",
-    "classes"
+    "classes",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1317,8 +1311,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1502,8 +1496,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "economy",
-    "professions"
+    "professions",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1610,9 +1604,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "items",
+    "business",
     "story",
-    "business"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1673,8 +1667,8 @@
    ],
    "classes": [
     "druid",
-    "mage",
-    "warlock"
+    "warlock",
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -1943,8 +1937,8 @@
    "first": "2026-11-24T02:10:52Z",
    "last": "2026-11-24T02:10:52Z",
    "tags": [
-    "hotfix",
     "professions",
+    "hotfix",
     "classes"
    ],
    "classes": [],
@@ -2152,8 +2146,8 @@
    "first": "2026-11-23T01:00:37Z",
    "last": "2026-11-23T01:00:37Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2229,9 +2223,9 @@
    "first": "2026-11-21T19:26:27Z",
    "last": "2026-11-21T19:26:27Z",
    "tags": [
+    "leveling",
     "hotfix",
-    "economy",
-    "leveling"
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2298,8 +2292,8 @@
    "last": "2026-11-20T20:51:19Z",
    "tags": [
     "hotfix",
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2348,9 +2342,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "items",
+    "classes",
     "story",
-    "classes"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2472,8 +2466,8 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-20T00:42:07Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "leveling"
    ],
    "classes": [],
@@ -2519,8 +2513,8 @@
    "first": "2026-11-19T23:20:47Z",
    "last": "2026-11-19T23:20:47Z",
    "tags": [
-    "pvp",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -2559,9 +2553,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "items",
     "story",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2581,8 +2575,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2621,8 +2615,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "story",
-    "classes"
+    "classes",
+    "story"
    ],
    "classes": [],
    "n": 3,
@@ -2910,10 +2904,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "hotfix",
     "professions",
-    "items",
-    "classes"
+    "hotfix",
+    "classes",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3373,8 +3367,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3467,8 +3461,8 @@
    "last": "2026-11-13T18:31:00Z",
    "tags": [
     "story",
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -3620,8 +3614,8 @@
    "first": "2026-11-10T21:56:33.192000Z",
    "last": "2026-11-10T21:56:33Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 2,
@@ -3668,6 +3662,22 @@
    ],
    "classes": [
     "shaman"
+   ]
+  },
+  {
+   "title": "WoW: Forever Raids Open Next Week After A Hunter Nerf, Class Tuning And A Locked Door In Barrow Deeps",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZnZQVXRtVVdfVEV5WVVtSGVfZHVyVTRFckIxSDFhanhDelo1RUlvZmg4SVhqaEFQZ2tXM0hmWlByR1VEMXBHMUpBZWZuVDhMeWpWSVNtQmVjUFZfc19KeUNuWDF6X1E4S3ZIYVh4NkJtVG54emUwZUl2eXZFVnBOaWRwMlhLUWpGQWQ3WXBHMTBBeEZMU3Vjb2lRdjY0bmdpTi1XaUJVTXl3QjlFQWUxUVVRV01pOGQxemN0NlRYTDNOdnhzOGNxUTk3UXhJZEVSaF90bnF6RFhCZw?oc=5",
+   "date": "2026-12-06T00:08:00Z",
+   "who": "GameFragger.com",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids",
+    "classes"
+   ],
+   "classes": [
+    "hunter"
    ]
   },
   {
@@ -3885,6 +3895,21 @@
    "classes": []
   },
   {
+   "title": "Retribution Paladin Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRTVJ0ajk1TXA1WEVBbE1tNjFweHQtMEg2bjVESjZMb1FhMUJPNVdyYW5IZjRhU1hBMHM0RmZ4aVpFZGx0RUJ0WWxSUmtBSXNBdms5bExRYnBzYk02UGtTOTRjQzVQMk56eHZWUFlXS2d4SFY5a3c?oc=5",
+   "date": "2026-12-05T01:51:07Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "paladin"
+   ]
+  },
+  {
    "title": "World of Warcraft: Forever Players Can Officially Get Two Huge Gear Upgrades For Free",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NWi1LRXBfTFEydXcwdTN0UHJhM0x1UWN0UHBvcjFHWFdhWlRaaXR2MGhUVXZ6UWdPektDVE04dG5hMDU5b3FBN2twLU43SWFaajg3bHNzc1o2T0NoOUpHeVg0Y0dnWEk?oc=5",
    "date": "2026-12-05T00:49:51Z",
@@ -3962,17 +3987,6 @@
    "classes": [
     "warrior"
    ]
-  },
-  {
-   "title": "Waylaid Crates Explained - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12VlFvTEFUa1RDX0RuZ09Vb2l0RDlBVVpoU2x6RVFtT2NFNUJmcEFoa0VqRXVTalBJSm5va29lWGw0NkRUOF9wNEdBcmJ2TEtjQzlqdVdjSHhaeXNzbHhUY2xHcVZBOVZjWWQwRHlTYlA2RFU?oc=5",
-   "date": "2026-12-04T23:32:25Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
   },
   {
    "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
@@ -4128,19 +4142,6 @@
    "classes": [
     "hunter"
    ]
-  },
-  {
-   "title": "WoW Forever prepares to open up its endgame next week with three challenging raids",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemlVZlhITXRwaWtlb0dBWldtQjk5NkRUR05zbjZCaEVDWVI1dV9scGpTVXFXSE5GM2JfaGF5ZFpvcmlSQkE4TWVvTEFZTXV5RXNKTU05TDRYSGJUeEJOWWllNGdFYnBKSEEtTFhIWXplX3hPVHYzc3FRREVOeUZJOEZXMkliOGk0UEhQeTZvSTUyM2JObDZ3T3NpbzNDdzNyQnNqSU1YN0RDdDN6NW1tc1JxREI3ZmNCWmc?oc=5",
-   "date": "2026-12-04T19:00:03Z",
-   "who": "Massively Overpowered",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
   },
   {
    "title": "WoW Weekly: Patch 12.1.7 Echoes of the Worldcore, Talebound, WoW: Forever Podcast",

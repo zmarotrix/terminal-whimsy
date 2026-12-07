@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:02:30Z",
+ "updated": "2026-12-07T11:38:10Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,26 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Good morning, friends! Hope you had a good weekend!😊 It’s going to be an exciting week in Azeroth with WoW Forever raids arriving! Who’s…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n436ntyob22a",
+   "date": "2026-12-07T11:01:59.244000Z",
+   "label": "social",
+   "source": "BlizzardCS on Bluesky",
+   "summary": "Good morning, friends! Hope you had a good weekend!😊 It’s going to be an exciting week in Azeroth with WoW Forever raids arriving! Who’s getting their guild together? We’re around if you’ve got any support questions",
+   "who": "@support.blizzard.com",
+   "icon": "spell_holy_heal",
+   "id": "db75f5b18b",
+   "first": "2026-12-07T11:01:59.244000Z",
+   "last": "2026-12-07T11:01:59.244000Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Balance Druid Guide - Talents, Rotations, Races & More",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoZFo1M3E4UVRZZ1NwWjZvNVFaSVFuOTZteDNfXzVJR2gzRUZGT0J0Z0JUZGpFX01yQl9ocHUzMFp3TFI5emdTeXFaWHVMNThfUVk3SjhQbkh5bHcyV2FQOXV4WVNWZnhyTEt2dnN3?oc=5",
@@ -121,8 +141,8 @@
    "first": "2026-12-06T03:40:40Z",
    "last": "2026-12-06T03:40:40Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -160,8 +180,8 @@
    "first": "2026-12-04T19:35:20Z",
    "last": "2026-12-06T01:30:00Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [
     "hunter"
@@ -190,9 +210,9 @@
    "first": "2026-12-06T00:08:37Z",
    "last": "2026-12-06T00:08:37Z",
    "tags": [
-    "pvp",
     "business",
-    "items"
+    "items",
+    "pvp"
    ],
    "classes": [
     "shaman"
@@ -213,13 +233,13 @@
    "first": "2026-12-04T19:39:58Z",
    "last": "2026-12-06T00:08:00Z",
    "tags": [
-    "raids",
     "classes",
+    "raids",
     "hotfix"
    ],
    "classes": [
-    "hunter",
     "rogue",
+    "hunter",
     "druid"
    ],
    "n": 3,
@@ -240,6 +260,29 @@
      "date": "2026-12-06T00:08:00Z"
     }
    ]
+  },
+  {
+   "title": "Paladin PvP Gear: Items, Costs and Upgrades - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBldWJyZEhIS0t3NXlhUm11SC0wb1JoRTdMS0lrZ2RoVWNyODB0Z2J2ck9LemppeTA5VHVxc3Y0a2hYNlAxZlBtX2ZpMGN0MElOVGVDMm5wZ2RnLS14RmZGVzk0bmY4bHNua2c?oc=5",
+   "date": "2026-12-05T20:13:06Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "7a77a9b06e",
+   "first": "2026-12-05T20:13:06Z",
+   "last": "2026-12-05T20:13:06Z",
+   "tags": [
+    "business",
+    "items",
+    "pvp"
+   ],
+   "classes": [
+    "paladin"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
   },
   {
    "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
@@ -291,9 +334,9 @@
    "first": "2026-12-05T16:20:05Z",
    "last": "2026-12-05T16:20:05Z",
    "tags": [
-    "pvp",
     "business",
-    "items"
+    "items",
+    "pvp"
    ],
    "classes": [
     "mage"
@@ -416,6 +459,27 @@
    "also": []
   },
   {
+   "title": "Shadow Priest Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5d0Y0N1BDczJKdzdHYWR3MDBXeEU4eWxnOXhsektVYUpsN19EV3JDQVEyeEwtendBeHVJX2hYYktPMUgxdWZhTURENDBBamVLYzI3X0VqUFp1TjhxSGVLWEV3V0lUNTlRRHRHNjNB?oc=5",
+   "date": "2026-12-05T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "9cc67a9d36",
+   "first": "2026-12-05T08:00:00Z",
+   "last": "2026-12-05T08:00:00Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "priest"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Blizzard Raises WoW Forever Health and Enemy Damage",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mZ0x6QnMwRVM1TlpVSHZwSU1ublpEeUtpeTB1UlVDT1NMaGx1a0QxY1VKck1ZczdYSGdQZEY0alpNeG1IN2ZIb2hUdmNldlUzN3JIMU82aVNHMldaaU92blFR?oc=5",
    "date": "2026-12-05T07:42:07Z",
@@ -502,8 +566,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -667,8 +731,8 @@
    "first": "2026-12-05T00:04:13Z",
    "last": "2026-12-05T00:04:13Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -691,56 +755,6 @@
    "n": 1,
    "official": false,
    "also": []
-  },
-  {
-   "title": "Warrior Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9meDdFWlE1NW1BdWZaTGpMZ25RdjhmMFlOdWtYZFRpTGhtTG0yRWk0ejdGbTFNX3JWUmdPdkwyWVJqRE9iVHJNMUNwbG92ZUZ3WGExeUI5cVJGdFZwcWJ5dmpMNW1MVERCdUNTQnZ0ZnpOQQ?oc=5",
-   "date": "2026-12-04T23:34:05Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "59e25fb230",
-   "first": "2026-12-04T23:34:05Z",
-   "last": "2026-12-04T23:34:05Z",
-   "tags": [
-    "leveling",
-    "classes"
-   ],
-   "classes": [
-    "warrior"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "New Pirate-Themed 10-Player Raid Teased in Forever Podcast",
-   "url": "https://www.wowhead.com/news=384074/new-pirate-themed-10-player-raid-teased-in-forever-podcast",
-   "date": "2026-12-03T18:55:41Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "In the latest WoW: Forever Podcast, developers have teased a new 10 Player Pirate-themed raid coming in the future! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "187e26f16a",
-   "first": "2026-12-03T18:55:41Z",
-   "last": "2026-12-04T23:02:16Z",
-   "tags": [
-    "raids",
-    "story"
-   ],
-   "classes": [],
-   "n": 2,
-   "official": false,
-   "also": [
-    {
-     "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFlvaHB0dTR1aVNCUkNsZk1GOU5NSkFoLWlOcFo3bDlCQ09zdlBGekt5WmpTTUhnQWZ5ai1WRVNod21sUWhXLThibzB5anljaE9TVXpfUS1RckxfX0lHeUtHOTltU2R1ajJiWDNnVjB1My1iV29xYnpLR3U5TmdFRFdxOEotR3ZJWFd6Mndnc0FxYTNMM1BtcGhYWHpSZw?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-04T23:02:16Z"
-    }
-   ]
   },
   {
    "title": "[#WoWForever] We're aware that some players are having difficulty making purchases in our online or in-game shops.",
@@ -836,8 +850,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -883,8 +897,8 @@
    "first": "2026-12-04T00:10:01Z",
    "last": "2026-12-04T00:10:01Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -905,8 +919,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -972,6 +986,26 @@
    ]
   },
   {
+   "title": "New Pirate-Themed 10-Player Raid Teased in Forever Podcast",
+   "url": "https://www.wowhead.com/news=384074/new-pirate-themed-10-player-raid-teased-in-forever-podcast",
+   "date": "2026-12-03T18:55:41Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "In the latest WoW: Forever Podcast, developers have teased a new 10 Player Pirate-themed raid coming in the future! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "187e26f16a",
+   "first": "2026-12-03T18:55:41Z",
+   "last": "2026-12-03T18:55:41Z",
+   "tags": [
+    "raids",
+    "story"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Reputation Gated Bosses Won’t Be Accessible Week 1 of WoW Forever Raids",
    "url": "https://www.warcrafttavern.com/forever/news/reputation-gated-bosses-wont-be-accessible-week-1-of-wow-forever-raids/",
    "date": "2026-12-03T18:50:51Z",
@@ -1004,9 +1038,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
+    "classes",
     "raids",
-    "classes"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1026,8 +1060,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "druid",
@@ -1165,9 +1199,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
+    "classes",
     "items",
-    "professions",
-    "classes"
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -1306,8 +1340,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "economy",
-    "classes"
+    "classes",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1457,8 +1491,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -1479,8 +1513,8 @@
    "first": "2026-11-25T23:24:22Z",
    "last": "2026-11-25T23:24:22Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1636,9 +1670,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "story",
     "business",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1698,8 +1732,8 @@
     "hotfix"
    ],
    "classes": [
-    "mage",
     "warlock",
+    "mage",
     "druid"
    ],
    "n": 1,
@@ -1941,8 +1975,8 @@
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "items",
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1969,9 +2003,9 @@
    "first": "2026-11-24T02:10:52Z",
    "last": "2026-11-24T02:10:52Z",
    "tags": [
+    "classes",
     "professions",
-    "hotfix",
-    "classes"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2012,8 +2046,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "professions",
-    "classes"
+    "classes",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2127,8 +2161,8 @@
    "last": "2026-11-23T16:26:25.715000Z",
    "tags": [
     "items",
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [
     "rogue"
@@ -2178,8 +2212,8 @@
    "first": "2026-11-23T01:00:37Z",
    "last": "2026-11-23T01:00:37Z",
    "tags": [
-    "economy",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2256,8 +2290,8 @@
    "last": "2026-11-21T19:26:27Z",
    "tags": [
     "leveling",
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2324,8 +2358,8 @@
    "last": "2026-11-20T20:51:19Z",
    "tags": [
     "items",
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2374,9 +2408,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "story",
+    "classes",
     "items",
-    "classes"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2498,8 +2532,8 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-20T00:42:07Z",
    "tags": [
-    "story",
     "items",
+    "story",
     "leveling"
    ],
    "classes": [],
@@ -2545,8 +2579,8 @@
    "first": "2026-11-19T23:20:47Z",
    "last": "2026-11-19T23:20:47Z",
    "tags": [
-    "pvp",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -2566,9 +2600,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "story",
+    "items",
     "raids",
-    "items"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2588,8 +2622,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2628,8 +2662,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "story",
-    "classes"
+    "classes",
+    "story"
    ],
    "classes": [],
    "n": 3,
@@ -2759,8 +2793,8 @@
    "first": "2026-11-17T19:05:15Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2917,10 +2951,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
+    "classes",
     "items",
-    "professions",
     "hotfix",
-    "classes"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3615,36 +3649,41 @@
    "also": []
   },
   {
-   "title": "Blizzard replied in “No gold from quests at lvl 60? Seriously?”",
-   "url": "https://eu.forums.blizzard.com/en/wow/t/no-gold-from-quests-at-lvl-60-seriously/640380/93",
-   "date": "2026-11-10T21:56:33.192000Z",
+   "title": "No gold from quests at lvl 60? Seriously?",
+   "url": "https://www.wowhead.com/forever/blue-tracker/topic/eu/640380",
+   "date": "2026-11-10T21:56:33Z",
    "label": "official",
-   "source": "Blizzard forums (EU)",
-   "summary": "When we evaluated the economy going into WoW: Forever, we made a conscious choice to disable the XP-to-Gold conversion for quests completed at maximum level. This change was originally introduced in 2006 in the weeks leading up the original Burning Crusade…",
-   "who": "Kaivax (Community Manager)",
+   "source": "Wowhead Blue Tracker",
+   "summary": "Tolbrim: When we evaluated the economy going into WoW: Forever, we made a conscious choice to disable the XP-to-Gold conversion for quests completed at maximum level. This change was originally introduced... By Kaivax on 2026/11/10 at 3:56 PM",
    "icon": "inv_scroll_03",
-   "id": "27610c7125",
-   "first": "2026-11-10T21:56:33.192000Z",
+   "id": "04f04b63ed",
+   "first": "2026-11-10T21:56:33Z",
    "last": "2026-11-10T21:56:33Z",
    "tags": [
     "leveling",
     "economy"
    ],
    "classes": [],
-   "n": 2,
+   "n": 1,
    "official": true,
-   "also": [
-    {
-     "title": "No gold from quests at lvl 60? Seriously?",
-     "url": "https://www.wowhead.com/forever/blue-tracker/topic/eu/640380",
-     "source": "Wowhead Blue Tracker",
-     "label": "official",
-     "date": "2026-11-10T21:56:33Z"
-    }
-   ]
+   "also": []
   }
  ],
  "items": [
+  {
+   "title": "Good morning, friends! Hope you had a good weekend!😊 It’s going to be an exciting week in Azeroth with WoW Forever raids arriving! Who’s…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n436ntyob22a",
+   "date": "2026-12-07T11:01:59.244000Z",
+   "summary": "Good morning, friends! Hope you had a good weekend!😊 It’s going to be an exciting week in Azeroth with WoW Forever raids arriving! Who’s getting their guild together? We’re around if you’ve got any support questions",
+   "who": "@support.blizzard.com",
+   "source": "BlizzardCS on Bluesky",
+   "label": "social",
+   "icon": "spell_holy_heal",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
   {
    "title": "Balance Druid Guide - Talents, Rotations, Races & More",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoZFo1M3E4UVRZZ1NwWjZvNVFaSVFuOTZteDNfXzVJR2gzRUZGT0J0Z0JUZGpFX01yQl9ocHUzMFp3TFI5emdTeXFaWHVMNThfUVk3SjhQbkh5bHcyV2FQOXV4WVNWZnhyTEt2dnN3?oc=5",
@@ -3786,6 +3825,23 @@
    ]
   },
   {
+   "title": "Paladin PvP Gear: Items, Costs and Upgrades - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBldWJyZEhIS0t3NXlhUm11SC0wb1JoRTdMS0lrZ2RoVWNyODB0Z2J2ck9LemppeTA5VHVxc3Y0a2hYNlAxZlBtX2ZpMGN0MElOVGVDMm5wZ2RnLS14RmZGVzk0bmY4bHNua2c?oc=5",
+   "date": "2026-12-05T20:13:06Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items",
+    "pvp",
+    "business"
+   ],
+   "classes": [
+    "paladin"
+   ]
+  },
+  {
    "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQk8wZzViMHdrdEYzWWhBSXdaeG9qYWNIalVUM2F2dkkxUHlsZldSSUxvV2tyanVKNXhMMVhxUHNob2dqeF9SanBrbGxUa3ZPMHZ1bHhiajc2dTdoZ3Fod1d6eVlZM1dsb3pCN0IxcDhkN0ZiSERlaXhrbERkV25tM1ZQSzRlbE5GUE1jVW54bjJaSERmQXFZT0lhdVR6Z3cxNTVoX1JIVXBzTW9JNmRjQk1Eem9GOUhlcHA4YTFHQ25pRTlsNEVjTXp4VDM?oc=5",
    "date": "2026-12-05T18:00:00Z",
@@ -3879,6 +3935,21 @@
     "raids"
    ],
    "classes": []
+  },
+  {
+   "title": "Shadow Priest Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5d0Y0N1BDczJKdzdHYWR3MDBXeEU4eWxnOXhsektVYUpsN19EV3JDQVEyeEwtendBeHVJX2hYYktPMUgxdWZhTURENDBBamVLYzI3X0VqUFp1TjhxSGVLWEV3V0lUNTlRRHRHNjNB?oc=5",
+   "date": "2026-12-05T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "priest"
+   ]
   },
   {
    "title": "Blizzard Raises WoW Forever Health and Enemy Damage",
@@ -4062,35 +4133,6 @@
    "label": "social",
    "icon": "spell_holy_heal",
    "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Warrior Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9meDdFWlE1NW1BdWZaTGpMZ25RdjhmMFlOdWtYZFRpTGhtTG0yRWk0ejdGbTFNX3JWUmdPdkwyWVJqRE9iVHJNMUNwbG92ZUZ3WGExeUI5cVJGdFZwcWJ5dmpMNW1MVERCdUNTQnZ0ZnpOQQ?oc=5",
-   "date": "2026-12-04T23:34:05Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes"
-   ],
-   "classes": [
-    "warrior"
-   ]
-  },
-  {
-   "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFlvaHB0dTR1aVNCUkNsZk1GOU5NSkFoLWlOcFo3bDlCQ09zdlBGekt5WmpTTUhnQWZ5ai1WRVNod21sUWhXLThibzB5anljaE9TVXpfUS1RckxfX0lHeUtHOTltU2R1ajJiWDNnVjB1My1iV29xYnpLR3U5TmdFRFdxOEotR3ZJWFd6Mndnc0FxYTNMM1BtcGhYWHpSZw?oc=5",
-   "date": "2026-12-04T23:02:16Z",
-   "who": "Kotaku",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
    "classes": []
   },
   {
@@ -6610,21 +6652,6 @@
    "date": "2026-11-10T21:56:33Z",
    "summary": "Tolbrim: When we evaluated the economy going into WoW: Forever, we made a conscious choice to disable the XP-to-Gold conversion for quests completed at maximum level. This change was originally introduced... By Kaivax on 2026/11/10 at 3:56 PM",
    "source": "Wowhead Blue Tracker",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [
-    "leveling",
-    "economy"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Blizzard replied in “No gold from quests at lvl 60? Seriously?”",
-   "url": "https://eu.forums.blizzard.com/en/wow/t/no-gold-from-quests-at-lvl-60-seriously/640380/93",
-   "date": "2026-11-10T21:56:33.192000Z",
-   "summary": "When we evaluated the economy going into WoW: Forever, we made a conscious choice to disable the XP-to-Gold conversion for quests completed at maximum level. This change was originally introduced in 2006 in the weeks leading up the original Burning Crusade…",
-   "who": "Kaivax (Community Manager)",
-   "source": "Blizzard forums (EU)",
    "label": "official",
    "icon": "inv_scroll_03",
    "tags": [

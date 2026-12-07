@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:18:33Z",
+ "updated": "2026-12-07T01:53:28Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,16 +15,16 @@
  ],
  "stories": [
   {
-   "title": "World of Warcraft: Forever Officially Adds a New Secret Class Archetype",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YQUhPRUpVbVVzeU03SHVIcV9fU3AwdGViTDJhVnJNZDFxVF92c3JBVWptajJ1Ykd1OWg3cnE2cVNndVVjdnJObkV3Z25ueTB3ZGZvQzBOVGFSSTYzeU51Nw?oc=5",
-   "date": "2026-12-06T15:51:40Z",
+   "title": "Removed and Hidden Talents Can Be Activated on WoW: Forever According to Dave on Dev YouTube Video",
+   "url": "https://www.wowhead.com/news=384119/removed-and-hidden-talents-can-be-activated-on-wow-forever-according-to-dave-on",
+   "date": "2026-12-07T00:06:56Z",
    "label": "press",
-   "source": "Google News",
-   "who": "IMDb",
-   "icon": "inv_misc_spyglass_03",
-   "id": "2b4bc702ea",
-   "first": "2026-12-06T15:51:40Z",
-   "last": "2026-12-06T15:51:40Z",
+   "source": "Wowhead",
+   "summary": "According to a video on Dave on Dev's YouTube channel, you can still activate some old, removed talents using a macro in WoW: Forever. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "4efe14fda7",
+   "first": "2026-12-07T00:06:56Z",
+   "last": "2026-12-07T00:06:56Z",
    "tags": [
     "classes"
    ],
@@ -46,6 +46,28 @@
    "last": "2026-12-06T05:11:14Z",
    "tags": [],
    "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Mage Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mOV9qTTlvdElKanp4TkNBQ0lvZVhsc2w1TG44WjN2aVQ5MUZuc2dQMEpucHFkWUc3YkJnanVncmh1cTg5ckRWRzQzandSTWh0RXF5Uk11bWRkUmYyVjRxY1J2N2wxZ05xd2NTTUdn?oc=5",
+   "date": "2026-12-06T04:40:06Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "9a8d6dfccc",
+   "first": "2026-12-06T04:40:06Z",
+   "last": "2026-12-06T04:40:06Z",
+   "tags": [
+    "classes",
+    "leveling"
+   ],
+   "classes": [
+    "mage"
+   ],
    "n": 1,
    "official": false,
    "also": []
@@ -79,8 +101,8 @@
    "first": "2026-12-05T02:16:01Z",
    "last": "2026-12-06T01:30:00Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
     "hunter"
@@ -133,8 +155,8 @@
    "last": "2026-12-06T00:08:00Z",
    "tags": [
     "classes",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
     "hunter",
@@ -421,8 +443,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -474,27 +496,6 @@
    "classes": [],
    "n": 1,
    "official": true,
-   "also": []
-  },
-  {
-   "title": "Retribution Paladin Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRTVJ0ajk1TXA1WEVBbE1tNjFweHQtMEg2bjVESjZMb1FhMUJPNVdyYW5IZjRhU1hBMHM0RmZ4aVpFZGx0RUJ0WWxSUmtBSXNBdms5bExRYnBzYk02UGtTOTRjQzVQMk56eHZWUFlXS2d4SFY5a3c?oc=5",
-   "date": "2026-12-05T01:51:07Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "ebfb657fbd",
-   "first": "2026-12-05T01:51:07Z",
-   "last": "2026-12-05T01:51:07Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "paladin"
-   ],
-   "n": 1,
-   "official": false,
    "also": []
   },
   {
@@ -591,6 +592,23 @@
    "also": []
   },
   {
+   "title": "Waylaid Crates Explained - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12VlFvTEFUa1RDX0RuZ09Vb2l0RDlBVVpoU2x6RVFtT2NFNUJmcEFoa0VqRXVTalBJSm5va29lWGw0NkRUOF9wNEdBcmJ2TEtjQzlqdVdjSHhaeXNzbHhUY2xHcVZBOVZjWWQwRHlTYlA2RFU?oc=5",
+   "date": "2026-12-04T23:51:45Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "178b7a1ef3",
+   "first": "2026-12-04T23:51:45Z",
+   "last": "2026-12-04T23:51:45Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Warrior Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9meDdFWlE1NW1BdWZaTGpMZ25RdjhmMFlOdWtYZFRpTGhtTG0yRWk0ejdGbTFNX3JWUmdPdkwyWVJqRE9iVHJNMUNwbG92ZUZ3WGExeUI5cVJGdFZwcWJ5dmpMNW1MVERCdUNTQnZ0ZnpOQQ?oc=5",
    "date": "2026-12-04T23:34:05Z",
@@ -602,8 +620,8 @@
    "first": "2026-12-04T23:34:05Z",
    "last": "2026-12-04T23:34:05Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [
     "warrior"
@@ -800,8 +818,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -847,8 +865,8 @@
    "first": "2026-12-04T00:10:01Z",
    "last": "2026-12-04T00:10:01Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -994,8 +1012,8 @@
     "story"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -1270,8 +1288,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "economy",
-    "classes"
+    "classes",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1421,8 +1439,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -1443,8 +1461,8 @@
    "first": "2026-11-25T23:24:22Z",
    "last": "2026-11-25T23:24:22Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1492,8 +1510,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "economy",
-    "professions"
+    "professions",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1662,9 +1680,9 @@
     "hotfix"
    ],
    "classes": [
+    "druid",
     "warlock",
-    "mage",
-    "druid"
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -1905,8 +1923,8 @@
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "items",
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1933,9 +1951,9 @@
    "first": "2026-11-24T02:10:52Z",
    "last": "2026-11-24T02:10:52Z",
    "tags": [
-    "hotfix",
+    "professions",
     "classes",
-    "professions"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1976,8 +1994,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "classes",
-    "professions"
+    "professions",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2019,8 +2037,8 @@
     "classes"
    ],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 3,
    "official": true,
@@ -2091,8 +2109,8 @@
    "last": "2026-11-23T16:26:25.715000Z",
    "tags": [
     "items",
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [
     "rogue"
@@ -2219,9 +2237,9 @@
    "first": "2026-11-21T19:26:27Z",
    "last": "2026-11-21T19:26:27Z",
    "tags": [
-    "leveling",
+    "economy",
     "hotfix",
-    "economy"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2287,8 +2305,8 @@
    "first": "2026-11-20T20:51:19Z",
    "last": "2026-11-20T20:51:19Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "items"
    ],
    "classes": [],
@@ -2338,8 +2356,8 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "story",
     "classes",
+    "story",
     "items"
    ],
    "classes": [],
@@ -2509,27 +2527,8 @@
    "first": "2026-11-19T23:20:47Z",
    "last": "2026-11-19T23:20:47Z",
    "tags": [
-    "pvp",
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Motes of Unstable Magic Now Soulbound in WoW: Forever - Gold Strategy Nerfed",
-   "url": "https://www.wowhead.com/news=383935/motes-of-unstable-magic-now-soulbound-in-wow-forever-gold-strategy-nerfed",
-   "date": "2026-11-19T21:23:45Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Motes of Unstable Magic are now soulbound, preventing high-level players from selling them on the Auction House. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "191633e900",
-   "first": "2026-11-19T21:23:45Z",
-   "last": "2026-11-19T21:23:45Z",
-   "tags": [
-    "economy"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -2549,8 +2548,8 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "story",
     "raids",
+    "story",
     "items"
    ],
    "classes": [],
@@ -2742,8 +2741,8 @@
    "first": "2026-11-17T19:05:15Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2900,9 +2899,9 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "hotfix",
     "professions",
     "classes",
+    "hotfix",
     "items"
    ],
    "classes": [],
@@ -3363,8 +3362,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3610,8 +3609,8 @@
    "first": "2026-11-10T21:56:33.192000Z",
    "last": "2026-11-10T21:56:33Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -3629,13 +3628,13 @@
  ],
  "items": [
   {
-   "title": "World of Warcraft: Forever Officially Adds a New Secret Class Archetype",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YQUhPRUpVbVVzeU03SHVIcV9fU3AwdGViTDJhVnJNZDFxVF92c3JBVWptajJ1Ykd1OWg3cnE2cVNndVVjdnJObkV3Z25ueTB3ZGZvQzBOVGFSSTYzeU51Nw?oc=5",
-   "date": "2026-12-06T15:51:40Z",
-   "who": "IMDb",
-   "source": "Google News",
+   "title": "Removed and Hidden Talents Can Be Activated on WoW: Forever According to Dave on Dev YouTube Video",
+   "url": "https://www.wowhead.com/news=384119/removed-and-hidden-talents-can-be-activated-on-wow-forever-according-to-dave-on",
+   "date": "2026-12-07T00:06:56Z",
+   "summary": "According to a video on Dave on Dev's YouTube channel, you can still activate some old, removed talents using a macro in WoW: Forever. Continue reading »",
+   "source": "Wowhead",
    "label": "press",
-   "icon": "inv_misc_spyglass_03",
+   "icon": "inv_misc_book_09",
    "tags": [
     "classes"
    ],
@@ -3651,6 +3650,22 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [],
    "classes": []
+  },
+  {
+   "title": "Mage Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mOV9qTTlvdElKanp4TkNBQ0lvZVhsc2w1TG44WjN2aVQ5MUZuc2dQMEpucHFkWUc3YkJnanVncmh1cTg5ckRWRzQzandSTWh0RXF5Uk11bWRkUmYyVjRxY1J2N2wxZ05xd2NTTUdn?oc=5",
+   "date": "2026-12-06T04:40:06Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "mage"
+   ]
   },
   {
    "title": "World of Warcraft: Forever - health and combat changes",
@@ -3913,21 +3928,6 @@
    "classes": []
   },
   {
-   "title": "Retribution Paladin Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRTVJ0ajk1TXA1WEVBbE1tNjFweHQtMEg2bjVESjZMb1FhMUJPNVdyYW5IZjRhU1hBMHM0RmZ4aVpFZGx0RUJ0WWxSUmtBSXNBdms5bExRYnBzYk02UGtTOTRjQzVQMk56eHZWUFlXS2d4SFY5a3c?oc=5",
-   "date": "2026-12-05T01:51:07Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "paladin"
-   ]
-  },
-  {
    "title": "World of Warcraft: Forever Players Can Officially Get Two Huge Gear Upgrades For Free",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NWi1LRXBfTFEydXcwdTN0UHJhM0x1UWN0UHBvcjFHWFdhWlRaaXR2MGhUVXZ6UWdPektDVE04dG5hMDU5b3FBN2twLU43SWFaajg3bHNzc1o2T0NoOUpHeVg0Y0dnWEk?oc=5",
    "date": "2026-12-05T00:49:51Z",
@@ -3987,6 +3987,17 @@
    "source": "BlizzardCS on Bluesky",
    "label": "social",
    "icon": "spell_holy_heal",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Waylaid Crates Explained - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12VlFvTEFUa1RDX0RuZ09Vb2l0RDlBVVpoU2x6RVFtT2NFNUJmcEFoa0VqRXVTalBJSm5va29lWGw0NkRUOF9wNEdBcmJ2TEtjQzlqdVdjSHhaeXNzbHhUY2xHcVZBOVZjWWQwRHlTYlA2RFU?oc=5",
+   "date": "2026-12-04T23:51:45Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
    "tags": [],
    "classes": []
   },
@@ -5692,19 +5703,6 @@
    "tags": [
     "pvp",
     "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Motes of Unstable Magic Now Soulbound in WoW: Forever - Gold Strategy Nerfed",
-   "url": "https://www.wowhead.com/news=383935/motes-of-unstable-magic-now-soulbound-in-wow-forever-gold-strategy-nerfed",
-   "date": "2026-11-19T21:23:45Z",
-   "summary": "Motes of Unstable Magic are now soulbound, preventing high-level players from selling them on the Auction House. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "economy"
    ],
    "classes": []
   },

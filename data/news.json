@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:05:35Z",
+ "updated": "2026-12-08T05:02:54Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,6 +15,28 @@
  ],
  "stories": [
   {
+   "title": "DM Tribute Chest Can’t Be Sold: WoW Forever Hotfixes for December 7",
+   "url": "https://www.warcrafttavern.com/forever/news/dm-tribute-chest-cant-be-sold-wow-forever-hotfixes-for-december-7/",
+   "date": "2026-12-08T02:29:22Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "We’re two days away from the opening of the first raids in WoW Forever, and Blizzard has posted another round of hotfixes that includes the rest of the class tuning that was announced last week. There are a few other fixes as well. Most notably,…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "febd4ea7a4",
+   "first": "2026-12-08T02:29:22Z",
+   "last": "2026-12-08T02:29:22Z",
+   "tags": [
+    "hotfix",
+    "raids",
+    "classes"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Off-Screen Talents Fixed, Class Tuning Now Live - WoW: Forever Hotfixes for December 7, 2026",
    "url": "https://www.wowhead.com/news=384134/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december",
    "date": "2026-12-08T01:23:29Z",
@@ -26,8 +48,8 @@
    "first": "2026-12-08T01:23:29Z",
    "last": "2026-12-08T01:23:29Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -65,8 +87,8 @@
    "first": "2026-12-08T00:18:13Z",
    "last": "2026-12-08T00:18:13Z",
    "tags": [
-    "classes",
-    "pvp"
+    "pvp",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -139,9 +161,9 @@
    "first": "2026-12-07T22:52:53Z",
    "last": "2026-12-07T22:52:53Z",
    "tags": [
-    "leveling",
+    "hotfix",
     "professions",
-    "hotfix"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -569,8 +591,8 @@
    "first": "2026-12-05T02:16:01Z",
    "last": "2026-12-06T01:30:00Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [
     "hunter"
@@ -599,8 +621,8 @@
    "first": "2026-12-06T00:46:22Z",
    "last": "2026-12-06T00:46:22Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -622,8 +644,8 @@
    "last": "2026-12-06T00:08:37Z",
    "tags": [
     "items",
-    "pvp",
-    "business"
+    "business",
+    "pvp"
    ],
    "classes": [
     "shaman"
@@ -644,14 +666,14 @@
    "first": "2026-12-04T19:35:20Z",
    "last": "2026-12-06T00:08:00Z",
    "tags": [
+    "hotfix",
     "raids",
-    "classes",
-    "hotfix"
+    "classes"
    ],
    "classes": [
     "hunter",
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 3,
    "official": false,
@@ -880,8 +902,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -927,8 +949,8 @@
    "first": "2026-12-04T00:10:01Z",
    "last": "2026-12-04T00:10:01Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "paladin"
@@ -1118,8 +1140,8 @@
    "last": "2026-12-03T18:23:56Z",
    "tags": [
     "raids",
-    "classes",
-    "story"
+    "story",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1143,8 +1165,8 @@
     "story"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -1278,9 +1300,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
+    "professions",
     "items",
-    "classes",
-    "professions"
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -1419,8 +1441,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "classes",
-    "economy"
+    "economy",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1570,8 +1592,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "druid"
@@ -1592,8 +1614,8 @@
    "first": "2026-11-25T23:24:22Z",
    "last": "2026-11-25T23:24:22Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1750,8 +1772,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "items",
-    "story",
-    "business"
+    "business",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1812,8 +1834,8 @@
    ],
    "classes": [
     "mage",
-    "warlock",
-    "druid"
+    "druid",
+    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -2054,8 +2076,8 @@
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "items",
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 2,
@@ -2082,9 +2104,9 @@
    "first": "2026-11-24T02:10:52Z",
    "last": "2026-11-24T02:10:52Z",
    "tags": [
-    "classes",
+    "hotfix",
     "professions",
-    "hotfix"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2125,8 +2147,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "classes",
-    "professions"
+    "professions",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2240,8 +2262,8 @@
    "last": "2026-11-23T16:26:25.715000Z",
    "tags": [
     "items",
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [
     "rogue"
@@ -2368,9 +2390,9 @@
    "first": "2026-11-21T19:26:27Z",
    "last": "2026-11-21T19:26:27Z",
    "tags": [
-    "leveling",
+    "hotfix",
     "economy",
-    "hotfix"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2436,9 +2458,9 @@
    "first": "2026-11-20T20:51:19Z",
    "last": "2026-11-20T20:51:19Z",
    "tags": [
+    "hotfix",
     "raids",
-    "items",
-    "hotfix"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2488,8 +2510,8 @@
    "last": "2026-11-20T18:00:00Z",
    "tags": [
     "items",
-    "classes",
-    "story"
+    "story",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2612,8 +2634,8 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "raids",
     "items",
+    "raids",
     "story"
    ],
    "classes": [],
@@ -2675,9 +2697,9 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
-    "leveling",
     "items",
-    "story"
+    "story",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2696,8 +2718,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "classes",
-    "story"
+    "story",
+    "classes"
    ],
    "classes": [],
    "n": 3,
@@ -2827,8 +2849,8 @@
    "first": "2026-11-17T19:05:15Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2985,10 +3007,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "items",
-    "classes",
+    "hotfix",
     "professions",
-    "hotfix"
+    "items",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3448,8 +3470,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3650,28 +3672,25 @@
    "n": 1,
    "official": true,
    "also": []
-  },
-  {
-   "title": "Bugged/missing shaman totems since Monday's server chaos",
-   "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2409772",
-   "date": "2026-11-11T01:10:36Z",
-   "label": "official",
-   "source": "Wowhead Blue Tracker",
-   "summary": "We have just deployed a fix for this to all regions. Shamans who lost a totem due to the crash should find it restored to their bag. Shamans who experienced the disappearance, who are currently in-game,... By Kaivax on 2026/11/10 at 7:10 PM",
-   "icon": "inv_scroll_03",
-   "id": "f7062a657f",
-   "first": "2026-11-11T01:10:36Z",
-   "last": "2026-11-11T01:10:36Z",
-   "tags": [],
-   "classes": [
-    "shaman"
-   ],
-   "n": 1,
-   "official": true,
-   "also": []
   }
  ],
  "items": [
+  {
+   "title": "DM Tribute Chest Can’t Be Sold: WoW Forever Hotfixes for December 7",
+   "url": "https://www.warcrafttavern.com/forever/news/dm-tribute-chest-cant-be-sold-wow-forever-hotfixes-for-december-7/",
+   "date": "2026-12-08T02:29:22Z",
+   "summary": "We’re two days away from the opening of the first raids in WoW Forever, and Blizzard has posted another round of hotfixes that includes the rest of the class tuning that was announced last week. There are a few other fixes as well. Most notably,…",
+   "who": "Luxrah",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [
+    "hotfix",
+    "raids",
+    "classes"
+   ],
+   "classes": []
+  },
   {
    "title": "Off-Screen Talents Fixed, Class Tuning Now Live - WoW: Forever Hotfixes for December 7, 2026",
    "url": "https://www.wowhead.com/news=384134/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december",
@@ -6636,19 +6655,6 @@
     "business"
    ],
    "classes": []
-  },
-  {
-   "title": "Bugged/missing shaman totems since Monday's server chaos",
-   "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2409772",
-   "date": "2026-11-11T01:10:36Z",
-   "summary": "We have just deployed a fix for this to all regions. Shamans who lost a totem due to the crash should find it restored to their bag. Shamans who experienced the disappearance, who are currently in-game,... By Kaivax on 2026/11/10 at 7:10 PM",
-   "source": "Wowhead Blue Tracker",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [],
-   "classes": [
-    "shaman"
-   ]
   }
  ]
 }

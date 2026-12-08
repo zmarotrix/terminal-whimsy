@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-07",
+  "title": "Hotfixes: Rogue damage up, boss loot only for players at the kill",
+  "summary": "Rogues got a big damage pass on 7 December, with Deadly Poison up 35%, Eviscerate up 11% and Hemorrhage now at 145% weapon damage (210% with a dagger). Paladin tanks got Righteous Fury raised to 80% bonus threat (was 33%), while Druid tank threat multipliers on Maul and Lacerate came down. Bind-on-Pickup boss drops, the Dire Maul Tribute chest included, now go only to players who were there when the boss died. A few leftover Priest and Hunter talents from early development were removed and their points refunded.",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "New short story: The Road to Eternity",
+  "summary": "Blizzard put out a Forever short story written by Jonathan Maberry, set on Mount Hyjal and following Blackthorne as he gathers followers on his way to becoming the Wild King. There's a narrated reading with Robbie Daymond voicing Blackthorne, and a PDF you can download.",
+  "topic": "lore",
+  "kind": "article",
+  "url": "https://news.blizzard.com/en-us/article/24315648/watch-the-wow-forever-short-story-the-road-to-eternity",
+  "who": "Blizzard Entertainment"
+ },
+ {
   "date": "2026-12-05",
   "title": "Game time purchases were delayed on 4 December",
   "summary": "For a few hours on 4 December, some game time purchases took a long while to show up on accounts. Blizzard says it's fixed and new purchases apply normally again.",

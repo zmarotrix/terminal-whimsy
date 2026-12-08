@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:17:41Z",
+ "updated": "2026-12-08T16:02:52Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,27 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "How to Earn Tier 0.5 Gear in WoW: Forever - Gear Up for Raid",
+   "url": "https://www.wowhead.com/news=383962/how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid",
+   "date": "2026-12-08T16:00:00Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "As players get ready for raiding tomorrow, many are gearing and chasing Tier 0.5 (also known as Dungeon Set 2). This is a long, expensive, and often difficult quest chain with some changes for Forever - take a look at what to do and how to get ready to raid.…",
+   "icon": "inv_misc_book_09",
+   "id": "43b09eb4fe",
+   "first": "2026-12-08T16:00:00Z",
+   "last": "2026-12-08T16:00:00Z",
+   "tags": [
+    "items",
+    "leveling",
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Off-Screen Talents Fixed, Class Tuning Now Live - WoW: Forever Hotfixes for December 7, 2026",
    "url": "https://www.wowhead.com/news=384134/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december",
@@ -71,8 +92,8 @@
    "first": "2026-12-08T05:43:56Z",
    "last": "2026-12-08T05:43:56Z",
    "tags": [
-    "leveling",
-    "items"
+    "items",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -100,6 +121,45 @@
    "also": []
   },
   {
+   "title": "Blizzard Overhauls WoW Forever Class Balance With Major Updates",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOUUFhMGdkbGNQY01ManozZXNNdENpT0ZpSUg0NUh6ay1GV1lSTG9ka1VpY09CQ2R3bkRqU3E0Z19sd05HMkQyM1otcEZ0SW1uRjdaUDJlTnl4Ml8weU9GNmZ3bzhmODd6THc?oc=5",
+   "date": "2026-12-08T04:51:56Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Peradaban.id",
+   "icon": "inv_misc_spyglass_03",
+   "id": "76405f9bbf",
+   "first": "2026-12-08T04:51:56Z",
+   "last": "2026-12-08T04:51:56Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Blizzard Balances WoW Forever Classes With December Hotfixes",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tSTk4d3Q1eGhLN0NUdGJrOWsyOGlGc0t2NXlkc09ZOUQ3cHFrTEdidlJDVXdEbW1OT0Y3bWpIZGhaMXlNME0wME0yZ1pnTkYxYzBxaExQNFU0d0dCaGVpS1BFTFUtMUswYVVFSXZyRQ?oc=5",
+   "date": "2026-12-08T04:47:08Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Limapagi",
+   "icon": "inv_misc_spyglass_03",
+   "id": "72f15100f4",
+   "first": "2026-12-08T04:47:08Z",
+   "last": "2026-12-08T04:47:08Z",
+   "tags": [
+    "hotfix",
+    "classes"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "WoW Forever Tier List: Best Specs for Raids, PvP & Leveling",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hTWNEVEp3cHVlYlJzM0VuRVdpNlpkTVRHbXJQRFlUdXZsR3E1cG55LXlKek9kX0xORE9ibUxGYWo5NDlOdzZMUDFvem0xbHJvX1pOandXNFM2cFNGelE?oc=5",
    "date": "2026-12-08T03:51:33Z",
@@ -111,9 +171,9 @@
    "first": "2026-12-08T03:51:33Z",
    "last": "2026-12-08T03:51:33Z",
    "tags": [
-    "leveling",
     "pvp",
     "classes",
+    "leveling",
     "raids"
    ],
    "classes": [],
@@ -144,38 +204,18 @@
    "also": []
   },
   {
-   "title": "The Best Racial Abilities: Tier List - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wQUlGbEd2RDJ3ZmY1bXBjOFJLRFN2TUowNFhaNkx6dVNBN2s4Zm51aGRWUHRoQkhleXRjMUttTUVUOVBWOUFVdUZxb045ODFFc0I3aEFqS2VYNlRmcU9Lc3ln?oc=5",
-   "date": "2026-12-08T00:38:15Z",
+   "title": "WoW: Forever Teases A Pirate-Themed 10-Player Raid, And Blizzard Is Keeping A Lot Of Details Under Wraps",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa1hLZlFoWDQ4VC1GMGVVcUdQUVRlTnpHem5OMmZKOEtjZFpnWWR1VkxMTVBWblRWLXRsUW1LQXBSbkhlX0VHdFVlT29rVG5DMFVYTk03ZW1yUHp5Z0hoN1JxY3Y2blVYbGdaUGFXYkhveDFfS0VDNFVKRHlvWmFEcDJJdXpmMDJKNFlpWHhidFVOUVpoc0ltT0hVUlRGY3pXX2ZweFE4bGh6RHFtZ2ppZktQRi13YXIwZnJsTHFlWEtpbEpqRTJyTVJ6WFhYRFZVTkszdW5UOE1jY2hPRHc?oc=5",
+   "date": "2026-12-08T00:30:00Z",
    "label": "press",
    "source": "Google News",
-   "who": "Mobalytics",
+   "who": "GameFragger.com",
    "icon": "inv_misc_spyglass_03",
-   "id": "d96461cae5",
-   "first": "2026-12-08T00:38:15Z",
-   "last": "2026-12-08T00:38:15Z",
+   "id": "75ae796c2c",
+   "first": "2026-12-08T00:30:00Z",
+   "last": "2026-12-08T00:30:00Z",
    "tags": [
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Races Tier List: Best Races for PvP and PvE & Best Class Combos - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XOWtPYVpORUljdHBEVDhINzJma2ZpaEF6NHdHanNHd1FoU3JZUGozdFdzek9uVnJ6RW9rRy1maGQ0U0M2NDVYVkhXWWR6aU5OZ2VSbXJKbG1nbUtTOTlV?oc=5",
-   "date": "2026-12-08T00:18:13Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "ba8ff9b8d5",
-   "first": "2026-12-08T00:18:13Z",
-   "last": "2026-12-08T00:18:13Z",
-   "tags": [
-    "pvp",
-    "classes"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -248,8 +288,8 @@
    "first": "2026-12-07T22:52:53Z",
    "last": "2026-12-07T22:52:53Z",
    "tags": [
-    "professions",
     "hotfix",
+    "professions",
     "leveling"
    ],
    "classes": [],
@@ -271,23 +311,6 @@
    "tags": [
     "raids"
    ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "No Blizzcon in 2027, confirmed for 2028 as Blizzard gears up for Diablo 5, a new StarCraft shooter, WoW Forever, and more",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONEt2dDFkQkZ4ZmhzTVBsM0pLQlJVT2RPTmFQRlphbEs5Vkl3b1FtZkdSYTYxTGdiQ1JmdkZ0YjFiMmF5S2pXV2xhY1JlWVhMSHpEVEdkdlcyMTVJY2Q3RDNzcV9OMnFUSzhKQlhmR0RTSWQ3clpOVk5LRkN4UnJhcEhWWWdMZmt5c2w3Y2tnZDRvOExWWkp4aTRUazZVdXM5bEd2YkxORjNxOWJrMjdYYkxiQkVfRWtPVWctTHh3ZTNQNjVOdExLMkR6X1F2cDh1YkRjTVZUT08yQ3NwUkoyUE9OYU5jQ2xJOE0xVDhYMVM4N1J2T1gwcXRn?oc=5",
-   "date": "2026-12-07T19:31:14Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "TweakTown",
-   "icon": "inv_misc_spyglass_03",
-   "id": "742ec54ee3",
-   "first": "2026-12-07T19:31:14Z",
-   "last": "2026-12-07T19:31:14Z",
-   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -553,6 +576,62 @@
    "also": []
   },
   {
+   "title": "The Best Racial Abilities: Tier List - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wQUlGbEd2RDJ3ZmY1bXBjOFJLRFN2TUowNFhaNkx6dVNBN2s4Zm51aGRWUHRoQkhleXRjMUttTUVUOVBWOUFVdUZxb045ODFFc0I3aEFqS2VYNlRmcU9Lc3ln?oc=5",
+   "date": "2026-12-07T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "d96461cae5",
+   "first": "2026-12-07T08:00:00Z",
+   "last": "2026-12-07T08:00:00Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Races Tier List: Best Races for PvP and PvE & Best Class Combos - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XOWtPYVpORUljdHBEVDhINzJma2ZpaEF6NHdHanNHd1FoU3JZUGozdFdzek9uVnJ6RW9rRy1maGQ0U0M2NDVYVkhXWWR6aU5OZ2VSbXJKbG1nbUtTOTlV?oc=5",
+   "date": "2026-12-07T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "ba8ff9b8d5",
+   "first": "2026-12-07T08:00:00Z",
+   "last": "2026-12-07T08:00:00Z",
+   "tags": [
+    "pvp",
+    "classes"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "No Blizzcon in 2027, confirmed for 2028 as Blizzard gears up for Diablo 5, a new StarCraft shooter, WoW Forever, and more",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONEt2dDFkQkZ4ZmhzTVBsM0pLQlJVT2RPTmFQRlphbEs5Vkl3b1FtZkdSYTYxTGdiQ1JmdkZ0YjFiMmF5S2pXV2xhY1JlWVhMSHpEVEdkdlcyMTVJY2Q3RDNzcV9OMnFUSzhKQlhmR0RTSWQ3clpOVk5LRkN4UnJhcEhWWWdMZmt5c2w3Y2tnZDRvOExWWkp4aTRUazZVdXM5bEd2YkxORjNxOWJrMjdYYkxiQkVfRWtPVWctTHh3ZTNQNjVOdExLMkR6X1F2cDh1YkRjTVZUT08yQ3NwUkoyUE9OYU5jQ2xJOE0xVDhYMVM4N1J2T1gwcXRn?oc=5",
+   "date": "2026-12-07T02:57:13Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "TweakTown",
+   "icon": "inv_misc_spyglass_03",
+   "id": "742ec54ee3",
+   "first": "2026-12-07T02:57:13Z",
+   "last": "2026-12-07T02:57:13Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Balance Druid Guide - Talents, Rotations, Races & More",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoZFo1M3E4UVRZZ1NwWjZvNVFaSVFuOTZteDNfXzVJR2gzRUZGT0J0Z0JUZGpFX01yQl9ocHUzMFp3TFI5emdTeXFaWHVMNThfUVk3SjhQbkh5bHcyV2FQOXV4WVNWZnhyTEt2dnN3?oc=5",
    "date": "2026-12-07T00:42:37Z",
@@ -584,84 +663,6 @@
    "id": "4efe14fda7",
    "first": "2026-12-07T00:06:56Z",
    "last": "2026-12-07T00:06:56Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever Officially Confirms First Legendary",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGb0xPcTZYOHBPLS11bE5OT0JLSGNRdFp0UVJtWEx4YWNfeEhuelZuS3FsZmRFX1EtV0c3YU5WaHlvMTVqekJJdUd0eUhzUU04MFpnZGMtZW5TZ1JRclg2RDNHenkxbzQ?oc=5",
-   "date": "2026-12-06T23:50:58Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "IMDb",
-   "icon": "inv_misc_spyglass_03",
-   "id": "5d20a9e895",
-   "first": "2026-12-06T23:50:58Z",
-   "last": "2026-12-06T23:50:58Z",
-   "tags": [
-    "items"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Hunter Nerfed in WoW: Forever Hotfixes",
-   "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
-   "date": "2026-12-04T19:35:20Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "With new hotfixes on live servers, Hunters have been nerfed! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "08c385a88b",
-   "first": "2026-12-04T19:35:20Z",
-   "last": "2026-12-06T17:08:54Z",
-   "tags": [
-    "hotfix",
-    "classes",
-    "raids"
-   ],
-   "classes": [
-    "hunter",
-    "rogue",
-    "druid"
-   ],
-   "n": 3,
-   "official": false,
-   "also": [
-    {
-     "title": "Hunter Nerfs, Rogue Buffs: WoW Forever Class Tuning for December 4 & 7",
-     "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-04T19:59:09Z"
-    },
-    {
-     "title": "Marksmanship Hunter | Staedt - WoW Forever",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOWtNd21EUjY3Mjl1ODhYWGhDckpQVGNoQ2dXMVlPTGdZekxFNE5Bal9zU2I3MzFZVEo3bVU0VkVDYnlRcm9pd0kzNmpPd3FNVHV0Yms4a2xZMU11b3pyMHBNeFh4cFJXei0yeDFRT1hYWS1teExQMl9NTGh5eUotVG93?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-06T17:08:54Z"
-    }
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever Officially Adds a New Secret Class Archetype",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YQUhPRUpVbVVzeU03SHVIcV9fU3AwdGViTDJhVnJNZDFxVF92c3JBVWptajJ1Ykd1OWg3cnE2cVNndVVjdnJObkV3Z25ueTB3ZGZvQzBOVGFSSTYzeU51Nw?oc=5",
-   "date": "2026-12-06T15:51:40Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "IMDb",
-   "icon": "inv_misc_spyglass_03",
-   "id": "2b4bc702ea",
-   "first": "2026-12-06T15:51:40Z",
-   "last": "2026-12-06T15:51:40Z",
    "tags": [
     "classes"
    ],
@@ -799,6 +800,39 @@
    "n": 1,
    "official": false,
    "also": []
+  },
+  {
+   "title": "Hunter Nerfed in WoW: Forever Hotfixes",
+   "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
+   "date": "2026-12-04T19:35:20Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "With new hotfixes on live servers, Hunters have been nerfed! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "08c385a88b",
+   "first": "2026-12-04T19:35:20Z",
+   "last": "2026-12-04T19:59:09Z",
+   "tags": [
+    "hotfix",
+    "classes",
+    "raids"
+   ],
+   "classes": [
+    "hunter",
+    "druid",
+    "rogue"
+   ],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "Hunter Nerfs, Rogue Buffs: WoW Forever Class Tuning for December 4 & 7",
+     "url": "https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-04T19:59:09Z"
+    }
+   ]
   },
   {
    "title": "Rogue Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
@@ -1162,8 +1196,8 @@
     "raids"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -1297,8 +1331,8 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
-    "professions",
     "classes",
+    "professions",
     "items"
    ],
    "classes": [],
@@ -1660,8 +1694,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "economy",
-    "professions"
+    "professions",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1769,8 +1803,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "items",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1830,8 +1864,8 @@
     "hotfix"
    ],
    "classes": [
-    "warlock",
     "mage",
+    "warlock",
     "druid"
    ],
    "n": 1,
@@ -2477,8 +2511,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T19:00:55Z",
    "tags": [
-    "realms",
     "ui",
+    "realms",
     "hotfix"
    ],
    "classes": [],
@@ -2507,8 +2541,8 @@
    "last": "2026-11-20T18:00:00Z",
    "tags": [
     "classes",
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2571,15 +2605,16 @@
    "also": []
   },
   {
-   "title": "Ret Paladin Bug Fix and Seed Hybridizer Available Again - WoW: Forever Hotfixes for November 19th",
-   "url": "https://www.wowhead.com/news=383939/ret-paladin-bug-fix-and-seed-hybridizer-available-again-wow-forever-hotfixes-for",
-   "date": "2026-11-20T04:03:00Z",
+   "title": "Seed Hybridizer & Cultivation Fixes: WoW Forever Hotfixes for November 19",
+   "url": "https://www.warcrafttavern.com/forever/news/seed-hybridizer-cultivation-fixes-wow-forever-hotfixes-for-november-19/",
+   "date": "2026-11-20T04:18:03Z",
    "label": "press",
-   "source": "Wowhead",
-   "summary": "Blizzard has posted hotfixes for today, which includes a Ret Paladin bug fix and making the Seed Hybridizer available again! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "d19844c714",
-   "first": "2026-11-20T04:03:00Z",
+   "source": "Warcraft Tavern",
+   "summary": "A new set of hotfixes has hit WoW Forever with a number of small but notable changes. The Seed Hybridizer Camping object for Herbalism has been re-enabled with some adjustments. Retribution Paladins have seen a fix for an issue where they were not dealing…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "4d8510b1fe",
+   "first": "2026-11-20T04:18:03Z",
    "last": "2026-11-20T04:18:03Z",
    "tags": [
     "hotfix",
@@ -2588,17 +2623,9 @@
    "classes": [
     "paladin"
    ],
-   "n": 2,
+   "n": 1,
    "official": false,
-   "also": [
-    {
-     "title": "Seed Hybridizer & Cultivation Fixes: WoW Forever Hotfixes for November 19",
-     "url": "https://www.warcrafttavern.com/forever/news/seed-hybridizer-cultivation-fixes-wow-forever-hotfixes-for-november-19/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-11-20T04:18:03Z"
-    }
-   ]
+   "also": []
   },
   {
    "title": "From setting up your account to joining other adventurers, these fundamentals will help you begin with confidence while leaving discovery…",
@@ -2631,8 +2658,8 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "raids"
    ],
    "classes": [],
@@ -2694,9 +2721,9 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
-    "leveling",
     "story",
-    "items"
+    "items",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -3004,9 +3031,9 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "professions",
     "hotfix",
     "classes",
+    "professions",
     "items"
    ],
    "classes": [],
@@ -3673,6 +3700,21 @@
  ],
  "items": [
   {
+   "title": "How to Earn Tier 0.5 Gear in WoW: Forever - Gear Up for Raid",
+   "url": "https://www.wowhead.com/news=383962/how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid",
+   "date": "2026-12-08T16:00:00Z",
+   "summary": "As players get ready for raiding tomorrow, many are gearing and chasing Tier 0.5 (also known as Dungeon Set 2). This is a long, expensive, and often difficult quest chain with some changes for Forever - take a look at what to do and how to get ready to raid.…",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "raids",
+    "leveling",
+    "items"
+   ],
+   "classes": []
+  },
+  {
    "title": "WoW Forever December 2026 Class Changes",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMZER0c1pkTUpaVTh2N20xZXlsRFZodEZ1QWZzN1R0NTZhYlN5VmNYdGJBQ1p6cGp5cEdrXzNBWGdaLWtzTUdDblZoNVFXdk9MaDBCS2Z6ajBsTlBJSkJfSlR5WGwyZjJwTmhadzdIc0Ewdw?oc=5",
    "date": "2026-12-08T11:42:54Z",
@@ -3725,6 +3767,33 @@
    "classes": []
   },
   {
+   "title": "Blizzard Overhauls WoW Forever Class Balance With Major Updates",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOUUFhMGdkbGNQY01ManozZXNNdENpT0ZpSUg0NUh6ay1GV1lSTG9ka1VpY09CQ2R3bkRqU3E0Z19sd05HMkQyM1otcEZ0SW1uRjdaUDJlTnl4Ml8weU9GNmZ3bzhmODd6THc?oc=5",
+   "date": "2026-12-08T04:51:56Z",
+   "who": "Peradaban.id",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Blizzard Balances WoW Forever Classes With December Hotfixes",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tSTk4d3Q1eGhLN0NUdGJrOWsyOGlGc0t2NXlkc09ZOUQ3cHFrTEdidlJDVXdEbW1OT0Y3bWpIZGhaMXlNME0wME0yZ1pnTkYxYzBxaExQNFU0d0dCaGVpS1BFTFUtMUswYVVFSXZyRQ?oc=5",
+   "date": "2026-12-08T04:47:08Z",
+   "who": "Limapagi",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix",
+    "classes"
+   ],
+   "classes": []
+  },
+  {
    "title": "WoW Forever Tier List: Best Specs for Raids, PvP & Leveling",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hTWNEVEp3cHVlYlJzM0VuRVdpNlpkTVRHbXJQRFlUdXZsR3E1cG55LXlKek9kX0xORE9ibUxGYWo5NDlOdzZMUDFvem0xbHJvX1pOandXNFM2cFNGelE?oc=5",
    "date": "2026-12-08T03:51:33Z",
@@ -3771,29 +3840,15 @@
    "classes": []
   },
   {
-   "title": "The Best Racial Abilities: Tier List - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wQUlGbEd2RDJ3ZmY1bXBjOFJLRFN2TUowNFhaNkx6dVNBN2s4Zm51aGRWUHRoQkhleXRjMUttTUVUOVBWOUFVdUZxb045ODFFc0I3aEFqS2VYNlRmcU9Lc3ln?oc=5",
-   "date": "2026-12-08T00:38:15Z",
-   "who": "Mobalytics",
+   "title": "WoW: Forever Teases A Pirate-Themed 10-Player Raid, And Blizzard Is Keeping A Lot Of Details Under Wraps",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa1hLZlFoWDQ4VC1GMGVVcUdQUVRlTnpHem5OMmZKOEtjZFpnWWR1VkxMTVBWblRWLXRsUW1LQXBSbkhlX0VHdFVlT29rVG5DMFVYTk03ZW1yUHp5Z0hoN1JxY3Y2blVYbGdaUGFXYkhveDFfS0VDNFVKRHlvWmFEcDJJdXpmMDJKNFlpWHhidFVOUVpoc0ltT0hVUlRGY3pXX2ZweFE4bGh6RHFtZ2ppZktQRi13YXIwZnJsTHFlWEtpbEpqRTJyTVJ6WFhYRFZVTkszdW5UOE1jY2hPRHc?oc=5",
+   "date": "2026-12-08T00:30:00Z",
+   "who": "GameFragger.com",
    "source": "Google News",
    "label": "press",
    "icon": "inv_misc_spyglass_03",
    "tags": [
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Races Tier List: Best Races for PvP and PvE & Best Class Combos - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XOWtPYVpORUljdHBEVDhINzJma2ZpaEF6NHdHanNHd1FoU3JZUGozdFdzek9uVnJ6RW9rRy1maGQ0U0M2NDVYVkhXWWR6aU5OZ2VSbXJKbG1nbUtTOTlV?oc=5",
-   "date": "2026-12-08T00:18:13Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes",
-    "pvp"
+    "raids"
    ],
    "classes": []
   },
@@ -3859,17 +3914,6 @@
    "tags": [
     "raids"
    ],
-   "classes": []
-  },
-  {
-   "title": "No Blizzcon in 2027, confirmed for 2028 as Blizzard gears up for Diablo 5, a new StarCraft shooter, WoW Forever, and more",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONEt2dDFkQkZ4ZmhzTVBsM0pLQlJVT2RPTmFQRlphbEs5Vkl3b1FtZkdSYTYxTGdiQ1JmdkZ0YjFiMmF5S2pXV2xhY1JlWVhMSHpEVEdkdlcyMTVJY2Q3RDNzcV9OMnFUSzhKQlhmR0RTSWQ3clpOVk5LRkN4UnJhcEhWWWdMZmt5c2w3Y2tnZDRvOExWWkp4aTRUazZVdXM5bEd2YkxORjNxOWJrMjdYYkxiQkVfRWtPVWctTHh3ZTNQNjVOdExLMkR6X1F2cDh1YkRjTVZUT08yQ3NwUkoyUE9OYU5jQ2xJOE0xVDhYMVM4N1J2T1gwcXRn?oc=5",
-   "date": "2026-12-07T19:31:14Z",
-   "who": "TweakTown",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {
@@ -4055,6 +4099,44 @@
    "classes": []
   },
   {
+   "title": "The Best Racial Abilities: Tier List - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wQUlGbEd2RDJ3ZmY1bXBjOFJLRFN2TUowNFhaNkx6dVNBN2s4Zm51aGRWUHRoQkhleXRjMUttTUVUOVBWOUFVdUZxb045ODFFc0I3aEFqS2VYNlRmcU9Lc3ln?oc=5",
+   "date": "2026-12-07T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Races Tier List: Best Races for PvP and PvE & Best Class Combos - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XOWtPYVpORUljdHBEVDhINzJma2ZpaEF6NHdHanNHd1FoU3JZUGozdFdzek9uVnJ6RW9rRy1maGQ0U0M2NDVYVkhXWWR6aU5OZ2VSbXJKbG1nbUtTOTlV?oc=5",
+   "date": "2026-12-07T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes",
+    "pvp"
+   ],
+   "classes": []
+  },
+  {
+   "title": "No Blizzcon in 2027, confirmed for 2028 as Blizzard gears up for Diablo 5, a new StarCraft shooter, WoW Forever, and more",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONEt2dDFkQkZ4ZmhzTVBsM0pLQlJVT2RPTmFQRlphbEs5Vkl3b1FtZkdSYTYxTGdiQ1JmdkZ0YjFiMmF5S2pXV2xhY1JlWVhMSHpEVEdkdlcyMTVJY2Q3RDNzcV9OMnFUSzhKQlhmR0RTSWQ3clpOVk5LRkN4UnJhcEhWWWdMZmt5c2w3Y2tnZDRvOExWWkp4aTRUazZVdXM5bEd2YkxORjNxOWJrMjdYYkxiQkVfRWtPVWctTHh3ZTNQNjVOdExLMkR6X1F2cDh1YkRjTVZUT08yQ3NwUkoyUE9OYU5jQ2xJOE0xVDhYMVM4N1J2T1gwcXRn?oc=5",
+   "date": "2026-12-07T02:57:13Z",
+   "who": "TweakTown",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
    "title": "Balance Druid Guide - Talents, Rotations, Races & More",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoZFo1M3E4UVRZZ1NwWjZvNVFaSVFuOTZteDNfXzVJR2gzRUZGT0J0Z0JUZGpFX01yQl9ocHUzMFp3TFI5emdTeXFaWHVMNThfUVk3SjhQbkh5bHcyV2FQOXV4WVNWZnhyTEt2dnN3?oc=5",
    "date": "2026-12-07T00:42:37Z",
@@ -4077,45 +4159,6 @@
    "source": "Wowhead",
    "label": "press",
    "icon": "inv_misc_book_09",
-   "tags": [
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Officially Confirms First Legendary",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGb0xPcTZYOHBPLS11bE5OT0JLSGNRdFp0UVJtWEx4YWNfeEhuelZuS3FsZmRFX1EtV0c3YU5WaHlvMTVqekJJdUd0eUhzUU04MFpnZGMtZW5TZ1JRclg2RDNHenkxbzQ?oc=5",
-   "date": "2026-12-06T23:50:58Z",
-   "who": "IMDb",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "items"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Marksmanship Hunter | Staedt - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOWtNd21EUjY3Mjl1ODhYWGhDckpQVGNoQ2dXMVlPTGdZekxFNE5Bal9zU2I3MzFZVEo3bVU0VkVDYnlRcm9pd0kzNmpPd3FNVHV0Yms4a2xZMU11b3pyMHBNeFh4cFJXei0yeDFRT1hYWS1teExQMl9NTGh5eUotVG93?oc=5",
-   "date": "2026-12-06T17:08:54Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "hunter"
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever Officially Adds a New Secret Class Archetype",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YQUhPRUpVbVVzeU03SHVIcV9fU3AwdGViTDJhVnJNZDFxVF92c3JBVWptajJ1Ykd1OWg3cnE2cVNndVVjdnJObkV3Z25ueTB3ZGZvQzBOVGFSSTYzeU51Nw?oc=5",
-   "date": "2026-12-06T15:51:40Z",
-   "who": "IMDb",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
    "tags": [
     "classes"
    ],
@@ -5778,21 +5821,6 @@
    "tags": [
     "hotfix",
     "professions"
-   ],
-   "classes": [
-    "paladin"
-   ]
-  },
-  {
-   "title": "Ret Paladin Bug Fix and Seed Hybridizer Available Again - WoW: Forever Hotfixes for November 19th",
-   "url": "https://www.wowhead.com/news=383939/ret-paladin-bug-fix-and-seed-hybridizer-available-again-wow-forever-hotfixes-for",
-   "date": "2026-11-20T04:03:00Z",
-   "summary": "Blizzard has posted hotfixes for today, which includes a Ret Paladin bug fix and making the Seed Hybridizer available again! Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "hotfix"
    ],
    "classes": [
     "paladin"

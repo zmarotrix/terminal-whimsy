@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:49:53Z",
+ "updated": "2026-12-09T16:03:05Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,169 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Blizzard replied in “Darkmoon decks still cant be used?”",
+   "url": "https://us.forums.blizzard.com/en/wow/t/darkmoon-decks-still-cant-be-used/2443604/16",
+   "date": "2026-12-09T00:14:23.686000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "We’ve double-checked this and it is set to become active and available tomorrow, about two hours before the raids go live.",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "6ba5e23d46",
+   "first": "2026-12-09T00:14:23.686000Z",
+   "last": "2026-12-09T15:40:00Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 4,
+   "official": true,
+   "also": [
+    {
+     "title": "Darkmoon decks still cant be used?",
+     "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2443604",
+     "source": "Wowhead Blue Tracker",
+     "label": "official",
+     "date": "2026-12-09T00:14:23Z"
+    },
+    {
+     "title": "Darkmoon Decks Will Be Redeemable Tomorrow in WoW Forever",
+     "url": "https://www.warcrafttavern.com/forever/news/darkmoon-decks-will-be-redeemable-tomorrow-in-wow-forever/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-09T02:11:00Z"
+    },
+    {
+     "title": "Darkmoon Decks Become Available Today Before Raids Open",
+     "url": "https://www.wowhead.com/news=384158/darkmoon-decks-become-available-today-before-raids-open",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-12-09T15:40:00Z"
+    }
+   ]
+  },
+  {
+   "title": "World Of Warcraft: Forever – One Month Later",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pc1pZSzN6X1NnRkpQdHBjTzgxLW1JTHprN3llYmZDcm5IWnktS3VRODRpSTJ0VENhX2RiVVBDTmZsNzBxeTh1cnJFcFNMR3JDbkhwVUF4ZFhYcEVKVEVZTE9tWGphcDAxOEJCSTllQVhyOTdnelRMUF9jUQ?oc=5",
+   "date": "2026-12-09T15:00:55Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Kotaku",
+   "icon": "inv_misc_spyglass_03",
+   "id": "c6fe40dc0f",
+   "first": "2026-12-09T15:00:55Z",
+   "last": "2026-12-09T15:00:55Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Watch the WoW: Forever Short Story, “The Road to Eternity”",
+   "url": "https://news.blizzard.com/en-us/article/24315648/watch-the-wow-forever-short-story-the-road-to-eternity",
+   "date": "2026-12-07T18:00:00Z",
+   "label": "official",
+   "source": "Blizzard News",
+   "summary": "Join Wild King Blackthorne for a special reading of our latest short story. Uncover the true cost of power—and what it takes to become the Wild King.",
+   "icon": "inv_letter_15",
+   "id": "5371dc81bd",
+   "first": "2026-12-07T18:00:00Z",
+   "last": "2026-12-09T15:00:00Z",
+   "tags": [
+    "story",
+    "raids"
+   ],
+   "classes": [],
+   "n": 4,
+   "official": true,
+   "also": [
+    {
+     "title": "WoW: Forever Short Story: The Road to Eternity",
+     "url": "https://www.mmo-champion.com/content/14760-WoW-Forever-Short-Story-The-Road-to-Eternity",
+     "source": "MMO-Champion",
+     "label": "press",
+     "date": "2026-12-07T18:17:00Z"
+    },
+    {
+     "title": "New Short Story for WoW Forever: The Road To Eternity",
+     "url": "https://www.warcrafttavern.com/forever/news/new-short-story-for-wow-forever-the-road-to-eternity/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-07T18:25:38Z"
+    },
+    {
+     "title": "Where Will the Story Go Next in WoW: Forever?",
+     "url": "https://www.wowhead.com/news=383183/where-will-the-story-go-next-in-wow-forever",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-12-09T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "title": "Barrow Deeps Raid - Overview, Bosses, and Loot",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObGs1aEQ1dlR3SE1samxCRmIyLXdZOF9ZemMzbnZad0xzbFdXeE5zck1GZ09iQXFBY2VYb3pIMFh1b0xWYzNZMnd3Smt6ZjBja3M0Rk5EMGZWcTd3QWtGOC1MYzl2bXpVendQeE9xYlJCeEdCZWs1cEZ0LVNqWmRKVkhlaw?oc=5",
+   "date": "2026-12-09T14:33:29Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "bb18d85df9",
+   "first": "2026-12-09T14:33:29Z",
+   "last": "2026-12-09T14:33:29Z",
+   "tags": [
+    "raids",
+    "items"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft Forever buffs Hunter and Warlock pets while also refining its crafting system",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVGJhRE5Ybjk4UGc5SFR2LUhCUlMyV0RkWTVyUi1vVFBVcFFXeWRFQkpFaDRTVEUxdW9uSnJFRGduTXp3UzdGYU9WdVZGZkRHQXI5SVlmQk90ZFpIeTB3WWpUZl9QanBFRDZZckF4RzBXUFpEdElBelFZTnZtLWZIMVFNNmg4MFlsaEpGNVlGS2tyLWt0LVpDMFpJNzBSZF9QajhLQWVlRlpvdUUzM0psajFCVDRHcGxJeFhUV2xEbDlLV29mNnhQVkJ3NA?oc=5",
+   "date": "2026-12-09T14:30:50Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Massively Overpowered",
+   "icon": "inv_misc_spyglass_03",
+   "id": "7afc704e15",
+   "first": "2026-12-09T14:30:50Z",
+   "last": "2026-12-09T14:30:50Z",
+   "tags": [
+    "professions"
+   ],
+   "classes": [
+    "warlock",
+    "hunter"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever – All Class Changes in December 8 Hotfix",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHBDTmFMQzRIRDZOOThzcjNjSnNxLTVZZ3FmOG9vN3g0NER6SDNQejlZaW16TFJuU3hTaXhfQVRlOHdFSHd0RF9OUDNudWd0NzRXMDRUOWRWSXZEaUo4czRzU1gzaGJCMjBRRG5YVlF0UTZrQ2djQVJqaldXN1RWdTlwdWpuckFNZ21SbFlPc01CRGpydUpScUxXMUhydw?oc=5",
+   "date": "2026-12-09T13:28:08Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "VICE",
+   "icon": "inv_misc_spyglass_03",
+   "id": "eac9711fae",
+   "first": "2026-12-09T13:28:08Z",
+   "last": "2026-12-09T13:28:08Z",
+   "tags": [
+    "classes",
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTQ3cndOTjBrcGhKRXRRLWluR1lhQi1rX0pDYWNiaElpNGVJUFhIM2JYVkJIX1ZNMEJWaDdOdlplRzdQQkstbFBuSThOUHBaYS1YVVF5aUlacy1iSFVtbEl0ZkNiX1JTZVpKaEIwcmh5RzVXWE84RXY0NWdOT1lQX2VVNU5LTEJCUHVuMTl4Q28xRGVRLUVGOXI1emIyY3dhSldaX3liemxXV1ZnM2J5NGYwUlhidmlGNmtEcGtkZS1LdWxBNlJYZUZR?oc=5",
@@ -62,8 +225,8 @@
    "first": "2026-12-09T08:38:36Z",
    "last": "2026-12-09T08:38:36Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -137,8 +300,8 @@
    "first": "2026-12-09T02:53:23Z",
    "last": "2026-12-09T02:53:23Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -158,12 +321,12 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "hotfix",
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 2,
    "official": false,
@@ -174,41 +337,6 @@
      "source": "Warcraft Tavern",
      "label": "press",
      "date": "2026-12-09T02:23:07Z"
-    }
-   ]
-  },
-  {
-   "title": "Blizzard replied in “Darkmoon decks still cant be used?”",
-   "url": "https://us.forums.blizzard.com/en/wow/t/darkmoon-decks-still-cant-be-used/2443604/16",
-   "date": "2026-12-09T00:14:23.686000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "We’ve double-checked this and it is set to become active and available tomorrow, about two hours before the raids go live.",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "6ba5e23d46",
-   "first": "2026-12-09T00:14:23.686000Z",
-   "last": "2026-12-09T02:11:00Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 3,
-   "official": true,
-   "also": [
-    {
-     "title": "Darkmoon decks still cant be used?",
-     "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2443604",
-     "source": "Wowhead Blue Tracker",
-     "label": "official",
-     "date": "2026-12-09T00:14:23Z"
-    },
-    {
-     "title": "Darkmoon Decks Will Be Redeemable Tomorrow in WoW Forever",
-     "url": "https://www.warcrafttavern.com/forever/news/darkmoon-decks-will-be-redeemable-tomorrow-in-wow-forever/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-09T02:11:00Z"
     }
    ]
   },
@@ -322,8 +450,8 @@
    "first": "2026-12-08T19:34:26Z",
    "last": "2026-12-08T19:34:26Z",
    "tags": [
-    "leveling",
-    "items"
+    "items",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -489,9 +617,9 @@
    "first": "2026-12-08T16:00:00Z",
    "last": "2026-12-08T16:00:00Z",
    "tags": [
+    "raids",
     "items",
-    "leveling",
-    "raids"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -510,6 +638,27 @@
    "first": "2026-12-08T15:00:23Z",
    "last": "2026-12-08T15:00:23Z",
    "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever – All Class and Dungeon Changes in December 7 Hotfix",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWJhTnQ5TUJaOXdBNzJIc3hoblZIZjlUQ2MyV3QwQk1oUElraGxzT2VjV1ZWSFotMDU4NHRPeTdGU2ZEZktyTGpKNzNGM01TUUFuWlcyMTIwUW1la1FOb3VCNmpFdE8yN3VqQk5TZ3VsbzVaMTJwRkxtRGFwWXJMYWxtY0JzaklSMVEwUzZzems2ZllMcmV1M3p5b3VWV2trdXZiTmJvTWFuZVlBYmc?oc=5",
+   "date": "2026-12-08T13:22:53Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "VICE",
+   "icon": "inv_misc_spyglass_03",
+   "id": "aed9e87172",
+   "first": "2026-12-08T13:22:53Z",
+   "last": "2026-12-08T13:22:53Z",
+   "tags": [
+    "classes",
+    "hotfix",
+    "leveling"
+   ],
    "classes": [],
    "n": 1,
    "official": false,
@@ -610,89 +759,8 @@
    "first": "2026-12-08T05:43:56Z",
    "last": "2026-12-08T05:43:56Z",
    "tags": [
-    "leveling",
-    "items"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Blizzard Rebalances WoW Forever Classes Ahead of Raids",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16dE5TazhJRlowR3dWRjRrSlNZcEJzemRUQTRPblRsNUFOU05ySENhMFh2THRrQk1XVzhpTXc3UVpiLVRJMlRxdWdINUFDeG52b1pzT00ycFZzMDJsY1dIQ0tvU190alhoWU1GZkQ4MA?oc=5",
-   "date": "2026-12-08T04:55:48Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Demokratis.co.id",
-   "icon": "inv_misc_spyglass_03",
-   "id": "096fb5d2f7",
-   "first": "2026-12-08T04:55:48Z",
-   "last": "2026-12-08T04:55:48Z",
-   "tags": [
-    "classes",
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Blizzard Overhauls WoW Forever Class Balance With Major Updates",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOUUFhMGdkbGNQY01ManozZXNNdENpT0ZpSUg0NUh6ay1GV1lSTG9ka1VpY09CQ2R3bkRqU3E0Z19sd05HMkQyM1otcEZ0SW1uRjdaUDJlTnl4Ml8weU9GNmZ3bzhmODd6THc?oc=5",
-   "date": "2026-12-08T04:51:56Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Peradaban.id",
-   "icon": "inv_misc_spyglass_03",
-   "id": "76405f9bbf",
-   "first": "2026-12-08T04:51:56Z",
-   "last": "2026-12-08T04:51:56Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Blizzard Balances WoW Forever Classes With December Hotfixes",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tSTk4d3Q1eGhLN0NUdGJrOWsyOGlGc0t2NXlkc09ZOUQ3cHFrTEdidlJDVXdEbW1OT0Y3bWpIZGhaMXlNME0wME0yZ1pnTkYxYzBxaExQNFU0d0dCaGVpS1BFTFUtMUswYVVFSXZyRQ?oc=5",
-   "date": "2026-12-08T04:47:08Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Limapagi",
-   "icon": "inv_misc_spyglass_03",
-   "id": "72f15100f4",
-   "first": "2026-12-08T04:47:08Z",
-   "last": "2026-12-08T04:47:08Z",
-   "tags": [
-    "hotfix",
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW Forever Tier List: Best Specs for Raids, PvP & Leveling",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hTWNEVEp3cHVlYlJzM0VuRVdpNlpkTVRHbXJQRFlUdXZsR3E1cG55LXlKek9kX0xORE9ibUxGYWo5NDlOdzZMUDFvem0xbHJvX1pOandXNFM2cFNGelE?oc=5",
-   "date": "2026-12-08T03:51:33Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GamsGo",
-   "icon": "inv_misc_spyglass_03",
-   "id": "36100b5f29",
-   "first": "2026-12-08T03:51:33Z",
-   "last": "2026-12-08T03:51:33Z",
-   "tags": [
-    "pvp",
-    "classes",
-    "leveling",
-    "raids"
+    "items",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -712,28 +780,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "hotfix",
+    "raids",
     "classes",
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW: Forever Teases A Pirate-Themed 10-Player Raid, And Blizzard Is Keeping A Lot Of Details Under Wraps",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa1hLZlFoWDQ4VC1GMGVVcUdQUVRlTnpHem5OMmZKOEtjZFpnWWR1VkxMTVBWblRWLXRsUW1LQXBSbkhlX0VHdFVlT29rVG5DMFVYTk03ZW1yUHp5Z0hoN1JxY3Y2blVYbGdaUGFXYkhveDFfS0VDNFVKRHlvWmFEcDJJdXpmMDJKNFlpWHhidFVOUVpoc0ltT0hVUlRGY3pXX2ZweFE4bGh6RHFtZ2ppZktQRi13YXIwZnJsTHFlWEtpbEpqRTJyTVJ6WFhYRFZVTkszdW5UOE1jY2hPRHc?oc=5",
-   "date": "2026-12-08T00:30:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameFragger.com",
-   "icon": "inv_misc_spyglass_03",
-   "id": "75ae796c2c",
-   "first": "2026-12-08T00:30:00Z",
-   "last": "2026-12-08T00:30:00Z",
-   "tags": [
-    "raids"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -760,41 +809,6 @@
    "n": 1,
    "official": false,
    "also": []
-  },
-  {
-   "title": "Watch the WoW: Forever Short Story, “The Road to Eternity”",
-   "url": "https://news.blizzard.com/en-us/article/24315648/watch-the-wow-forever-short-story-the-road-to-eternity",
-   "date": "2026-12-07T18:00:00Z",
-   "label": "official",
-   "source": "Blizzard News",
-   "summary": "Join Wild King Blackthorne for a special reading of our latest short story. Uncover the true cost of power—and what it takes to become the Wild King.",
-   "icon": "inv_letter_15",
-   "id": "5371dc81bd",
-   "first": "2026-12-07T18:00:00Z",
-   "last": "2026-12-07T18:25:38Z",
-   "tags": [
-    "story",
-    "raids"
-   ],
-   "classes": [],
-   "n": 3,
-   "official": true,
-   "also": [
-    {
-     "title": "WoW: Forever Short Story: The Road to Eternity",
-     "url": "https://www.mmo-champion.com/content/14760-WoW-Forever-Short-Story-The-Road-to-Eternity",
-     "source": "MMO-Champion",
-     "label": "press",
-     "date": "2026-12-07T18:17:00Z"
-    },
-    {
-     "title": "New Short Story for WoW Forever: The Road To Eternity",
-     "url": "https://www.warcrafttavern.com/forever/news/new-short-story-for-wow-forever-the-road-to-eternity/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-07T18:25:38Z"
-    }
-   ]
   },
   {
    "title": "How Consumables Stack in WoW: Forever",
@@ -1026,8 +1040,8 @@
    "last": "2026-12-04T19:59:09Z",
    "tags": [
     "hotfix",
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "hunter",
@@ -1058,8 +1072,8 @@
    "first": "2026-12-04T19:39:58Z",
    "last": "2026-12-04T19:39:58Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "rogue"
@@ -1192,8 +1206,8 @@
    "first": "2026-12-04T00:10:01Z",
    "last": "2026-12-04T00:10:01Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -1214,8 +1228,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1320,8 +1334,8 @@
    "first": "2026-12-03T18:55:41Z",
    "last": "2026-12-03T18:55:41Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1361,9 +1375,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
+    "raids",
     "classes",
-    "raids"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1383,8 +1397,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "druid",
@@ -1861,8 +1875,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -1883,8 +1897,8 @@
    "first": "2026-11-25T23:24:22Z",
    "last": "2026-11-25T23:24:22Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2040,9 +2054,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
+    "items",
     "story",
-    "business",
-    "items"
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -2102,9 +2116,9 @@
     "hotfix"
    ],
    "classes": [
+    "warlock",
     "mage",
-    "druid",
-    "warlock"
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -2393,8 +2407,8 @@
    "last": "2026-11-24T02:10:52Z",
    "tags": [
     "professions",
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2478,8 +2492,8 @@
     "classes"
    ],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 3,
    "official": true,
@@ -2646,48 +2660,6 @@
    "also": []
   },
   {
-   "title": "The Best Way to Level Lockpicking to Max in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383884/the-best-way-to-level-lockpicking-to-max-in-wow-forever",
-   "date": "2026-11-22T15:00:00Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "In Classic WoW, Rogues had a go-to method for leveling Lockpicking from 250-300. In Forever, that method has changed - no more BRD runs! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "27eaea43eb",
-   "first": "2026-11-22T15:00:00Z",
-   "last": "2026-11-22T15:00:00Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "rogue"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Maximum Dungeons Per Hour Reduced in WoW: Forever Hotfix - Solo Gold Farming Nerf?",
-   "url": "https://www.wowhead.com/news=383950/maximum-dungeons-per-hour-reduced-in-wow-forever-hotfix-solo-gold-farming-nerf",
-   "date": "2026-11-21T19:26:27Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Blizzard has reduced the maximum number of dungeons players can run per hour in WoW: Forever. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "5b033df260",
-   "first": "2026-11-21T19:26:27Z",
-   "last": "2026-11-21T19:26:27Z",
-   "tags": [
-    "economy",
-    "hotfix",
-    "leveling"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "More Groups Visible in LFG: WoW Forever Hotfixes for November 20",
    "url": "https://www.warcrafttavern.com/forever/news/more-groups-visible-in-lfg-wow-forever-hotfixes-for-november-20/",
    "date": "2026-11-21T02:55:12Z",
@@ -2720,9 +2692,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "story",
     "classes",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2742,8 +2714,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T16:21:03Z",
    "tags": [
-    "realms",
-    "ui"
+    "ui",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2763,8 +2735,8 @@
    "first": "2026-11-20T04:18:03Z",
    "last": "2026-11-20T04:18:03Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -2804,9 +2776,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "story",
+    "raids",
     "items",
-    "raids"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2826,8 +2798,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2867,9 +2839,9 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
+    "items",
     "story",
-    "leveling",
-    "items"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2888,8 +2860,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "story",
-    "classes"
+    "classes",
+    "story"
    ],
    "classes": [],
    "n": 3,
@@ -3178,8 +3150,8 @@
    "last": "2026-11-17T02:36:53Z",
    "tags": [
     "professions",
-    "hotfix",
     "classes",
+    "hotfix",
     "items"
    ],
    "classes": [],
@@ -3640,8 +3612,8 @@
    "first": "2026-11-14T17:42:10Z",
    "last": "2026-11-14T17:42:10Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3752,6 +3724,88 @@
   }
  ],
  "items": [
+  {
+   "title": "Darkmoon Decks Become Available Today Before Raids Open",
+   "url": "https://www.wowhead.com/news=384158/darkmoon-decks-become-available-today-before-raids-open",
+   "date": "2026-12-09T15:40:00Z",
+   "summary": "Blizzard has announced that Darkmoon Decks will be available before the raids open today! Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World Of Warcraft: Forever – One Month Later",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pc1pZSzN6X1NnRkpQdHBjTzgxLW1JTHprN3llYmZDcm5IWnktS3VRODRpSTJ0VENhX2RiVVBDTmZsNzBxeTh1cnJFcFNMR3JDbkhwVUF4ZFhYcEVKVEVZTE9tWGphcDAxOEJCSTllQVhyOTdnelRMUF9jUQ?oc=5",
+   "date": "2026-12-09T15:00:55Z",
+   "who": "Kotaku",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Where Will the Story Go Next in WoW: Forever?",
+   "url": "https://www.wowhead.com/news=383183/where-will-the-story-go-next-in-wow-forever",
+   "date": "2026-12-09T15:00:00Z",
+   "summary": "WoW: Forever's story diverges from retail WoW, offering a whole new timeline of possibilities. What new and reimagined zones might Forever take us to in the future, now that raids are almost open? Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "raids",
+    "story"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Barrow Deeps Raid - Overview, Bosses, and Loot",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObGs1aEQ1dlR3SE1samxCRmIyLXdZOF9ZemMzbnZad0xzbFdXeE5zck1GZ09iQXFBY2VYb3pIMFh1b0xWYzNZMnd3Smt6ZjBja3M0Rk5EMGZWcTd3QWtGOC1MYzl2bXpVendQeE9xYlJCeEdCZWs1cEZ0LVNqWmRKVkhlaw?oc=5",
+   "date": "2026-12-09T14:33:29Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids",
+    "items"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft Forever buffs Hunter and Warlock pets while also refining its crafting system",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVGJhRE5Ybjk4UGc5SFR2LUhCUlMyV0RkWTVyUi1vVFBVcFFXeWRFQkpFaDRTVEUxdW9uSnJFRGduTXp3UzdGYU9WdVZGZkRHQXI5SVlmQk90ZFpIeTB3WWpUZl9QanBFRDZZckF4RzBXUFpEdElBelFZTnZtLWZIMVFNNmg4MFlsaEpGNVlGS2tyLWt0LVpDMFpJNzBSZF9QajhLQWVlRlpvdUUzM0psajFCVDRHcGxJeFhUV2xEbDlLV29mNnhQVkJ3NA?oc=5",
+   "date": "2026-12-09T14:30:50Z",
+   "who": "Massively Overpowered",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "professions"
+   ],
+   "classes": [
+    "hunter",
+    "warlock"
+   ]
+  },
+  {
+   "title": "World of Warcraft: Forever – All Class Changes in December 8 Hotfix",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHBDTmFMQzRIRDZOOThzcjNjSnNxLTVZZ3FmOG9vN3g0NER6SDNQejlZaW16TFJuU3hTaXhfQVRlOHdFSHd0RF9OUDNudWd0NzRXMDRUOWRWSXZEaUo4czRzU1gzaGJCMjBRRG5YVlF0UTZrQ2djQVJqaldXN1RWdTlwdWpuckFNZ21SbFlPc01CRGpydUpScUxXMUhydw?oc=5",
+   "date": "2026-12-09T13:28:08Z",
+   "who": "VICE",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix",
+    "classes"
+   ],
+   "classes": []
+  },
   {
    "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTQ3cndOTjBrcGhKRXRRLWluR1lhQi1rX0pDYWNiaElpNGVJUFhIM2JYVkJIX1ZNMEJWaDdOdlplRzdQQkstbFBuSThOUHBaYS1YVVF5aUlacy1iSFVtbEl0ZkNiX1JTZVpKaEIwcmh5RzVXWE84RXY0NWdOT1lQX2VVNU5LTEJCUHVuMTl4Q28xRGVRLUVGOXI1emIyY3dhSldaX3liemxXV1ZnM2J5NGYwUlhidmlGNmtEcGtkZS1LdWxBNlJYZUZR?oc=5",
@@ -4122,6 +4176,21 @@
    "classes": []
   },
   {
+   "title": "World of Warcraft: Forever – All Class and Dungeon Changes in December 7 Hotfix",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWJhTnQ5TUJaOXdBNzJIc3hoblZIZjlUQ2MyV3QwQk1oUElraGxzT2VjV1ZWSFotMDU4NHRPeTdGU2ZEZktyTGpKNzNGM01TUUFuWlcyMTIwUW1la1FOb3VCNmpFdE8yN3VqQk5TZ3VsbzVaMTJwRkxtRGFwWXJMYWxtY0JzaklSMVEwUzZzems2ZllMcmV1M3p5b3VWV2trdXZiTmJvTWFuZVlBYmc?oc=5",
+   "date": "2026-12-08T13:22:53Z",
+   "who": "VICE",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix",
+    "leveling",
+    "classes"
+   ],
+   "classes": []
+  },
+  {
    "title": "World of Warcraft: Forever's Least Popular Spec is Secretly The Strongest",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFZRUFB0cTVwTC1GUm9rbXVla0ttS0F1aEZzamQ4WV8wTEJtZk1oU29iNXN1T19FR3U0eEF5YUFYNG1wSVhkcFRrQ2s4dS0tMzUwUDBEYkVpamtSY1hUS2RyTnluM3R0TFZmNFRONEg0YkQwd2Y4QklfUy1tWmVBNXRSY3BjRmVjMV9sdVl6RXJBWkp4MWt6U3JMUkE0bkJKY0VleUo0RC0?oc=5",
    "date": "2026-12-08T13:11:40Z",
@@ -4186,63 +4255,6 @@
    "classes": []
   },
   {
-   "title": "Blizzard Rebalances WoW Forever Classes Ahead of Raids",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16dE5TazhJRlowR3dWRjRrSlNZcEJzemRUQTRPblRsNUFOU05ySENhMFh2THRrQk1XVzhpTXc3UVpiLVRJMlRxdWdINUFDeG52b1pzT00ycFZzMDJsY1dIQ0tvU190alhoWU1GZkQ4MA?oc=5",
-   "date": "2026-12-08T04:55:48Z",
-   "who": "Demokratis.co.id",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids",
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Blizzard Overhauls WoW Forever Class Balance With Major Updates",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOUUFhMGdkbGNQY01ManozZXNNdENpT0ZpSUg0NUh6ay1GV1lSTG9ka1VpY09CQ2R3bkRqU3E0Z19sd05HMkQyM1otcEZ0SW1uRjdaUDJlTnl4Ml8weU9GNmZ3bzhmODd6THc?oc=5",
-   "date": "2026-12-08T04:51:56Z",
-   "who": "Peradaban.id",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Blizzard Balances WoW Forever Classes With December Hotfixes",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tSTk4d3Q1eGhLN0NUdGJrOWsyOGlGc0t2NXlkc09ZOUQ3cHFrTEdidlJDVXdEbW1OT0Y3bWpIZGhaMXlNME0wME0yZ1pnTkYxYzBxaExQNFU0d0dCaGVpS1BFTFUtMUswYVVFSXZyRQ?oc=5",
-   "date": "2026-12-08T04:47:08Z",
-   "who": "Limapagi",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "hotfix",
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW Forever Tier List: Best Specs for Raids, PvP & Leveling",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hTWNEVEp3cHVlYlJzM0VuRVdpNlpkTVRHbXJQRFlUdXZsR3E1cG55LXlKek9kX0xORE9ibUxGYWo5NDlOdzZMUDFvem0xbHJvX1pOandXNFM2cFNGelE?oc=5",
-   "date": "2026-12-08T03:51:33Z",
-   "who": "GamsGo",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids",
-    "leveling",
-    "classes",
-    "pvp"
-   ],
-   "classes": []
-  },
-  {
    "title": "DM Tribute Chest Can’t Be Sold: WoW Forever Hotfixes for December 7",
    "url": "https://www.warcrafttavern.com/forever/news/dm-tribute-chest-cant-be-sold-wow-forever-hotfixes-for-december-7/",
    "date": "2026-12-08T02:29:22Z",
@@ -4269,19 +4281,6 @@
    "tags": [
     "hotfix",
     "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW: Forever Teases A Pirate-Themed 10-Player Raid, And Blizzard Is Keeping A Lot Of Details Under Wraps",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa1hLZlFoWDQ4VC1GMGVVcUdQUVRlTnpHem5OMmZKOEtjZFpnWWR1VkxMTVBWblRWLXRsUW1LQXBSbkhlX0VHdFVlT29rVG5DMFVYTk03ZW1yUHp5Z0hoN1JxY3Y2blVYbGdaUGFXYkhveDFfS0VDNFVKRHlvWmFEcDJJdXpmMDJKNFlpWHhidFVOUVpoc0ltT0hVUlRGY3pXX2ZweFE4bGh6RHFtZ2ppZktQRi13YXIwZnJsTHFlWEtpbEpqRTJyTVJ6WFhYRFZVTkszdW5UOE1jY2hPRHc?oc=5",
-   "date": "2026-12-08T00:30:00Z",
-   "who": "GameFragger.com",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
    ],
    "classes": []
   },
@@ -5868,36 +5867,6 @@
    "icon": "inv_misc_book_09",
    "tags": [
     "leveling"
-   ],
-   "classes": []
-  },
-  {
-   "title": "The Best Way to Level Lockpicking to Max in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383884/the-best-way-to-level-lockpicking-to-max-in-wow-forever",
-   "date": "2026-11-22T15:00:00Z",
-   "summary": "In Classic WoW, Rogues had a go-to method for leveling Lockpicking from 250-300. In Forever, that method has changed - no more BRD runs! Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "rogue"
-   ]
-  },
-  {
-   "title": "Maximum Dungeons Per Hour Reduced in WoW: Forever Hotfix - Solo Gold Farming Nerf?",
-   "url": "https://www.wowhead.com/news=383950/maximum-dungeons-per-hour-reduced-in-wow-forever-hotfix-solo-gold-farming-nerf",
-   "date": "2026-11-21T19:26:27Z",
-   "summary": "Blizzard has reduced the maximum number of dungeons players can run per hour in WoW: Forever. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "hotfix",
-    "leveling",
-    "economy"
    ],
    "classes": []
   },

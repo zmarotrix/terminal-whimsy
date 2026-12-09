@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:02:54Z",
+ "updated": "2026-12-09T05:04:24Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -26,6 +26,25 @@
    "first": "2026-12-09T04:10:38Z",
    "last": "2026-12-09T04:10:38Z",
    "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever Cuts Profession Costs and Boosts Reputation Rewards",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xUnBXMTRUR0pOTUd3WExYUGlFZDcyeE0xLUltb01VMERBX0Z6UUYyUG1TVnBKQWxsbVBfd0JiSEVIVkdKYV9UQ2lsbmRvY2ttY1o5UC1VTy1vMVJBYmNTeDNBbmtnemlycnc?oc=5",
+   "date": "2026-12-09T03:44:47Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Demokratis.co.id",
+   "icon": "inv_misc_spyglass_03",
+   "id": "da4ef1a315",
+   "first": "2026-12-09T03:44:47Z",
+   "last": "2026-12-09T03:44:47Z",
+   "tags": [
+    "professions"
+   ],
    "classes": [],
    "n": 1,
    "official": false,
@@ -228,8 +247,8 @@
    "first": "2026-12-08T19:34:26Z",
    "last": "2026-12-08T19:34:26Z",
    "tags": [
-    "items",
-    "leveling"
+    "leveling",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -339,8 +358,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -378,9 +397,9 @@
    "first": "2026-12-08T16:00:00Z",
    "last": "2026-12-08T16:00:00Z",
    "tags": [
-    "items",
+    "leveling",
     "raids",
-    "leveling"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -469,6 +488,25 @@
    "also": []
   },
   {
+   "title": "Protection Warrior Endgame Guide",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN1YwRmNCTkZ3MW4wZXhzcFNYNE5ucnYtWFk5LWZRTXItMWkybXA5eXE0ZkVPRHRTbEZSdHU1TFlHNnlZZy00M01tZGdlanU3Z1UtamFXVEhRVHJMai1ybEgxay0xekdXd0NUZjVwTW5NN3FUa0pVVEJWcVpWd1hhVDUzMEhtR19X?oc=5",
+   "date": "2026-12-08T08:35:04Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "0b15695c20",
+   "first": "2026-12-08T08:35:04Z",
+   "last": "2026-12-08T08:35:04Z",
+   "tags": [],
+   "classes": [
+    "warrior"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Blizzard Fixes WoW Forever Dungeon Quests and Item Bugs",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ycHJUN0xtN2hudmJaNWFRMHFpSERMTEI3QV96MjZBZWtHWHZaVXZ3Vjg2MDhEUWUzSEFRVTU5a3hoQVF6WU9tZlN1S1owa0hKLVRsTHl3bnNjaUFQR0JDbHhxbW94RTlMeDhLZjhQSko?oc=5",
    "date": "2026-12-08T05:43:56Z",
@@ -480,8 +518,8 @@
    "first": "2026-12-08T05:43:56Z",
    "last": "2026-12-08T05:43:56Z",
    "tags": [
-    "items",
-    "leveling"
+    "leveling",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -560,9 +598,9 @@
    "last": "2026-12-08T03:51:33Z",
    "tags": [
     "classes",
-    "pvp",
+    "leveling",
     "raids",
-    "leveling"
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -583,8 +621,8 @@
    "last": "2026-12-08T02:29:22Z",
    "tags": [
     "classes",
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -639,8 +677,8 @@
    "first": "2026-12-07T23:51:00Z",
    "last": "2026-12-07T23:51:00Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -699,8 +737,8 @@
    "first": "2026-12-07T19:45:02Z",
    "last": "2026-12-07T19:45:02Z",
    "tags": [
-    "raids",
-    "economy"
+    "economy",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -760,51 +798,6 @@
    ]
   },
   {
-   "title": "Good morning, friends! Hope you had a good weekend!😊 It’s going to be an exciting week in Azeroth with WoW Forever raids arriving! Who’s…",
-   "url": "https://bsky.app/profile/support.blizzard.com/post/3n436ntyob22a",
-   "date": "2026-12-07T11:01:59.244000Z",
-   "label": "social",
-   "source": "BlizzardCS on Bluesky",
-   "summary": "Good morning, friends! Hope you had a good weekend!😊 It’s going to be an exciting week in Azeroth with WoW Forever raids arriving! Who’s getting their guild together? We’re around if you’ve got any support questions",
-   "who": "@support.blizzard.com",
-   "icon": "spell_holy_heal",
-   "id": "db75f5b18b",
-   "first": "2026-12-07T11:01:59.244000Z",
-   "last": "2026-12-07T16:22:48Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 2,
-   "official": false,
-   "also": [
-    {
-     "title": "Is It A Good Game? - Should I Play World of Warcraft: Forever?",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Way1PSFh5T0gtN1RPWU9MR0N6SXlEVnhfNldoNGI2T2NDbWdSeTRVbWU5WGZKb01DZF9lSlZpQnhVdw?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-07T16:22:48Z"
-    }
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever Is a Long Walk Worth Taking",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXoxWFc1MERtYUJYYmQ1eU51b2J5bDBxcWV2c1R4d3RDSnMzNV9GYkpBWU1FeUVwMDR5NVM0MkJXZXZnTHNsZ0JWRlFheXFfb3I0b0x5ckdZLWRvYUh6SWJHSVN1d2ZCMC1GcWswbE9hUDlVQlVRYlhPNDBacTQyMzFzVVRab3dkenFlVDB6STJ0MkNpeEZYbGRPUzFQRmM?oc=5",
-   "date": "2026-12-07T16:16:33Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "25YearsLaterSite.com",
-   "icon": "inv_misc_spyglass_03",
-   "id": "0705d0987f",
-   "first": "2026-12-07T16:16:33Z",
-   "last": "2026-12-07T16:16:33Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "How Consumables Stack in WoW: Forever",
    "url": "https://www.wowhead.com/news=384115/how-consumables-stack-in-wow-forever",
    "date": "2026-12-07T16:00:00Z",
@@ -815,6 +808,26 @@
    "id": "7533693927",
    "first": "2026-12-07T16:00:00Z",
    "last": "2026-12-07T16:00:00Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Good morning, friends! Hope you had a good weekend!😊 It’s going to be an exciting week in Azeroth with WoW Forever raids arriving! Who’s…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n436ntyob22a",
+   "date": "2026-12-07T11:01:59.244000Z",
+   "label": "social",
+   "source": "BlizzardCS on Bluesky",
+   "summary": "Good morning, friends! Hope you had a good weekend!😊 It’s going to be an exciting week in Azeroth with WoW Forever raids arriving! Who’s getting their guild together? We’re around if you’ve got any support questions",
+   "who": "@support.blizzard.com",
+   "icon": "spell_holy_heal",
+   "id": "db75f5b18b",
+   "first": "2026-12-07T11:01:59.244000Z",
+   "last": "2026-12-07T11:01:59.244000Z",
    "tags": [
     "raids"
    ],
@@ -1008,8 +1021,8 @@
    ],
    "classes": [
     "hunter",
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 2,
    "official": false,
@@ -1191,8 +1204,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1297,8 +1310,8 @@
    "first": "2026-12-03T18:55:41Z",
    "last": "2026-12-03T18:55:41Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1339,8 +1352,8 @@
    "last": "2026-12-03T18:23:56Z",
    "tags": [
     "classes",
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1360,12 +1373,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -1528,8 +1541,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1909,8 +1922,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "professions",
-    "economy"
+    "economy",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2018,8 +2031,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "business",
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2079,9 +2092,9 @@
     "hotfix"
    ],
    "classes": [
-    "mage",
+    "druid",
     "warlock",
-    "druid"
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -2578,8 +2591,8 @@
    "first": "2026-11-23T01:00:37Z",
    "last": "2026-11-23T01:00:37Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2655,9 +2668,9 @@
    "first": "2026-11-21T19:26:27Z",
    "last": "2026-11-21T19:26:27Z",
    "tags": [
+    "economy",
     "hotfix",
-    "leveling",
-    "economy"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2677,8 +2690,8 @@
    "first": "2026-11-21T02:55:12Z",
    "last": "2026-11-21T02:55:12Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2698,8 +2711,8 @@
    "last": "2026-11-20T18:00:00Z",
    "tags": [
     "classes",
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2719,8 +2732,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T16:21:03Z",
    "tags": [
-    "ui",
-    "realms"
+    "realms",
+    "ui"
    ],
    "classes": [],
    "n": 1,
@@ -2781,9 +2794,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
+    "story",
     "raids",
-    "items",
-    "story"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2803,8 +2816,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2844,9 +2857,9 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
-    "items",
     "leveling",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3156,8 +3169,8 @@
    "tags": [
     "classes",
     "hotfix",
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3741,6 +3754,19 @@
    "classes": []
   },
   {
+   "title": "WoW Forever Cuts Profession Costs and Boosts Reputation Rewards",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xUnBXMTRUR0pOTUd3WExYUGlFZDcyeE0xLUltb01VMERBX0Z6UUYyUG1TVnBKQWxsbVBfd0JiSEVIVkdKYV9UQ2lsbmRvY2ttY1o5UC1VTy1vMVJBYmNTeDNBbmtnemlycnc?oc=5",
+   "date": "2026-12-09T03:44:47Z",
+   "who": "Demokratis.co.id",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "professions"
+   ],
+   "classes": []
+  },
+  {
    "title": "Massive Crafting Cost Nerfs in WoW: Forever",
    "url": "https://www.wowhead.com/news=384156/massive-crafting-cost-nerfs-in-wow-forever",
    "date": "2026-12-09T02:53:23Z",
@@ -4061,6 +4087,19 @@
    "classes": []
   },
   {
+   "title": "Protection Warrior Endgame Guide",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN1YwRmNCTkZ3MW4wZXhzcFNYNE5ucnYtWFk5LWZRTXItMWkybXA5eXE0ZkVPRHRTbEZSdHU1TFlHNnlZZy00M01tZGdlanU3Z1UtamFXVEhRVHJMai1ybEgxay0xekdXd0NUZjVwTW5NN3FUa0pVVEJWcVpWd1hhVDUzMEhtR19X?oc=5",
+   "date": "2026-12-08T08:35:04Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "warrior"
+   ]
+  },
+  {
    "title": "Blizzard Fixes WoW Forever Dungeon Quests and Item Bugs",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ycHJUN0xtN2hudmJaNWFRMHFpSERMTEI3QV96MjZBZWtHWHZaVXZ3Vjg2MDhEUWUzSEFRVTU5a3hoQVF6WU9tZlN1S1owa0hKLVRsTHl3bnNjaUFQR0JDbHhxbW94RTlMeDhLZjhQSko?oc=5",
    "date": "2026-12-08T05:43:56Z",
@@ -4291,28 +4330,6 @@
    "tags": [
     "story"
    ],
-   "classes": []
-  },
-  {
-   "title": "Is It A Good Game? - Should I Play World of Warcraft: Forever?",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Way1PSFh5T0gtN1RPWU9MR0N6SXlEVnhfNldoNGI2T2NDbWdSeTRVbWU5WGZKb01DZF9lSlZpQnhVdw?oc=5",
-   "date": "2026-12-07T16:22:48Z",
-   "who": "YouTube",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Is a Long Walk Worth Taking",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXoxWFc1MERtYUJYYmQ1eU51b2J5bDBxcWV2c1R4d3RDSnMzNV9GYkpBWU1FeUVwMDR5NVM0MkJXZXZnTHNsZ0JWRlFheXFfb3I0b0x5ckdZLWRvYUh6SWJHSVN1d2ZCMC1GcWswbE9hUDlVQlVRYlhPNDBacTQyMzFzVVRab3dkenFlVDB6STJ0MkNpeEZYbGRPUzFQRmM?oc=5",
-   "date": "2026-12-07T16:16:33Z",
-   "who": "25YearsLaterSite.com",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {

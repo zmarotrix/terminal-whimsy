@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:03:21Z",
+ "updated": "2026-12-10T19:45:17Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,163 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "The Dawn Waker Secret has been Solved in WoW: Forever (For Now?)",
+   "url": "https://www.wowhead.com/news=384178/the-dawn-waker-secret-has-been-solved-in-wow-forever-for-now",
+   "date": "2026-12-10T19:00:00Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "The Secret Finding Discord seems to have discovered the end of the Dawn Waker secret in WoW: Forever - but could there be more to come? Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "39a63a84eb",
+   "first": "2026-12-10T19:00:00Z",
+   "last": "2026-12-10T19:25:00Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "Eluvi'tor the Dawn Waker Restored by the Secret Finding Community",
+     "url": "https://www.mmo-champion.com/content/14775-Eluvi-tor-the-Dawn-Waker-Restored-by-the-Secret-Finding-Community",
+     "source": "MMO-Champion",
+     "label": "press",
+     "date": "2026-12-10T19:25:00Z"
+    }
+   ]
+  },
+  {
+   "title": "Watch the WoW: Forever Podcast – Design Philosophy and More",
+   "url": "https://news.blizzard.com/en-us/article/24315649/watch-the-wow-forever-podcast-design-philosophy-and-more",
+   "date": "2026-12-10T17:15:00Z",
+   "label": "official",
+   "source": "Blizzard News",
+   "summary": "Join WoW: Forever Podcast host Countdown To Classic along with Senior Game Designer Josh Greenfield, Lead Software Engineer Nora Mills, and Principal Game Designer Kris Zierhut as they tap into design philosophy and more.",
+   "icon": "inv_letter_15",
+   "id": "2b34a99391",
+   "first": "2026-12-10T17:15:00Z",
+   "last": "2026-12-10T19:08:37.833000Z",
+   "tags": [
+    "story",
+    "raids"
+   ],
+   "classes": [],
+   "n": 4,
+   "official": true,
+   "also": [
+    {
+     "title": "The WoW Forever Podcast: Episode 10 - Game Design and Development Philosophy",
+     "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-10-game-design-and-development-philosophy/2446059/1",
+     "source": "Blizzard forums (US)",
+     "label": "official",
+     "date": "2026-12-10T19:08:37.833000Z"
+    },
+    {
+     "title": "WoW: Forever Podcast Episode 10: Design Philosophy",
+     "url": "https://www.wowhead.com/news=384182/wow-forever-podcast-episode-10-design-philosophy",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-12-10T17:18:34Z"
+    },
+    {
+     "title": "Episode 10 of the WoW Forever Podcast Discusses Design Philosophy",
+     "url": "https://www.warcrafttavern.com/forever/news/episode-10-of-the-wow-forever-podcast-discusses-design-philosophy/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-10T17:28:13Z"
+    }
+   ]
+  },
+  {
+   "title": "Holy Paladin and Restoration Shamans Struggling in WoW: Forever Raids",
+   "url": "https://www.wowhead.com/news=384183/holy-paladin-and-restoration-shamans-struggling-in-wow-forever-raids",
+   "date": "2026-12-10T18:20:19Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Players have quickly identified how weak Holy Paladins and Restoration Shamans feel in WoW: Forever's newest raids, as Kris Zierhut comments on the podcast that Holy Paladin is the best single-target healer. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "25ca213477",
+   "first": "2026-12-10T18:20:19Z",
+   "last": "2026-12-10T18:20:19Z",
+   "tags": [
+    "raids",
+    "story"
+   ],
+   "classes": [
+    "shaman",
+    "paladin"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Josh \"Aggrend\" Greenfield Responds to WoW: Forever's Raid Difficulty",
+   "url": "https://www.wowhead.com/news=384181/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty",
+   "date": "2026-12-10T16:51:48Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Josh \"Aggrend\" Greenfield has shared his thoughts on the WoW: Forever raid difficulty on social media. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "1ca0b219ff",
+   "first": "2026-12-10T16:51:48Z",
+   "last": "2026-12-10T17:12:39Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "Aggrend: “Raids Were a Bit Harder Than We Expected” in WoW Forever",
+     "url": "https://www.warcrafttavern.com/forever/news/aggrend-raids-were-a-bit-harder-than-we-expected-in-wow-forever/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-10T17:12:39Z"
+    }
+   ]
+  },
+  {
+   "title": "Blizzard Reviewing Potential Adjustments to WoW: Forever Raids",
+   "url": "https://www.mmo-champion.com/content/14773-Blizzard-Reviewing-Potential-Adjustments-to-WoW-Forever-Raids",
+   "date": "2026-12-10T17:03:00Z",
+   "label": "press",
+   "source": "MMO-Champion",
+   "summary": "Blizzard Reviewing Potential Adjustments to WoW: Forever Raids Game Designer Josh Greenfield ( Aggrend ) acknowledged that the raids were harder than expected at launch, saying the team is reviewing live data and discussing potential adjustments. Originally…",
+   "icon": "inv_misc_book_07",
+   "id": "ce63903257",
+   "first": "2026-12-10T17:03:00Z",
+   "last": "2026-12-10T17:03:00Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever Launch Raid Details and Reset Times",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObjNfcm1FYURUV2d3OHlOU2ZRMkRiQzdhRzdhZnFPQjhsWkd1aVcyREZlZWV1RzBWYlEyV05xckZFNUJtS0hiZjRPTUpBaEU1M21ObDNVbHBlUU1EYWpLeWhwWnlRV2JwYjlmWGZXVld2dW8xY3Uzb2lSWG03d0Z3MVNhTzBqZkNoTUV6cV8xZEVGM19aSk1WNTRR?oc=5",
+   "date": "2026-12-10T16:47:21Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "VICE",
+   "icon": "inv_misc_spyglass_03",
+   "id": "227ac7795f",
+   "first": "2026-12-10T16:47:21Z",
+   "last": "2026-12-10T16:47:21Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "World of Warcraft: Forever - Free Trial up to Level 10",
    "url": "https://www.mmo-champion.com/content/14771-World-of-Warcraft-Forever-Free-Trial-up-to-Level-10",
@@ -40,6 +197,23 @@
      "date": "2026-12-10T16:00:02Z"
     }
    ]
+  },
+  {
+   "title": "World of Warcraft: Forever Review",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZUzlUY0RXc2pVX0xPSzlZX2tTU2swMWdVX05PTHdZMTA2aGJQX3AydktSbEZJemxEdm1GbmdaUmg5cHYtb0ZQLUN5V1Exc1BjZy1aRG9pemRTVUZtZXk3UmtXczduTXpaS0paZw?oc=5",
+   "date": "2026-12-10T15:46:24Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GameTyrant",
+   "icon": "inv_misc_spyglass_03",
+   "id": "04f0c1998f",
+   "first": "2026-12-10T15:46:24Z",
+   "last": "2026-12-10T15:46:24Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
   },
   {
    "title": "WoW: Forever Hotfixes - December 9, 2026",
@@ -134,8 +308,8 @@
    "first": "2026-12-09T02:53:23Z",
    "last": "2026-12-10T08:20:17Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -162,8 +336,8 @@
    "first": "2026-12-10T05:45:05Z",
    "last": "2026-12-10T05:45:05Z",
    "tags": [
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -218,8 +392,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -322,8 +496,8 @@
    "first": "2026-12-10T00:04:00Z",
    "last": "2026-12-10T00:04:00Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -668,40 +842,6 @@
    "also": []
   },
   {
-   "title": "Stratholme: Living for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WQzdfRzJMV3dWaFdUblFGeDNTZGNJUlhMQ0JTSHhqTFdaLUt1RmpaNkhTaEVrREtDY1pFUmxjNUdSeXc1WTV5WHRtV1BwRm1IUElVUkdGaEhwVTVBTGtyajZ3SkFVMjE1?oc=5",
-   "date": "2026-12-09T22:29:51Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "1890b447ce",
-   "first": "2026-12-09T22:29:51Z",
-   "last": "2026-12-09T22:29:51Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Upper Blackrock Spire for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90MnowbXJRZWcwRXo0aVZWdmx1eFBPSFZyX1hWTnhYZDJycEhTVGJnZzNDVkJadExBejEwYy1YNWxvYlYxS041OTNWeEpKbVlWWEV2RVZyVHpaY2xFSHRQdmRqM2hTRmp6WVUyQlhB?oc=5",
-   "date": "2026-12-09T22:29:51Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "a27251aab6",
-   "first": "2026-12-09T22:29:51Z",
-   "last": "2026-12-09T22:29:51Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "World Buffs in All Cities: WoW Forever Hotfixes for December 9",
    "url": "https://www.warcrafttavern.com/forever/news/world-buffs-in-all-cities-wow-forever-hotfixes-for-december-9/",
    "date": "2026-12-09T21:59:12Z",
@@ -865,8 +1005,8 @@
     "raids"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 2,
    "official": false,
@@ -911,8 +1051,8 @@
    "first": "2026-12-08T19:34:26Z",
    "last": "2026-12-08T19:34:26Z",
    "tags": [
-    "leveling",
-    "items"
+    "items",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -931,8 +1071,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -970,9 +1110,9 @@
    "first": "2026-12-08T16:00:00Z",
    "last": "2026-12-08T16:00:00Z",
    "tags": [
-    "leveling",
+    "items",
     "raids",
-    "items"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1033,9 +1173,9 @@
    "first": "2026-12-07T22:52:53Z",
    "last": "2026-12-07T22:52:53Z",
    "tags": [
-    "leveling",
+    "professions",
     "hotfix",
-    "professions"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1101,6 +1241,27 @@
    "also": []
   },
   {
+   "title": "We've got the most recent #WoWForever hotfixes that address various issues in the game. Some hotfixes may be immediate while others take a…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3xpvsypdm2h",
+   "date": "2026-12-06T02:00:01.201000Z",
+   "label": "social",
+   "source": "BlizzardCS on Bluesky",
+   "summary": "We've got the most recent #WoWForever hotfixes that address various issues in the game. Some hotfixes may be immediate while others take a realm restart to take effect. blizz.ly/4eLsFVR",
+   "who": "@support.blizzard.com",
+   "icon": "spell_holy_heal",
+   "id": "735a47b85e",
+   "first": "2026-12-06T02:00:01.201000Z",
+   "last": "2026-12-06T02:00:01.201000Z",
+   "tags": [
+    "hotfix",
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Discover the Shapers' Terrace: New Dungeon in WoW: Forever",
    "url": "https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever",
    "date": "2026-12-05T17:00:00Z",
@@ -1132,8 +1293,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -1277,8 +1438,8 @@
    ],
    "classes": [
     "hunter",
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 2,
    "official": false,
@@ -1304,8 +1465,8 @@
    "first": "2026-12-04T19:39:58Z",
    "last": "2026-12-04T19:39:58Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "rogue"
@@ -1391,8 +1552,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -1460,8 +1621,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1566,8 +1727,8 @@
    "first": "2026-12-03T18:55:41Z",
    "last": "2026-12-03T18:55:41Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1607,9 +1768,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
+    "classes",
     "raids",
-    "classes"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1629,12 +1790,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -1796,9 +1957,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
+    "items",
     "classes",
-    "professions",
-    "items"
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -1956,8 +2117,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "economy",
-    "classes"
+    "classes",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1993,8 +2154,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2178,8 +2339,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "economy",
-    "professions"
+    "professions",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2286,9 +2447,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "business",
+    "items",
     "story",
-    "items"
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -2334,48 +2495,6 @@
    "also": []
   },
   {
-   "title": "Revelation Enchant Nerfed in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383986/revelation-enchant-nerfed-in-wow-forever",
-   "date": "2026-11-25T16:08:26Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "A recent hotfix has stealth nerfed the popular Revelation enchant, which reduces the endgame AoE damage of Mages, Warlocks, and Druids. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "4b78f36d96",
-   "first": "2026-11-25T16:08:26Z",
-   "last": "2026-11-25T16:08:26Z",
-   "tags": [
-    "hotfix"
-   ],
-   "classes": [
-    "warlock",
-    "mage",
-    "druid"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Dawn Waker Secret Brings Players to a Cataclysm Boss Cameo in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383812/dawn-waker-secret-brings-players-to-a-cataclysm-boss-cameo-in-wow-forever",
-   "date": "2026-11-25T15:00:00Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "A dungeon boss from Cataclysm seems to play a part in the ongoing Dawn Waker secret in WoW: Forever - join the secret finders to see where things might lead! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "9df48846fd",
-   "first": "2026-11-25T15:00:00Z",
-   "last": "2026-11-25T15:00:00Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”",
    "url": "https://news.blizzard.com/en-us/article/24317680/dont-miss-the-world-of-warcraft-forever-comic-al-aketh-rising",
    "date": "2026-11-24T18:00:00Z",
@@ -2390,16 +2509,9 @@
     "story"
    ],
    "classes": [],
-   "n": 4,
+   "n": 3,
    "official": true,
    "also": [
-    {
-     "title": "Watch \"Al'Aketh Rising\" - New Motion Comic for WoW: Forever",
-     "url": "https://www.wowhead.com/news=383980/watch-alaketh-rising-new-motion-comic-for-wow-forever",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-24T18:06:43Z"
-    },
     {
      "title": "World of Warcraft: Forever Comic: \"Al'Aketh Rising\"",
      "url": "https://www.mmo-champion.com/content/14717-World-of-Warcraft-Forever-Comic-Al-Aketh-Rising",
@@ -2610,32 +2722,13 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
+    "items",
     "story",
-    "professions",
-    "items"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": true,
-   "also": []
-  },
-  {
-   "title": "All Tier 3 Blueprint Sources for Crafting in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383961/all-tier-3-blueprint-sources-for-crafting-in-wow-forever",
-   "date": "2026-11-24T15:00:00Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Tier 3 workstations are necessary for high-level crafting, so take a look at where to find all the blueprints you'll need in WoW: Forever. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "38f5e814f4",
-   "first": "2026-11-24T15:00:00Z",
-   "last": "2026-11-24T15:00:00Z",
-   "tags": [
     "professions"
    ],
    "classes": [],
    "n": 1,
-   "official": false,
+   "official": true,
    "also": []
   },
   {
@@ -2650,8 +2743,8 @@
    "first": "2026-11-22T21:38:00Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
-    "hotfix",
     "items",
+    "hotfix",
     "economy"
    ],
    "classes": [
@@ -2704,8 +2797,8 @@
    "last": "2026-11-23T18:56:23Z",
    "tags": [],
    "classes": [
-    "warlock",
-    "paladin"
+    "paladin",
+    "warlock"
    ],
    "n": 2,
    "official": true,
@@ -2787,8 +2880,8 @@
    "first": "2026-11-21T02:55:12Z",
    "last": "2026-11-21T02:55:12Z",
    "tags": [
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2807,9 +2900,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "story",
+    "items",
     "classes",
-    "items"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2829,8 +2922,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T16:21:03Z",
    "tags": [
-    "realms",
-    "ui"
+    "ui",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2850,8 +2943,8 @@
    "first": "2026-11-20T04:18:03Z",
    "last": "2026-11-20T04:18:03Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -2891,9 +2984,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "story",
+    "items",
     "raids",
-    "items"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2913,8 +3006,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2954,9 +3047,9 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
+    "items",
     "story",
-    "leveling",
-    "items"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2975,8 +3068,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "story",
-    "classes"
+    "classes",
+    "story"
    ],
    "classes": [],
    "n": 3,
@@ -3106,8 +3199,8 @@
    "first": "2026-11-17T19:05:15Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -3264,10 +3357,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
+    "items",
     "classes",
-    "hotfix",
     "professions",
-    "items"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3541,126 +3634,158 @@
    "n": 1,
    "official": false,
    "also": []
-  },
-  {
-   "title": "I deleted 5 books before learning you shouldn't do it and now i'm sad",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxtwqu/i_deleted_5_books_before_learning_you_shouldnt_do/",
-   "date": "2026-11-16T16:31:43Z",
-   "label": "community",
-   "source": "r/wowforever",
-   "summary": "womp womp :( Unfortunately, those cannot be restored either and i am now locked out from getting an awesome upgrade at 50. That's about it, thank you for coming to my CRY talk. Don't burn books, kids. EDIT: you only need 25 books for the final quest, crisis…",
-   "who": "/u/arturb1",
-   "icon": "inv_shirt_guildtabard_01",
-   "id": "ad2df3e082",
-   "first": "2026-11-16T16:31:43Z",
-   "last": "2026-11-16T16:31:43Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "What about second WoW: Forever.",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxt8ve/what_about_second_wow_forever/",
-   "date": "2026-11-16T16:06:47Z",
-   "label": "community",
-   "source": "r/wowforever",
-   "who": "/u/pantherghast",
-   "icon": "inv_shirt_guildtabard_01",
-   "id": "86f5692eeb",
-   "first": "2026-11-16T16:06:47Z",
-   "last": "2026-11-16T16:06:47Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Anyone else can't decide on a main?",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxsp99/anyone_else_cant_decide_on_a_main/",
-   "date": "2026-11-16T15:45:39Z",
-   "label": "community",
-   "source": "r/wowforever",
-   "summary": "First time playing wow. Trying to pick a main but can't decide one. Every class has good and bad things so far. I have been leaning towards priest but it sucks that they get no \"extra\" things. Like mobility, portals, etc. They can heal, do damage, but that's…",
-   "who": "/u/DonPapi15",
-   "icon": "inv_shirt_guildtabard_01",
-   "id": "58e68976b7",
-   "first": "2026-11-16T15:45:39Z",
-   "last": "2026-11-16T15:45:39Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Skullhead warlock try to gank me",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxsoy8/skullhead_warlock_try_to_gank_me/",
-   "date": "2026-11-16T15:45:18Z",
-   "label": "community",
-   "source": "r/wowforever",
-   "who": "/u/No-Stuff-4306",
-   "icon": "inv_shirt_guildtabard_01",
-   "id": "bd47fc5e02",
-   "first": "2026-11-16T15:45:18Z",
-   "last": "2026-11-16T15:45:18Z",
-   "tags": [],
-   "classes": [
-    "warlock"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "It has begun...",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxr9wk/it_has_begun/",
-   "date": "2026-11-16T14:50:24Z",
-   "label": "community",
-   "source": "r/wowforever",
-   "who": "/u/Useful_Window7054",
-   "icon": "inv_shirt_guildtabard_01",
-   "id": "f02aff340d",
-   "first": "2026-11-16T14:50:24Z",
-   "last": "2026-11-16T14:50:24Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Player-Level Dungeon XP Adjustment - November 14",
-   "url": "https://us.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-november-14/2416343/1",
-   "date": "2026-11-15T01:18:23.191000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "Yesterday, we updated dungeon play so that experience granted by an enemy in an instance is nullified if a high level player is in the group and enemy is trivial to that player. For some dungeons, the new restriction missed the mark because of the overall…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "f87c0b1c9f",
-   "first": "2026-11-15T01:18:23.191000Z",
-   "last": "2026-11-15T02:49:15Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [],
-   "n": 2,
-   "official": true,
-   "also": [
-    {
-     "title": "Dungeon Kill Experience Changed Again in WoW Forever",
-     "url": "https://www.warcrafttavern.com/forever/news/dungeon-kill-experience-changed-again-in-wow-forever/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-11-15T02:49:15Z"
-    }
-   ]
   }
  ],
  "items": [
+  {
+   "title": "Eluvi'tor the Dawn Waker Restored by the Secret Finding Community",
+   "url": "https://www.mmo-champion.com/content/14775-Eluvi-tor-the-Dawn-Waker-Restored-by-the-Secret-Finding-Community",
+   "date": "2026-12-10T19:25:00Z",
+   "summary": "Eluvi'tor the Dawn Waker Restored by the Secret Finding Community With the World of Warcraft: Forever Raids now live, one member from the secret finding community forged Quel'Serrar by defeating Onyxia and used it alongside Eluvi'ana and the Ancient Hilt to…",
+   "source": "MMO-Champion",
+   "label": "press",
+   "icon": "inv_misc_book_07",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "The WoW Forever Podcast: Episode 10 - Game Design and Development Philosophy",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-10-game-design-and-development-philosophy/2446059/1",
+   "date": "2026-12-10T19:08:37.833000Z",
+   "summary": "[Design Philosophy | Episode 10 - The WoW: Forever Podcast]",
+   "who": "Kaivax (Community Manager)",
+   "source": "Blizzard forums (US)",
+   "label": "official",
+   "icon": "inv_scroll_03",
+   "tags": [
+    "story"
+   ],
+   "classes": []
+  },
+  {
+   "title": "The Dawn Waker Secret has been Solved in WoW: Forever (For Now?)",
+   "url": "https://www.wowhead.com/news=384178/the-dawn-waker-secret-has-been-solved-in-wow-forever-for-now",
+   "date": "2026-12-10T19:00:00Z",
+   "summary": "The Secret Finding Discord seems to have discovered the end of the Dawn Waker secret in WoW: Forever - but could there be more to come? Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Holy Paladin and Restoration Shamans Struggling in WoW: Forever Raids",
+   "url": "https://www.wowhead.com/news=384183/holy-paladin-and-restoration-shamans-struggling-in-wow-forever-raids",
+   "date": "2026-12-10T18:20:19Z",
+   "summary": "Players have quickly identified how weak Holy Paladins and Restoration Shamans feel in WoW: Forever's newest raids, as Kris Zierhut comments on the podcast that Holy Paladin is the best single-target healer. Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "raids",
+    "story"
+   ],
+   "classes": [
+    "paladin",
+    "shaman"
+   ]
+  },
+  {
+   "title": "Episode 10 of the WoW Forever Podcast Discusses Design Philosophy",
+   "url": "https://www.warcrafttavern.com/forever/news/episode-10-of-the-wow-forever-podcast-discusses-design-philosophy/",
+   "date": "2026-12-10T17:28:13Z",
+   "summary": "The official WoW Forever Podcast is back this week with Episode 10, exploring the developers’ design philosophy following the launch of the game’s first raids yesterday. Senior Game Designer Josh “Aggrend” Greenfield makes his return this week along with…",
+   "who": "Luxrah",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [
+    "raids",
+    "story"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW: Forever Podcast Episode 10: Design Philosophy",
+   "url": "https://www.wowhead.com/news=384182/wow-forever-podcast-episode-10-design-philosophy",
+   "date": "2026-12-10T17:18:34Z",
+   "summary": "The last episode of the WoW: Forever podcast for 2026 has been released, covering Blizzard's design philosophy for WoW: Forever! Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "story"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Watch the WoW: Forever Podcast – Design Philosophy and More",
+   "url": "https://news.blizzard.com/en-us/article/24315649/watch-the-wow-forever-podcast-design-philosophy-and-more",
+   "date": "2026-12-10T17:15:00Z",
+   "summary": "Join WoW: Forever Podcast host Countdown To Classic along with Senior Game Designer Josh Greenfield, Lead Software Engineer Nora Mills, and Principal Game Designer Kris Zierhut as they tap into design philosophy and more.",
+   "source": "Blizzard News",
+   "label": "official",
+   "icon": "inv_letter_15",
+   "tags": [
+    "story"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Aggrend: “Raids Were a Bit Harder Than We Expected” in WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/aggrend-raids-were-a-bit-harder-than-we-expected-in-wow-forever/",
+   "date": "2026-12-10T17:12:39Z",
+   "summary": "The first batch of WoW Forever raids opened last night, and most of the current community discourse is around their difficulty. Senior Game Designer Josh Greenfield, AKA Aggrend, has chimed in to the conversation on X, saying the developers believe the raids…",
+   "who": "Luxrah",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Blizzard Reviewing Potential Adjustments to WoW: Forever Raids",
+   "url": "https://www.mmo-champion.com/content/14773-Blizzard-Reviewing-Potential-Adjustments-to-WoW-Forever-Raids",
+   "date": "2026-12-10T17:03:00Z",
+   "summary": "Blizzard Reviewing Potential Adjustments to WoW: Forever Raids Game Designer Josh Greenfield ( Aggrend ) acknowledged that the raids were harder than expected at launch, saying the team is reviewing live data and discussing potential adjustments. Originally…",
+   "source": "MMO-Champion",
+   "label": "press",
+   "icon": "inv_misc_book_07",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Josh \"Aggrend\" Greenfield Responds to WoW: Forever's Raid Difficulty",
+   "url": "https://www.wowhead.com/news=384181/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty",
+   "date": "2026-12-10T16:51:48Z",
+   "summary": "Josh \"Aggrend\" Greenfield has shared his thoughts on the WoW: Forever raid difficulty on social media. Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever Launch Raid Details and Reset Times",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObjNfcm1FYURUV2d3OHlOU2ZRMkRiQzdhRzdhZnFPQjhsWkd1aVcyREZlZWV1RzBWYlEyV05xckZFNUJtS0hiZjRPTUpBaEU1M21ObDNVbHBlUU1EYWpLeWhwWnlRV2JwYjlmWGZXVld2dW8xY3Uzb2lSWG03d0Z3MVNhTzBqZkNoTUV6cV8xZEVGM19aSk1WNTRR?oc=5",
+   "date": "2026-12-10T16:47:21Z",
+   "who": "VICE",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
   {
    "title": "World of Warcraft Forever opens up its raids along with a free trial that goes up to level 10",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnFrdlRZb2h3R1dmU2lhOGFSdnk5TmxjM0NOU2dMYndtT1lpMmVCUzYzejFXVG1VMkwtcVAySWVyX1RITzQ5QnFLNGZSd0hkRkpfb3llNkJ3Ti03aFRDXzRMTTI4RjNfSGJpWDNBZXllT0U3SVdDcjVBOWZacTdlLWRxNnhIWV9HdjVwRzh0ODdsaE9uLWJiWFJ1bTVsX1JGNklCQWlfS2VPUG5TVU1XMGwxdkRDeENIN0tZ?oc=5",
@@ -3672,6 +3797,17 @@
    "tags": [
     "raids"
    ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever Review",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZUzlUY0RXc2pVX0xPSzlZX2tTU2swMWdVX05PTHdZMTA2aGJQX3AydktSbEZJemxEdm1GbmdaUmg5cHYtb0ZQLUN5V1Exc1BjZy1aRG9pemRTVUZtZXk3UmtXczduTXpaS0paZw?oc=5",
+   "date": "2026-12-10T15:46:24Z",
+   "who": "GameTyrant",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
    "classes": []
   },
   {
@@ -4100,28 +4236,6 @@
    "classes": []
   },
   {
-   "title": "Stratholme: Living for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WQzdfRzJMV3dWaFdUblFGeDNTZGNJUlhMQ0JTSHhqTFdaLUt1RmpaNkhTaEVrREtDY1pFUmxjNUdSeXc1WTV5WHRtV1BwRm1IUElVUkdGaEhwVTVBTGtyajZ3SkFVMjE1?oc=5",
-   "date": "2026-12-09T22:29:51Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Upper Blackrock Spire for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90MnowbXJRZWcwRXo0aVZWdmx1eFBPSFZyX1hWTnhYZDJycEhTVGJnZzNDVkJadExBejEwYy1YNWxvYlYxS041OTNWeEpKbVlWWEV2RVZyVHpaY2xFSHRQdmRqM2hTRmp6WVUyQlhB?oc=5",
-   "date": "2026-12-09T22:29:51Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
    "title": "World Buffs Apply in All Capital Cities - WoW: Forever Hotfixes for December 9th, 2026",
    "url": "https://www.wowhead.com/news=384166/world-buffs-apply-in-all-capital-cities-wow-forever-hotfixes-for-december-9th",
    "date": "2026-12-09T22:00:39Z",
@@ -4538,6 +4652,21 @@
    "icon": "inv_misc_book_09",
    "tags": [
     "classes"
+   ],
+   "classes": []
+  },
+  {
+   "title": "We've got the most recent #WoWForever hotfixes that address various issues in the game. Some hotfixes may be immediate while others take a…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n3xpvsypdm2h",
+   "date": "2026-12-06T02:00:01.201000Z",
+   "summary": "We've got the most recent #WoWForever hotfixes that address various issues in the game. Some hotfixes may be immediate while others take a realm restart to take effect. blizz.ly/4eLsFVR",
+   "who": "@support.blizzard.com",
+   "source": "BlizzardCS on Bluesky",
+   "label": "social",
+   "icon": "spell_holy_heal",
+   "tags": [
+    "hotfix",
+    "realms"
    ],
    "classes": []
   },
@@ -5565,36 +5694,6 @@
    "classes": []
   },
   {
-   "title": "Revelation Enchant Nerfed in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383986/revelation-enchant-nerfed-in-wow-forever",
-   "date": "2026-11-25T16:08:26Z",
-   "summary": "A recent hotfix has stealth nerfed the popular Revelation enchant, which reduces the endgame AoE damage of Mages, Warlocks, and Druids. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "hotfix"
-   ],
-   "classes": [
-    "mage",
-    "warlock",
-    "druid"
-   ]
-  },
-  {
-   "title": "Dawn Waker Secret Brings Players to a Cataclysm Boss Cameo in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383812/dawn-waker-secret-brings-players-to-a-cataclysm-boss-cameo-in-wow-forever",
-   "date": "2026-11-25T15:00:00Z",
-   "summary": "A dungeon boss from Cataclysm seems to play a part in the ongoing Dawn Waker secret in WoW: Forever - join the secret finders to see where things might lead! Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "leveling"
-   ],
-   "classes": []
-  },
-  {
    "title": "New WoW Forever Comic: Al’Aketh Rising",
    "url": "https://www.warcrafttavern.com/forever/news/new-wow-forever-comic-alaketh-rising/",
    "date": "2026-11-24T20:19:01Z",
@@ -5759,19 +5858,6 @@
    "classes": []
   },
   {
-   "title": "Watch \"Al'Aketh Rising\" - New Motion Comic for WoW: Forever",
-   "url": "https://www.wowhead.com/news=383980/watch-alaketh-rising-new-motion-comic-for-wow-forever",
-   "date": "2026-11-24T18:06:43Z",
-   "summary": "Blizzard has released a new motion comic for WoW: Forever called \"Al'Aketh Rising,\" which follows a local Skyborne constable on Zephras Isle. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "story"
-   ],
-   "classes": []
-  },
-  {
    "title": "Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”",
    "url": "https://news.blizzard.com/en-us/article/24317680/dont-miss-the-world-of-warcraft-forever-comic-al-aketh-rising",
    "date": "2026-11-24T18:00:00Z",
@@ -5781,19 +5867,6 @@
    "icon": "inv_letter_15",
    "tags": [
     "story"
-   ],
-   "classes": []
-  },
-  {
-   "title": "All Tier 3 Blueprint Sources for Crafting in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383961/all-tier-3-blueprint-sources-for-crafting-in-wow-forever",
-   "date": "2026-11-24T15:00:00Z",
-   "summary": "Tier 3 workstations are necessary for high-level crafting, so take a look at where to find all the blueprints you'll need in WoW: Forever. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "professions"
    ],
    "classes": []
   },
@@ -6504,93 +6577,6 @@
    "label": "community",
    "icon": "inv_shirt_guildtabard_01",
    "tags": [],
-   "classes": []
-  },
-  {
-   "title": "I deleted 5 books before learning you shouldn't do it and now i'm sad",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxtwqu/i_deleted_5_books_before_learning_you_shouldnt_do/",
-   "date": "2026-11-16T16:31:43Z",
-   "summary": "womp womp :( Unfortunately, those cannot be restored either and i am now locked out from getting an awesome upgrade at 50. That's about it, thank you for coming to my CRY talk. Don't burn books, kids. EDIT: you only need 25 books for the final quest, crisis…",
-   "who": "/u/arturb1",
-   "source": "r/wowforever",
-   "label": "community",
-   "icon": "inv_shirt_guildtabard_01",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "What about second WoW: Forever.",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxt8ve/what_about_second_wow_forever/",
-   "date": "2026-11-16T16:06:47Z",
-   "who": "/u/pantherghast",
-   "source": "r/wowforever",
-   "label": "community",
-   "icon": "inv_shirt_guildtabard_01",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Anyone else can't decide on a main?",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxsp99/anyone_else_cant_decide_on_a_main/",
-   "date": "2026-11-16T15:45:39Z",
-   "summary": "First time playing wow. Trying to pick a main but can't decide one. Every class has good and bad things so far. I have been leaning towards priest but it sucks that they get no \"extra\" things. Like mobility, portals, etc. They can heal, do damage, but that's…",
-   "who": "/u/DonPapi15",
-   "source": "r/wowforever",
-   "label": "community",
-   "icon": "inv_shirt_guildtabard_01",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Skullhead warlock try to gank me",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxsoy8/skullhead_warlock_try_to_gank_me/",
-   "date": "2026-11-16T15:45:18Z",
-   "who": "/u/No-Stuff-4306",
-   "source": "r/wowforever",
-   "label": "community",
-   "icon": "inv_shirt_guildtabard_01",
-   "tags": [],
-   "classes": [
-    "warlock"
-   ]
-  },
-  {
-   "title": "It has begun...",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxr9wk/it_has_begun/",
-   "date": "2026-11-16T14:50:24Z",
-   "who": "/u/Useful_Window7054",
-   "source": "r/wowforever",
-   "label": "community",
-   "icon": "inv_shirt_guildtabard_01",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Dungeon Kill Experience Changed Again in WoW Forever",
-   "url": "https://www.warcrafttavern.com/forever/news/dungeon-kill-experience-changed-again-in-wow-forever/",
-   "date": "2026-11-15T02:49:15Z",
-   "summary": "In their ongoing effort to balance out the experience gained from dungeons in WoW Forever, Blizzard has once again adjusted the amount of XP granted from enemy kills. A recent change had effectively disabled experience for the entire party for mobs that were…",
-   "who": "Luxrah",
-   "source": "Warcraft Tavern",
-   "label": "press",
-   "icon": "inv_misc_food_15",
-   "tags": [
-    "leveling"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Player-Level Dungeon XP Adjustment - November 14",
-   "url": "https://us.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-november-14/2416343/1",
-   "date": "2026-11-15T01:18:23.191000Z",
-   "summary": "Yesterday, we updated dungeon play so that experience granted by an enemy in an instance is nullified if a high level player is in the group and enemy is trivial to that player. For some dungeons, the new restriction missed the mark because of the overall…",
-   "who": "Kaivax (Community Manager)",
-   "source": "Blizzard forums (US)",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [
-    "leveling"
-   ],
    "classes": []
   }
  ]

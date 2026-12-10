@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:12:04Z",
+ "updated": "2026-12-10T05:03:09Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,33 +15,25 @@
  ],
  "stories": [
   {
-   "title": "Hyjal Summit Raid - Overview, Bosses, and Loot",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZjdiQlc5dTlaZGJMVzBhdmpLTENEQ0daSDBOd3N1UjgxV3dWNHY4bWpsdk54Q1l0d2NkOTVVYXNuNWtBZE1tZm1FZFVOcURmQUkwTE1TWFZISHNVUFNPTzVFNHdBS2MtT0pMalFNSm8zSExWOTFiRzJPQXFlQXI0RG52NA?oc=5",
-   "date": "2026-12-09T20:29:06Z",
+   "title": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
+   "date": "2026-12-10T03:39:34Z",
    "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "81ea13fb3b",
-   "first": "2026-12-09T20:29:06Z",
+   "source": "Wowhead",
+   "summary": "Vexillum has cleared Hyjal Summit as the World First guild in the first raid tier of WoW: Forever! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "ca310cc3bb",
+   "first": "2026-12-10T03:39:34Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
     "realms",
-    "pvp",
-    "items"
+    "pvp"
    ],
    "classes": [],
-   "n": 3,
+   "n": 2,
    "official": false,
    "also": [
-    {
-     "title": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
-     "url": "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-12-10T03:39:34Z"
-    },
     {
      "title": "Vexillum Claims World First Hyjal Summit in WoW Forever",
      "url": "https://www.warcrafttavern.com/forever/news/vexillum-claims-world-first-hyjal-summit-in-wow-forever/",
@@ -50,6 +42,28 @@
      "date": "2026-12-10T03:45:56Z"
     }
    ]
+  },
+  {
+   "title": "WoW Forever Tier List: Best Specs for Raids, PvP & Leveling",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hTWNEVEp3cHVlYlJzM0VuRVdpNlpkTVRHbXJQRFlUdXZsR3E1cG55LXlKek9kX0xORE9ibUxGYWo5NDlOdzZMUDFvem0xbHJvX1pOandXNFM2cFNGelE?oc=5",
+   "date": "2026-12-10T03:44:42Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GamsGo",
+   "icon": "inv_misc_spyglass_03",
+   "id": "36100b5f29",
+   "first": "2026-12-10T03:44:42Z",
+   "last": "2026-12-10T03:44:42Z",
+   "tags": [
+    "classes",
+    "leveling",
+    "raids",
+    "pvp"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
   },
   {
    "title": "Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
@@ -139,8 +153,8 @@
    "first": "2026-12-10T00:04:00Z",
    "last": "2026-12-10T00:04:00Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -194,6 +208,25 @@
      "date": "2026-12-09T23:05:21Z"
     }
    ]
+  },
+  {
+   "title": "WoW: Forever Hotfixes - December 9, 2026",
+   "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026",
+   "date": "2026-12-09T22:39:15Z",
+   "label": "official",
+   "source": "Blizzard News",
+   "summary": "Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever.",
+   "icon": "inv_letter_15",
+   "id": "92b20d2117",
+   "first": "2026-12-09T22:39:15Z",
+   "last": "2026-12-09T22:39:15Z",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": true,
+   "also": []
   },
   {
    "title": "City of Dalaran for World of Warcraft: Forever",
@@ -788,8 +821,8 @@
    "first": "2026-12-09T02:53:23Z",
    "last": "2026-12-09T02:53:23Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -813,8 +846,8 @@
     "raids"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 2,
    "official": false,
@@ -859,8 +892,8 @@
    "first": "2026-12-08T19:34:26Z",
    "last": "2026-12-08T19:34:26Z",
    "tags": [
-    "items",
-    "leveling"
+    "leveling",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -879,8 +912,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -918,9 +951,9 @@
    "first": "2026-12-08T16:00:00Z",
    "last": "2026-12-08T16:00:00Z",
    "tags": [
-    "items",
     "leveling",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -940,9 +973,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "hotfix",
     "classes",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -961,8 +994,8 @@
    "first": "2026-12-08T01:23:29Z",
    "last": "2026-12-08T01:23:29Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -981,9 +1014,9 @@
    "first": "2026-12-07T22:52:53Z",
    "last": "2026-12-07T22:52:53Z",
    "tags": [
-    "hotfix",
+    "professions",
     "leveling",
-    "professions"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1225,8 +1258,8 @@
    ],
    "classes": [
     "hunter",
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 2,
    "official": false,
@@ -1386,8 +1419,8 @@
    "first": "2026-12-04T00:10:01Z",
    "last": "2026-12-04T00:10:01Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -1408,8 +1441,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1514,8 +1547,8 @@
    "first": "2026-12-03T18:55:41Z",
    "last": "2026-12-03T18:55:41Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1555,9 +1588,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
     "classes",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1577,12 +1610,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -1941,8 +1974,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2055,8 +2088,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -2077,8 +2110,8 @@
    "first": "2026-11-25T23:24:22Z",
    "last": "2026-11-25T23:24:22Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2126,8 +2159,8 @@
    "first": "2026-11-25T22:27:09Z",
    "last": "2026-11-25T22:27:09Z",
    "tags": [
-    "professions",
-    "economy"
+    "economy",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2527,6 +2560,47 @@
    "also": []
   },
   {
+   "title": "Watch the WoW: Forever Short Story, “Cost of Honor”",
+   "url": "https://www.wowhead.com/forever/blue-tracker/news/us/24316096",
+   "date": "2026-11-24T19:47:07Z",
+   "label": "official",
+   "source": "Wowhead Blue Tracker",
+   "summary": "As a storm rages in the skies above, the young people of the Riverglades gather around a campfire to hear the stories behind their history’s legends from the great Demar Brant. Through tales of war,... By Blizzard Entertainment on 2026/11/24 at 1:47 PM",
+   "icon": "inv_scroll_03",
+   "id": "6dd405648e",
+   "first": "2026-11-24T19:47:07Z",
+   "last": "2026-11-24T19:47:07Z",
+   "tags": [
+    "professions",
+    "story"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": true,
+   "also": []
+  },
+  {
+   "title": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
+   "url": "https://www.wowhead.com/forever/blue-tracker/news/us/24315205",
+   "date": "2026-11-24T19:47:06Z",
+   "label": "official",
+   "source": "Wowhead Blue Tracker",
+   "summary": "This week’s WoW Weekly is packed with lore, stories, and more! Join Sean Copeland as we dive deeper into the lore on the World of Warcraft: Forever Podcast, gather around the campfire for legendary... By Blizzard Entertainment on 2026/11/24 at 1:47 PM",
+   "icon": "inv_scroll_03",
+   "id": "423ef8e721",
+   "first": "2026-11-24T19:47:06Z",
+   "last": "2026-11-24T19:47:06Z",
+   "tags": [
+    "professions",
+    "story",
+    "items"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": true,
+   "also": []
+  },
+  {
    "title": "All Tier 3 Blueprint Sources for Crafting in WoW: Forever",
    "url": "https://www.wowhead.com/news=383961/all-tier-3-blueprint-sources-for-crafting-in-wow-forever",
    "date": "2026-11-24T15:00:00Z",
@@ -2588,9 +2662,9 @@
    "first": "2026-11-24T02:10:52Z",
    "last": "2026-11-24T02:10:52Z",
    "tags": [
-    "hotfix",
     "classes",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2736,8 +2810,8 @@
    "first": "2026-11-21T02:55:12Z",
    "last": "2026-11-21T02:55:12Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2756,8 +2830,8 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "story",
     "classes",
+    "story",
     "items"
    ],
    "classes": [],
@@ -2778,8 +2852,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T16:21:03Z",
    "tags": [
-    "realms",
-    "ui"
+    "ui",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2799,8 +2873,8 @@
    "first": "2026-11-20T04:18:03Z",
    "last": "2026-11-20T04:18:03Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -2841,8 +2915,8 @@
    "last": "2026-11-19T18:58:48Z",
    "tags": [
     "story",
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2904,8 +2978,8 @@
    "last": "2026-11-19T17:53:00Z",
    "tags": [
     "story",
-    "items",
-    "leveling"
+    "leveling",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2924,8 +2998,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "story",
-    "classes"
+    "classes",
+    "story"
    ],
    "classes": [],
    "n": 3,
@@ -3055,8 +3129,8 @@
    "first": "2026-11-17T19:05:15Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3213,9 +3287,9 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "hotfix",
     "classes",
     "professions",
+    "hotfix",
     "items"
    ],
    "classes": [],
@@ -3581,57 +3655,30 @@
    "also": []
   },
   {
-   "title": "Dungeon Kill Experience Changed Again in WoW Forever",
-   "url": "https://www.warcrafttavern.com/forever/news/dungeon-kill-experience-changed-again-in-wow-forever/",
-   "date": "2026-11-15T02:49:15Z",
-   "label": "press",
-   "source": "Warcraft Tavern",
-   "summary": "In their ongoing effort to balance out the experience gained from dungeons in WoW Forever, Blizzard has once again adjusted the amount of XP granted from enemy kills. A recent change had effectively disabled experience for the entire party for mobs that were…",
-   "who": "Luxrah",
-   "icon": "inv_misc_food_15",
-   "id": "f1d2e5f082",
-   "first": "2026-11-15T02:49:15Z",
+   "title": "Player-Level Dungeon XP Adjustment - November 14",
+   "url": "https://us.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-november-14/2416343/1",
+   "date": "2026-11-15T01:18:23.191000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "Yesterday, we updated dungeon play so that experience granted by an enemy in an instance is nullified if a high level player is in the group and enemy is trivial to that player. For some dungeons, the new restriction missed the mark because of the overall…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "f87c0b1c9f",
+   "first": "2026-11-15T01:18:23.191000Z",
    "last": "2026-11-15T02:49:15Z",
    "tags": [
     "leveling"
    ],
    "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "The majority WANTS increased dungeon XP",
-   "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2406555",
-   "date": "2026-11-14T18:22:16Z",
-   "label": "official",
-   "source": "Wowhead Blue Tracker",
-   "summary": "This obviously isnt the entire game, but just going off the people in the forums there are significantly more people in favor of reverting dungeon xp to how it was in classic than those who dont want... By Metuyomatch on 2026/11/14 at 12:22 PM",
-   "icon": "inv_scroll_03",
-   "id": "aab506c7e6",
-   "first": "2026-11-14T18:22:16Z",
-   "last": "2026-11-15T01:18:23.191000Z",
-   "tags": [
-    "leveling",
-    "hotfix"
-   ],
-   "classes": [],
-   "n": 3,
+   "n": 2,
    "official": true,
    "also": [
     {
-     "title": "Player-Level Dungeon XP Adjustment - November 14",
-     "url": "https://us.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-november-14/2416343/1",
-     "source": "Blizzard forums (US)",
-     "label": "official",
-     "date": "2026-11-15T01:18:23.191000Z"
-    },
-    {
-     "title": "WoW Forever Players Reporting Dungeons Giving No Exp After Recent Change",
-     "url": "https://www.warcrafttavern.com/forever/news/wow-forever-players-reporting-dungeons-giving-no-exp-after-recent-change/",
+     "title": "Dungeon Kill Experience Changed Again in WoW Forever",
+     "url": "https://www.warcrafttavern.com/forever/news/dungeon-kill-experience-changed-again-in-wow-forever/",
      "source": "Warcraft Tavern",
      "label": "press",
-     "date": "2026-11-14T19:25:06Z"
+     "date": "2026-11-15T02:49:15Z"
     }
    ]
   },
@@ -3648,29 +3695,8 @@
    "first": "2026-11-14T20:00:01.260000Z",
    "last": "2026-11-14T20:00:01.260000Z",
    "tags": [
-    "hotfix",
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "More Fishing Tournament Winners: WoW Forever Hotfixes for November 13",
-   "url": "https://www.warcrafttavern.com/forever/news/more-fishing-tournament-winners-wow-forever-hotfixes-for-november-13/",
-   "date": "2026-11-14T17:42:10Z",
-   "label": "press",
-   "source": "Warcraft Tavern",
-   "summary": "The most recent hotfixes for WoW Forever are in, a little over a week after the game’s launch and just ahead of the weekend. Notably, the Stranglethorn Vale Fishing Extravaganza has been changed to allow more winners, with “additional fixes” planned in the…",
-   "who": "Luxrah",
-   "icon": "inv_misc_food_15",
-   "id": "4971213c0e",
-   "first": "2026-11-14T17:42:10Z",
-   "last": "2026-11-14T17:42:10Z",
-   "tags": [
-    "hotfix",
-    "professions"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3692,6 +3718,22 @@
     "raids",
     "pvp",
     "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW Forever Tier List: Best Specs for Raids, PvP & Leveling",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hTWNEVEp3cHVlYlJzM0VuRVdpNlpkTVRHbXJQRFlUdXZsR3E1cG55LXlKek9kX0xORE9ibUxGYWo5NDlOdzZMUDFvem0xbHJvX1pOandXNFM2cFNGelE?oc=5",
+   "date": "2026-12-10T03:44:42Z",
+   "who": "GamsGo",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids",
+    "leveling",
+    "classes",
+    "pvp"
    ],
    "classes": []
   },
@@ -3811,6 +3853,19 @@
    "icon": "inv_letter_15",
    "tags": [
     "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW: Forever Hotfixes - December 9, 2026",
+   "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026",
+   "date": "2026-12-09T22:39:15Z",
+   "summary": "Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever.",
+   "source": "Blizzard News",
+   "label": "official",
+   "icon": "inv_letter_15",
+   "tags": [
+    "hotfix"
    ],
    "classes": []
   },
@@ -4127,20 +4182,6 @@
    "label": "official",
    "icon": "inv_scroll_03",
    "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Hyjal Summit Raid - Overview, Bosses, and Loot",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZjdiQlc5dTlaZGJMVzBhdmpLTENEQ0daSDBOd3N1UjgxV3dWNHY4bWpsdk54Q1l0d2NkOTVVYXNuNWtBZE1tZm1FZFVOcURmQUkwTE1TWFZISHNVUFNPTzVFNHdBS2MtT0pMalFNSm8zSExWOTFiRzJPQXFlQXI0RG52NA?oc=5",
-   "date": "2026-12-09T20:29:06Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids",
-    "items"
-   ],
    "classes": []
   },
   {
@@ -5677,6 +5718,35 @@
    "classes": []
   },
   {
+   "title": "Watch the WoW: Forever Short Story, “Cost of Honor”",
+   "url": "https://www.wowhead.com/forever/blue-tracker/news/us/24316096",
+   "date": "2026-11-24T19:47:07Z",
+   "summary": "As a storm rages in the skies above, the young people of the Riverglades gather around a campfire to hear the stories behind their history’s legends from the great Demar Brant. Through tales of war,... By Blizzard Entertainment on 2026/11/24 at 1:47 PM",
+   "source": "Wowhead Blue Tracker",
+   "label": "official",
+   "icon": "inv_scroll_03",
+   "tags": [
+    "professions",
+    "story"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
+   "url": "https://www.wowhead.com/forever/blue-tracker/news/us/24315205",
+   "date": "2026-11-24T19:47:06Z",
+   "summary": "This week’s WoW Weekly is packed with lore, stories, and more! Join Sean Copeland as we dive deeper into the lore on the World of Warcraft: Forever Podcast, gather around the campfire for legendary... By Blizzard Entertainment on 2026/11/24 at 1:47 PM",
+   "source": "Wowhead Blue Tracker",
+   "label": "official",
+   "icon": "inv_scroll_03",
+   "tags": [
+    "items",
+    "professions",
+    "story"
+   ],
+   "classes": []
+  },
+  {
    "title": "World of Warcraft: Forever Comic: \"Al'Aketh Rising\"",
    "url": "https://www.mmo-champion.com/content/14717-World-of-Warcraft-Forever-Comic-Al-Aketh-Rising",
    "date": "2026-11-24T18:32:00Z",
@@ -6566,49 +6636,6 @@
    "tags": [
     "hotfix",
     "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW Forever Players Reporting Dungeons Giving No Exp After Recent Change",
-   "url": "https://www.warcrafttavern.com/forever/news/wow-forever-players-reporting-dungeons-giving-no-exp-after-recent-change/",
-   "date": "2026-11-14T19:25:06Z",
-   "summary": "In the hotfixes from November 13th, experience gain in dungeons was changed. This change made it so that if an enemy in a dungeon is trivial (gray level) to anyone in the party, it will not give experience to anyone. This change seems very clearly intended…",
-   "who": "Passion",
-   "source": "Warcraft Tavern",
-   "label": "press",
-   "icon": "inv_misc_food_15",
-   "tags": [
-    "hotfix",
-    "leveling"
-   ],
-   "classes": []
-  },
-  {
-   "title": "The majority WANTS increased dungeon XP",
-   "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2406555",
-   "date": "2026-11-14T18:22:16Z",
-   "summary": "This obviously isnt the entire game, but just going off the people in the forums there are significantly more people in favor of reverting dungeon xp to how it was in classic than those who dont want... By Metuyomatch on 2026/11/14 at 12:22 PM",
-   "source": "Wowhead Blue Tracker",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [
-    "leveling"
-   ],
-   "classes": []
-  },
-  {
-   "title": "More Fishing Tournament Winners: WoW Forever Hotfixes for November 13",
-   "url": "https://www.warcrafttavern.com/forever/news/more-fishing-tournament-winners-wow-forever-hotfixes-for-november-13/",
-   "date": "2026-11-14T17:42:10Z",
-   "summary": "The most recent hotfixes for WoW Forever are in, a little over a week after the game’s launch and just ahead of the weekend. Notably, the Stranglethorn Vale Fishing Extravaganza has been changed to allow more winners, with “additional fixes” planned in the…",
-   "who": "Luxrah",
-   "source": "Warcraft Tavern",
-   "label": "press",
-   "icon": "inv_misc_food_15",
-   "tags": [
-    "hotfix",
-    "professions"
    ],
    "classes": []
   }

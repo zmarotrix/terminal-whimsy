@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:03:09Z",
+ "updated": "2026-12-10T16:03:21Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,197 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "World of Warcraft: Forever - Free Trial up to Level 10",
+   "url": "https://www.mmo-champion.com/content/14771-World-of-Warcraft-Forever-Free-Trial-up-to-Level-10",
+   "date": "2026-12-09T21:30:00Z",
+   "label": "press",
+   "source": "MMO-Champion",
+   "summary": "World of Warcraft: Forever - Free Trial up to Level 10 World of Warcraft: Forever is now available to play for free up to level 10. The time is now to carve a new path. If you haven’t yet began your WoW: Forever journey, you can now try it free up to level…",
+   "icon": "inv_misc_book_07",
+   "id": "5f40a6ac33",
+   "first": "2026-12-09T21:30:00Z",
+   "last": "2026-12-10T16:00:02Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "World of Warcraft Forever opens up its raids along with a free trial that goes up to level 10",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnFrdlRZb2h3R1dmU2lhOGFSdnk5TmxjM0NOU2dMYndtT1lpMmVCUzYzejFXVG1VMkwtcVAySWVyX1RITzQ5QnFLNGZSd0hkRkpfb3llNkJ3Ti03aFRDXzRMTTI4RjNfSGJpWDNBZXllT0U3SVdDcjVBOWZacTdlLWRxNnhIWV9HdjVwRzh0ODdsaE9uLWJiWFJ1bTVsX1JGNklCQWlfS2VPUG5TVU1XMGwxdkRDeENIN0tZ?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-10T16:00:02Z"
+    }
+   ]
+  },
+  {
+   "title": "WoW: Forever Hotfixes - December 9, 2026",
+   "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026",
+   "date": "2026-12-09T22:39:15Z",
+   "label": "official",
+   "source": "Blizzard News",
+   "summary": "Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever.",
+   "icon": "inv_letter_15",
+   "id": "92b20d2117",
+   "first": "2026-12-09T22:39:15Z",
+   "last": "2026-12-10T14:56:52Z",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": true,
+   "also": [
+    {
+     "title": "World of Warcraft: Forever – All Changes in December 9 Hotfix",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXhsOFNGUjVuQV9rdGhxYnpzbmFJb1BZeVYxZ05lb002bFV2eXFtbUxwNHZfeUlaNHl0Q2EybzhCTTVBTkNpb1VaMkpUN1h0NmhuNHdaUmlMZnJJeEFwSFBjdmw3RmIxWmpLNHo0VEtMMmowWlhVOWtFZ2hBUHdEX2RYNk1ScDhBVE5IUjQ0cHV4dDFqREE?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-10T14:56:52Z"
+    }
+   ]
+  },
+  {
+   "title": "Find a Crafter with Wowhead's New Tool",
+   "url": "https://www.wowhead.com/news=384160/find-a-crafter-with-wowheads-new-tool",
+   "date": "2026-12-10T14:00:00Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "A common struggle in raiding is finding crafters for all the consumables, gear, enchants, and more. Find exactly who you're looking for with no fuss using the Find a Crafter tool! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "2190fa41dd",
+   "first": "2026-12-10T14:00:00Z",
+   "last": "2026-12-10T14:00:00Z",
+   "tags": [
+    "items"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW: Forever players are being very normal about these pants, which are less useful if you're a morning person",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUVh5ZDNEek14NjhuTi1OWWlSUmQtUUxfN3BRYk9KTlhIZk1yZ2N3TUdCVzZKZkRRVUhHMlVLYV9lMHVVQ2xVeVJSdTNPUGpXa3JPWmRXWVBwcnd5SXpjOHZUNnJ0TEVTcUR3ZE91OUdFMklsbTJpTnRRZ3BNaGUza09zMHNyaXlJOVY0c1J6TEhnYVV1Z2l5WXNzUXNnVE5YQnhqM1JyUW8wR3duS1djNDh3YU1SMHVaQ21yek1xZDQ1anNaWW5oT0NuaHBYTWVsN1NnRU9GSWlWclUtcGVSb2xnM0FWQnBKR29PLQ?oc=5",
+   "date": "2026-12-10T11:36:43Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "PC Gamer",
+   "icon": "inv_misc_spyglass_03",
+   "id": "b413b5540c",
+   "first": "2026-12-10T11:36:43Z",
+   "last": "2026-12-10T11:36:43Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Good morning friends! Emergency restarts aside (sorry 😅), raiding is well underway in WoW Forever! Well done to all the dragon slayers out…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n4clan6ads2v",
+   "date": "2026-12-10T09:35:52.692000Z",
+   "label": "social",
+   "source": "BlizzardCS on Bluesky",
+   "summary": "Good morning friends! Emergency restarts aside (sorry 😅), raiding is well underway in WoW Forever! Well done to all the dragon slayers out there, and best of luck to those still learning to handle many whelps, NOW!",
+   "who": "@support.blizzard.com",
+   "icon": "spell_holy_heal",
+   "id": "41cdb426bd",
+   "first": "2026-12-10T09:35:52.692000Z",
+   "last": "2026-12-10T09:35:52.692000Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Massive Crafting Cost Nerfs in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384156/massive-crafting-cost-nerfs-in-wow-forever",
+   "date": "2026-12-09T02:53:23Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "In the latest hotfixes to live servers, over 150 crafting recipes have had their crafting cost reduced. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "c590b23714",
+   "first": "2026-12-09T02:53:23Z",
+   "last": "2026-12-10T08:20:17Z",
+   "tags": [
+    "hotfix",
+    "professions"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "World of Warcraft: Forever receives Blizzard hotfix to simplify reputation progression and unlock crafting recipes",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSDdaSUF2NGJLRzJjSS1KYkJBdTJ0bnJXUmZ2SXVDSGxtREVYdFU1ZEtQNHRVbGV0ZjNqOWJtS1A2elg4OWRkb0xkcmVSWk51OWtDZ0JNeXJ6YWJNaE0wUERtakhIMUZxQ1pFR0xmLVprbFhtS3JzNzNGYUNIQVR2LURlbWpVRHVIbDE2WjNoUEZVNG5FWDlGMWw2ejVCYTZ1RGlCNWZFdlJmREJNS2lUWkdwQ2hWNnZyRHJzQk5B?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-10T08:20:17Z"
+    }
+   ]
+  },
+  {
+   "title": "Emergency Realm Maintenance Tonight for WoW: Forever",
+   "url": "https://www.wowhead.com/news=384176/emergency-realm-maintenance-tonight-for-wow-forever",
+   "date": "2026-12-10T05:45:05Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Blizzard has announced emergency WoW: Forever realm maintenance tonight to fix a critical issue. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "1deedb211f",
+   "first": "2026-12-10T05:45:05Z",
+   "last": "2026-12-10T05:45:05Z",
+   "tags": [
+    "realms",
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Blizzard replied in “Character Gone”",
+   "url": "https://us.forums.blizzard.com/en/wow/t/character-gone/2443444/53",
+   "date": "2026-12-09T21:04:01.762000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "WoW: Forever should be back up and running in this region. Please – if you experienced this issue with missing characters, are you now seeing them and able to play them in-game?",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "2a64125d2a",
+   "first": "2026-12-09T21:04:01.762000Z",
+   "last": "2026-12-10T04:15:34Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 3,
+   "official": true,
+   "also": [
+    {
+     "title": "Character Gone",
+     "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2443444",
+     "source": "Wowhead Blue Tracker",
+     "label": "official",
+     "date": "2026-12-09T21:04:01Z"
+    },
+    {
+     "title": "WoW Forever Raids Open: Just 7.2% of Characters at Level 60",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZUdEMUs3c1l2QTZwOVVyN2pRMFdKaHBpVEQxYlFNZERDVWtHT09LNEppYnZqNV9rOEU4NFEzVUFpQUkzNm5XVm4xMDRNTU9hSjVwX3JYYjR0VXBZb19aM2NzYzFqQlhaX282MWZwWms4eGZmWnMtMGF0a0s3M1F3X0hCZVA1ZEV1aUNGZUtLUUc2QW9xR29BQlhBS1I5cU5LNWFlZzZsRDI2a0Y2elo1UmIzQzBBZl91eS1yckNB?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-10T04:15:34Z"
+    }
+   ]
+  },
   {
    "title": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
    "url": "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
@@ -42,28 +233,6 @@
      "date": "2026-12-10T03:45:56Z"
     }
    ]
-  },
-  {
-   "title": "WoW Forever Tier List: Best Specs for Raids, PvP & Leveling",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hTWNEVEp3cHVlYlJzM0VuRVdpNlpkTVRHbXJQRFlUdXZsR3E1cG55LXlKek9kX0xORE9ibUxGYWo5NDlOdzZMUDFvem0xbHJvX1pOandXNFM2cFNGelE?oc=5",
-   "date": "2026-12-10T03:44:42Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GamsGo",
-   "icon": "inv_misc_spyglass_03",
-   "id": "36100b5f29",
-   "first": "2026-12-10T03:44:42Z",
-   "last": "2026-12-10T03:44:42Z",
-   "tags": [
-    "classes",
-    "leveling",
-    "raids",
-    "pvp"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
   },
   {
    "title": "Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
@@ -208,25 +377,6 @@
      "date": "2026-12-09T23:05:21Z"
     }
    ]
-  },
-  {
-   "title": "WoW: Forever Hotfixes - December 9, 2026",
-   "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026",
-   "date": "2026-12-09T22:39:15Z",
-   "label": "official",
-   "source": "Blizzard News",
-   "summary": "Here you will find a list of hotfixes that address various issues related to World of Warcraft: Forever.",
-   "icon": "inv_letter_15",
-   "id": "92b20d2117",
-   "first": "2026-12-09T22:39:15Z",
-   "last": "2026-12-09T22:39:15Z",
-   "tags": [
-    "hotfix"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": true,
-   "also": []
   },
   {
    "title": "City of Dalaran for World of Warcraft: Forever",
@@ -552,74 +702,6 @@
    "also": []
   },
   {
-   "title": "Blackrock Depths for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mdXhsd3NjNEdaSmRuZHJvbEpGRksyNGtvUE1CV244UHlrQlktYjc5TklzYlhaTmNfUlJiY1UzeElmX0h6OFdjYl8xb0JESGcwQVV1QkVoVHlaalV1RWlfdmpoNDRBYmhWZ0E?oc=5",
-   "date": "2026-12-09T22:29:51Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "29644e9a9b",
-   "first": "2026-12-09T22:29:51Z",
-   "last": "2026-12-09T22:29:51Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Scarlet Monastery: Graveyard for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LTXM4MnNjZEd5YzBGX1Q3UmlZamtXNmFiQWhSMjVmcHZaTGs0bHUtOWlDeWJlNk84NFczS3NYX2hlOE1FTV9Xa3RUeTJUblo1aUkyYmNaaU8wbHlmWU1NWU5RaHFhSVVKLUhSZmFQTGhqNWtGQk0tTg?oc=5",
-   "date": "2026-12-09T22:29:51Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "3f0b17d1d0",
-   "first": "2026-12-09T22:29:51Z",
-   "last": "2026-12-09T22:29:51Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Krol’dok Stronghold for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IcFVDaTVTcEZYcnBmYm1vNFlzWFBpbENpVkZ4WUpwR3dPXzI2TXk3cUpWQmFMU2dwd2Z1YUtYcWhybE5FWjVDSEMyQ2VkSTM0R1VLNGdHRElrX2NGZlpWd0pXT0FCcDM4WEE?oc=5",
-   "date": "2026-12-09T22:29:50Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "2c81202026",
-   "first": "2026-12-09T22:29:50Z",
-   "last": "2026-12-09T22:29:50Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "The Deadmines for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ha1VOWXdsN1RTdE1PUC1uMlFyM3oxdTlCN0tLWWN4bS1BOVRrRTZKMlJLRENob255Mi13VEtJV3ZkOEFJRjV3eS1kRkg2WDA4RU1UUXV6SGJEbnRFTHdaNDdKa1FoQQ?oc=5",
-   "date": "2026-12-09T22:29:50Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "cb8a1fd502",
-   "first": "2026-12-09T22:29:50Z",
-   "last": "2026-12-09T22:29:50Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "World Buffs in All Cities: WoW Forever Hotfixes for December 9",
    "url": "https://www.warcrafttavern.com/forever/news/world-buffs-in-all-cities-wow-forever-hotfixes-for-december-9/",
    "date": "2026-12-09T21:59:12Z",
@@ -645,49 +727,6 @@
      "source": "Wowhead",
      "label": "press",
      "date": "2026-12-09T22:00:39Z"
-    }
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever - Free Trial up to Level 10",
-   "url": "https://www.mmo-champion.com/content/14771-World-of-Warcraft-Forever-Free-Trial-up-to-Level-10",
-   "date": "2026-12-09T21:30:00Z",
-   "label": "press",
-   "source": "MMO-Champion",
-   "summary": "World of Warcraft: Forever - Free Trial up to Level 10 World of Warcraft: Forever is now available to play for free up to level 10. The time is now to carve a new path. If you haven’t yet began your WoW: Forever journey, you can now try it free up to level…",
-   "icon": "inv_misc_book_07",
-   "id": "5f40a6ac33",
-   "first": "2026-12-09T21:30:00Z",
-   "last": "2026-12-09T21:30:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Blizzard replied in “Character Gone”",
-   "url": "https://us.forums.blizzard.com/en/wow/t/character-gone/2443444/53",
-   "date": "2026-12-09T21:04:01.762000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "WoW: Forever should be back up and running in this region. Please – if you experienced this issue with missing characters, are you now seeing them and able to play them in-game?",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "2a64125d2a",
-   "first": "2026-12-09T21:04:01.762000Z",
-   "last": "2026-12-09T21:04:01Z",
-   "tags": [],
-   "classes": [],
-   "n": 2,
-   "official": true,
-   "also": [
-    {
-     "title": "Character Gone",
-     "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2443444",
-     "source": "Wowhead Blue Tracker",
-     "label": "official",
-     "date": "2026-12-09T21:04:01Z"
     }
    ]
   },
@@ -810,26 +849,6 @@
    "also": []
   },
   {
-   "title": "Massive Crafting Cost Nerfs in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384156/massive-crafting-cost-nerfs-in-wow-forever",
-   "date": "2026-12-09T02:53:23Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "In the latest hotfixes to live servers, over 150 crafting recipes have had their crafting cost reduced. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "c590b23714",
-   "first": "2026-12-09T02:53:23Z",
-   "last": "2026-12-09T02:53:23Z",
-   "tags": [
-    "professions",
-    "hotfix"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Buffs to Pet Health and Changes to Writs - WoW: Forever Hotfixes for December 8, 2026",
    "url": "https://www.wowhead.com/news=384153/buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-december-8",
    "date": "2026-12-09T01:13:08Z",
@@ -912,8 +931,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1014,9 +1033,9 @@
    "first": "2026-12-07T22:52:53Z",
    "last": "2026-12-07T22:52:53Z",
    "tags": [
-    "professions",
     "leveling",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1113,8 +1132,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -1285,8 +1304,8 @@
    "first": "2026-12-04T19:39:58Z",
    "last": "2026-12-04T19:39:58Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "rogue"
@@ -1372,8 +1391,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -1441,8 +1460,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1547,8 +1566,8 @@
    "first": "2026-12-03T18:55:41Z",
    "last": "2026-12-03T18:55:41Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1588,9 +1607,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "classes",
+    "story",
     "raids",
-    "story"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1610,8 +1629,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "rogue",
@@ -1937,8 +1956,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "classes",
-    "economy"
+    "economy",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2329,9 +2348,9 @@
     "hotfix"
    ],
    "classes": [
+    "warlock",
     "mage",
-    "druid",
-    "warlock"
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -2571,8 +2590,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "professions",
-    "story"
+    "story",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2591,8 +2610,8 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "professions",
     "story",
+    "professions",
     "items"
    ],
    "classes": [],
@@ -2651,48 +2670,6 @@
    ]
   },
   {
-   "title": "Class and Profession Bug Fixes - WoW: Forever Hotfixes for November 23, 2026",
-   "url": "https://www.wowhead.com/news=383972/class-and-profession-bug-fixes-wow-forever-hotfixes-for-november-23-2026",
-   "date": "2026-11-24T02:10:52Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Blizzard has announced hotfixes for today, which includes more class and profession bug fixes! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "380bd87306",
-   "first": "2026-11-24T02:10:52Z",
-   "last": "2026-11-24T02:10:52Z",
-   "tags": [
-    "classes",
-    "professions",
-    "hotfix"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Players Reporting that Sunder Armor Effects Don't Work in WoW: Forever Dungeons",
-   "url": "https://www.wowhead.com/news=383969/players-reporting-that-sunder-armor-effects-dont-work-in-wow-forever-dungeons",
-   "date": "2026-11-23T23:00:58Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "According to the Classic WoW community Github, Sunder Armor effects don't work in WoW: Forever dungeons. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "9c05f20e2b",
-   "first": "2026-11-23T23:00:58Z",
-   "last": "2026-11-23T23:00:58Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "warrior"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "How To Set Up One-Key Fishing in WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/how-to-set-up-one-key-fishing-in-wow-forever/",
    "date": "2026-11-23T22:46:03Z",
@@ -2727,8 +2704,8 @@
    "last": "2026-11-23T18:56:23Z",
    "tags": [],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": true,
@@ -2830,8 +2807,8 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "classes",
     "story",
+    "classes",
     "items"
    ],
    "classes": [],
@@ -2852,8 +2829,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T16:21:03Z",
    "tags": [
-    "ui",
-    "realms"
+    "realms",
+    "ui"
    ],
    "classes": [],
    "n": 1,
@@ -2873,8 +2850,8 @@
    "first": "2026-11-20T04:18:03Z",
    "last": "2026-11-20T04:18:03Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [
     "paladin"
@@ -2998,8 +2975,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "classes",
-    "story"
+    "story",
+    "classes"
    ],
    "classes": [],
    "n": 3,
@@ -3288,8 +3265,8 @@
    "last": "2026-11-17T02:36:53Z",
    "tags": [
     "classes",
-    "professions",
     "hotfix",
+    "professions",
     "items"
    ],
    "classes": [],
@@ -3681,30 +3658,112 @@
      "date": "2026-11-15T02:49:15Z"
     }
    ]
-  },
-  {
-   "title": "We've got the most recent #WoWForever hotfixes that address various issues in the game. Some hotfixes may be immediate while others take a…",
-   "url": "https://bsky.app/profile/support.blizzard.com/post/3n2cbyqxybu2a",
-   "date": "2026-11-14T20:00:01.260000Z",
-   "label": "social",
-   "source": "BlizzardCS on Bluesky",
-   "summary": "We've got the most recent #WoWForever hotfixes that address various issues in the game. Some hotfixes may be immediate while others take a realm restart to take effect. blizz.ly/3VrSrb5",
-   "who": "@support.blizzard.com",
-   "icon": "spell_holy_heal",
-   "id": "b7ec9b3629",
-   "first": "2026-11-14T20:00:01.260000Z",
-   "last": "2026-11-14T20:00:01.260000Z",
-   "tags": [
-    "realms",
-    "hotfix"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
   }
  ],
  "items": [
+  {
+   "title": "World of Warcraft Forever opens up its raids along with a free trial that goes up to level 10",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnFrdlRZb2h3R1dmU2lhOGFSdnk5TmxjM0NOU2dMYndtT1lpMmVCUzYzejFXVG1VMkwtcVAySWVyX1RITzQ5QnFLNGZSd0hkRkpfb3llNkJ3Ti03aFRDXzRMTTI4RjNfSGJpWDNBZXllT0U3SVdDcjVBOWZacTdlLWRxNnhIWV9HdjVwRzh0ODdsaE9uLWJiWFJ1bTVsX1JGNklCQWlfS2VPUG5TVU1XMGwxdkRDeENIN0tZ?oc=5",
+   "date": "2026-12-10T16:00:02Z",
+   "who": "Massively Overpowered",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever – All Changes in December 9 Hotfix",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXhsOFNGUjVuQV9rdGhxYnpzbmFJb1BZeVYxZ05lb002bFV2eXFtbUxwNHZfeUlaNHl0Q2EybzhCTTVBTkNpb1VaMkpUN1h0NmhuNHdaUmlMZnJJeEFwSFBjdmw3RmIxWmpLNHo0VEtMMmowWlhVOWtFZ2hBUHdEX2RYNk1ScDhBVE5IUjQ0cHV4dDFqREE?oc=5",
+   "date": "2026-12-10T14:56:52Z",
+   "who": "VICE",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Find a Crafter with Wowhead's New Tool",
+   "url": "https://www.wowhead.com/news=384160/find-a-crafter-with-wowheads-new-tool",
+   "date": "2026-12-10T14:00:00Z",
+   "summary": "A common struggle in raiding is finding crafters for all the consumables, gear, enchants, and more. Find exactly who you're looking for with no fuss using the Find a Crafter tool! Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "items"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW: Forever players are being very normal about these pants, which are less useful if you're a morning person",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUVh5ZDNEek14NjhuTi1OWWlSUmQtUUxfN3BRYk9KTlhIZk1yZ2N3TUdCVzZKZkRRVUhHMlVLYV9lMHVVQ2xVeVJSdTNPUGpXa3JPWmRXWVBwcnd5SXpjOHZUNnJ0TEVTcUR3ZE91OUdFMklsbTJpTnRRZ3BNaGUza09zMHNyaXlJOVY0c1J6TEhnYVV1Z2l5WXNzUXNnVE5YQnhqM1JyUW8wR3duS1djNDh3YU1SMHVaQ21yek1xZDQ1anNaWW5oT0NuaHBYTWVsN1NnRU9GSWlWclUtcGVSb2xnM0FWQnBKR29PLQ?oc=5",
+   "date": "2026-12-10T11:36:43Z",
+   "who": "PC Gamer",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Good morning friends! Emergency restarts aside (sorry 😅), raiding is well underway in WoW Forever! Well done to all the dragon slayers out…",
+   "url": "https://bsky.app/profile/support.blizzard.com/post/3n4clan6ads2v",
+   "date": "2026-12-10T09:35:52.692000Z",
+   "summary": "Good morning friends! Emergency restarts aside (sorry 😅), raiding is well underway in WoW Forever! Well done to all the dragon slayers out there, and best of luck to those still learning to handle many whelps, NOW!",
+   "who": "@support.blizzard.com",
+   "source": "BlizzardCS on Bluesky",
+   "label": "social",
+   "icon": "spell_holy_heal",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever receives Blizzard hotfix to simplify reputation progression and unlock crafting recipes",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSDdaSUF2NGJLRzJjSS1KYkJBdTJ0bnJXUmZ2SXVDSGxtREVYdFU1ZEtQNHRVbGV0ZjNqOWJtS1A2elg4OWRkb0xkcmVSWk51OWtDZ0JNeXJ6YWJNaE0wUERtakhIMUZxQ1pFR0xmLVprbFhtS3JzNzNGYUNIQVR2LURlbWpVRHVIbDE2WjNoUEZVNG5FWDlGMWw2ejVCYTZ1RGlCNWZFdlJmREJNS2lUWkdwQ2hWNnZyRHJzQk5B?oc=5",
+   "date": "2026-12-10T08:20:17Z",
+   "who": "KarloBag.eu",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix",
+    "professions"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Emergency Realm Maintenance Tonight for WoW: Forever",
+   "url": "https://www.wowhead.com/news=384176/emergency-realm-maintenance-tonight-for-wow-forever",
+   "date": "2026-12-10T05:45:05Z",
+   "summary": "Blizzard has announced emergency WoW: Forever realm maintenance tonight to fix a critical issue. Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "hotfix",
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW Forever Raids Open: Just 7.2% of Characters at Level 60",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZUdEMUs3c1l2QTZwOVVyN2pRMFdKaHBpVEQxYlFNZERDVWtHT09LNEppYnZqNV9rOEU4NFEzVUFpQUkzNm5XVm4xMDRNTU9hSjVwX3JYYjR0VXBZb19aM2NzYzFqQlhaX282MWZwWms4eGZmWnMtMGF0a0s3M1F3X0hCZVA1ZEV1aUNGZUtLUUc2QW9xR29BQlhBS1I5cU5LNWFlZzZsRDI2a0Y2elo1UmIzQzBBZl91eS1yckNB?oc=5",
+   "date": "2026-12-10T04:15:34Z",
+   "who": "KarloBag.eu",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
   {
    "title": "Vexillum Claims World First Hyjal Summit in WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/vexillum-claims-world-first-hyjal-summit-in-wow-forever/",
@@ -3718,22 +3777,6 @@
     "raids",
     "pvp",
     "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW Forever Tier List: Best Specs for Raids, PvP & Leveling",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hTWNEVEp3cHVlYlJzM0VuRVdpNlpkTVRHbXJQRFlUdXZsR3E1cG55LXlKek9kX0xORE9ibUxGYWo5NDlOdzZMUDFvem0xbHJvX1pOandXNFM2cFNGelE?oc=5",
-   "date": "2026-12-10T03:44:42Z",
-   "who": "GamsGo",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids",
-    "leveling",
-    "classes",
-    "pvp"
    ],
    "classes": []
   },
@@ -4071,50 +4114,6 @@
    "title": "Upper Blackrock Spire for World of Warcraft: Forever",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90MnowbXJRZWcwRXo0aVZWdmx1eFBPSFZyX1hWTnhYZDJycEhTVGJnZzNDVkJadExBejEwYy1YNWxvYlYxS041OTNWeEpKbVlWWEV2RVZyVHpaY2xFSHRQdmRqM2hTRmp6WVUyQlhB?oc=5",
    "date": "2026-12-09T22:29:51Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Blackrock Depths for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mdXhsd3NjNEdaSmRuZHJvbEpGRksyNGtvUE1CV244UHlrQlktYjc5TklzYlhaTmNfUlJiY1UzeElmX0h6OFdjYl8xb0JESGcwQVV1QkVoVHlaalV1RWlfdmpoNDRBYmhWZ0E?oc=5",
-   "date": "2026-12-09T22:29:51Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Scarlet Monastery: Graveyard for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LTXM4MnNjZEd5YzBGX1Q3UmlZamtXNmFiQWhSMjVmcHZaTGs0bHUtOWlDeWJlNk84NFczS3NYX2hlOE1FTV9Xa3RUeTJUblo1aUkyYmNaaU8wbHlmWU1NWU5RaHFhSVVKLUhSZmFQTGhqNWtGQk0tTg?oc=5",
-   "date": "2026-12-09T22:29:51Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Krol’dok Stronghold for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IcFVDaTVTcEZYcnBmYm1vNFlzWFBpbENpVkZ4WUpwR3dPXzI2TXk3cUpWQmFMU2dwd2Z1YUtYcWhybE5FWjVDSEMyQ2VkSTM0R1VLNGdHRElrX2NGZlpWd0pXT0FCcDM4WEE?oc=5",
-   "date": "2026-12-09T22:29:50Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "The Deadmines for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ha1VOWXdsN1RTdE1PUC1uMlFyM3oxdTlCN0tLWWN4bS1BOVRrRTZKMlJLRENob255Mi13VEtJV3ZkOEFJRjV3eS1kRkg2WDA4RU1UUXV6SGJEbnRFTHdaNDdKa1FoQQ?oc=5",
-   "date": "2026-12-09T22:29:50Z",
    "who": "Maxroll",
    "source": "Google News",
    "label": "press",
@@ -5815,36 +5814,6 @@
    "classes": []
   },
   {
-   "title": "Class and Profession Bug Fixes - WoW: Forever Hotfixes for November 23, 2026",
-   "url": "https://www.wowhead.com/news=383972/class-and-profession-bug-fixes-wow-forever-hotfixes-for-november-23-2026",
-   "date": "2026-11-24T02:10:52Z",
-   "summary": "Blizzard has announced hotfixes for today, which includes more class and profession bug fixes! Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "hotfix",
-    "classes",
-    "professions"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Players Reporting that Sunder Armor Effects Don't Work in WoW: Forever Dungeons",
-   "url": "https://www.wowhead.com/news=383969/players-reporting-that-sunder-armor-effects-dont-work-in-wow-forever-dungeons",
-   "date": "2026-11-23T23:00:58Z",
-   "summary": "According to the Classic WoW community Github, Sunder Armor effects don't work in WoW: Forever dungeons. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "warrior"
-   ]
-  },
-  {
    "title": "How To Set Up One-Key Fishing in WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/how-to-set-up-one-key-fishing-in-wow-forever/",
    "date": "2026-11-23T22:46:03Z",
@@ -6621,21 +6590,6 @@
    "icon": "inv_scroll_03",
    "tags": [
     "leveling"
-   ],
-   "classes": []
-  },
-  {
-   "title": "We've got the most recent #WoWForever hotfixes that address various issues in the game. Some hotfixes may be immediate while others take a…",
-   "url": "https://bsky.app/profile/support.blizzard.com/post/3n2cbyqxybu2a",
-   "date": "2026-11-14T20:00:01.260000Z",
-   "summary": "We've got the most recent #WoWForever hotfixes that address various issues in the game. Some hotfixes may be immediate while others take a realm restart to take effect. blizz.ly/3VrSrb5",
-   "who": "@support.blizzard.com",
-   "source": "BlizzardCS on Bluesky",
-   "label": "social",
-   "icon": "spell_holy_heal",
-   "tags": [
-    "hotfix",
-    "realms"
    ],
    "classes": []
   }

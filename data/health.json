@@ -24,10 +24,10 @@
   "lastOk": "2026-12-11"
  },
  "Google News": {
-  "error": "HTTP Error 429: Too Many Requests",
-  "fails": 1,
-  "lastItems": "2026-12-10",
-  "lastOk": "2026-12-10"
+  "error": null,
+  "fails": 0,
+  "lastItems": "2026-12-11",
+  "lastOk": "2026-12-11"
  },
  "Hotfix thread": {
   "error": null,
@@ -67,7 +67,7 @@
  },
  "r/wowforever": {
   "error": "HTTP Error 404: Not Found",
-  "fails": 120,
+  "fails": 121,
   "lastItems": "2026-11-17",
   "lastOk": "2026-11-17"
  }

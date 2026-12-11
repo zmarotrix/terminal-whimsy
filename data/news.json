@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:45:17Z",
+ "updated": "2026-12-11T05:02:19Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,144 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Reset Cheese Fixed on Drakkisath in UBRS - WoW: Forever Hotfixes for December 10th",
+   "url": "https://www.wowhead.com/news=384192/reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-december-10th",
+   "date": "2026-12-11T02:16:30Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Blizzard has posted hotfixes for today, which includes removing the reset cheese from the last boss in UBRS and nerfs to Barrow Deeps and Hyjal Summit raids. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "0537422ea5",
+   "first": "2026-12-11T02:16:30Z",
+   "last": "2026-12-11T02:16:30Z",
+   "tags": [
+    "hotfix",
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "What Specs Were Used for World First Raids in WoW Forever?",
+   "url": "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+   "date": "2026-12-11T01:25:34Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "The race to world first in Mount Hyjal, the first raid tier of WoW Forever, ended the same night it started. Despite this, the raid did present a significant challenge, and the race was very close throughout. Vexillum ended up taking first place, 4 hours and…",
+   "who": "Passion",
+   "icon": "inv_misc_food_15",
+   "id": "18fadabe5e",
+   "first": "2026-12-11T01:25:34Z",
+   "last": "2026-12-11T01:25:34Z",
+   "tags": [
+    "classes",
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit - 25% Melee Damage Across the Board",
+   "url": "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit",
+   "date": "2026-12-10T23:22:52Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Blizzard has pushed massive nerfs to the new raids in WoW: Forever, reducing the health and damage of many enemies in the raids. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "cd329225c7",
+   "first": "2026-12-10T23:22:52Z",
+   "last": "2026-12-10T23:34:30Z",
+   "tags": [
+    "raids",
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "Barrow Deeps & Hyjal Summit Raid Nerfs: WoW Forever Hotfixes for December 10",
+     "url": "https://www.warcrafttavern.com/forever/news/barrow-deeps-hyjal-summit-raid-nerfs-wow-forever-hotfixes-for-december-10/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-10T23:34:30Z"
+    }
+   ]
+  },
+  {
+   "title": "WoW Forever Raid Adjustments – December 10",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
+   "date": "2026-12-10T23:20:04.173000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "It was a blast opening Barrow Deeps, Hyjal Summit, and Onyxia’s Lair yesterday and seeing so many players take their best shot(s) at the new encounters. We followed the proceedings very closely, and we’ve spent the last 24 hours developing some fine tuning…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "cc7a43fad5",
+   "first": "2026-12-10T23:20:04.173000Z",
+   "last": "2026-12-10T23:20:04.173000Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": true,
+   "also": []
+  },
+  {
+   "title": "Taldramir, the Whispering Wood Legendary Now Visible in Game",
+   "url": "https://www.wowhead.com/news=384188/taldramir-the-whispering-wood-legendary-now-visible-in-game",
+   "date": "2026-12-10T22:29:54Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "The healer legendary, Taldramir, the Whispering Wood, has been revealed! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "e0e2253b23",
+   "first": "2026-12-10T22:29:54Z",
+   "last": "2026-12-10T22:50:00Z",
+   "tags": [
+    "items",
+    "hotfix",
+    "realms"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "Taldramir, the Whispering Wood Legendary Stats Revealed",
+     "url": "https://www.mmo-champion.com/content/14776-Taldramir-the-Whispering-Wood-Legendary-Stats-Revealed",
+     "source": "MMO-Champion",
+     "label": "press",
+     "date": "2026-12-10T22:50:00Z"
+    }
+   ]
+  },
+  {
+   "title": "Over 300 New Items Discovered from the WoW: Forever's Newest Raids",
+   "url": "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids",
+   "date": "2026-12-10T21:43:28Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Over 300 new items were discovered yesterday from WoW: Forever's first raid tier and we're highlighting some of the coolest new items! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "d5f1e92c99",
+   "first": "2026-12-10T21:43:28Z",
+   "last": "2026-12-10T21:43:28Z",
+   "tags": [
+    "items",
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "The Dawn Waker Secret has been Solved in WoW: Forever (For Now?)",
    "url": "https://www.wowhead.com/news=384178/the-dawn-waker-secret-has-been-solved-in-wow-forever-for-now",
@@ -99,8 +237,8 @@
     "story"
    ],
    "classes": [
-    "shaman",
-    "paladin"
+    "paladin",
+    "shaman"
    ],
    "n": 1,
    "official": false,
@@ -308,8 +446,8 @@
    "first": "2026-12-09T02:53:23Z",
    "last": "2026-12-10T08:20:17Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -336,8 +474,8 @@
    "first": "2026-12-10T05:45:05Z",
    "last": "2026-12-10T05:45:05Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1005,8 +1143,8 @@
     "raids"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 2,
    "official": false,
@@ -1071,8 +1209,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1111,8 +1249,8 @@
    "last": "2026-12-08T16:00:00Z",
    "tags": [
     "items",
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1132,9 +1270,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
+    "hotfix",
     "classes",
-    "raids",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1153,8 +1291,8 @@
    "first": "2026-12-08T01:23:29Z",
    "last": "2026-12-08T01:23:29Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -1173,8 +1311,8 @@
    "first": "2026-12-07T22:52:53Z",
    "last": "2026-12-07T22:52:53Z",
    "tags": [
-    "professions",
     "hotfix",
+    "professions",
     "leveling"
    ],
    "classes": [],
@@ -1253,8 +1391,8 @@
    "first": "2026-12-06T02:00:01.201000Z",
    "last": "2026-12-06T02:00:01.201000Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1293,8 +1431,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -1438,8 +1576,8 @@
    ],
    "classes": [
     "hunter",
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 2,
    "official": false,
@@ -1552,8 +1690,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -1599,8 +1737,8 @@
    "first": "2026-12-04T00:10:01Z",
    "last": "2026-12-04T00:10:01Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "paladin"
@@ -1667,24 +1805,15 @@
    "summary": "Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s…",
    "icon": "inv_letter_15",
    "id": "3e527d9089",
-   "first": "2026-12-01T18:35:23.136000Z",
+   "first": "2026-12-03T20:00:00Z",
    "last": "2026-12-03T20:00:00Z",
    "tags": [
-    "raids",
-    "items"
+    "raids"
    ],
    "classes": [],
-   "n": 2,
+   "n": 1,
    "official": true,
-   "also": [
-    {
-     "title": "WoW: Forever’s first Raids open up iconic locations and their loot 🪎 For our full preview of The Barrow Deeps, Hyjal Summit, and Onyxia’s…",
-     "url": "https://bsky.app/profile/worldofwarcraft.blizzard.com/post/3n3mv72v3222r",
-     "source": "World of Warcraft on Bluesky",
-     "label": "social",
-     "date": "2026-12-01T18:35:23.136000Z"
-    }
-   ]
+   "also": []
   },
   {
    "title": "WoW Forever’s First Legendary, Taldramir, is a Healer Staff",
@@ -1794,8 +1923,8 @@
     "story"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -1958,8 +2087,8 @@
    "tags": [
     "hotfix",
     "items",
-    "classes",
-    "professions"
+    "professions",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -1986,6 +2115,27 @@
    "first": "2026-12-01T18:38:00Z",
    "last": "2026-12-01T18:38:00Z",
    "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW: Forever’s first Raids open up iconic locations and their loot 🪎 For our full preview of The Barrow Deeps, Hyjal Summit, and Onyxia’s…",
+   "url": "https://bsky.app/profile/worldofwarcraft.blizzard.com/post/3n3mv72v3222r",
+   "date": "2026-12-01T18:35:23.136000Z",
+   "label": "social",
+   "source": "World of Warcraft on Bluesky",
+   "summary": "WoW: Forever’s first Raids open up iconic locations and their loot 🪎 For our full preview of The Barrow Deeps, Hyjal Summit, and Onyxia’s Lair: blizz.ly/4zRV7Ne",
+   "who": "@worldofwarcraft.blizzard.com",
+   "icon": "inv_misc_horn_01",
+   "id": "e43ca09503",
+   "first": "2026-12-01T18:35:23.136000Z",
+   "last": "2026-12-01T18:35:23.136000Z",
+   "tags": [
+    "items",
     "raids"
    ],
    "classes": [],
@@ -2117,8 +2267,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "classes",
-    "economy"
+    "economy",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2268,8 +2418,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "druid"
@@ -2290,57 +2440,8 @@
    "first": "2026-11-25T23:24:22Z",
    "last": "2026-11-25T23:24:22Z",
    "tags": [
-    "classes",
-    "hotfix"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Blizzard replied in “Alterac Valley Adjustments - November 25”",
-   "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/567",
-   "date": "2026-11-25T23:04:33.801000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "With additional hotfixes that are now live, we have further increased the amount of reputation gained from defeating Lieutenants and holding graveyards and mines at the end of long matches, and we’ve shortened the threshold for a “long match” bonus…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "4c0dab1d86",
-   "first": "2026-11-25T23:04:33.801000Z",
-   "last": "2026-11-25T23:11:07Z",
-   "tags": [
-    "pvp",
-    "hotfix"
-   ],
-   "classes": [],
-   "n": 2,
-   "official": true,
-   "also": [
-    {
-     "title": "Alterac Valley Reputation Increased Again in WoW: Forever",
-     "url": "https://www.wowhead.com/news=383999/alterac-valley-reputation-increased-again-in-wow-forever",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-25T23:11:07Z"
-    }
-   ]
-  },
-  {
-   "title": "Take Advantage of Profession Cooldowns for Goldmaking in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383979/take-advantage-of-profession-cooldowns-for-goldmaking-in-wow-forever",
-   "date": "2026-11-25T22:27:09Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Alchemists, Tailors, and Leatherworkers can easily earn a chunk of Gold every couple of days by using their multi-day profession cooldown in WoW: Forever. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "024b3e944b",
-   "first": "2026-11-25T22:27:09Z",
-   "last": "2026-11-25T22:27:09Z",
-   "tags": [
-    "professions",
-    "economy"
+    "hotfix",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2358,7 +2459,7 @@
    "icon": "inv_scroll_03",
    "id": "3f8976cd97",
    "first": "2026-11-25T19:42:28.736000Z",
-   "last": "2026-11-25T20:08:37Z",
+   "last": "2026-11-25T23:11:07Z",
    "tags": [
     "pvp",
     "hotfix"
@@ -2367,13 +2468,6 @@
    "n": 4,
    "official": true,
    "also": [
-    {
-     "title": "Alterac Valley Zerg Strat Nerfed in WoW: Forever",
-     "url": "https://www.wowhead.com/news=383997/alterac-valley-zerg-strat-nerfed-in-wow-forever",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-25T19:44:07Z"
-    },
     {
      "title": "Alterac Valley Adjustments in WoW: Forever - November 25",
      "url": "https://www.mmo-champion.com/content/14724-Alterac-Valley-Adjustments-in-WoW-Forever-November-25",
@@ -2387,8 +2481,36 @@
      "source": "Warcraft Tavern",
      "label": "press",
      "date": "2026-11-25T20:08:37Z"
+    },
+    {
+     "title": "Alterac Valley Reputation Increased Again in WoW: Forever",
+     "url": "https://www.wowhead.com/news=383999/alterac-valley-reputation-increased-again-in-wow-forever",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-11-25T23:11:07Z"
     }
    ]
+  },
+  {
+   "title": "Blizzard replied in “Alterac Valley Adjustments - November 25”",
+   "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/567",
+   "date": "2026-11-25T23:04:33.801000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "With additional hotfixes that are now live, we have further increased the amount of reputation gained from defeating Lieutenants and holding graveyards and mines at the end of long matches, and we’ve shortened the threshold for a “long match” bonus…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "4c0dab1d86",
+   "first": "2026-11-25T23:04:33.801000Z",
+   "last": "2026-11-25T23:04:33.801000Z",
+   "tags": [
+    "pvp",
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": true,
+   "also": []
   },
   {
    "title": "Balance Druid Adjustments - November 25",
@@ -2409,16 +2531,9 @@
    "classes": [
     "druid"
    ],
-   "n": 4,
+   "n": 3,
    "official": true,
    "also": [
-    {
-     "title": "Balance Druid Talent Changes Now Live in WoW: Forever - 10% Damage Buff While in Moonkin Form",
-     "url": "https://www.wowhead.com/news=383992/balance-druid-talent-changes-now-live-buffs-to-moonkin-form",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-25T18:33:57Z"
-    },
     {
      "title": "Balance Druid Adjustments in WoW: Forever - November 25",
      "url": "https://www.mmo-champion.com/content/14722-Balance-Druid-Adjustments-in-WoW-Forever-November-25",
@@ -2448,8 +2563,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "items",
-    "story",
-    "business"
+    "business",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2473,25 +2588,6 @@
    "classes": [],
    "n": 1,
    "official": true,
-   "also": []
-  },
-  {
-   "title": "Night Watchman's Torch Can Be Used While Mounted Again in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383988/players-can-once-again-use-night-watchmans-torch-while-mounted-in-wow-forever",
-   "date": "2026-11-25T17:04:57Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "With a recent hotfix, the Night Watchman's Torch has been fixed, allowing it to be used while mounted again! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "e8a835ca24",
-   "first": "2026-11-25T17:04:57Z",
-   "last": "2026-11-25T17:04:57Z",
-   "tags": [
-    "hotfix"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
    "also": []
   },
   {
@@ -2702,8 +2798,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "story",
-    "professions"
+    "professions",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2723,8 +2819,8 @@
    "last": "2026-11-24T19:47:06Z",
    "tags": [
     "items",
-    "story",
-    "professions"
+    "professions",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2775,8 +2871,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "classes",
-    "professions"
+    "professions",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2880,8 +2976,8 @@
    "first": "2026-11-21T02:55:12Z",
    "last": "2026-11-21T02:55:12Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2922,8 +3018,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T16:21:03Z",
    "tags": [
-    "ui",
-    "realms"
+    "realms",
+    "ui"
    ],
    "classes": [],
    "n": 1,
@@ -2943,8 +3039,8 @@
    "first": "2026-11-20T04:18:03Z",
    "last": "2026-11-20T04:18:03Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [
     "paladin"
@@ -3048,8 +3144,8 @@
    "last": "2026-11-19T17:53:00Z",
    "tags": [
     "items",
-    "story",
-    "leveling"
+    "leveling",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3358,9 +3454,9 @@
    "last": "2026-11-17T02:36:53Z",
    "tags": [
     "items",
-    "classes",
+    "hotfix",
     "professions",
-    "hotfix"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3562,81 +3658,122 @@
    "n": 1,
    "official": false,
    "also": []
-  },
-  {
-   "title": "Your daily dungeon reminder…",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxyjmb/your_daily_dungeon_reminder/",
-   "date": "2026-11-16T19:24:25Z",
-   "label": "community",
-   "source": "r/wowforever",
-   "summary": "If you’re more than 5 minutes away from a dungeon, don’t be in the finder. Edit: glad this is well received. We need to continue to call these people out or kick them from the group immediately.",
-   "who": "/u/unconvincedhuman",
-   "icon": "inv_shirt_guildtabard_01",
-   "id": "c63fc297eb",
-   "first": "2026-11-16T19:24:25Z",
-   "last": "2026-11-16T19:24:25Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "When you're level 43, 25g away from affording mount, and the RNG gods absolutely bless you",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxyffw/when_youre_level_43_25g_away_from_affording_mount/",
-   "date": "2026-11-16T19:20:09Z",
-   "label": "community",
-   "source": "r/wowforever",
-   "summary": "I was having a bad day and this just turned it around.",
-   "who": "/u/Relysti",
-   "icon": "inv_shirt_guildtabard_01",
-   "id": "4f728ec0d2",
-   "first": "2026-11-16T19:20:09Z",
-   "last": "2026-11-16T19:20:09Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "First timer? Or just need a refresher? Start here 👇 Watch ‘Forever 101’ on YouTube! blizz.ly/4CaOmJ6",
-   "url": "https://bsky.app/profile/worldofwarcraft.blizzard.com/post/3n2h4jxyoj32v",
-   "date": "2026-11-16T18:05:28.760000Z",
-   "label": "social",
-   "source": "World of Warcraft on Bluesky",
-   "who": "@worldofwarcraft.blizzard.com",
-   "icon": "inv_misc_horn_01",
-   "id": "2ea86b72d0",
-   "first": "2026-11-16T18:05:28.760000Z",
-   "last": "2026-11-16T18:05:28.760000Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Could we please have some low-fantasy grunt armors at some point? <3",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxvhny/could_we_please_have_some_lowfantasy_grunt_armors/",
-   "date": "2026-11-16T17:29:57Z",
-   "label": "community",
-   "source": "r/wowforever",
-   "who": "/u/Specific_Frame8537",
-   "icon": "inv_shirt_guildtabard_01",
-   "id": "ec50d1f113",
-   "first": "2026-11-16T17:29:57Z",
-   "last": "2026-11-16T17:29:57Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
   }
  ],
  "items": [
+  {
+   "title": "Reset Cheese Fixed on Drakkisath in UBRS - WoW: Forever Hotfixes for December 10th",
+   "url": "https://www.wowhead.com/news=384192/reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-december-10th",
+   "date": "2026-12-11T02:16:30Z",
+   "summary": "Blizzard has posted hotfixes for today, which includes removing the reset cheese from the last boss in UBRS and nerfs to Barrow Deeps and Hyjal Summit raids. Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "hotfix",
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "What Specs Were Used for World First Raids in WoW Forever?",
+   "url": "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+   "date": "2026-12-11T01:25:34Z",
+   "summary": "The race to world first in Mount Hyjal, the first raid tier of WoW Forever, ended the same night it started. Despite this, the raid did present a significant challenge, and the race was very close throughout. Vexillum ended up taking first place, 4 hours and…",
+   "who": "Passion",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [
+    "raids",
+    "classes"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Barrow Deeps & Hyjal Summit Raid Nerfs: WoW Forever Hotfixes for December 10",
+   "url": "https://www.warcrafttavern.com/forever/news/barrow-deeps-hyjal-summit-raid-nerfs-wow-forever-hotfixes-for-december-10/",
+   "date": "2026-12-10T23:34:30Z",
+   "summary": "As indicated by a tweet from Aggrend earlier today, Blizzard has recognized that WoW Forever’s first raids were a bit overtuned at launch and have swiftly moved to scale them back, just a day after they went live. The changes are mostly aimed at the early…",
+   "who": "Luxrah",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [
+    "hotfix",
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit - 25% Melee Damage Across the Board",
+   "url": "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit",
+   "date": "2026-12-10T23:22:52Z",
+   "summary": "Blizzard has pushed massive nerfs to the new raids in WoW: Forever, reducing the health and damage of many enemies in the raids. Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW Forever Raid Adjustments – December 10",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
+   "date": "2026-12-10T23:20:04.173000Z",
+   "summary": "It was a blast opening Barrow Deeps, Hyjal Summit, and Onyxia’s Lair yesterday and seeing so many players take their best shot(s) at the new encounters. We followed the proceedings very closely, and we’ve spent the last 24 hours developing some fine tuning…",
+   "who": "Kaivax (Community Manager)",
+   "source": "Blizzard forums (US)",
+   "label": "official",
+   "icon": "inv_scroll_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Taldramir, the Whispering Wood Legendary Stats Revealed",
+   "url": "https://www.mmo-champion.com/content/14776-Taldramir-the-Whispering-Wood-Legendary-Stats-Revealed",
+   "date": "2026-12-10T22:50:00Z",
+   "summary": "Taldramir, the Whispering Wood Legendary Stats Revealed With a new hotfix pushed to the WoW: Forever realms, the stats and in-game model of Taldramir, the Whispering Wood have been revealed!",
+   "source": "MMO-Champion",
+   "label": "press",
+   "icon": "inv_misc_book_07",
+   "tags": [
+    "hotfix",
+    "items",
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Taldramir, the Whispering Wood Legendary Now Visible in Game",
+   "url": "https://www.wowhead.com/news=384188/taldramir-the-whispering-wood-legendary-now-visible-in-game",
+   "date": "2026-12-10T22:29:54Z",
+   "summary": "The healer legendary, Taldramir, the Whispering Wood, has been revealed! Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "items"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Over 300 New Items Discovered from the WoW: Forever's Newest Raids",
+   "url": "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids",
+   "date": "2026-12-10T21:43:28Z",
+   "summary": "Over 300 new items were discovered yesterday from WoW: Forever's first raid tier and we're highlighting some of the coolest new items! Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "raids",
+    "items"
+   ],
+   "classes": []
+  },
   {
    "title": "Eluvi'tor the Dawn Waker Restored by the Secret Finding Community",
    "url": "https://www.mmo-champion.com/content/14775-Eluvi-tor-the-Dawn-Waker-Restored-by-the-Secret-Finding-Community",
@@ -5520,20 +5657,6 @@
    "classes": []
   },
   {
-   "title": "Take Advantage of Profession Cooldowns for Goldmaking in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383979/take-advantage-of-profession-cooldowns-for-goldmaking-in-wow-forever",
-   "date": "2026-11-25T22:27:09Z",
-   "summary": "Alchemists, Tailors, and Leatherworkers can easily earn a chunk of Gold every couple of days by using their multi-day profession cooldown in WoW: Forever. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "economy",
-    "professions"
-   ],
-   "classes": []
-  },
-  {
    "title": "Alterac Valley Receives Surprise Tuning",
    "url": "https://www.warcrafttavern.com/forever/news/alterac-valley-receives-surprise-tuning/",
    "date": "2026-11-25T20:08:37Z",
@@ -5556,19 +5679,6 @@
    "source": "MMO-Champion",
    "label": "press",
    "icon": "inv_misc_book_07",
-   "tags": [
-    "pvp"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Alterac Valley Zerg Strat Nerfed in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383997/alterac-valley-zerg-strat-nerfed-in-wow-forever",
-   "date": "2026-11-25T19:44:07Z",
-   "summary": "The Alterac Valley zerg strat is dead, as the generals now have Tower Buffs. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
    "tags": [
     "pvp"
    ],
@@ -5621,21 +5731,6 @@
    ]
   },
   {
-   "title": "Balance Druid Talent Changes Now Live in WoW: Forever - 10% Damage Buff While in Moonkin Form",
-   "url": "https://www.wowhead.com/news=383992/balance-druid-talent-changes-now-live-buffs-to-moonkin-form",
-   "date": "2026-11-25T18:33:57Z",
-   "summary": "Balance Druids have received large talent changes in WoW: Forever, granting Moonkin Form a 10% Arcane and Nature damage buff! Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "druid"
-   ]
-  },
-  {
    "title": "Balance Druid Adjustments - November 25",
    "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007/1",
    "date": "2026-11-25T18:32:04.328000Z",
@@ -5677,19 +5772,6 @@
    "icon": "inv_letter_15",
    "tags": [
     "business"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Night Watchman's Torch Can Be Used While Mounted Again in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383988/players-can-once-again-use-night-watchmans-torch-while-mounted-in-wow-forever",
-   "date": "2026-11-25T17:04:57Z",
-   "summary": "With a recent hotfix, the Night Watchman's Torch has been fixed, allowing it to be used while mounted again! Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "hotfix"
    ],
    "classes": []
   },
@@ -6525,54 +6607,6 @@
    "date": "2026-11-16T20:44:50Z",
    "summary": "Hear me out. We have thousands of armor pieces and weapons in WoW, but somehow we still can’t strap a treasure chest lid to our arms and charge into battle. Just look at this absolute unit of a Tauren Warrior. Blizzard, please make this happen. We need…",
    "who": "/u/Yungducc",
-   "source": "r/wowforever",
-   "label": "community",
-   "icon": "inv_shirt_guildtabard_01",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Your daily dungeon reminder…",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxyjmb/your_daily_dungeon_reminder/",
-   "date": "2026-11-16T19:24:25Z",
-   "summary": "If you’re more than 5 minutes away from a dungeon, don’t be in the finder. Edit: glad this is well received. We need to continue to call these people out or kick them from the group immediately.",
-   "who": "/u/unconvincedhuman",
-   "source": "r/wowforever",
-   "label": "community",
-   "icon": "inv_shirt_guildtabard_01",
-   "tags": [
-    "leveling"
-   ],
-   "classes": []
-  },
-  {
-   "title": "When you're level 43, 25g away from affording mount, and the RNG gods absolutely bless you",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxyffw/when_youre_level_43_25g_away_from_affording_mount/",
-   "date": "2026-11-16T19:20:09Z",
-   "summary": "I was having a bad day and this just turned it around.",
-   "who": "/u/Relysti",
-   "source": "r/wowforever",
-   "label": "community",
-   "icon": "inv_shirt_guildtabard_01",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "First timer? Or just need a refresher? Start here 👇 Watch ‘Forever 101’ on YouTube! blizz.ly/4CaOmJ6",
-   "url": "https://bsky.app/profile/worldofwarcraft.blizzard.com/post/3n2h4jxyoj32v",
-   "date": "2026-11-16T18:05:28.760000Z",
-   "who": "@worldofwarcraft.blizzard.com",
-   "source": "World of Warcraft on Bluesky",
-   "label": "social",
-   "icon": "inv_misc_horn_01",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Could we please have some low-fantasy grunt armors at some point? <3",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xxvhny/could_we_please_have_some_lowfantasy_grunt_armors/",
-   "date": "2026-11-16T17:29:57Z",
-   "who": "/u/Specific_Frame8537",
    "source": "r/wowforever",
    "label": "community",
    "icon": "inv_shirt_guildtabard_01",

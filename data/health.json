@@ -2,72 +2,72 @@
  "Blizzard News": {
   "error": null,
   "fails": 0,
-  "lastItems": "2026-12-10",
-  "lastOk": "2026-12-10"
+  "lastItems": "2026-12-11",
+  "lastOk": "2026-12-11"
  },
  "Blizzard forums (EU)": {
   "error": null,
   "fails": 0,
-  "lastItems": "2026-12-10",
-  "lastOk": "2026-12-10"
+  "lastItems": "2026-12-11",
+  "lastOk": "2026-12-11"
  },
  "Blizzard forums (US)": {
   "error": null,
   "fails": 0,
-  "lastItems": "2026-12-10",
-  "lastOk": "2026-12-10"
+  "lastItems": "2026-12-11",
+  "lastOk": "2026-12-11"
  },
  "BlizzardCS on Bluesky": {
   "error": null,
   "fails": 0,
-  "lastItems": "2026-12-10",
-  "lastOk": "2026-12-10"
+  "lastItems": "2026-12-11",
+  "lastOk": "2026-12-11"
  },
  "Google News": {
-  "error": null,
-  "fails": 0,
+  "error": "HTTP Error 429: Too Many Requests",
+  "fails": 1,
   "lastItems": "2026-12-10",
   "lastOk": "2026-12-10"
  },
  "Hotfix thread": {
   "error": null,
   "fails": 0,
-  "lastItems": "2026-12-10",
-  "lastOk": "2026-12-10"
+  "lastItems": "2026-12-11",
+  "lastOk": "2026-12-11"
  },
  "MMO-Champion": {
   "error": null,
   "fails": 0,
-  "lastItems": "2026-12-10",
-  "lastOk": "2026-12-10"
+  "lastItems": "2026-12-11",
+  "lastOk": "2026-12-11"
  },
  "Warcraft Tavern": {
   "error": null,
   "fails": 0,
-  "lastItems": "2026-12-10",
-  "lastOk": "2026-12-10"
+  "lastItems": "2026-12-11",
+  "lastOk": "2026-12-11"
  },
  "World of Warcraft on Bluesky": {
   "error": null,
   "fails": 0,
-  "lastItems": "2026-12-10",
-  "lastOk": "2026-12-10"
+  "lastItems": "2026-12-11",
+  "lastOk": "2026-12-11"
  },
  "Wowhead": {
   "error": null,
   "fails": 0,
-  "lastItems": "2026-12-10",
-  "lastOk": "2026-12-10"
+  "lastItems": "2026-12-11",
+  "lastOk": "2026-12-11"
  },
  "Wowhead Blue Tracker": {
   "error": null,
   "fails": 0,
-  "lastItems": "2026-12-10",
-  "lastOk": "2026-12-10"
+  "lastItems": "2026-12-11",
+  "lastOk": "2026-12-11"
  },
  "r/wowforever": {
   "error": "HTTP Error 404: Not Found",
-  "fails": 119,
+  "fails": 120,
   "lastItems": "2026-11-17",
   "lastOk": "2026-11-17"
  }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:17:47Z",
+ "updated": "2026-12-11T16:02:26Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,6 +15,111 @@
  ],
  "stories": [
   {
+   "title": "WoW Forever takes a nerf bat to its raids after admitting they’re ‘a bit harder than we expected’",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWTNaVGNrcF9ZNThZR09kN2pQSjI5OV9QNHFGM3BTV2ctMDk3enF6TkZ6VG0tNVVuMFgyUWw1eVh3UEVvVFdyN0pZaUpUMEJMRjltdVNoSGtJU2RWd2lULTlud3RvWnlyWFVwdTRrLUJteUVDZEJlVUdMLVQ4RHJlZDgzTzVSdERlcjY2cUNWeHIza2hudEE5YjVsV0dxRUxjQ3NiSXRqVk9LMFRpQ3VrLUhrLXFwem5wTnVJT3V6SlVxVDh6SXRiamR3?oc=5",
+   "date": "2026-12-11T15:30:09Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Massively Overpowered",
+   "icon": "inv_misc_spyglass_03",
+   "id": "9f3267834d",
+   "first": "2026-12-11T15:30:09Z",
+   "last": "2026-12-11T15:30:09Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "New Level 60 Only Zone Content Coming in Future Patch",
+   "url": "https://www.wowhead.com/news=384185/new-level-60-only-zone-content-coming-in-future-patch",
+   "date": "2026-12-11T14:00:00Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "During the WoW: Forever podcast, Blizzard has teased a new level 60-only zone coming soon! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "52a9f2c728",
+   "first": "2026-12-11T14:00:00Z",
+   "last": "2026-12-11T14:00:00Z",
+   "tags": [
+    "story"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever December 10 Hotfix Makes a Long List of Dungeon and Raid Changes",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdVFacVhkV0xxOEgxdVRhQjQ4aXE1bnJ0YjZlcTNfZXh2eVl0R2xnZllHc0lLMk85OENpOG5rZzJZdjBQMVVQM19XRGZSM2h4RURrN1hiUlFwQXF6d0JmRmFPVXZsOExOdmRNdmJOVFZ4RjN4b0dxd2ZIb1o2czhjZk1Jb1JVSVBzVW91WHpRd2dsQjNVTGdjOGhaLXB0T0QxWjl4d3BjY05SbDc3YnVZR21jN0FQNTgzVWdJX042djY?oc=5",
+   "date": "2026-12-11T13:27:36Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "VICE",
+   "icon": "inv_misc_spyglass_03",
+   "id": "aabaebf62b",
+   "first": "2026-12-11T13:27:36Z",
+   "last": "2026-12-11T13:27:36Z",
+   "tags": [
+    "leveling",
+    "hotfix",
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit - 25% Melee Damage Across the Board",
+   "url": "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit",
+   "date": "2026-12-10T23:22:52Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Blizzard has pushed massive nerfs to the new raids in WoW: Forever, reducing the health and damage of many enemies in the raids. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "cd329225c7",
+   "first": "2026-12-10T23:22:52Z",
+   "last": "2026-12-11T12:02:40Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcy0yRFU1ZTVhenhWTG1MR3FtM2JrOG5WakhhWnJneDB6blpadXBlYVhuQ3lNSnpkS0tjNEJ5cmJpZTRhYkZvZkdnYTJKUzhRMHczV2FCQm5VWDBhdjQteDJpcmtwMVlMTVprSkRLU3JLYUtXM1NNOE9aSEE4eHZyOVdRMjZlejBiZi1OWUFvNXhDWTR2TnVySDM1SUpReTJRaElLeGtTWFFMN3ZnYkVHZWRzTkVaUmNCbFZhcXdzd2NzNzh3blRROEt3U1BpanFXM25oQXZhRjFlcEZzQXVERmVPdzYwVmp4WVJUa2ctOA?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-11T12:02:40Z"
+    }
+   ]
+  },
+  {
+   "title": "December 10 Raid Adjustments Lower Boss Health and Damage for World of Warcraft: Forever",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHZEYnNnRnVsVnl4T0RYb0Joa1R1NWVyZEptcU9JZ280eFpMNGprcmhqTVo2T3dSYVhNSzZJQU1SZVFmSnpsb1pFbDgtbkZFYms2OWFPc3E2ckNGYUN5RFMzNlE0V2IzQUgwMmdGbTdDY1I3WkEyeThhZVRLNzBkNE1kZ1Rfdm5qeGxrejJNSDNYV0ZSVXJyeQ?oc=5",
+   "date": "2026-12-11T11:15:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Maxroll",
+   "icon": "inv_misc_spyglass_03",
+   "id": "47b3ad8aa4",
+   "first": "2026-12-11T11:15:00Z",
+   "last": "2026-12-11T11:15:00Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "WoW Forever News: Raids, Stamina Change and Class Tuning",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pa1FyUk94VGJRMks1V3R4ZkEwclFDNkI3MEFuMmJBYS1oRHBhc05lZ1VDZU1zcUxhOHJwUElTSTFnM0NWS3N5VnV2cDZGaWtSd1NDc0xSbUpfdEY2VHk5eU8zdTF3R291ZUMxWDVqdnJfdw?oc=5",
    "date": "2026-12-11T09:14:22Z",
@@ -26,8 +131,8 @@
    "first": "2026-12-11T09:14:22Z",
    "last": "2026-12-11T09:14:22Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -164,8 +269,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -185,26 +290,7 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit - 25% Melee Damage Across the Board",
-   "url": "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit",
-   "date": "2026-12-10T23:22:52Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Blizzard has pushed massive nerfs to the new raids in WoW: Forever, reducing the health and damage of many enemies in the raids. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "cd329225c7",
-   "first": "2026-12-10T23:22:52Z",
-   "last": "2026-12-10T23:22:52Z",
-   "tags": [
+    "classes",
     "raids"
    ],
    "classes": [],
@@ -309,8 +395,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -436,8 +522,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "shaman",
@@ -733,8 +819,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -837,8 +923,8 @@
    "first": "2026-12-10T00:04:00Z",
    "last": "2026-12-10T00:04:00Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -919,74 +1005,6 @@
    "who": "Maxroll",
    "icon": "inv_misc_spyglass_03",
    "id": "a4c43288cb",
-   "first": "2026-12-09T22:29:53Z",
-   "last": "2026-12-09T22:29:53Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Excavation Site: Wetlands for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsOTNMMkpmNDM3ODFBLTBQUDhCa1B4cEZDSFo2eGt3TlVGWlUxM0lYTUw4QUtkUklnS2ZhYi1uZnVhQ3NndjBZTFJ5UkRCbnBITU83UDJmbXc4SmQ2TTV4dGxqZFJlUDJDOGdmNEdXVnZ2Y2FK?oc=5",
-   "date": "2026-12-09T22:29:53Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "bf4cbdf181",
-   "first": "2026-12-09T22:29:53Z",
-   "last": "2026-12-09T22:29:53Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Gnomeregan for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wc08wUlBjWDg5ZGpCNUhDZ1FUT0Rab09JOWZINlNQNVp6aFA4MTlXQXRocnRYd1lJYUhvU2VrY2ZnYU1QOGt2dzVlYlFzQVRHT0JYbFl6THhOTl9MY20w?oc=5",
-   "date": "2026-12-09T22:29:53Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "299e97c4fc",
-   "first": "2026-12-09T22:29:53Z",
-   "last": "2026-12-09T22:29:53Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Razorfen Kraul for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDeV9fSU1jbTZlWjlMYWduRk1nLVlZak9oZmZqZXJQVmEzaDdsRlpyaEo3Yml3VWxQbEZGNzd5UVhYN29IbG1aZnZRQkthQWZrQ1hPM213UWFmWW9ldXU0VGNZTlF1Y00?oc=5",
-   "date": "2026-12-09T22:29:53Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "34e73d5356",
-   "first": "2026-12-09T22:29:53Z",
-   "last": "2026-12-09T22:29:53Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Stratholme: Undead for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tVmVEUUxhVlZTcjFRejZQUE0wZkJvYTdUMlFkVkRRU04yMVBNakQ5X0tGMkJFODFTNWFYRjIwTHlHSTAwcWhOMk1JdHlDeEFJVjVjVFF0RE1QM2VhX2gxYjVWNHJQRzli?oc=5",
-   "date": "2026-12-09T22:29:53Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "531a7513a3",
    "first": "2026-12-09T22:29:53Z",
    "last": "2026-12-09T22:29:53Z",
    "tags": [],
@@ -1155,12 +1173,12 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 2,
    "official": false,
@@ -1205,8 +1223,8 @@
    "first": "2026-12-08T19:34:26Z",
    "last": "2026-12-08T19:34:26Z",
    "tags": [
-    "items",
-    "leveling"
+    "leveling",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1225,8 +1243,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1264,9 +1282,9 @@
    "first": "2026-12-08T16:00:00Z",
    "last": "2026-12-08T16:00:00Z",
    "tags": [
-    "raids",
+    "leveling",
     "items",
-    "leveling"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1286,9 +1304,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "raids",
+    "classes",
     "hotfix",
-    "classes"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1307,8 +1325,8 @@
    "first": "2026-12-08T01:23:29Z",
    "last": "2026-12-08T01:23:29Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1327,9 +1345,9 @@
    "first": "2026-12-07T22:52:53Z",
    "last": "2026-12-07T22:52:53Z",
    "tags": [
-    "professions",
+    "leveling",
     "hotfix",
-    "leveling"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1587,13 +1605,13 @@
    "last": "2026-12-04T19:59:09Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "hunter",
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 2,
    "official": false,
@@ -1619,8 +1637,8 @@
    "first": "2026-12-04T19:39:58Z",
    "last": "2026-12-04T19:39:58Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "rogue"
@@ -1753,8 +1771,8 @@
    "first": "2026-12-04T00:10:01Z",
    "last": "2026-12-04T00:10:01Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -1775,8 +1793,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1872,8 +1890,8 @@
    "first": "2026-12-03T18:55:41Z",
    "last": "2026-12-03T18:55:41Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1913,9 +1931,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "raids",
+    "story",
     "classes",
-    "story"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1935,12 +1953,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -2103,8 +2121,8 @@
    "tags": [
     "hotfix",
     "professions",
-    "items",
-    "classes"
+    "classes",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -2151,8 +2169,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2283,8 +2301,8 @@
    "first": "2026-11-30T20:07:52Z",
    "last": "2026-11-30T20:07:52Z",
    "tags": [
-    "economy",
-    "classes"
+    "classes",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2434,8 +2452,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -2456,12 +2474,33 @@
    "first": "2026-11-25T23:24:22Z",
    "last": "2026-11-25T23:24:22Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
    "official": false,
+   "also": []
+  },
+  {
+   "title": "Blizzard replied in “Alterac Valley Adjustments - November 25”",
+   "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/567",
+   "date": "2026-11-25T23:04:33.801000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "With additional hotfixes that are now live, we have further increased the amount of reputation gained from defeating Lieutenants and holding graveyards and mines at the end of long matches, and we’ve shortened the threshold for a “long match” bonus…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "4c0dab1d86",
+   "first": "2026-11-25T23:04:33.801000Z",
+   "last": "2026-11-25T23:04:33.801000Z",
+   "tags": [
+    "pvp",
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": true,
    "also": []
   },
   {
@@ -2475,13 +2514,13 @@
    "icon": "inv_scroll_03",
    "id": "3f8976cd97",
    "first": "2026-11-25T19:42:28.736000Z",
-   "last": "2026-11-25T23:11:07Z",
+   "last": "2026-11-25T20:08:37Z",
    "tags": [
     "pvp",
     "hotfix"
    ],
    "classes": [],
-   "n": 4,
+   "n": 3,
    "official": true,
    "also": [
     {
@@ -2497,36 +2536,8 @@
      "source": "Warcraft Tavern",
      "label": "press",
      "date": "2026-11-25T20:08:37Z"
-    },
-    {
-     "title": "Alterac Valley Reputation Increased Again in WoW: Forever",
-     "url": "https://www.wowhead.com/news=383999/alterac-valley-reputation-increased-again-in-wow-forever",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-11-25T23:11:07Z"
     }
    ]
-  },
-  {
-   "title": "Blizzard replied in “Alterac Valley Adjustments - November 25”",
-   "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/567",
-   "date": "2026-11-25T23:04:33.801000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "With additional hotfixes that are now live, we have further increased the amount of reputation gained from defeating Lieutenants and holding graveyards and mines at the end of long matches, and we’ve shortened the threshold for a “long match” bonus…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "4c0dab1d86",
-   "first": "2026-11-25T23:04:33.801000Z",
-   "last": "2026-11-25T23:04:33.801000Z",
-   "tags": [
-    "hotfix",
-    "pvp"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": true,
-   "also": []
   },
   {
    "title": "Balance Druid Adjustments - November 25",
@@ -2578,9 +2589,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
+    "story",
     "items",
-    "business",
-    "story"
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -2835,8 +2846,8 @@
    "last": "2026-11-24T19:47:06Z",
    "tags": [
     "professions",
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2855,8 +2866,8 @@
    "first": "2026-11-22T21:38:00Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
-    "hotfix",
     "items",
+    "hotfix",
     "economy"
    ],
    "classes": [
@@ -2909,8 +2920,8 @@
    "last": "2026-11-23T18:56:23Z",
    "tags": [],
    "classes": [
-    "warlock",
-    "paladin"
+    "paladin",
+    "warlock"
    ],
    "n": 2,
    "official": true,
@@ -3012,9 +3023,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
+    "story",
     "items",
-    "classes",
-    "story"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3096,9 +3107,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "raids",
+    "story",
     "items",
-    "story"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3118,8 +3129,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3159,9 +3170,9 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
-    "items",
     "leveling",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3180,8 +3191,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "classes",
-    "story"
+    "story",
+    "classes"
    ],
    "classes": [],
    "n": 3,
@@ -3311,8 +3322,8 @@
    "first": "2026-11-17T19:05:15Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -3470,9 +3481,9 @@
    "last": "2026-11-17T02:36:53Z",
    "tags": [
     "professions",
-    "items",
+    "classes",
     "hotfix",
-    "classes"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3677,6 +3688,73 @@
   }
  ],
  "items": [
+  {
+   "title": "WoW Forever takes a nerf bat to its raids after admitting they’re ‘a bit harder than we expected’",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWTNaVGNrcF9ZNThZR09kN2pQSjI5OV9QNHFGM3BTV2ctMDk3enF6TkZ6VG0tNVVuMFgyUWw1eVh3UEVvVFdyN0pZaUpUMEJMRjltdVNoSGtJU2RWd2lULTlud3RvWnlyWFVwdTRrLUJteUVDZEJlVUdMLVQ4RHJlZDgzTzVSdERlcjY2cUNWeHIza2hudEE5YjVsV0dxRUxjQ3NiSXRqVk9LMFRpQ3VrLUhrLXFwem5wTnVJT3V6SlVxVDh6SXRiamR3?oc=5",
+   "date": "2026-12-11T15:30:09Z",
+   "who": "Massively Overpowered",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "New Level 60 Only Zone Content Coming in Future Patch",
+   "url": "https://www.wowhead.com/news=384185/new-level-60-only-zone-content-coming-in-future-patch",
+   "date": "2026-12-11T14:00:00Z",
+   "summary": "During the WoW: Forever podcast, Blizzard has teased a new level 60-only zone coming soon! Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "story"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever December 10 Hotfix Makes a Long List of Dungeon and Raid Changes",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdVFacVhkV0xxOEgxdVRhQjQ4aXE1bnJ0YjZlcTNfZXh2eVl0R2xnZllHc0lLMk85OENpOG5rZzJZdjBQMVVQM19XRGZSM2h4RURrN1hiUlFwQXF6d0JmRmFPVXZsOExOdmRNdmJOVFZ4RjN4b0dxd2ZIb1o2czhjZk1Jb1JVSVBzVW91WHpRd2dsQjNVTGdjOGhaLXB0T0QxWjl4d3BjY05SbDc3YnVZR21jN0FQNTgzVWdJX042djY?oc=5",
+   "date": "2026-12-11T13:27:36Z",
+   "who": "VICE",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix",
+    "raids",
+    "leveling"
+   ],
+   "classes": []
+  },
+  {
+   "title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcy0yRFU1ZTVhenhWTG1MR3FtM2JrOG5WakhhWnJneDB6blpadXBlYVhuQ3lNSnpkS0tjNEJ5cmJpZTRhYkZvZkdnYTJKUzhRMHczV2FCQm5VWDBhdjQteDJpcmtwMVlMTVprSkRLU3JLYUtXM1NNOE9aSEE4eHZyOVdRMjZlejBiZi1OWUFvNXhDWTR2TnVySDM1SUpReTJRaElLeGtTWFFMN3ZnYkVHZWRzTkVaUmNCbFZhcXdzd2NzNzh3blRROEt3U1BpanFXM25oQXZhRjFlcEZzQXVERmVPdzYwVmp4WVJUa2ctOA?oc=5",
+   "date": "2026-12-11T12:02:40Z",
+   "who": "PC Gamer",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "December 10 Raid Adjustments Lower Boss Health and Damage for World of Warcraft: Forever",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHZEYnNnRnVsVnl4T0RYb0Joa1R1NWVyZEptcU9JZ280eFpMNGprcmhqTVo2T3dSYVhNSzZJQU1SZVFmSnpsb1pFbDgtbkZFYms2OWFPc3E2ckNGYUN5RFMzNlE0V2IzQUgwMmdGbTdDY1I3WkEyeThhZVRLNzBkNE1kZ1Rfdm5qeGxrejJNSDNYV0ZSVXJyeQ?oc=5",
+   "date": "2026-12-11T11:15:00Z",
+   "who": "Maxroll",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
   {
    "title": "WoW Forever News: Raids, Stamina Change and Class Tuning",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pa1FyUk94VGJRMks1V3R4ZkEwclFDNkI3MEFuMmJBYS1oRHBhc05lZ1VDZU1zcUxhOHJwUElTSTFnM0NWS3N5VnV2cDZGaWtSd1NDc0xSbUpfdEY2VHk5eU8zdTF3R291ZUMxWDVqdnJfdw?oc=5",
@@ -4351,50 +4429,6 @@
   {
    "title": "Zul’Farak for World of Warcraft: Forever",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nZnY4cDQ1OU95dXZNb1RUT2M0ZW9YTkZhWWVOVEcxanR2c0NRcGJLREVRNm5QSjVhSDdJbGFpQkJpd3hHSlZkZkZEVXB1aXluT09vN0JPckFZb01M?oc=5",
-   "date": "2026-12-09T22:29:53Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Excavation Site: Wetlands for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsOTNMMkpmNDM3ODFBLTBQUDhCa1B4cEZDSFo2eGt3TlVGWlUxM0lYTUw4QUtkUklnS2ZhYi1uZnVhQ3NndjBZTFJ5UkRCbnBITU83UDJmbXc4SmQ2TTV4dGxqZFJlUDJDOGdmNEdXVnZ2Y2FK?oc=5",
-   "date": "2026-12-09T22:29:53Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Gnomeregan for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wc08wUlBjWDg5ZGpCNUhDZ1FUT0Rab09JOWZINlNQNVp6aFA4MTlXQXRocnRYd1lJYUhvU2VrY2ZnYU1QOGt2dzVlYlFzQVRHT0JYbFl6THhOTl9MY20w?oc=5",
-   "date": "2026-12-09T22:29:53Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Razorfen Kraul for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDeV9fSU1jbTZlWjlMYWduRk1nLVlZak9oZmZqZXJQVmEzaDdsRlpyaEo3Yml3VWxQbEZGNzd5UVhYN29IbG1aZnZRQkthQWZrQ1hPM213UWFmWW9ldXU0VGNZTlF1Y00?oc=5",
-   "date": "2026-12-09T22:29:53Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Stratholme: Undead for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tVmVEUUxhVlZTcjFRejZQUE0wZkJvYTdUMlFkVkRRU04yMVBNakQ5X0tGMkJFODFTNWFYRjIwTHlHSTAwcWhOMk1JdHlDeEFJVjVjVFF0RE1QM2VhX2gxYjVWNHJQRzli?oc=5",
    "date": "2026-12-09T22:29:53Z",
    "who": "Maxroll",
    "source": "Google News",
@@ -5656,19 +5690,6 @@
    "tags": [
     "hotfix",
     "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Alterac Valley Reputation Increased Again in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383999/alterac-valley-reputation-increased-again-in-wow-forever",
-   "date": "2026-11-25T23:11:07Z",
-   "summary": "Blizzard has increased Alterac Valley reputation again in WoW: Forever! Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "pvp"
    ],
    "classes": []
   },

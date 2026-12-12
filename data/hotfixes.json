@@ -38,9 +38,369 @@
    "topic": 2447585,
    "n": 1,
    "title": "Adjustments to Consumables are Now Live - December 11"
+  },
+  {
+   "id": 31295661,
+   "topic": 2447984,
+   "n": 1,
+   "title": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": 31295663,
+   "topic": 2447984,
+   "n": 2,
+   "title": "WoW Forever Class Tuning Incoming - December 15"
   }
  ],
  "lines": [
+  {
+   "id": "85dacea2a515",
+   "post": "2447984/2",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:56:24.500Z",
+   "path": [
+    "Classes",
+    "Warrior",
+    "Arms"
+   ],
+   "text": "Spearing Strike now generates 15 Rage (was a 15 Rage cost).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2",
+   "classes": [
+    "warrior"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "0cdc69b7b908",
+   "post": "2447984/2",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:56:24.500Z",
+   "path": [
+    "Classes",
+    "Warrior",
+    "Arms"
+   ],
+   "text": "Spearing Strike now also deals its increased damage against targets that have an active Physical damage Absorb (e.g. Ice Barrier, Mana Shield, Power Word: Shield, or Templar’s Bulwark).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2",
+   "classes": [
+    "warrior"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "c66f0a402a85",
+   "post": "2447984/2",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:56:24.500Z",
+   "path": [
+    "Classes",
+    "Warrior",
+    "Arms"
+   ],
+   "text": "Mortal Strike now deals 150% Weapon damage (Was 100%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2",
+   "classes": [
+    "warrior"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "5c9749292f76",
+   "post": "2447984/2",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:56:24.500Z",
+   "path": [
+    "Classes",
+    "Warrior",
+    "Fury"
+   ],
+   "text": "Enrage now provides a 30% chance to deal 2/4/6/8/10% increased Physical damage after being the victim of any damaging attack and a 100% chance to deal 5/10/15/20/25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 seconds.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2",
+   "classes": [
+    "warrior"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "note": "Developers’ notes: Enrage from being critically struck is only overwritten by the weaker Enrage if the remaining duration is less than 3 seconds. This is to prevent a situation where a Warrior gets a 25% increase and then immediately overwrites it with a 10% increase.",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "103bbc7ba647",
+   "post": "2447984/2",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:56:24.500Z",
+   "path": [
+    "Classes",
+    "Warrior",
+    "Protection"
+   ],
+   "text": "Iron Will changed to a 3-point talent granting 5/10/15% duration reduction to Fear and Stun effects (was a 5-point talent granting 3/6/9/12/15% duration reduction).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2",
+   "classes": [
+    "warrior"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "054da2c67e81",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "text": "Holy Shock base healing (before spell power) increased by 100%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "paladin"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "1ffd8dba6fe2",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "text": "Oath of Light bonus to Holy Shock increased by 74%, making the bonus at max level 600 (was 345). Bonus to Flash of Light increased by 100%, making the bonus at max level 350 (was 175). Oath of Light no longer has a Mana cost.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "paladin"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "adafa3b5f1ed",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "text": "Infusion of Light no longer has charges and now reduces the cast time of Holy Light by 1 second for the full 15 seconds.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "paladin"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "07a9c8bb0116",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "text": "Illumination now refunds 70% of the base mana cost of Flash of Light, Holy Light, Light’s Vigil, or Holy Shock (was a 50% mana refund).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "paladin"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "a30a7ad89dda",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Paladin"
+   ],
+   "text": "Light’s Vigil (all ranks) mana cost reduced by 20%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "paladin"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "ed732c2c3229",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "text": "Soul Warding mana discount to Power Word: Shield increased to 60% (was 15%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "priest"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "aefb9e5b32ca",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "text": "Penance base healing increased by 100%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "priest"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "26ed9ba2eccd",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "text": "Power Infusion now also always applies its effect to the Priest as well as the Priest’s target.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "priest"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "e858a383d9e5",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Priest"
+   ],
+   "text": "Power Word: Shield now receives the benefits of Power Infusion.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "priest"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "0b65246fdf1b",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "text": "Riptide cooldown reduced to 8 seconds (was 12), and its benefit from spell power increased to 20% per tick (was 10%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "30e5edee89ea",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "text": "Riptide now has an initial tick on application, and its bonus to Chain Heal is increased to 50% (was 25%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "9d6e205cf76a",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "text": "Purification now also reduces the cast time of Healing Wave and Chain Heal by 0.1/0.2/0.3/0.4/0.5 seconds.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "acad3f731188",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "text": "Tidal Focus mana reduction to healing spells is now 2/4/6/8/10% (was 1/2/3/4/5%).",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
+  {
+   "id": "26367e986a59",
+   "post": "2447984/1",
+   "date": "2026-12-11",
+   "posted": "2026-12-12T05:55:21.882Z",
+   "path": [
+    "Classes",
+    "Shaman"
+   ],
+   "text": "Mana Tide Totem mana granted increased by 25%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "classes": [
+    "shaman"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "WoW Forever Class Tuning Incoming - December 15"
+  },
   {
    "id": "f4d8ea876fef",
    "post": "2403040/24",

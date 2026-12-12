@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:04:37Z",
+ "updated": "2026-12-12T16:02:43Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,69 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Healer Tuning & Warrior Buffs Coming to WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/healer-tuning-warrior-buffs-coming-to-wow-forever/",
+   "date": "2026-12-12T15:35:59Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "It’s been a couple of days since the first raids launched in WoW Forever, and Blizzard has been rolling out a variety of adjustments to smooth out the new content, from reduced costs for consumables to buffs for the new raid loot. We took a look at what raid…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "549c86a145",
+   "first": "2026-12-12T15:35:59Z",
+   "last": "2026-12-12T15:35:59Z",
+   "tags": [
+    "items",
+    "raids"
+   ],
+   "classes": [
+    "warrior"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever Class Tuning Incoming - December 15",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "date": "2026-12-12T05:55:21.882000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "With scheduled weekly maintenance next week, we’re looking improve the healing of three classes who have fallen behind in group content at max level. Classes Paladin Holy Shock base healing (before spell power) increased by 100%. Oath of Light bonus to Holy…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "35b5655d78",
+   "first": "2026-12-12T05:55:21.882000Z",
+   "last": "2026-12-12T07:10:00Z",
+   "tags": [
+    "classes",
+    "hotfix"
+   ],
+   "classes": [
+    "paladin",
+    "warrior",
+    "shaman"
+   ],
+   "n": 3,
+   "official": true,
+   "also": [
+    {
+     "title": "Holy Paladin, Restoration Shaman and Warrior Buffs Coming Next Week - Upcoming WoW: Forever Class Tuning Incoming",
+     "url": "https://www.wowhead.com/news=384207/holy-paladin-and-restoration-shaman-buffs-coming-next-week-upcoming-wow-forever",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-12-12T05:56:26Z"
+    },
+    {
+     "title": "WoW: Forever Class Tuning and Hotfixes",
+     "url": "https://www.mmo-champion.com/content/14782-WoW-Forever-Class-Tuning-and-Hotfixes",
+     "source": "MMO-Champion",
+     "label": "press",
+     "date": "2026-12-12T07:10:00Z"
+    }
+   ]
+  },
   {
    "title": "Anara Chillwind Boss Guide - Hyjal Summit",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81bC13TlI3VXJtTmZlOUZ3cXNwYXdaOV9qQmFBRnJWTlVCN0JFZzdWMGxpOVZZUS00LUZ3NnJvMlNBcG9YNTdoS2VRQ3dtYVJwekx2SUFIeWlCalBoT2l0cXZZaVN1WWJvVHVPNV9aS0JuZ3pz?oc=5",
@@ -188,8 +251,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -246,8 +309,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -361,9 +424,9 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "professions",
-    "items",
     "raids",
+    "items",
+    "professions",
     "hotfix"
    ],
    "classes": [],
@@ -499,8 +562,8 @@
    "first": "2026-12-11T13:27:36Z",
    "last": "2026-12-11T13:27:36Z",
    "tags": [
-    "leveling",
     "raids",
+    "leveling",
     "hotfix"
    ],
    "classes": [],
@@ -566,8 +629,8 @@
    "first": "2026-12-11T09:14:22Z",
    "last": "2026-12-11T09:14:22Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -696,8 +759,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -754,8 +817,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -801,8 +864,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1036,8 +1099,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -1121,8 +1184,8 @@
    "first": "2026-12-10T00:04:00Z",
    "last": "2026-12-10T00:04:00Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1423,8 +1486,8 @@
     "classes"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 2,
    "official": false,
@@ -1528,9 +1591,9 @@
    "first": "2026-12-08T16:00:00Z",
    "last": "2026-12-08T16:00:00Z",
    "tags": [
+    "items",
     "leveling",
-    "raids",
-    "items"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1551,8 +1614,8 @@
    "last": "2026-12-08T02:29:22Z",
    "tags": [
     "raids",
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1571,8 +1634,8 @@
    "first": "2026-12-08T01:23:29Z",
    "last": "2026-12-08T01:23:29Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1711,8 +1774,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -1883,8 +1946,8 @@
    "first": "2026-12-04T19:39:58Z",
    "last": "2026-12-04T19:39:58Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "rogue"
@@ -1970,8 +2033,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -2017,8 +2080,8 @@
    "first": "2026-12-04T00:10:01Z",
    "last": "2026-12-04T00:10:01Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -2178,8 +2241,8 @@
    "last": "2026-12-03T18:23:56Z",
    "tags": [
     "story",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2366,9 +2429,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
-    "professions",
     "items",
-    "classes"
+    "classes",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -2415,8 +2478,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2436,25 +2499,6 @@
    "last": "2026-12-01T18:20:52Z",
    "tags": [
     "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Same Weekly Max-Level Gold Quest as Last Week in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384030/same-weekly-max-level-gold-quest-as-last-week-in-wow-forever",
-   "date": "2026-12-01T16:59:18Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "With the weekly reset in WoW: Forever, the new gold weekly quest is now available and it's the same one as last week! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "0bc03be46e",
-   "first": "2026-12-01T16:59:18Z",
-   "last": "2026-12-01T16:59:18Z",
-   "tags": [
-    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -2606,8 +2650,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -2629,8 +2673,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "hotfix",
-    "pvp"
+    "pvp",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2723,9 +2767,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
+    "business",
     "story",
-    "items",
-    "business"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3158,8 +3202,8 @@
    "last": "2026-11-20T18:00:00Z",
    "tags": [
     "story",
-    "items",
-    "classes"
+    "classes",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3241,9 +3285,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
+    "items",
     "story",
-    "raids",
-    "items"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3407,23 +3451,15 @@
    "who": "Luxrah",
    "icon": "inv_misc_food_15",
    "id": "e06445f7ab",
-   "first": "2026-11-17T00:36:51Z",
+   "first": "2026-11-18T04:06:27Z",
    "last": "2026-11-18T04:06:27Z",
    "tags": [
     "hotfix"
    ],
    "classes": [],
-   "n": 2,
+   "n": 1,
    "official": false,
-   "also": [
-    {
-     "title": "The sleeping bag is way better than most people realize.",
-     "url": "https://www.reddit.com/r/wowforever/comments/1xy6bb8/the_sleeping_bag_is_way_better_than_most_people/",
-     "source": "r/wowforever",
-     "label": "community",
-     "date": "2026-11-17T00:36:51Z"
-    }
-   ]
+   "also": []
   },
   {
    "title": "Largest Weekly Player Count in 15 Years: WoW Forever by the Numbers",
@@ -3614,10 +3650,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "professions",
     "items",
-    "hotfix",
-    "classes"
+    "classes",
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3681,37 +3717,74 @@
    "n": 1,
    "official": false,
    "also": []
-  },
-  {
-   "title": "Exploit early, exploit often ... almost 5k gold",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xy5ncr/exploit_early_exploit_often_almost_5k_gold/",
-   "date": "2026-11-17T00:06:22Z",
-   "label": "community",
-   "source": "r/wowforever",
-   "summary": "Not sure what to say. The fact that he did this all offstream says enough that he (and others) knew, that this is not intended and 100% considered an exploit. Personally, I think there should be some kind of punishment and definitely all the gold revoked.…",
-   "who": "/u/FInrodi",
-   "icon": "inv_shirt_guildtabard_01",
-   "id": "cbbf18ccb0",
-   "first": "2026-11-17T00:06:22Z",
-   "last": "2026-11-17T00:56:23Z",
-   "tags": [
-    "economy"
-   ],
-   "classes": [],
-   "n": 2,
-   "official": false,
-   "also": [
-    {
-     "title": "Following on from the 'exploit early...exploit often post' - Streamer Ziqo already starting to manipulate AH prices",
-     "url": "https://www.reddit.com/r/wowforever/comments/1xy6qey/following_on_from_the_exploit_earlyexploit_often/",
-     "source": "r/wowforever",
-     "label": "community",
-     "date": "2026-11-17T00:56:23Z"
-    }
-   ]
   }
  ],
  "items": [
+  {
+   "title": "Healer Tuning & Warrior Buffs Coming to WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/healer-tuning-warrior-buffs-coming-to-wow-forever/",
+   "date": "2026-12-12T15:35:59Z",
+   "summary": "It’s been a couple of days since the first raids launched in WoW Forever, and Blizzard has been rolling out a variety of adjustments to smooth out the new content, from reduced costs for consumables to buffs for the new raid loot. We took a look at what raid…",
+   "who": "Luxrah",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [
+    "raids",
+    "items"
+   ],
+   "classes": [
+    "warrior"
+   ]
+  },
+  {
+   "title": "WoW: Forever Class Tuning and Hotfixes",
+   "url": "https://www.mmo-champion.com/content/14782-WoW-Forever-Class-Tuning-and-Hotfixes",
+   "date": "2026-12-12T07:10:00Z",
+   "summary": "WoW: Forever Class Tuning - December 15 Originally Posted by Blizzard ( Blue Tracker / Official Forums ) With scheduled weekly maintenance next week, we’re looking improve the healing of three classes who have fallen behind in group content at max level.…",
+   "source": "MMO-Champion",
+   "label": "press",
+   "icon": "inv_misc_book_07",
+   "tags": [
+    "hotfix",
+    "classes"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Holy Paladin, Restoration Shaman and Warrior Buffs Coming Next Week - Upcoming WoW: Forever Class Tuning Incoming",
+   "url": "https://www.wowhead.com/news=384207/holy-paladin-and-restoration-shaman-buffs-coming-next-week-upcoming-wow-forever",
+   "date": "2026-12-12T05:56:26Z",
+   "summary": "Blizzard has announced some large Holy Paladin and Restoration Shaman buffs coming next week, alongside some warrior buffs. Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "warrior",
+    "paladin",
+    "shaman"
+   ]
+  },
+  {
+   "title": "WoW Forever Class Tuning Incoming - December 15",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+   "date": "2026-12-12T05:55:21.882000Z",
+   "summary": "With scheduled weekly maintenance next week, we’re looking improve the healing of three classes who have fallen behind in group content at max level. Classes Paladin Holy Shock base healing (before spell power) increased by 100%. Oath of Light bonus to Holy…",
+   "who": "Kaivax (Community Manager)",
+   "source": "Blizzard forums (US)",
+   "label": "official",
+   "icon": "inv_scroll_03",
+   "tags": [
+    "hotfix",
+    "classes"
+   ],
+   "classes": [
+    "paladin"
+   ]
+  },
   {
    "title": "More Changes to Anara Chillwind in Hyjal Summit - WoW: Forever Hotfixes for December 11th",
    "url": "https://www.wowhead.com/news=384203/more-changes-to-anara-chillwind-in-hyjal-summit-wow-forever-hotfixes-for",
@@ -5697,19 +5770,6 @@
    "classes": []
   },
   {
-   "title": "Same Weekly Max-Level Gold Quest as Last Week in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384030/same-weekly-max-level-gold-quest-as-last-week-in-wow-forever",
-   "date": "2026-12-01T16:59:18Z",
-   "summary": "With the weekly reset in WoW: Forever, the new gold weekly quest is now available and it's the same one as last week! Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "economy"
-   ],
-   "classes": []
-  },
-  {
    "title": "[#WoWForever] Maintenance has completed & games are live. Thank you for your patience, everyone. See you in game!",
    "url": "https://bsky.app/profile/support.blizzard.com/post/3n3mova4zn32d",
    "date": "2026-12-01T16:42:30.482000Z",
@@ -6674,44 +6734,6 @@
    "label": "community",
    "icon": "inv_shirt_guildtabard_01",
    "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Following on from the 'exploit early...exploit often post' - Streamer Ziqo already starting to manipulate AH prices",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xy6qey/following_on_from_the_exploit_earlyexploit_often/",
-   "date": "2026-11-17T00:56:23Z",
-   "summary": "Pretty sad if you ask me. It's hard enough to even acquire gold, and people like him have 4k+.... Initial post: https://www.reddit.com/r/wowforever/comments/1xy5ncr/exploit_early_exploit_often_almost_5k_gold/ Edit:…",
-   "who": "/u/imadade",
-   "source": "r/wowforever",
-   "label": "community",
-   "icon": "inv_shirt_guildtabard_01",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "The sleeping bag is way better than most people realize.",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xy6bb8/the_sleeping_bag_is_way_better_than_most_people/",
-   "date": "2026-11-17T00:36:51Z",
-   "summary": "I see people complaining about the “1% XP buff” from the sleeping bag in this sub, but I want to inform you guys about the benefits of the sleeping bag. 1) The 3% (2 hour buff) XP increase - also counts towards the XP gained from quest turn ins. If you are…",
-   "who": "/u/its322somewhere",
-   "source": "r/wowforever",
-   "label": "community",
-   "icon": "inv_shirt_guildtabard_01",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Exploit early, exploit often ... almost 5k gold",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xy5ncr/exploit_early_exploit_often_almost_5k_gold/",
-   "date": "2026-11-17T00:06:22Z",
-   "summary": "Not sure what to say. The fact that he did this all offstream says enough that he (and others) knew, that this is not intended and 100% considered an exploit. Personally, I think there should be some kind of punishment and definitely all the gold revoked.…",
-   "who": "/u/FInrodi",
-   "source": "r/wowforever",
-   "label": "community",
-   "icon": "inv_shirt_guildtabard_01",
-   "tags": [
-    "economy"
-   ],
    "classes": []
   }
  ]

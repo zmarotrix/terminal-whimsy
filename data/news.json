@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:14:42Z",
+ "updated": "2026-12-12T05:02:37Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -188,8 +188,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -246,8 +246,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -282,6 +282,23 @@
      "date": "2026-12-11T23:36:28Z"
     }
    ]
+  },
+  {
+   "title": "World of Warcraft: Forever Review So Far",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLRUFiX21mbC1CRmxCN3Fyb2xxVTFMUnVHQkdpRzQzeWNLVTk4VTBuY2hMTHhJR0dSU1FfTU5rWkN3Y21ZTXJ0bk1GOWRBS3RfNVBoYktYZGp0bmFmYVpJZG81aGpGWkU5dFJ0UlVR?oc=5",
+   "date": "2026-12-11T23:08:30Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "IGN",
+   "icon": "inv_misc_spyglass_03",
+   "id": "cc604d321d",
+   "first": "2026-12-11T23:08:30Z",
+   "last": "2026-12-11T23:08:30Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
   },
   {
    "title": "Adjustments to Consumables are Now Live - December 11",
@@ -325,9 +342,9 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
+    "raids",
     "items",
     "professions",
-    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -406,8 +423,8 @@
     "hotfix"
    ],
    "classes": [
-    "priest",
-    "mage"
+    "mage",
+    "priest"
    ],
    "n": 1,
    "official": false,
@@ -463,8 +480,8 @@
    "first": "2026-12-11T13:27:36Z",
    "last": "2026-12-11T13:27:36Z",
    "tags": [
-    "leveling",
     "raids",
+    "leveling",
     "hotfix"
    ],
    "classes": [],
@@ -530,8 +547,8 @@
    "first": "2026-12-11T09:14:22Z",
    "last": "2026-12-11T09:14:22Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -660,8 +677,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -765,8 +782,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -950,25 +967,6 @@
    "also": []
   },
   {
-   "title": "World of Warcraft: Forever Launch Raid Details and Reset Times",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObjNfcm1FYURUV2d3OHlOU2ZRMkRiQzdhRzdhZnFPQjhsWkd1aVcyREZlZWV1RzBWYlEyV05xckZFNUJtS0hiZjRPTUpBaEU1M21ObDNVbHBlUU1EYWpLeWhwWnlRV2JwYjlmWGZXVld2dW8xY3Uzb2lSWG03d0Z3MVNhTzBqZkNoTUV6cV8xZEVGM19aSk1WNTRR?oc=5",
-   "date": "2026-12-10T16:47:21Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "VICE",
-   "icon": "inv_misc_spyglass_03",
-   "id": "227ac7795f",
-   "first": "2026-12-10T16:47:21Z",
-   "last": "2026-12-10T16:47:21Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Find a Crafter with Wowhead's New Tool",
    "url": "https://www.wowhead.com/news=384160/find-a-crafter-with-wowheads-new-tool",
    "date": "2026-12-10T14:00:00Z",
@@ -1123,8 +1121,8 @@
    "first": "2026-12-10T00:04:00Z",
    "last": "2026-12-10T00:04:00Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1421,12 +1419,12 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "hotfix",
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 2,
    "official": false,
@@ -1491,8 +1489,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1530,9 +1528,9 @@
    "first": "2026-12-08T16:00:00Z",
    "last": "2026-12-08T16:00:00Z",
    "tags": [
+    "raids",
     "items",
-    "leveling",
-    "raids"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1552,8 +1550,8 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "classes",
     "raids",
+    "classes",
     "hotfix"
    ],
    "classes": [],
@@ -1853,13 +1851,13 @@
    "last": "2026-12-04T19:59:09Z",
    "tags": [
     "hotfix",
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "hunter",
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 2,
    "official": false,
@@ -1885,8 +1883,8 @@
    "first": "2026-12-04T19:39:58Z",
    "last": "2026-12-04T19:39:58Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "rogue"
@@ -2179,9 +2177,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "classes",
     "story",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2205,8 +2203,8 @@
     "raids"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -2417,8 +2415,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2725,8 +2723,8 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "business"
    ],
    "classes": [],
@@ -2961,8 +2959,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "professions",
-    "story"
+    "story",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2981,9 +2979,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
+    "story",
     "items",
-    "professions",
-    "story"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3159,8 +3157,8 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "classes"
    ],
    "classes": [],
@@ -3243,9 +3241,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "items",
     "story",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3265,8 +3263,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3306,9 +3304,9 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
+    "story",
     "items",
-    "leveling",
-    "story"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -3888,6 +3886,17 @@
    "classes": []
   },
   {
+   "title": "World of Warcraft: Forever Review So Far",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLRUFiX21mbC1CRmxCN3Fyb2xxVTFMUnVHQkdpRzQzeWNLVTk4VTBuY2hMTHhJR0dSU1FfTU5rWkN3Y21ZTXJ0bk1GOWRBS3RfNVBoYktYZGp0bmFmYVpJZG81aGpGWkU5dFJ0UlVR?oc=5",
+   "date": "2026-12-11T23:08:30Z",
+   "who": "IGN",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
    "title": "Alchemy & Supply Crate Changes: WoW Forever Hotfixes for December 11",
    "url": "https://www.warcrafttavern.com/forever/news/alchemy-supply-crate-changes-wow-forever-hotfixes-for-december-11/",
    "date": "2026-12-11T22:16:43Z",
@@ -4448,19 +4457,6 @@
    "source": "Wowhead",
    "label": "press",
    "icon": "inv_misc_book_09",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Launch Raid Details and Reset Times",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObjNfcm1FYURUV2d3OHlOU2ZRMkRiQzdhRzdhZnFPQjhsWkd1aVcyREZlZWV1RzBWYlEyV05xckZFNUJtS0hiZjRPTUpBaEU1M21ObDNVbHBlUU1EYWpLeWhwWnlRV2JwYjlmWGZXVld2dW8xY3Uzb2lSWG03d0Z3MVNhTzBqZkNoTUV6cV8xZEVGM19aSk1WNTRR?oc=5",
-   "date": "2026-12-10T16:47:21Z",
-   "who": "VICE",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
    "tags": [
     "raids"
    ],

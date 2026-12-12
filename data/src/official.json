@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-12",
+  "title": "Raid loot gets reworked on 14 December",
+  "summary": "Hotfixes on Monday 14 December change most raid drops. Bosses in the first half of each raid get more useful item stats, and bosses in the second half also get modestly higher item levels. Hold on to raid drops you were going to vendor, since they may become worth using.",
+  "topic": "gear",
+  "kind": "blue-post",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Hotfixes: 30-minute elixirs now last an hour, flasks need fewer herbs",
+  "summary": "Stat elixirs that lasted 30 minutes now last an hour, and many flask, elixir and potion recipes take fewer herbs (Flask of the Titans drops to 20 Gromsblood and 6 Stonescale Oil). Low-rank Ice Barrier, Mana Shield, Fire and Frost Ward, Power Word: Shield and Drain Life hit harder. Anara Chillwind in Hyjal Summit deals less damage, and her Singularity and Starfall can now be resisted. Damaged Undermine Supply Crates give more raiding herbs and can hold Dark Rune and Death Lotus.",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/24",
+  "who": "Kaivax",
+  "also": [
+   "https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585/1"
+  ]
+ },
+ {
   "date": "2026-12-10",
   "title": "Hotfixes: Barrow Deeps and Hyjal Summit eased, Warsong flag caps worth 180 honor",
   "summary": "Barrow Deeps trash now deals 25% less melee damage, and its bosses lose 10 to 20% health or damage on many abilities. Hyjal Summit bosses get similar cuts, Anara Chillwind's Starfall now shows where it lands, and the Wild King should cast Dreamfall reliably. A Warsong Gulch flag capture now gives 180 honor instead of 80. Hunters get fixes so Explosive and Frost Traps work with several Hunters on the same target, and Explosive Trap triggers Entrapment again.",
@@ -114,7 +135,10 @@
   "topic": "raids",
   "kind": "article",
   "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9",
-  "who": "Blizzard Entertainment"
+  "who": "Blizzard Entertainment",
+  "also": [
+   "https://news.blizzard.com/en-us/article/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly"
+  ]
  },
  {
   "date": "2026-12-03",

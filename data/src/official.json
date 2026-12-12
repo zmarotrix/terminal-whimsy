@@ -21,6 +21,24 @@
   ]
  },
  {
+  "date": "2026-12-11",
+  "title": "Healers get big buffs in the 15 December class tuning",
+  "summary": "Holy Shock and Penance base healing both double on 15 December. Riptide drops to an 8 second cooldown and now ticks once when cast. Illumination will refund 70% of the base mana cost (up from 50%), and Soul Warding takes 60% off Power Word: Shield's mana cost.",
+  "topic": "classes",
+  "kind": "patch-notes",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Warriors join the 15 December tuning: Mortal Strike up to 150%",
+  "summary": "Mortal Strike goes from 100% to 150% weapon damage on 15 December. Spearing Strike now generates 15 Rage where it used to cost 15. Protection's Iron Will shrinks to a 3-point talent that cuts Fear and Stun duration by up to 15%.",
+  "topic": "classes",
+  "kind": "patch-notes",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2",
+  "who": "Kaivax"
+ },
+ {
   "date": "2026-12-10",
   "title": "Hotfixes: Barrow Deeps and Hyjal Summit eased, Warsong flag caps worth 180 honor",
   "summary": "Barrow Deeps trash now deals 25% less melee damage, and its bosses lose 10 to 20% health or damage on many abilities. Hyjal Summit bosses get similar cuts, Anara Chillwind's Starfall now shows where it lands, and the Wild King should cast Dreamfall reliably. A Warsong Gulch flag capture now gives 180 honor instead of 80. Hunters get fixes so Explosive and Frost Traps work with several Hunters on the same target, and Explosive Trap triggers Entrapment again.",

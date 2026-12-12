@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:02:43Z",
+ "updated": "2026-12-12T19:47:13Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,6 +15,47 @@
  ],
  "stories": [
   {
+   "title": "Blizzard Releases New Official World of Warcraft: Forever Statement on Loot",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4b2ZobDdIM21QYno4ZVU5ZU9YcEVRejE5VVc5WVQwdEVrdjVXcVVyTUpsMWJqZURhbl9BNEZHU01OQzJuVHFVZEZ5RElZc1ZPQkRDYU1WcWFkS0VQMjNvZ2F6eUdqQTA?oc=5",
+   "date": "2026-12-12T17:44:20Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "IMDb",
+   "icon": "inv_misc_spyglass_03",
+   "id": "c03d9000d2",
+   "first": "2026-12-12T17:44:20Z",
+   "last": "2026-12-12T17:44:20Z",
+   "tags": [
+    "items"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever - All Class, Dungeon, and Profession Changes in December 11 Hotfix",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONlpNbWdFMFFTRmZwTlFSa19MVk4zeVN3Rm4wbnBpTTJEOEVnc1QtelBEQWhaMnp2cWowOUFWREhGcmZXdVJwTDVoR1g0TjhyT2pManlUU2d0c1BtWmpqV1REa0w5ajl1ZERyRmpUb01Wdkw0VGE4MjFQVUxSS1AwUTktNGMzLW43MXdndjF0NVFpZE9rMFJCWnB6ai0tNWNncldSRnRqUDk3QkFqQUw1cHZhZGxRWU4xcHJQWEZ3?oc=5",
+   "date": "2026-12-12T17:16:41Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "VICE",
+   "icon": "inv_misc_spyglass_03",
+   "id": "c3f3144950",
+   "first": "2026-12-12T17:16:41Z",
+   "last": "2026-12-12T17:16:41Z",
+   "tags": [
+    "professions",
+    "classes",
+    "hotfix",
+    "leveling"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Healer Tuning & Warrior Buffs Coming to WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/healer-tuning-warrior-buffs-coming-to-wow-forever/",
    "date": "2026-12-12T15:35:59Z",
@@ -27,8 +68,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [
     "warrior"
@@ -251,8 +292,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -309,8 +350,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -426,8 +467,8 @@
    "tags": [
     "raids",
     "items",
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -482,8 +523,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -563,8 +604,8 @@
    "last": "2026-12-11T13:27:36Z",
    "tags": [
     "raids",
-    "leveling",
-    "hotfix"
+    "hotfix",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -629,8 +670,8 @@
    "first": "2026-12-11T09:14:22Z",
    "last": "2026-12-11T09:14:22Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -759,8 +800,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -817,8 +858,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -834,25 +875,6 @@
    ]
   },
   {
-   "title": "Blizzard admits WoW Forever raids are overtuned: 'They were a bit harder than we expected'",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSlVGLUR3UUhGZEhselBtUUlUYUhBemdjb1BaRGxXZmp6dnJaTzdKZk91UnVOek43RE8wRUIzRi1wZFpIUklObzhkeUswUnBJVHRDRWJDWXdnR3Bya2RodjFSZ01meTVRUWFPcEZncFdwbHVQalNTNnlMSmRnUUZFV2prYlJnWE1faWswRWtET2Vpd2FPS3JKOXBUWVBoX2VzY1M3Qjg3M1J5bU1MdU5XTkNmaWNKRTMwRDVhZUItN1gzYjA2MjFmbURYZ00zTUoybkE?oc=5",
-   "date": "2026-12-10T22:34:03Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "TweakTown",
-   "icon": "inv_misc_spyglass_03",
-   "id": "fd9df19d56",
-   "first": "2026-12-10T22:34:03Z",
-   "last": "2026-12-10T22:34:03Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Over 300 New Items Discovered from the WoW: Forever's Newest Raids",
    "url": "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids",
    "date": "2026-12-10T21:43:28Z",
@@ -864,27 +886,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "items",
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Kathris the Haunted Boss Guide – WoW Forever Hyjal Summit (20-Man)",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY1gxU0loVE1NaHRxYWdoU1JiblFndEZJd1FJVHZlNk02bGxWU3BDWUlBbUJrR0NMQUhJUTB2VFlWbzhRYXZjQmY2Q2hvaHJYYy11R2NCWHFYLTdwQzlrcnVyRFRUQ2tuUmdiTWtQUFRIMzhVdDRmRmc2ZHJzMHVZaVJFb0x2QlhTZmRKV2hWQXZhS1ZnX3Y4RHFqNEZUTkhwcC1najMyUU1KaG85Yl9kaTF2ZWFvaV9xdlRCdHFMNnB2Rl83?oc=5",
-   "date": "2026-12-10T21:29:34Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "2c9e2539f2",
-   "first": "2026-12-10T21:29:34Z",
-   "last": "2026-12-10T21:29:34Z",
-   "tags": [
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -972,12 +975,12 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "paladin",
-    "shaman"
+    "shaman",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -1099,8 +1102,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "pvp",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 2,
@@ -1184,8 +1187,8 @@
    "first": "2026-12-10T00:04:00Z",
    "last": "2026-12-10T00:04:00Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1532,8 +1535,8 @@
    "first": "2026-12-08T19:34:26Z",
    "last": "2026-12-08T19:34:26Z",
    "tags": [
-    "leveling",
-    "items"
+    "items",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1591,9 +1594,9 @@
    "first": "2026-12-08T16:00:00Z",
    "last": "2026-12-08T16:00:00Z",
    "tags": [
+    "raids",
     "items",
-    "leveling",
-    "raids"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1655,8 +1658,8 @@
    "last": "2026-12-07T22:52:53Z",
    "tags": [
     "professions",
-    "leveling",
-    "hotfix"
+    "hotfix",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1946,8 +1949,8 @@
    "first": "2026-12-04T19:39:58Z",
    "last": "2026-12-04T19:39:58Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "rogue"
@@ -2102,8 +2105,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2199,8 +2202,8 @@
    "first": "2026-12-03T18:55:41Z",
    "last": "2026-12-03T18:55:41Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2240,9 +2243,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
+    "raids",
     "classes",
-    "raids"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2262,8 +2265,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "druid",
@@ -2429,9 +2432,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
+    "professions",
     "items",
-    "classes",
-    "professions"
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -2478,8 +2481,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2673,8 +2676,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "pvp",
-    "hotfix"
+    "hotfix",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -2768,8 +2771,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "business",
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3024,8 +3027,8 @@
    "last": "2026-11-24T19:47:06Z",
    "tags": [
     "professions",
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3033,35 +3036,26 @@
    "also": []
   },
   {
-   "title": "Lockboxes Hotfixed to Push Loot in WoW: Forever",
-   "url": "https://www.mmo-champion.com/content/14714-Lockboxes-Hotfixed-to-Push-Loot-in-WoW-Forever",
-   "date": "2026-11-22T21:38:00Z",
+   "title": "Obsidian Sentinel Loot Nerfed: WoW Forever Hotfixes for November 23",
+   "url": "https://www.warcrafttavern.com/forever/news/obsidian-sentinel-loot-nerfed-wow-forever-hotfixes-for-november-23/",
+   "date": "2026-11-24T02:30:39Z",
    "label": "press",
-   "source": "MMO-Champion",
-   "summary": "Lockboxes Hotfixed to Push Loot in WoW: Forever With a new hotfix pushed a few hours ago in WoW: Forever, players can no longer preview the loot contained inside lockboxes. Before this fix, rogues could use the loot key on an opened lockbox to preview its…",
-   "icon": "inv_misc_book_07",
-   "id": "de8c2a1469",
-   "first": "2026-11-22T21:38:00Z",
+   "source": "Warcraft Tavern",
+   "summary": "A new round of hotfixes has arrived in WoW Forever, with a couple of notable changes included. The Obsidian Sentinel in Uldaman briefly had its loot removed to block a lucrative gold farm. It should now drop loot again, although the loot seems to have had…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "1b2f3721d2",
+   "first": "2026-11-24T02:30:39Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "items",
     "hotfix",
     "economy"
    ],
-   "classes": [
-    "rogue"
-   ],
-   "n": 2,
+   "classes": [],
+   "n": 1,
    "official": false,
-   "also": [
-    {
-     "title": "Obsidian Sentinel Loot Nerfed: WoW Forever Hotfixes for November 23",
-     "url": "https://www.warcrafttavern.com/forever/news/obsidian-sentinel-loot-nerfed-wow-forever-hotfixes-for-november-23/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-11-24T02:30:39Z"
-    }
-   ]
+   "also": []
   },
   {
    "title": "How To Set Up One-Key Fishing in WoW Forever",
@@ -3169,6 +3163,28 @@
    ]
   },
   {
+   "title": "Lockboxes Hotfixed to Push Loot in WoW: Forever",
+   "url": "https://www.mmo-champion.com/content/14714-Lockboxes-Hotfixed-to-Push-Loot-in-WoW-Forever",
+   "date": "2026-11-22T21:38:00Z",
+   "label": "press",
+   "source": "MMO-Champion",
+   "summary": "Lockboxes Hotfixed to Push Loot in WoW: Forever With a new hotfix pushed a few hours ago in WoW: Forever, players can no longer preview the loot contained inside lockboxes. Before this fix, rogues could use the loot key on an opened lockbox to preview its…",
+   "icon": "inv_misc_book_07",
+   "id": "de8c2a1469",
+   "first": "2026-11-22T21:38:00Z",
+   "last": "2026-11-22T21:38:00Z",
+   "tags": [
+    "items",
+    "hotfix"
+   ],
+   "classes": [
+    "rogue"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "More Groups Visible in LFG: WoW Forever Hotfixes for November 20",
    "url": "https://www.warcrafttavern.com/forever/news/more-groups-visible-in-lfg-wow-forever-hotfixes-for-november-20/",
    "date": "2026-11-21T02:55:12Z",
@@ -3201,9 +3217,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "story",
+    "items",
     "classes",
-    "items"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3285,9 +3301,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
+    "raids",
     "items",
-    "story",
-    "raids"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3307,8 +3323,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3348,9 +3364,9 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
-    "story",
+    "items",
     "leveling",
-    "items"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3369,8 +3385,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "story",
-    "classes"
+    "classes",
+    "story"
    ],
    "classes": [],
    "n": 3,
@@ -3650,9 +3666,9 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
+    "professions",
     "items",
     "classes",
-    "professions",
     "hotfix"
    ],
    "classes": [],
@@ -3720,6 +3736,35 @@
   }
  ],
  "items": [
+  {
+   "title": "Blizzard Releases New Official World of Warcraft: Forever Statement on Loot",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4b2ZobDdIM21QYno4ZVU5ZU9YcEVRejE5VVc5WVQwdEVrdjVXcVVyTUpsMWJqZURhbl9BNEZHU01OQzJuVHFVZEZ5RElZc1ZPQkRDYU1WcWFkS0VQMjNvZ2F6eUdqQTA?oc=5",
+   "date": "2026-12-12T17:44:20Z",
+   "who": "IMDb",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever - All Class, Dungeon, and Profession Changes in December 11 Hotfix",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONlpNbWdFMFFTRmZwTlFSa19MVk4zeVN3Rm4wbnBpTTJEOEVnc1QtelBEQWhaMnp2cWowOUFWREhGcmZXdVJwTDVoR1g0TjhyT2pManlUU2d0c1BtWmpqV1REa0w5ajl1ZERyRmpUb01Wdkw0VGE4MjFQVUxSS1AwUTktNGMzLW43MXdndjF0NVFpZE9rMFJCWnB6ai0tNWNncldSRnRqUDk3QkFqQUw1cHZhZGxRWU4xcHJQWEZ3?oc=5",
+   "date": "2026-12-12T17:16:41Z",
+   "who": "VICE",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix",
+    "leveling",
+    "classes",
+    "professions"
+   ],
+   "classes": []
+  },
   {
    "title": "Healer Tuning & Warrior Buffs Coming to WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/healer-tuning-warrior-buffs-coming-to-wow-forever/",
@@ -4347,19 +4392,6 @@
    "classes": []
   },
   {
-   "title": "Blizzard admits WoW Forever raids are overtuned: 'They were a bit harder than we expected'",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSlVGLUR3UUhGZEhselBtUUlUYUhBemdjb1BaRGxXZmp6dnJaTzdKZk91UnVOek43RE8wRUIzRi1wZFpIUklObzhkeUswUnBJVHRDRWJDWXdnR3Bya2RodjFSZ01meTVRUWFPcEZncFdwbHVQalNTNnlMSmRnUUZFV2prYlJnWE1faWswRWtET2Vpd2FPS3JKOXBUWVBoX2VzY1M3Qjg3M1J5bU1MdU5XTkNmaWNKRTMwRDVhZUItN1gzYjA2MjFmbURYZ00zTUoybkE?oc=5",
-   "date": "2026-12-10T22:34:03Z",
-   "who": "TweakTown",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
    "title": "Taldramir, the Whispering Wood Legendary Now Visible in Game",
    "url": "https://www.wowhead.com/news=384188/taldramir-the-whispering-wood-legendary-now-visible-in-game",
    "date": "2026-12-10T22:29:54Z",
@@ -4383,19 +4415,6 @@
    "tags": [
     "raids",
     "items"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Kathris the Haunted Boss Guide – WoW Forever Hyjal Summit (20-Man)",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY1gxU0loVE1NaHRxYWdoU1JiblFndEZJd1FJVHZlNk02bGxWU3BDWUlBbUJrR0NMQUhJUTB2VFlWbzhRYXZjQmY2Q2hvaHJYYy11R2NCWHFYLTdwQzlrcnVyRFRUQ2tuUmdiTWtQUFRIMzhVdDRmRmc2ZHJzMHVZaVJFb0x2QlhTZmRKV2hWQXZhS1ZnX3Y4RHFqNEZUTkhwcC1najMyUU1KaG85Yl9kaTF2ZWFvaV9xdlRCdHFMNnB2Rl83?oc=5",
-   "date": "2026-12-10T21:29:34Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
    ],
    "classes": []
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:37:31Z",
+ "updated": "2026-12-13T16:02:47Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,34 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Blizzard Increasing Item Level of Some Drops in Barrow Deeps and Hyjal Summit Raids",
+   "url": "https://www.wowhead.com/news=384202/blizzard-increasing-item-level-of-some-drops-in-barrow-deeps-and-hyjal-summit",
+   "date": "2026-12-12T01:37:25Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Blizzard has announced that they are improving the item level of drops in the latter half of Barrow Deeps and Hyjal Summit, and improving the usefulness of items in the first half of the raids. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "38212c8ead",
+   "first": "2026-12-12T01:37:25Z",
+   "last": "2026-12-13T12:50:41Z",
+   "tags": [
+    "raids",
+    "items"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "WoW: Forever's First Raids Are Live: Barrow Deeps, Hyjal Summit And Onyxia's Lair",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObDg0NWNpQlBRSW5hWGdaUHpDUV9Bcm1Uck9DY0dpVmJGYjl1dHJtbDJiaXU4OGo3enR2ZHhTOUtSSWx5YWpHRURueHpDdW41dU9EejIwa1pLZ3c3aThuZGFnRGVGRTFsZlVsU0NOTXRjV2tRWVhhOURYdjBZQmlqQnc1ZHRSdS1TZWdIc2x6VW5ieXlfOElNWnRHZVowUEpXVzhwczBCYzhzbk84Q3c?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-13T12:50:41Z"
+    }
+   ]
+  },
   {
    "title": "Perplexity's Rogue PvP Guide - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
@@ -104,9 +132,9 @@
    "last": "2026-12-12T17:16:41Z",
    "tags": [
     "classes",
-    "hotfix",
     "professions",
-    "leveling"
+    "leveling",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -393,26 +421,6 @@
    "also": []
   },
   {
-   "title": "Blizzard Increasing Item Level of Some Drops in Barrow Deeps and Hyjal Summit Raids",
-   "url": "https://www.wowhead.com/news=384202/blizzard-increasing-item-level-of-some-drops-in-barrow-deeps-and-hyjal-summit",
-   "date": "2026-12-12T01:37:25Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Blizzard has announced that they are improving the item level of drops in the latter half of Barrow Deeps and Hyjal Summit, and improving the usefulness of items in the first half of the raids. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "38212c8ead",
-   "first": "2026-12-12T01:37:25Z",
-   "last": "2026-12-12T01:37:25Z",
-   "tags": [
-    "raids",
-    "items"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "WoW Forever Raid Items Update Incoming",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1",
    "date": "2026-12-12T01:35:54.070000Z",
@@ -541,8 +549,8 @@
    "last": "2026-12-11T21:16:30Z",
    "tags": [
     "raids",
-    "professions",
     "items",
+    "professions",
     "hotfix"
    ],
    "classes": [],
@@ -648,6 +656,25 @@
    "also": []
   },
   {
+   "title": "Best WoW: Forever Addons To Download In 2026",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMHp0eFk4ay1wQXFUVVRFSzR3aWNHWFUtLW9HbThZMEV0RGMxYlJNM3JXaXAydW96S1E3Um5uSHZsOFJZVnY2a0FNbURIQmdlWU5IdHFHaFh1WUQ2TXpsbnREVzc1YlZBLUJRTW43eWJ2UGFMdlpDOFBYQXFjb2hJUV9idXo?oc=5",
+   "date": "2026-12-11T15:20:14Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GameSpot",
+   "icon": "inv_misc_spyglass_03",
+   "id": "58d914f612",
+   "first": "2026-12-11T15:20:14Z",
+   "last": "2026-12-11T15:20:14Z",
+   "tags": [
+    "ui"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "New Level 60 Only Zone Content Coming in Future Patch",
    "url": "https://www.wowhead.com/news=384185/new-level-60-only-zone-content-coming-in-future-patch",
    "date": "2026-12-11T14:00:00Z",
@@ -679,8 +706,8 @@
    "last": "2026-12-11T13:27:36Z",
    "tags": [
     "raids",
-    "hotfix",
-    "leveling"
+    "leveling",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -770,44 +797,6 @@
    "classes": [
     "paladin"
    ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Holy Priest Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15UkZjMUVYeTFlVG52dTktUUVrb2R4ZFhhR1kyeHl3c0xaTTlURXdJWGNVRDdId1ZLSXBhQktPX0N2UnRaRnQ2REJyalZWNVBiYzB2Rmh5UTJHRmlBbFRBYy1MeW1TZXFsUnpv?oc=5",
-   "date": "2026-12-11T08:00:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "5145b36a46",
-   "first": "2026-12-11T08:00:00Z",
-   "last": "2026-12-11T08:00:00Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "priest"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "wow forever shadowgale",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbzVrbldmNlZWSkZYZVpSNnRIYzdUUVRUdXl1ZzNveWM0aWE0bUkxd3dHTExRYzdxRGhtbmtsajZ1a0RybDZIZVpXLVZkSVVPOGlRSXIyaWFoMFlJYnlnRGw2R21reDBFdEpTOEx5MVJFbVhPbVlXNnZmY0k5RC01Ym1yeTk4RDVjWHhPdzFMN0c5UkVMRHZTYWZYa28tN2ltWlAtN2tXdnZCR2d2ajJxVg?oc=5",
-   "date": "2026-12-11T06:57:22Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Pixelkin",
-   "icon": "inv_misc_spyglass_03",
-   "id": "04bc3e6787",
-   "first": "2026-12-11T06:57:22Z",
-   "last": "2026-12-11T06:57:22Z",
-   "tags": [],
-   "classes": [],
    "n": 1,
    "official": false,
    "also": []
@@ -1028,8 +1017,8 @@
     "story"
    ],
    "classes": [
-    "shaman",
-    "paladin"
+    "paladin",
+    "shaman"
    ],
    "n": 1,
    "official": false,
@@ -1124,8 +1113,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -1511,8 +1500,8 @@
     "classes"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 2,
    "official": false,
@@ -1577,8 +1566,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1680,8 +1669,8 @@
    "last": "2026-12-07T22:52:53Z",
    "tags": [
     "professions",
-    "hotfix",
-    "leveling"
+    "leveling",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1944,8 +1933,8 @@
    ],
    "classes": [
     "hunter",
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 2,
    "official": false,
@@ -2454,8 +2443,8 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
-    "classes",
     "items",
+    "classes",
     "professions"
    ],
    "classes": [],
@@ -2580,8 +2569,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2698,8 +2687,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "hotfix",
-    "pvp"
+    "pvp",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2792,9 +2781,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
+    "story",
     "business",
-    "items",
-    "story"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3028,8 +3017,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "professions",
-    "story"
+    "story",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3048,9 +3037,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "professions",
+    "story",
     "items",
-    "story"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3070,9 +3059,9 @@
    "first": "2026-11-24T02:30:39Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
+    "economy",
     "items",
-    "hotfix",
-    "economy"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3114,8 +3103,8 @@
    "last": "2026-11-23T18:56:23Z",
    "tags": [],
    "classes": [
-    "warlock",
-    "paladin"
+    "paladin",
+    "warlock"
    ],
    "n": 2,
    "official": true,
@@ -3239,9 +3228,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "classes",
+    "story",
     "items",
-    "story"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3261,8 +3250,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T16:21:03Z",
    "tags": [
-    "realms",
-    "ui"
+    "ui",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -3345,8 +3334,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3386,8 +3375,8 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "leveling"
    ],
    "classes": [],
@@ -3407,8 +3396,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "classes",
-    "story"
+    "story",
+    "classes"
    ],
    "classes": [],
    "n": 3,
@@ -3530,8 +3519,8 @@
    "first": "2026-11-17T19:05:15Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3688,10 +3677,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "classes",
     "items",
-    "hotfix",
-    "professions"
+    "classes",
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3758,6 +3747,19 @@
   }
  ],
  "items": [
+  {
+   "title": "WoW: Forever's First Raids Are Live: Barrow Deeps, Hyjal Summit And Onyxia's Lair",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObDg0NWNpQlBRSW5hWGdaUHpDUV9Bcm1Uck9DY0dpVmJGYjl1dHJtbDJiaXU4OGo3enR2ZHhTOUtSSWx5YWpHRURueHpDdW41dU9EejIwa1pLZ3c3aThuZGFnRGVGRTFsZlVsU0NOTXRjV2tRWVhhOURYdjBZQmlqQnc1ZHRSdS1TZWdIc2x6VW5ieXlfOElNWnRHZVowUEpXVzhwczBCYzhzbk84Q3c?oc=5",
+   "date": "2026-12-13T12:50:41Z",
+   "who": "The Otaku's Study",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
   {
    "title": "Perplexity's Rogue PvP Guide - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
@@ -4230,6 +4232,19 @@
    "classes": []
   },
   {
+   "title": "Best WoW: Forever Addons To Download In 2026",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMHp0eFk4ay1wQXFUVVRFSzR3aWNHWFUtLW9HbThZMEV0RGMxYlJNM3JXaXAydW96S1E3Um5uSHZsOFJZVnY2a0FNbURIQmdlWU5IdHFHaFh1WUQ2TXpsbnREVzc1YlZBLUJRTW43eWJ2UGFMdlpDOFBYQXFjb2hJUV9idXo?oc=5",
+   "date": "2026-12-11T15:20:14Z",
+   "who": "GameSpot",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "ui"
+   ],
+   "classes": []
+  },
+  {
    "title": "New Level 60 Only Zone Content Coming in Future Patch",
    "url": "https://www.wowhead.com/news=384185/new-level-60-only-zone-content-coming-in-future-patch",
    "date": "2026-12-11T14:00:00Z",
@@ -4311,32 +4326,6 @@
    "classes": [
     "paladin"
    ]
-  },
-  {
-   "title": "Holy Priest Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15UkZjMUVYeTFlVG52dTktUUVrb2R4ZFhhR1kyeHl3c0xaTTlURXdJWGNVRDdId1ZLSXBhQktPX0N2UnRaRnQ2REJyalZWNVBiYzB2Rmh5UTJHRmlBbFRBYy1MeW1TZXFsUnpv?oc=5",
-   "date": "2026-12-11T08:00:00Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "priest"
-   ]
-  },
-  {
-   "title": "wow forever shadowgale",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbzVrbldmNlZWSkZYZVpSNnRIYzdUUVRUdXl1ZzNveWM0aWE0bUkxd3dHTExRYzdxRGhtbmtsajZ1a0RybDZIZVpXLVZkSVVPOGlRSXIyaWFoMFlJYnlnRGw2R21reDBFdEpTOEx5MVJFbVhPbVlXNnZmY0k5RC01Ym1yeTk4RDVjWHhPdzFMN0c5UkVMRHZTYWZYa28tN2ltWlAtN2tXdnZCR2d2ajJxVg?oc=5",
-   "date": "2026-12-11T06:57:22Z",
-   "who": "Pixelkin",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
   },
   {
    "title": "Reset Cheese Fixed on Drakkisath in UBRS - WoW: Forever Hotfixes for December 10th",

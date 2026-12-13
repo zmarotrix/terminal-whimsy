@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:47:13Z",
+ "updated": "2026-12-13T05:02:44Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,64 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
+   "date": "2026-12-13T01:10:23Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "7a73b4bb42",
+   "first": "2026-12-13T01:10:23Z",
+   "last": "2026-12-13T01:10:23Z",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "rogue"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Duskwood Survival Guide | WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1ExR3NWVnhKYVRzZ2ZQUjF5d3RsNUNvNFE1MnZUTm1LdmxYUHRLd1RBd092Ukc4VG5iUS1BMlIyYy1STnlzbmxOcTZKTkVBSWJjMjgyTkdBMnp6YjV5OFhTMzRYbUZyZDJVaHdSRzR4R1NOeGswdmRib0J4cG5JTm9JZWRJb09JZFU2SUpISlZZLTJkMnhKYUx2dWNLbDhfU2k5QTZkQXhIdw?oc=5",
+   "date": "2026-12-13T00:04:06Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "058ebde9a8",
+   "first": "2026-12-13T00:04:06Z",
+   "last": "2026-12-13T00:04:06Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever Class Changes Expose a Problem With Slow Leveling",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MQkh3WURHU0ZZSEFLeVZOa3hOUDZTNXdPaTFOYWFDMnNwUG9WWFF3LTNJT0ZnYlBwbGYwdHZ1OUxaWi0wcjZfZldBeGxMWDhCeE1HZFRqUWFwSFNQa29lLS0ycUdsZ1k?oc=5",
+   "date": "2026-12-12T17:44:21Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "IMDb",
+   "icon": "inv_misc_spyglass_03",
+   "id": "9ca60e5cce",
+   "first": "2026-12-12T17:44:21Z",
+   "last": "2026-12-12T17:44:21Z",
+   "tags": [
+    "classes",
+    "leveling"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Blizzard Releases New Official World of Warcraft: Forever Statement on Loot",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4b2ZobDdIM21QYno4ZVU5ZU9YcEVRejE5VVc5WVQwdEVrdjVXcVVyTUpsMWJqZURhbl9BNEZHU01OQzJuVHFVZEZ5RElZc1ZPQkRDYU1WcWFkS0VQMjNvZ2F6eUdqQTA?oc=5",
@@ -45,9 +103,9 @@
    "first": "2026-12-12T17:16:41Z",
    "last": "2026-12-12T17:16:41Z",
    "tags": [
-    "professions",
     "classes",
     "hotfix",
+    "professions",
     "leveling"
    ],
    "classes": [],
@@ -79,6 +137,40 @@
    "also": []
   },
   {
+   "title": "Josh \"Aggrend\" Greenfield Responds to WoW: Forever's Raid Difficulty",
+   "url": "https://www.wowhead.com/news=384181/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty",
+   "date": "2026-12-10T16:51:48Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Josh \"Aggrend\" Greenfield has shared his thoughts on the WoW: Forever raid difficulty on social media. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "1ca0b219ff",
+   "first": "2026-12-10T16:51:48Z",
+   "last": "2026-12-12T10:18:21Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 3,
+   "official": false,
+   "also": [
+    {
+     "title": "Aggrend: “Raids Were a Bit Harder Than We Expected” in WoW Forever",
+     "url": "https://www.warcrafttavern.com/forever/news/aggrend-raids-were-a-bit-harder-than-we-expected-in-wow-forever/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-10T17:12:39Z"
+    },
+    {
+     "title": "WoW Forever: First Raids Get a 25% Difficulty Reduction",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYTFGN1EtV1AzdEYyYnc4VjAteS1GbG9tMmxaLXdWbGwyd0ZVOU1taFQzX3IwT0tucEpiMDBwV2JSdkt4Zy1wTXhvV2t4bmduVFY5OEk1SXJ5SjV6T3hXbDBaMHVWYjhKWkRWUnZKT1hjVnU3cFYyVFhta2NLMDA2WXFoNGJ1MGRfLW1kTVlONWw0ak5VTU9ERTVXLWJobEJJcy1pbjZlaGFwMExrQko4UzR6czhfc3doMERrd2V3?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-12T10:18:21Z"
+    }
+   ]
+  },
+  {
    "title": "WoW Forever Class Tuning Incoming - December 15",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
    "date": "2026-12-12T05:55:21.882000Z",
@@ -96,8 +188,8 @@
    ],
    "classes": [
     "paladin",
-    "warrior",
-    "shaman"
+    "shaman",
+    "warrior"
    ],
    "n": 3,
    "official": true,
@@ -301,41 +393,24 @@
    "also": []
   },
   {
-   "title": "Barrow Deeps & Hyjal Summit Raid Nerfs: WoW Forever Hotfixes for December 10",
-   "url": "https://www.warcrafttavern.com/forever/news/barrow-deeps-hyjal-summit-raid-nerfs-wow-forever-hotfixes-for-december-10/",
-   "date": "2026-12-10T23:34:30Z",
+   "title": "Blizzard Increasing Item Level of Some Drops in Barrow Deeps and Hyjal Summit Raids",
+   "url": "https://www.wowhead.com/news=384202/blizzard-increasing-item-level-of-some-drops-in-barrow-deeps-and-hyjal-summit",
+   "date": "2026-12-12T01:37:25Z",
    "label": "press",
-   "source": "Warcraft Tavern",
-   "summary": "As indicated by a tweet from Aggrend earlier today, Blizzard has recognized that WoW Forever’s first raids were a bit overtuned at launch and have swiftly moved to scale them back, just a day after they went live. The changes are mostly aimed at the early…",
-   "who": "Luxrah",
-   "icon": "inv_misc_food_15",
-   "id": "e66f6e2c35",
-   "first": "2026-12-10T23:34:30Z",
+   "source": "Wowhead",
+   "summary": "Blizzard has announced that they are improving the item level of drops in the latter half of Barrow Deeps and Hyjal Summit, and improving the usefulness of items in the first half of the raids. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "38212c8ead",
+   "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
     "raids",
-    "items",
-    "hotfix"
+    "items"
    ],
    "classes": [],
-   "n": 3,
+   "n": 1,
    "official": false,
-   "also": [
-    {
-     "title": "WoW Forever Raid Nerfs: Blizzard Tones Down Barrow Deeps And Hyjal Summit",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWtiR1V5VGE5TG5NRDRSMW1pMXlFeE1vNVJOWGxSUzBRdjJZbExTUzRXQ0FFZlM1WjhDdF9uejcwT1JGU3QwM2hsOHlEdFJDaDNzTDl2ZEpNbXF6akpJTUQ0VkxYVXRRVFpudFBSTGRTc3lLUkFFRUVHSW5SMENuTE9kMA?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-11T03:41:21Z"
-    },
-    {
-     "title": "Blizzard Increasing Item Level of Some Drops in Barrow Deeps and Hyjal Summit Raids",
-     "url": "https://www.wowhead.com/news=384202/blizzard-increasing-item-level-of-some-drops-in-barrow-deeps-and-hyjal-summit",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-12-12T01:37:25Z"
-    }
-   ]
+   "also": []
   },
   {
    "title": "WoW Forever Raid Items Update Incoming",
@@ -390,8 +465,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -465,10 +540,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "raids",
-    "items",
     "hotfix",
-    "professions"
+    "professions",
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -523,8 +598,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -546,8 +621,8 @@
     "hotfix"
    ],
    "classes": [
-    "mage",
-    "priest"
+    "priest",
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -603,8 +678,8 @@
    "first": "2026-12-11T13:27:36Z",
    "last": "2026-12-11T13:27:36Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "leveling"
    ],
    "classes": [],
@@ -670,8 +745,8 @@
    "first": "2026-12-11T09:14:22Z",
    "last": "2026-12-11T09:14:22Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -734,40 +809,6 @@
    "also": []
   },
   {
-   "title": "wow forever skyborne start zone",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX3pPVVV4OE5zZEtRR3ZlX0ZIZ3NwMTl1QW1oM05tYkV3a3lHYWJxeWRRcEtYaVpCZ1Y4amJvNkhoQ1RMcmxPN1AyRlFxbktVdGJieWZoRDd1Q2gtTU5iMHdXbHdaSnB0RFBwYk03QzBidjZSNGlQdm5UWnpqcmZaLTVrd1p1M1B6ZzBfUWxYd0sxV3FqTTFJS1VPekQxWlk3UDFKcWdkd3hta3MyRnNnSw?oc=5",
-   "date": "2026-12-11T06:57:22Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Pixelkin",
-   "icon": "inv_misc_spyglass_03",
-   "id": "5d2a28cc80",
-   "first": "2026-12-11T06:57:22Z",
-   "last": "2026-12-11T06:57:22Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "SOOP to Host WoW Forever Challenge on Dec. 12–13",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR3lZNmFBdHpSRDhHeWxnMHFVYkpYb09BOFF0QlRvbVI0Y2VadVdnc2k2dVBQUmhLeXdSbnFQUldTMk9TdE9tbjNfazZESEV1OGJxTWpBZlByRTVzTHBxSUFEZmRoR005S3NQaFVxYWRtWDdRZ1pSeFh1UnFiTDduN2YwQS1KZmY2TVdOZzVFaFdNNHM?oc=5",
-   "date": "2026-12-11T03:41:05Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Inven Global",
-   "icon": "inv_misc_spyglass_03",
-   "id": "44f78ad073",
-   "first": "2026-12-11T03:41:05Z",
-   "last": "2026-12-11T03:41:05Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Reset Cheese Fixed on Drakkisath in UBRS - WoW: Forever Hotfixes for December 10th",
    "url": "https://www.wowhead.com/news=384192/reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-december-10th",
    "date": "2026-12-11T02:16:30Z",
@@ -779,8 +820,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -800,8 +841,29 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Barrow Deeps & Hyjal Summit Raid Nerfs: WoW Forever Hotfixes for December 10",
+   "url": "https://www.warcrafttavern.com/forever/news/barrow-deeps-hyjal-summit-raid-nerfs-wow-forever-hotfixes-for-december-10/",
+   "date": "2026-12-10T23:34:30Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "As indicated by a tweet from Aggrend earlier today, Blizzard has recognized that WoW Forever’s first raids were a bit overtuned at launch and have swiftly moved to scale them back, just a day after they went live. The changes are mostly aimed at the early…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "e66f6e2c35",
+   "first": "2026-12-10T23:34:30Z",
+   "last": "2026-12-10T23:34:30Z",
+   "tags": [
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -826,23 +888,6 @@
    "classes": [],
    "n": 1,
    "official": true,
-   "also": []
-  },
-  {
-   "title": "WoW: Forever’s new Skyborne race are fun, but expensive",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3dtUlFaZXZsTHZGMFJxb3pBMXo0R0hNR29mRG5nTDU5alNWbnFCZ3QzTkxBRVVYZjZYOHBlTVFyN2Zuc0xTaHd2Xy1fRGpHb3JwQkc0NVh3Z09jajJ0bTlQYUdqNzd3NVZkNVJwUFhmQURHZlFnRnpiMlhTRmh6Szl3VUNfM0hGbTFxSUx3?oc=5",
-   "date": "2026-12-10T23:13:36Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Pixelkin",
-   "icon": "inv_misc_spyglass_03",
-   "id": "85f64f60a8",
-   "first": "2026-12-10T23:13:36Z",
-   "last": "2026-12-10T23:13:36Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
    "also": []
   },
   {
@@ -975,8 +1020,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "shaman",
@@ -985,33 +1030,6 @@
    "n": 1,
    "official": false,
    "also": []
-  },
-  {
-   "title": "Josh \"Aggrend\" Greenfield Responds to WoW: Forever's Raid Difficulty",
-   "url": "https://www.wowhead.com/news=384181/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty",
-   "date": "2026-12-10T16:51:48Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Josh \"Aggrend\" Greenfield has shared his thoughts on the WoW: Forever raid difficulty on social media. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "1ca0b219ff",
-   "first": "2026-12-10T16:51:48Z",
-   "last": "2026-12-10T17:12:39Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 2,
-   "official": false,
-   "also": [
-    {
-     "title": "Aggrend: “Raids Were a Bit Harder Than We Expected” in WoW Forever",
-     "url": "https://www.warcrafttavern.com/forever/news/aggrend-raids-were-a-bit-harder-than-we-expected-in-wow-forever/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-10T17:12:39Z"
-    }
-   ]
   },
   {
    "title": "Blizzard Reviewing Potential Adjustments to WoW: Forever Raids",
@@ -1464,8 +1482,8 @@
    "first": "2026-12-09T02:53:23Z",
    "last": "2026-12-09T02:53:23Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1485,8 +1503,8 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "hunter",
@@ -1535,8 +1553,8 @@
    "first": "2026-12-08T19:34:26Z",
    "last": "2026-12-08T19:34:26Z",
    "tags": [
-    "items",
-    "leveling"
+    "leveling",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1555,8 +1573,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1594,9 +1612,9 @@
    "first": "2026-12-08T16:00:00Z",
    "last": "2026-12-08T16:00:00Z",
    "tags": [
+    "leveling",
     "raids",
-    "items",
-    "leveling"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1616,9 +1634,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "raids",
     "classes",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1657,8 +1675,8 @@
    "first": "2026-12-07T22:52:53Z",
    "last": "2026-12-07T22:52:53Z",
    "tags": [
-    "professions",
     "hotfix",
+    "professions",
     "leveling"
    ],
    "classes": [],
@@ -1917,8 +1935,8 @@
    "last": "2026-12-04T19:59:09Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "hunter",
@@ -1949,8 +1967,8 @@
    "first": "2026-12-04T19:39:58Z",
    "last": "2026-12-04T19:39:58Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "rogue"
@@ -2105,8 +2123,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2202,8 +2220,8 @@
    "first": "2026-12-03T18:55:41Z",
    "last": "2026-12-03T18:55:41Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2243,9 +2261,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "raids",
     "classes",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2265,8 +2283,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "druid",
@@ -2432,9 +2450,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
+    "classes",
     "professions",
-    "items",
-    "classes"
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -2770,9 +2788,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
+    "story",
     "business",
-    "items",
-    "story"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3006,8 +3024,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "professions",
-    "story"
+    "story",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3026,9 +3044,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
+    "story",
     "professions",
-    "items",
-    "story"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3048,9 +3066,9 @@
    "first": "2026-11-24T02:30:39Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
-    "items",
+    "economy",
     "hotfix",
-    "economy"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3070,8 +3088,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "professions",
-    "classes"
+    "classes",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3092,8 +3110,8 @@
    "last": "2026-11-23T18:56:23Z",
    "tags": [],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": true,
@@ -3174,8 +3192,8 @@
    "first": "2026-11-22T21:38:00Z",
    "last": "2026-11-22T21:38:00Z",
    "tags": [
-    "items",
-    "hotfix"
+    "hotfix",
+    "items"
    ],
    "classes": [
     "rogue"
@@ -3217,9 +3235,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "items",
     "classes",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3239,8 +3257,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T16:21:03Z",
    "tags": [
-    "ui",
-    "realms"
+    "realms",
+    "ui"
    ],
    "classes": [],
    "n": 1,
@@ -3260,8 +3278,8 @@
    "first": "2026-11-20T04:18:03Z",
    "last": "2026-11-20T04:18:03Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [
     "paladin"
@@ -3301,9 +3319,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
+    "story",
     "raids",
-    "items",
-    "story"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3323,8 +3341,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3364,9 +3382,9 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
-    "items",
+    "story",
     "leveling",
-    "story"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3508,8 +3526,8 @@
    "first": "2026-11-17T19:05:15Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3666,10 +3684,10 @@
    "first": "2026-11-17T02:36:53Z",
    "last": "2026-11-17T02:36:53Z",
    "tags": [
-    "professions",
-    "items",
     "classes",
-    "hotfix"
+    "hotfix",
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3737,6 +3755,46 @@
  ],
  "items": [
   {
+   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
+   "date": "2026-12-13T01:10:23Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "rogue"
+   ]
+  },
+  {
+   "title": "Duskwood Survival Guide | WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1ExR3NWVnhKYVRzZ2ZQUjF5d3RsNUNvNFE1MnZUTm1LdmxYUHRLd1RBd092Ukc4VG5iUS1BMlIyYy1STnlzbmxOcTZKTkVBSWJjMjgyTkdBMnp6YjV5OFhTMzRYbUZyZDJVaHdSRzR4R1NOeGswdmRib0J4cG5JTm9JZWRJb09JZFU2SUpISlZZLTJkMnhKYUx2dWNLbDhfU2k5QTZkQXhIdw?oc=5",
+   "date": "2026-12-13T00:04:06Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "WoW Forever Class Changes Expose a Problem With Slow Leveling",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MQkh3WURHU0ZZSEFLeVZOa3hOUDZTNXdPaTFOYWFDMnNwUG9WWFF3LTNJT0ZnYlBwbGYwdHZ1OUxaWi0wcjZfZldBeGxMWDhCeE1HZFRqUWFwSFNQa29lLS0ycUdsZ1k?oc=5",
+   "date": "2026-12-12T17:44:21Z",
+   "who": "IMDb",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": []
+  },
+  {
    "title": "Blizzard Releases New Official World of Warcraft: Forever Statement on Loot",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4b2ZobDdIM21QYno4ZVU5ZU9YcEVRejE5VVc5WVQwdEVrdjVXcVVyTUpsMWJqZURhbl9BNEZHU01OQzJuVHFVZEZ5RElZc1ZPQkRDYU1WcWFkS0VQMjNvZ2F6eUdqQTA?oc=5",
    "date": "2026-12-12T17:44:20Z",
@@ -3781,6 +3839,19 @@
    "classes": [
     "warrior"
    ]
+  },
+  {
+   "title": "WoW Forever: First Raids Get a 25% Difficulty Reduction",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYTFGN1EtV1AzdEYyYnc4VjAteS1GbG9tMmxaLXdWbGwyd0ZVOU1taFQzX3IwT0tucEpiMDBwV2JSdkt4Zy1wTXhvV2t4bmduVFY5OEk1SXJ5SjV6T3hXbDBaMHVWYjhKWkRWUnZKT1hjVnU3cFYyVFhta2NLMDA2WXFoNGJ1MGRfLW1kTVlONWw0ak5VTU9ERTVXLWJobEJJcy1pbjZlaGFwMExrQko4UzR6czhfc3doMERrd2V3?oc=5",
+   "date": "2026-12-12T10:18:21Z",
+   "who": "KarloBag.eu",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
   },
   {
    "title": "WoW: Forever Class Tuning and Hotfixes",
@@ -4260,41 +4331,6 @@
    "classes": []
   },
   {
-   "title": "wow forever skyborne start zone",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX3pPVVV4OE5zZEtRR3ZlX0ZIZ3NwMTl1QW1oM05tYkV3a3lHYWJxeWRRcEtYaVpCZ1Y4amJvNkhoQ1RMcmxPN1AyRlFxbktVdGJieWZoRDd1Q2gtTU5iMHdXbHdaSnB0RFBwYk03QzBidjZSNGlQdm5UWnpqcmZaLTVrd1p1M1B6ZzBfUWxYd0sxV3FqTTFJS1VPekQxWlk3UDFKcWdkd3hta3MyRnNnSw?oc=5",
-   "date": "2026-12-11T06:57:22Z",
-   "who": "Pixelkin",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "WoW Forever Raid Nerfs: Blizzard Tones Down Barrow Deeps And Hyjal Summit",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWtiR1V5VGE5TG5NRDRSMW1pMXlFeE1vNVJOWGxSUzBRdjJZbExTUzRXQ0FFZlM1WjhDdF9uejcwT1JGU3QwM2hsOHlEdFJDaDNzTDl2ZEpNbXF6akpJTUQ0VkxYVXRRVFpudFBSTGRTc3lLUkFFRUVHSW5SMENuTE9kMA?oc=5",
-   "date": "2026-12-11T03:41:21Z",
-   "who": "Hotspawn",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "SOOP to Host WoW Forever Challenge on Dec. 12–13",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR3lZNmFBdHpSRDhHeWxnMHFVYkpYb09BOFF0QlRvbVI0Y2VadVdnc2k2dVBQUmhLeXdSbnFQUldTMk9TdE9tbjNfazZESEV1OGJxTWpBZlByRTVzTHBxSUFEZmRoR005S3NQaFVxYWRtWDdRZ1pSeFh1UnFiTDduN2YwQS1KZmY2TVdOZzVFaFdNNHM?oc=5",
-   "date": "2026-12-11T03:41:05Z",
-   "who": "Inven Global",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
    "title": "Reset Cheese Fixed on Drakkisath in UBRS - WoW: Forever Hotfixes for December 10th",
    "url": "https://www.wowhead.com/news=384192/reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-december-10th",
    "date": "2026-12-11T02:16:30Z",
@@ -4363,17 +4399,6 @@
    "tags": [
     "raids"
    ],
-   "classes": []
-  },
-  {
-   "title": "WoW: Forever’s new Skyborne race are fun, but expensive",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3dtUlFaZXZsTHZGMFJxb3pBMXo0R0hNR29mRG5nTDU5alNWbnFCZ3QzTkxBRVVYZjZYOHBlTVFyN2Zuc0xTaHd2Xy1fRGpHb3JwQkc0NVh3Z09jajJ0bTlQYUdqNzd3NVZkNVJwUFhmQURHZlFnRnpiMlhTRmh6Szl3VUNfM0hGbTFxSUx3?oc=5",
-   "date": "2026-12-10T23:13:36Z",
-   "who": "Pixelkin",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {

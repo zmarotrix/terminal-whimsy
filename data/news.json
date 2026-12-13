@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:02:44Z",
+ "updated": "2026-12-13T08:37:31Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -188,8 +188,8 @@
    ],
    "classes": [
     "paladin",
-    "shaman",
-    "warrior"
+    "warrior",
+    "shaman"
    ],
    "n": 3,
    "official": true,
@@ -465,8 +465,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -540,10 +540,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "hotfix",
-    "professions",
     "raids",
-    "items"
+    "professions",
+    "items",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -598,8 +598,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -621,8 +621,8 @@
     "hotfix"
    ],
    "classes": [
-    "priest",
-    "mage"
+    "mage",
+    "priest"
    ],
    "n": 1,
    "official": false,
@@ -678,8 +678,8 @@
    "first": "2026-12-11T13:27:36Z",
    "last": "2026-12-11T13:27:36Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "leveling"
    ],
    "classes": [],
@@ -745,10 +745,52 @@
    "first": "2026-12-11T09:14:22Z",
    "last": "2026-12-11T09:14:22Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Protection Paladin Guide | Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjQtRmk2akJWYldmOVdzSDA1cUl2NmZmNmJtWGgzM1hTOGJDQUJ1YjhUOEZTT2FBSkNoOXpTTWVDcldZbURMVHZ6cHJtTEhEcURuSVlEQ3hqbTBiQURxRmR6N1pGcWE4aXFDN2wtT211aTI1ZXBFYVdoUnpVbkZmeg?oc=5",
+   "date": "2026-12-11T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "a16d2a8882",
+   "first": "2026-12-11T08:00:00Z",
+   "last": "2026-12-11T08:00:00Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "paladin"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Holy Priest Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15UkZjMUVYeTFlVG52dTktUUVrb2R4ZFhhR1kyeHl3c0xaTTlURXdJWGNVRDdId1ZLSXBhQktPX0N2UnRaRnQ2REJyalZWNVBiYzB2Rmh5UTJHRmlBbFRBYy1MeW1TZXFsUnpv?oc=5",
+   "date": "2026-12-11T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "5145b36a46",
+   "first": "2026-12-11T08:00:00Z",
+   "last": "2026-12-11T08:00:00Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "priest"
+   ],
    "n": 1,
    "official": false,
    "also": []
@@ -771,44 +813,6 @@
    "also": []
   },
   {
-   "title": "wow forever zephras isle cinematic",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdVQ2TDBEdDFhc2tUMmE1QnZyOG9ZcG1LLUhhZ0xaajN3RmVod2Jwczh5S2dLNURCRmVLMnF0dHA1SWlVSHZrU3RMTlhRN3RtZHhZV3pOTERSelRFUzlmdWZVc1pBMV9wdGU0Z21wMC11RGYzNlZkVEQtU3AxM2V4QkdqZ1k4bGFpUGxTSGdZZHNBU0tORHJZYWYzQ1haWF84bnV5UXZUOTBLclpFNHNjWld3VzZfU0N0S0pUdA?oc=5",
-   "date": "2026-12-11T06:57:22Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Pixelkin",
-   "icon": "inv_misc_spyglass_03",
-   "id": "0429e0d07a",
-   "first": "2026-12-11T06:57:22Z",
-   "last": "2026-12-11T06:57:22Z",
-   "tags": [
-    "story"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "wow forever skyborne cinematic",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdGdmdjczWFBGcUxsMko3dVZLbzZjN1dsamNHYnhuTEY4QThJSFZVQUtjYTYwRVQ5enpwUy1UZ3hxYU1DNDF5LUNudFZwM1B4TFgxUzVRZXNvTE03WE11QWlWc3VjbkFpekxtX2FidS1jUkI5U2diRVZUemJCR25mVjBNeDQ3cENUWVVRaXBKU2ZEeXBQa1RLNF8tWnpHZ1dVd2IyYW0xdERDYUNLeEZOVDRScDB5M0k?oc=5",
-   "date": "2026-12-11T06:57:22Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Pixelkin",
-   "icon": "inv_misc_spyglass_03",
-   "id": "ae29bd1d2c",
-   "first": "2026-12-11T06:57:22Z",
-   "last": "2026-12-11T06:57:22Z",
-   "tags": [
-    "story"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Reset Cheese Fixed on Drakkisath in UBRS - WoW: Forever Hotfixes for December 10th",
    "url": "https://www.wowhead.com/news=384192/reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-december-10th",
    "date": "2026-12-11T02:16:30Z",
@@ -820,8 +824,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -841,8 +845,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -862,8 +866,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -903,8 +907,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1020,8 +1024,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "shaman",
@@ -1099,8 +1103,8 @@
    "first": "2026-12-10T05:45:05Z",
    "last": "2026-12-10T05:45:05Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1482,8 +1486,8 @@
    "first": "2026-12-09T02:53:23Z",
    "last": "2026-12-09T02:53:23Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1503,8 +1507,8 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "hotfix",
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "hunter",
@@ -1553,8 +1557,8 @@
    "first": "2026-12-08T19:34:26Z",
    "last": "2026-12-08T19:34:26Z",
    "tags": [
-    "leveling",
-    "items"
+    "items",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1573,8 +1577,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1612,9 +1616,9 @@
    "first": "2026-12-08T16:00:00Z",
    "last": "2026-12-08T16:00:00Z",
    "tags": [
-    "leveling",
     "raids",
-    "items"
+    "items",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1634,9 +1638,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
+    "raids",
     "classes",
-    "hotfix",
-    "raids"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1675,8 +1679,8 @@
    "first": "2026-12-07T22:52:53Z",
    "last": "2026-12-07T22:52:53Z",
    "tags": [
-    "hotfix",
     "professions",
+    "hotfix",
     "leveling"
    ],
    "classes": [],
@@ -1755,8 +1759,8 @@
    "first": "2026-12-06T02:00:01.201000Z",
    "last": "2026-12-06T02:00:01.201000Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1935,8 +1939,8 @@
    "last": "2026-12-04T19:59:09Z",
    "tags": [
     "hotfix",
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "hunter",
@@ -1967,8 +1971,8 @@
    "first": "2026-12-04T19:39:58Z",
    "last": "2026-12-04T19:39:58Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "rogue"
@@ -2123,8 +2127,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2220,8 +2224,8 @@
    "first": "2026-12-03T18:55:41Z",
    "last": "2026-12-03T18:55:41Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2261,9 +2265,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
+    "raids",
     "classes",
-    "story",
-    "raids"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2283,12 +2287,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -2451,8 +2455,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -2788,9 +2792,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "story",
     "business",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3024,8 +3028,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "story",
-    "professions"
+    "professions",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3044,9 +3048,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "story",
     "professions",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3066,9 +3070,9 @@
    "first": "2026-11-24T02:30:39Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
-    "economy",
+    "items",
     "hotfix",
-    "items"
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -3192,8 +3196,8 @@
    "first": "2026-11-22T21:38:00Z",
    "last": "2026-11-22T21:38:00Z",
    "tags": [
-    "hotfix",
-    "items"
+    "items",
+    "hotfix"
    ],
    "classes": [
     "rogue"
@@ -3215,8 +3219,8 @@
    "first": "2026-11-21T02:55:12Z",
    "last": "2026-11-21T02:55:12Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3236,8 +3240,8 @@
    "last": "2026-11-20T18:00:00Z",
    "tags": [
     "classes",
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3278,8 +3282,8 @@
    "first": "2026-11-20T04:18:03Z",
    "last": "2026-11-20T04:18:03Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -3319,9 +3323,9 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "story",
     "raids",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3341,8 +3345,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3382,9 +3386,9 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
+    "items",
     "story",
-    "leveling",
-    "items"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -3526,8 +3530,8 @@
    "first": "2026-11-17T19:05:15Z",
    "last": "2026-11-17T19:05:15Z",
    "tags": [
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -3685,9 +3689,9 @@
    "last": "2026-11-17T02:36:53Z",
    "tags": [
     "classes",
+    "items",
     "hotfix",
-    "professions",
-    "items"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -4294,6 +4298,36 @@
    "classes": []
   },
   {
+   "title": "Protection Paladin Guide | Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjQtRmk2akJWYldmOVdzSDA1cUl2NmZmNmJtWGgzM1hTOGJDQUJ1YjhUOEZTT2FBSkNoOXpTTWVDcldZbURMVHZ6cHJtTEhEcURuSVlEQ3hqbTBiQURxRmR6N1pGcWE4aXFDN2wtT211aTI1ZXBFYVdoUnpVbkZmeg?oc=5",
+   "date": "2026-12-11T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "paladin"
+   ]
+  },
+  {
+   "title": "Holy Priest Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15UkZjMUVYeTFlVG52dTktUUVrb2R4ZFhhR1kyeHl3c0xaTTlURXdJWGNVRDdId1ZLSXBhQktPX0N2UnRaRnQ2REJyalZWNVBiYzB2Rmh5UTJHRmlBbFRBYy1MeW1TZXFsUnpv?oc=5",
+   "date": "2026-12-11T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "priest"
+   ]
+  },
+  {
    "title": "wow forever shadowgale",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbzVrbldmNlZWSkZYZVpSNnRIYzdUUVRUdXl1ZzNveWM0aWE0bUkxd3dHTExRYzdxRGhtbmtsajZ1a0RybDZIZVpXLVZkSVVPOGlRSXIyaWFoMFlJYnlnRGw2R21reDBFdEpTOEx5MVJFbVhPbVlXNnZmY0k5RC01Ym1yeTk4RDVjWHhPdzFMN0c5UkVMRHZTYWZYa28tN2ltWlAtN2tXdnZCR2d2ajJxVg?oc=5",
    "date": "2026-12-11T06:57:22Z",
@@ -4302,32 +4336,6 @@
    "label": "press",
    "icon": "inv_misc_spyglass_03",
    "tags": [],
-   "classes": []
-  },
-  {
-   "title": "wow forever zephras isle cinematic",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdVQ2TDBEdDFhc2tUMmE1QnZyOG9ZcG1LLUhhZ0xaajN3RmVod2Jwczh5S2dLNURCRmVLMnF0dHA1SWlVSHZrU3RMTlhRN3RtZHhZV3pOTERSelRFUzlmdWZVc1pBMV9wdGU0Z21wMC11RGYzNlZkVEQtU3AxM2V4QkdqZ1k4bGFpUGxTSGdZZHNBU0tORHJZYWYzQ1haWF84bnV5UXZUOTBLclpFNHNjWld3VzZfU0N0S0pUdA?oc=5",
-   "date": "2026-12-11T06:57:22Z",
-   "who": "Pixelkin",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "story"
-   ],
-   "classes": []
-  },
-  {
-   "title": "wow forever skyborne cinematic",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdGdmdjczWFBGcUxsMko3dVZLbzZjN1dsamNHYnhuTEY4QThJSFZVQUtjYTYwRVQ5enpwUy1UZ3hxYU1DNDF5LUNudFZwM1B4TFgxUzVRZXNvTE03WE11QWlWc3VjbkFpekxtX2FidS1jUkI5U2diRVZUemJCR25mVjBNeDQ3cENUWVVRaXBKU2ZEeXBQa1RLNF8tWnpHZ1dVd2IyYW0xdERDYUNLeEZOVDRScDB5M0k?oc=5",
-   "date": "2026-12-11T06:57:22Z",
-   "who": "Pixelkin",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "story"
-   ],
    "classes": []
   },
   {

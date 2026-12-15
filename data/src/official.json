@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-15",
+  "title": "Epic PvP gear is moving up to item level 68 and 70",
+  "summary": "Epic PvP armor goes to item level 68, with chests and legs at 70. Rank 14 weapons from High Warlord and Grand Marshal also go to 68 and shift their stats toward Stamina. Kaivax expects the work to wrap up in about a day, and the next hotfix notes will confirm it.",
+  "topic": "pvp",
+  "kind": "blue-reply",
+  "url": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860/2",
+  "who": "Kaivax",
+  "also": [
+   "https://eu.forums.blizzard.com/en/wow/t/pvp-gear-also-needs-to-get-buffed-accordingly/650468/66"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Hotfixes: raid gear modestly improved, Frostbolt's Winter's Chill chance scales with cast time",
+  "summary": "Most raid rewards from Barrow Deeps, Hyjal Summit and Onyxia's Lair got a modest upgrade, with Blizzard stressing they still want to keep player power growth small. Winter's Chill from Frostbolt now rolls off cast time, so with Improved Frostbolt a 1-second cast has a 40% chance and a 1.5-second cast 50%. Underdusk Frenzies in Hyjal hit much softer, and Power Overwhelming can no longer be taken outside raids.",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/25",
+  "who": "Kaivax"
+ },
+ {
   "date": "2026-12-12",
   "title": "Raid loot gets reworked on 14 December",
   "summary": "Hotfixes on Monday 14 December change most raid drops. Bosses in the first half of each raid get more useful item stats, and bosses in the second half also get modestly higher item levels. Hold on to raid drops you were going to vendor, since they may become worth using.",

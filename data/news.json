@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:42:46Z",
+ "updated": "2026-12-15T16:02:22Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,6 +15,66 @@
  ],
  "stories": [
   {
+   "title": "World of Warcraft Announces a Delay for Eclipse and Teases a Major Update for WoW: Forever",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUEdzZG5ubGxQbElqZTVIcEpuYWdOZ3d3TmI3V3ppN09mNVlKU2ZSaWV4RjR1aUNfSGdkSGNDQlhqMUhlZjV3QTN0N3dPdXJwTmh4TTNINTEyWlY2UG1SZ1IzZkU2THBHV19td1NLTDdJQWNjNjc3OHdUWnE5Z2V6V3RsdmplZGliX1ZieGdMOXlVY1ZCQ3c2azRjRXRZbk1BNFFZNEV3WTNiR2V5VkN0blByeWJYako5WUR4UlhnVQ?oc=5",
+   "date": "2026-12-15T14:47:09Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "VICE",
+   "icon": "inv_misc_spyglass_03",
+   "id": "b9d98b7597",
+   "first": "2026-12-15T14:47:09Z",
+   "last": "2026-12-15T14:47:09Z",
+   "tags": [],
+   "classes": [
+    "druid"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "The Feast of Winter Veil Holiday Event Has Begun in WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/the-feast-of-winter-veil-holiday-event-has-begun-in-wow-forever/",
+   "date": "2026-12-15T13:52:39Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "The first holiday event of WoW Forever is here, bringing joy and cheer to all corners of Azeroth for the winter season. The Feast of Winter Veil lasts from December 15th through January 2nd and offers some unique quests, fun cosmetic items, and even a few…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "50fafaef10",
+   "first": "2026-12-15T13:52:39Z",
+   "last": "2026-12-15T13:52:39Z",
+   "tags": [
+    "items"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever – All Class and Dungeon Changes in December 14 Hotfix",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMndJUWlXa1dMOGF2LW1jOGN2TzVsV0RIY016Nm9OdVdCRHhrLVBpcGZpUjBpeWJBU3NPZXF2NDhPLWZUa1NEV19MUS1Ja212LVl3ak1OdWowcnlOMHhNSHk3Mk5zbWpfWTNIRkp2TmJzYlMweTJNTXR2TGVpNERoNnE3bWRFVDBPRWpoS3ZfOUx1M3g5RVM1aklsTjZIN0FWdHZ0ZFk4b1pBR1F1X3B3?oc=5",
+   "date": "2026-12-15T13:42:15Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "VICE",
+   "icon": "inv_misc_spyglass_03",
+   "id": "daea4a47e5",
+   "first": "2026-12-15T13:42:15Z",
+   "last": "2026-12-15T13:42:15Z",
+   "tags": [
+    "hotfix",
+    "classes",
+    "leveling"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "December 14 Hotfix Improves Raid Gear and Adjusts Hyjal Encounters for World of Warcraft: Forever",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnBkYzNXdEo2MXduQlZWeHMzbFlkOFhISDc3dzRPaVpLT0Mxam1vRzYtQUJuT0pTSDNwSkJYN29HY21Xck5Ga0NaNUtHZW5PUVFBcnR3T3FPOGZXd2FLRGJlSzgxdUVRal9objBIaWRZa1BKN005MGZ3cTBtd2k0M055eGFtdXA4YlluOUtCd0dJc3ROZWZSeXVudkNNZGt4NXNJYw?oc=5",
    "date": "2026-12-15T12:05:48Z",
@@ -29,6 +89,44 @@
     "hotfix",
     "items",
     "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Darnassus FISHING TRAINER!! Location - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KT21CNzZzc3B6T19LdDMzYUo2RlBncGhTM1Z1SWJEeXp6RFY4NDc2UmlPenl3cEExcktWYXRFbWhfQQ?oc=5",
+   "date": "2026-12-15T11:00:30Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "YouTube",
+   "icon": "inv_misc_spyglass_03",
+   "id": "12eee5683f",
+   "first": "2026-12-15T11:00:30Z",
+   "last": "2026-12-15T11:00:30Z",
+   "tags": [
+    "professions"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Darnassus FIRST AID TRAINER!! Location - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4zbGpWcXhiZXJvalRuTTZIOXdua0VlbjVaT1ZJY1VHaEkxTDlPU0trUWNXZ21PRW1MM3dfMUZwd3dldw?oc=5",
+   "date": "2026-12-15T10:49:02Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "YouTube",
+   "icon": "inv_misc_spyglass_03",
+   "id": "795b32ac28",
+   "first": "2026-12-15T10:49:02Z",
+   "last": "2026-12-15T10:49:02Z",
+   "tags": [
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -85,8 +183,8 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T03:28:18Z",
    "tags": [
-    "items",
-    "pvp"
+    "pvp",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -114,8 +212,8 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-15T03:21:35.094000Z",
    "tags": [
-    "items",
-    "pvp"
+    "pvp",
+    "items"
    ],
    "classes": [],
    "n": 3,
@@ -197,8 +295,8 @@
    "first": "2026-12-15T00:11:03Z",
    "last": "2026-12-15T00:11:03Z",
    "tags": [
-    "raids",
-    "business"
+    "business",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -453,32 +551,26 @@
    ]
   },
   {
-   "title": "More Changes to Anara Chillwind in Hyjal Summit - WoW: Forever Hotfixes for December 11th",
-   "url": "https://www.wowhead.com/news=384203/more-changes-to-anara-chillwind-in-hyjal-summit-wow-forever-hotfixes-for",
-   "date": "2026-12-12T02:24:00Z",
+   "title": "Mage Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mOV9qTTlvdElKanp4TkNBQ0lvZVhsc2w1TG44WjN2aVQ5MUZuc2dQMEpucHFkWUc3YkJnanVncmh1cTg5ckRWRzQzandSTWh0RXF5Uk11bWRkUmYyVjRxY1J2N2wxZ05xd2NTTUdn?oc=5",
+   "date": "2026-12-13T12:25:58Z",
    "label": "press",
-   "source": "Wowhead",
-   "summary": "Blizzard has posted hotfixes for today, which include more changes to the Anara Chillwind encounter in Hyjal Summit. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "535b0b1e96",
-   "first": "2026-12-12T02:24:00Z",
-   "last": "2026-12-13T08:00:00Z",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "9a8d6dfccc",
+   "first": "2026-12-13T12:25:58Z",
+   "last": "2026-12-13T12:25:58Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "classes",
+    "leveling"
    ],
-   "classes": [],
-   "n": 2,
+   "classes": [
+    "mage"
+   ],
+   "n": 1,
    "official": false,
-   "also": [
-    {
-     "title": "Anara Chillwind Boss Guide - Hyjal Summit",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81bC13TlI3VXJtTmZlOUZ3cXNwYXdaOV9qQmFBRnJWTlVCN0JFZzdWMGxpOVZZUS00LUZ3NnJvMlNBcG9YNTdoS2VRQ3dtYVJwekx2SUFIeWlCalBoT2l0cXZZaVN1WWJvVHVPNV9aS0JuZ3pz?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-13T08:00:00Z"
-    }
-   ]
+   "also": []
   },
   {
    "title": "Nythus the Dreambound Boss Guide - Hyjal Summit",
@@ -576,85 +668,6 @@
    "also": []
   },
   {
-   "title": "Sylvestris Dusksong & Stormwraith Boss Guide - Hyjal Summit",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWVAya0lNZ3RLd0Y1Y3lWZ21VdnU1QnZSeENjVlV6bkV5Rl8zdFhYcGYwY2wxYkhFVDJoWVdUb0pLTTlzNTYzNFNDUmdINF9hNFh4MktTb3I4NkYzYTJrMkI0RlFNaHRiZ2ZYQm1TYkU3enpMVGs1M0RNQmZxZzZqOTg1czZZUV9URnc?oc=5",
-   "date": "2026-12-13T08:00:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "eaadbae446",
-   "first": "2026-12-13T08:00:00Z",
-   "last": "2026-12-13T08:00:00Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Tracker Stillwind Boss Guide - Hyjal Summit",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxNDVYYVhudzd3S0NNeDZOMnMxb0NUWFpsMElURmtRaW45ZVdyaV9oTC02WWk1ZTRIQkQ3SGdyTHNORFYzdk4tVk9IZjlkaTdXMEFSWU51ZWZIeXZUZnUwVGpMT3BkbXphS0lTWkhMVEUtTE53LXJF?oc=5",
-   "date": "2026-12-13T08:00:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "5f804370e6",
-   "first": "2026-12-13T08:00:00Z",
-   "last": "2026-12-13T08:00:00Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "(Retribution) Paladin Leveling Guide (Level 1-60) - Talents Rotation and Races - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1I5NmFrRkNQeFNDRUxOUmZubGJ1X19LZnNQa2VHbU1KQkxzQmx4YmNJZ2NhS1ZCX19wTzdGWnI4THF4OTNvbGtEQUhJeTlNMGJabU1EY1dkRXpDbm14dVFtOEgyVjNwNW9jYmh0ejFQQnpTMUlaeGtLbWo3VmpfdUplTE9JTnRGMFpINGJ5TF9QcE5DWDJpYS1FZV9TZw?oc=5",
-   "date": "2026-12-13T07:55:04Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "0b48271f6c",
-   "first": "2026-12-13T07:55:04Z",
-   "last": "2026-12-13T07:55:04Z",
-   "tags": [
-    "classes",
-    "leveling"
-   ],
-   "classes": [
-    "paladin"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "MrRonit's Arcane Mage Levelling Guide (1-60) - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMVlHc0QycnlaT3BzRXZ0T0ZxcS1HRTY3Zm9xSTRLc0JBTjhINjhiWElQNEhvY1BuMEZqU21BZEZDZkxUM1BEbm00NFRuRnlnZUJFX3p5SmNTLWlDNHZFb1VXVEl3d3dTMzRQMjFmWlJFTkhYd3BGazVfU0ItbmNxa1d2WWhlR1I3cVRhbw?oc=5",
-   "date": "2026-12-13T01:36:32Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "6c6f58f6fb",
-   "first": "2026-12-13T01:36:32Z",
-   "last": "2026-12-13T01:36:32Z",
-   "tags": [],
-   "classes": [
-    "mage"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Healer Tuning & Warrior Buffs Coming to WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/healer-tuning-warrior-buffs-coming-to-wow-forever/",
    "date": "2026-12-12T15:35:59Z",
@@ -718,6 +731,26 @@
    ]
   },
   {
+   "title": "More Changes to Anara Chillwind in Hyjal Summit - WoW: Forever Hotfixes for December 11th",
+   "url": "https://www.wowhead.com/news=384203/more-changes-to-anara-chillwind-in-hyjal-summit-wow-forever-hotfixes-for",
+   "date": "2026-12-12T02:24:00Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Blizzard has posted hotfixes for today, which include more changes to the Anara Chillwind encounter in Hyjal Summit. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "535b0b1e96",
+   "first": "2026-12-12T02:24:00Z",
+   "last": "2026-12-12T02:24:00Z",
+   "tags": [
+    "hotfix",
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Raid Gear is Getting Buffed in WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/raid-gear-is-getting-buffed-in-wow-forever/",
    "date": "2026-12-12T01:47:19Z",
@@ -772,8 +805,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -830,10 +863,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "professions",
     "hotfix",
     "items",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -869,8 +902,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1149,8 +1182,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "paladin",
@@ -1276,8 +1309,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -1638,8 +1671,8 @@
    "first": "2026-12-09T02:53:23Z",
    "last": "2026-12-09T02:53:23Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1663,8 +1696,8 @@
     "raids"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 2,
    "official": false,
@@ -1729,8 +1762,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1769,8 +1802,8 @@
    "last": "2026-12-08T16:00:00Z",
    "tags": [
     "items",
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1831,8 +1864,8 @@
    "first": "2026-12-07T22:52:53Z",
    "last": "2026-12-07T22:52:53Z",
    "tags": [
-    "professions",
     "hotfix",
+    "professions",
     "leveling"
    ],
    "classes": [],
@@ -2096,8 +2129,8 @@
    ],
    "classes": [
     "hunter",
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 2,
    "official": false,
@@ -2279,8 +2312,8 @@
    "first": "2026-12-03T20:47:19Z",
    "last": "2026-12-03T20:47:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2376,8 +2409,8 @@
    "first": "2026-12-03T18:55:41Z",
    "last": "2026-12-03T18:55:41Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2417,9 +2450,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
+    "story",
     "classes",
-    "raids",
-    "story"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2439,12 +2472,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -2553,8 +2586,8 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "items",
     "hotfix",
+    "items",
     "classes",
     "professions"
    ],
@@ -2865,9 +2898,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "items",
     "business",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3122,8 +3155,8 @@
    "last": "2026-11-24T19:47:06Z",
    "tags": [
     "professions",
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3144,8 +3177,8 @@
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "hotfix",
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3187,8 +3220,8 @@
    "last": "2026-11-23T18:56:23Z",
    "tags": [],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": true,
@@ -3313,8 +3346,8 @@
    "last": "2026-11-20T18:00:00Z",
    "tags": [
     "items",
-    "classes",
-    "story"
+    "story",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3334,8 +3367,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T16:21:03Z",
    "tags": [
-    "realms",
-    "ui"
+    "ui",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -3355,8 +3388,8 @@
    "first": "2026-11-20T04:18:03Z",
    "last": "2026-11-20T04:18:03Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [
     "paladin"
@@ -3397,8 +3430,8 @@
    "last": "2026-11-19T18:58:48Z",
    "tags": [
     "items",
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3418,8 +3451,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3459,9 +3492,9 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
+    "story",
     "items",
-    "leveling",
-    "story"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -3480,8 +3513,8 @@
    "first": "2026-11-19T17:15:00Z",
    "last": "2026-11-19T17:35:02.043000Z",
    "tags": [
-    "classes",
-    "story"
+    "story",
+    "classes"
    ],
    "classes": [],
    "n": 3,
@@ -3711,27 +3744,51 @@
    "n": 1,
    "official": false,
    "also": []
-  },
-  {
-   "title": "Blackmaw Hold Farm Megathread",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xydtpi/blackmaw_hold_farm_megathread/",
-   "date": "2026-11-17T07:04:34Z",
-   "label": "community",
-   "source": "r/wowforever",
-   "summary": "Please use this Megathread to discuss the nerfed Blackmaw Hold farm, the consequences for the AH economy and anything in between. New posts will be removed unless they contain new information relevant to the news story, at which point the post will be linked…",
-   "who": "/u/BloodKnightSalandria",
-   "icon": "inv_shirt_guildtabard_01",
-   "id": "37c3474ac8",
-   "first": "2026-11-17T07:04:34Z",
-   "last": "2026-11-17T07:04:34Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
   }
  ],
  "items": [
+  {
+   "title": "World of Warcraft Announces a Delay for Eclipse and Teases a Major Update for WoW: Forever",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUEdzZG5ubGxQbElqZTVIcEpuYWdOZ3d3TmI3V3ppN09mNVlKU2ZSaWV4RjR1aUNfSGdkSGNDQlhqMUhlZjV3QTN0N3dPdXJwTmh4TTNINTEyWlY2UG1SZ1IzZkU2THBHV19td1NLTDdJQWNjNjc3OHdUWnE5Z2V6V3RsdmplZGliX1ZieGdMOXlVY1ZCQ3c2azRjRXRZbk1BNFFZNEV3WTNiR2V5VkN0blByeWJYako5WUR4UlhnVQ?oc=5",
+   "date": "2026-12-15T14:47:09Z",
+   "who": "VICE",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "druid"
+   ]
+  },
+  {
+   "title": "The Feast of Winter Veil Holiday Event Has Begun in WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/the-feast-of-winter-veil-holiday-event-has-begun-in-wow-forever/",
+   "date": "2026-12-15T13:52:39Z",
+   "summary": "The first holiday event of WoW Forever is here, bringing joy and cheer to all corners of Azeroth for the winter season. The Feast of Winter Veil lasts from December 15th through January 2nd and offers some unique quests, fun cosmetic items, and even a few…",
+   "who": "Luxrah",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [
+    "items"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever – All Class and Dungeon Changes in December 14 Hotfix",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMndJUWlXa1dMOGF2LW1jOGN2TzVsV0RIY016Nm9OdVdCRHhrLVBpcGZpUjBpeWJBU3NPZXF2NDhPLWZUa1NEV19MUS1Ja212LVl3ak1OdWowcnlOMHhNSHk3Mk5zbWpfWTNIRkp2TmJzYlMweTJNTXR2TGVpNERoNnE3bWRFVDBPRWpoS3ZfOUx1M3g5RVM1aklsTjZIN0FWdHZ0ZFk4b1pBR1F1X3B3?oc=5",
+   "date": "2026-12-15T13:42:15Z",
+   "who": "VICE",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix",
+    "leveling",
+    "classes"
+   ],
+   "classes": []
+  },
   {
    "title": "December 14 Hotfix Improves Raid Gear and Adjusts Hyjal Encounters for World of Warcraft: Forever",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnBkYzNXdEo2MXduQlZWeHMzbFlkOFhISDc3dzRPaVpLT0Mxam1vRzYtQUJuT0pTSDNwSkJYN29HY21Xck5Ga0NaNUtHZW5PUVFBcnR3T3FPOGZXd2FLRGJlSzgxdUVRal9objBIaWRZa1BKN005MGZ3cTBtd2k0M055eGFtdXA4YlluOUtCd0dJc3ROZWZSeXVudkNNZGt4NXNJYw?oc=5",
@@ -3744,6 +3801,32 @@
     "hotfix",
     "raids",
     "items"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Darnassus FISHING TRAINER!! Location - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KT21CNzZzc3B6T19LdDMzYUo2RlBncGhTM1Z1SWJEeXp6RFY4NDc2UmlPenl3cEExcktWYXRFbWhfQQ?oc=5",
+   "date": "2026-12-15T11:00:30Z",
+   "who": "YouTube",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "professions"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Darnassus FIRST AID TRAINER!! Location - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4zbGpWcXhiZXJvalRuTTZIOXdua0VlbjVaT1ZJY1VHaEkxTDlPU0trUWNXZ21PRW1MM3dfMUZwd3dldw?oc=5",
+   "date": "2026-12-15T10:49:02Z",
+   "who": "YouTube",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "professions"
    ],
    "classes": []
   },
@@ -4064,6 +4147,22 @@
    "classes": []
   },
   {
+   "title": "Mage Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mOV9qTTlvdElKanp4TkNBQ0lvZVhsc2w1TG44WjN2aVQ5MUZuc2dQMEpucHFkWUc3YkJnanVncmh1cTg5ckRWRzQzandSTWh0RXF5Uk11bWRkUmYyVjRxY1J2N2wxZ05xd2NTTUdn?oc=5",
+   "date": "2026-12-13T12:25:58Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "mage"
+   ]
+  },
+  {
    "title": "Nythus the Dreambound Boss Guide - Hyjal Summit",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KSFpsSl8wQXl4eEdUUDk3cFJreGNRblNZOTZkc2pOSDZjZ1JyTlFTRmRySGlQUFZVVWUtMXJ3Vkd6bjNZbHVaZXlPa2tyRkpqSmdIQ0FLY3dVbXZTNWdzQWtrYkgtZngwODRfVDdKUm9WVDI2OXhJTHcxaGk?oc=5",
    "date": "2026-12-13T08:00:00Z",
@@ -4127,74 +4226,6 @@
     "raids"
    ],
    "classes": []
-  },
-  {
-   "title": "Sylvestris Dusksong & Stormwraith Boss Guide - Hyjal Summit",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWVAya0lNZ3RLd0Y1Y3lWZ21VdnU1QnZSeENjVlV6bkV5Rl8zdFhYcGYwY2wxYkhFVDJoWVdUb0pLTTlzNTYzNFNDUmdINF9hNFh4MktTb3I4NkYzYTJrMkI0RlFNaHRiZ2ZYQm1TYkU3enpMVGs1M0RNQmZxZzZqOTg1czZZUV9URnc?oc=5",
-   "date": "2026-12-13T08:00:00Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Tracker Stillwind Boss Guide - Hyjal Summit",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxNDVYYVhudzd3S0NNeDZOMnMxb0NUWFpsMElURmtRaW45ZVdyaV9oTC02WWk1ZTRIQkQ3SGdyTHNORFYzdk4tVk9IZjlkaTdXMEFSWU51ZWZIeXZUZnUwVGpMT3BkbXphS0lTWkhMVEUtTE53LXJF?oc=5",
-   "date": "2026-12-13T08:00:00Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Anara Chillwind Boss Guide - Hyjal Summit",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81bC13TlI3VXJtTmZlOUZ3cXNwYXdaOV9qQmFBRnJWTlVCN0JFZzdWMGxpOVZZUS00LUZ3NnJvMlNBcG9YNTdoS2VRQ3dtYVJwekx2SUFIeWlCalBoT2l0cXZZaVN1WWJvVHVPNV9aS0JuZ3pz?oc=5",
-   "date": "2026-12-13T08:00:00Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "(Retribution) Paladin Leveling Guide (Level 1-60) - Talents Rotation and Races - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1I5NmFrRkNQeFNDRUxOUmZubGJ1X19LZnNQa2VHbU1KQkxzQmx4YmNJZ2NhS1ZCX19wTzdGWnI4THF4OTNvbGtEQUhJeTlNMGJabU1EY1dkRXpDbm14dVFtOEgyVjNwNW9jYmh0ejFQQnpTMUlaeGtLbWo3VmpfdUplTE9JTnRGMFpINGJ5TF9QcE5DWDJpYS1FZV9TZw?oc=5",
-   "date": "2026-12-13T07:55:04Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes"
-   ],
-   "classes": [
-    "paladin"
-   ]
-  },
-  {
-   "title": "MrRonit's Arcane Mage Levelling Guide (1-60) - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMVlHc0QycnlaT3BzRXZ0T0ZxcS1HRTY3Zm9xSTRLc0JBTjhINjhiWElQNEhvY1BuMEZqU21BZEZDZkxUM1BEbm00NFRuRnlnZUJFX3p5SmNTLWlDNHZFb1VXVEl3d3dTMzRQMjFmWlJFTkhYd3BGazVfU0ItbmNxa1d2WWhlR1I3cVRhbw?oc=5",
-   "date": "2026-12-13T01:36:32Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "mage"
-   ]
   },
   {
    "title": "Healer Tuning & Warrior Buffs Coming to WoW Forever",
@@ -6750,18 +6781,6 @@
    "tags": [
     "realms"
    ],
-   "classes": []
-  },
-  {
-   "title": "Blackmaw Hold Farm Megathread",
-   "url": "https://www.reddit.com/r/wowforever/comments/1xydtpi/blackmaw_hold_farm_megathread/",
-   "date": "2026-11-17T07:04:34Z",
-   "summary": "Please use this Megathread to discuss the nerfed Blackmaw Hold farm, the consequences for the AH economy and anything in between. New posts will be removed unless they contain new information relevant to the news story, at which point the post will be linked…",
-   "who": "/u/BloodKnightSalandria",
-   "source": "r/wowforever",
-   "label": "community",
-   "icon": "inv_shirt_guildtabard_01",
-   "tags": [],
    "classes": []
   }
  ]

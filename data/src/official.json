@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-16",
+  "title": "Bigger health and damage cuts coming to Hyjal Summit and Barrow Deeps",
+  "summary": "Blizzard says the two raids launched too hard and cost too much in consumables, and the hotfixes so far haven't fixed that. The day after this post, most encounters in both raids get large health and damage reductions. Umbrinoth stays as he is, as an optional challenge. They are also looking at consumable and material availability, with more to come on the podcast in January.",
+  "topic": "raids",
+  "kind": "blue-post",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1",
+  "who": "Kaivax"
+ },
+ {
   "date": "2026-12-15",
   "title": "Epic PvP gear is moving up to item level 68 and 70",
   "summary": "Epic PvP armor goes to item level 68, with chests and legs at 70. Rank 14 weapons from High Warlord and Grand Marshal also go to 68 and shift their stats toward Stamina. Kaivax expects the work to wrap up in about a day, and the next hotfix notes will confirm it.",
@@ -10,6 +19,15 @@
   "also": [
    "https://eu.forums.blizzard.com/en/wow/t/pvp-gear-also-needs-to-get-buffed-accordingly/650468/66"
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Hotfixes: healer buffs go live and raid trash loses 15% health",
+  "summary": "The 15 December class tuning is in, with Holy Shock, Penance and Riptide healing doubled or close to it and Mortal Strike at 150% weapon damage. Trash in Barrow Deeps and Hyjal Summit has 15% less health, and several boss abilities hit 10 to 33% softer. The Wild King Must Die now gives a reward, and players who already finished it can collect it from Rix Xizzix in Booty Bay.",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040/26",
+  "who": "Kaivax"
  },
  {
   "date": "2026-12-14",

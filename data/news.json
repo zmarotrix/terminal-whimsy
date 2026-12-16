@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:35:44Z",
+ "updated": "2026-12-16T16:02:34Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,53 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "New Legacy Challenges Coming to WoW: Forever Hardcore",
+   "url": "https://www.mmo-champion.com/content/14792-New-Legacy-Challenges-Coming-to-WoW-Forever-Hardcore",
+   "date": "2026-12-16T14:46:00Z",
+   "label": "press",
+   "source": "MMO-Champion",
+   "summary": "New Legacy Challenges Coming to WoW: Forever Hardcore Patch 1.60.2 PTR received an update yesterday, bringing 12 new Legacy Challenges exclusive to WoW: Forever Hardcore. Originally Posted by MMO-Champion New Legacy Challenges Just a Taste - Reach level 10…",
+   "icon": "inv_misc_book_07",
+   "id": "b7538a9879",
+   "first": "2026-12-16T14:46:00Z",
+   "last": "2026-12-16T14:46:00Z",
+   "tags": [
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW: Forever Additional Raid Adjustments - December 16",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1",
+   "date": "2026-12-16T02:13:28.609000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "Greetings, As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply, the launch difficulty of the raids…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "f2719597f7",
+   "first": "2026-12-16T02:13:28.609000Z",
+   "last": "2026-12-16T12:13:09Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 2,
+   "official": true,
+   "also": [
+    {
+     "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPc29aS2l5QWVfZW1MTFFfQmN0UkgwNXN6dmFibTdXbnFvR0VnLUNJcHN5RWFfcUp0ZjNES3lCQzNLVzlUZ1ZnWllVOWFHdkY4QnlpSXJWMnFqbVg5ZHRxNmI3QUJxb0llMnQ2UTlnb3hUWWxxMFdfblhRdTl6cVFaZmZHblIzUW1qcUlmWEo2Uy1YWFRiMU53dmZ3TXhmSnNtSXZWSDJ1S0hNMXFhWUJpaHRFWFhFcFUyRXpkdjJ3NFpHVElDa2J2ZTA5US1rcE9tUUJjSFYzRVlnWk04TWNBWTBJOTRsSWNyS0xsUW5PRk1oc2lBMmhIUEc3NWhlYVNMV18xZHhUR2Flc3oyN2llOS0wLUpJQQ?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-16T12:13:09Z"
+    }
+   ]
+  },
   {
    "title": "Final Boss Nerfed - Barrow Deeps and Hyjal Summit Raid Nerfs in WoW: Forever",
    "url": "https://www.wowhead.com/news=384243/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever",
@@ -59,26 +106,6 @@
    "classes": [],
    "n": 1,
    "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW: Forever Additional Raid Adjustments - December 16",
-   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1",
-   "date": "2026-12-16T02:13:28.609000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "Greetings, As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply, the launch difficulty of the raids…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "f2719597f7",
-   "first": "2026-12-16T02:13:28.609000Z",
-   "last": "2026-12-16T02:13:28.609000Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": true,
    "also": []
   },
   {
@@ -341,6 +368,25 @@
    "also": []
   },
   {
+   "title": "Best raid consumables in WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2ZEdTNtWnY0RUh2bWoyZ3B6cHdSTGw1NnJPSjl2cVZUUHgyYzc3VlZ5RFNCNGItbmtRQ3hmTWNWY2E1Z2xvNEFDLW5YS3FXdGhVWDlOX1UxZUd4X0NIdlEzU1QwamFVdG9RZTZsTDdUU3ZGbHFMb3o0aHdkRTJQZ2Z1N1lsZTAxOG9vdVA4bmY?oc=5",
+   "date": "2026-12-15T20:02:07Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Yahoo Tech",
+   "icon": "inv_misc_spyglass_03",
+   "id": "f279892523",
+   "first": "2026-12-15T20:02:07Z",
+   "last": "2026-12-15T20:02:07Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "World of Warcraft: Forever Review: Incredibly Enjoyable and Quite Frustrating",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fbmJIbU5URWlDWUI0MkljSWtRSDVBalJtbXFGTDM2YWpWay1hN2MtcDlkS2FLT1NiUHh5S2kyS2Z4U1VfOXRsYmMxUWlvR3p1UWdVdTlYXy1VWTlpXzBSWGY3OGZ3TEdHa1BqZm1WZw?oc=5",
    "date": "2026-12-15T20:01:13Z",
@@ -527,8 +573,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -588,8 +634,8 @@
    "last": "2026-12-15T13:42:15Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -770,8 +816,8 @@
    "first": "2026-12-15T00:11:03Z",
    "last": "2026-12-15T00:11:03Z",
    "tags": [
-    "business",
-    "raids"
+    "raids",
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -902,44 +948,6 @@
    "also": []
   },
   {
-   "title": "World of Warcraft: Forever Has Launched Its First Raids",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFabkpVMXNoRmJBQzMweGl6MFNXUU1nTEp5RVhnYjJkLXhhdzNxdmpndXBKNlJOZkhOdVRWWWlKYW1La1N1ZXRUMFdiT1NpR2ZscFJ1QkY1MEhSaFFWSzJsQWoxYWJUeUNpQWc2MnNiRmpxaWl5SXYySWh1Um84YWZCRFIwV1JvNjdpOFVYbw?oc=5",
-   "date": "2026-12-14T04:43:10Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Bleeding Cool News",
-   "icon": "inv_misc_spyglass_03",
-   "id": "04883c964b",
-   "first": "2026-12-14T04:43:10Z",
-   "last": "2026-12-14T04:43:10Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "All Barrow Deeps entrances in WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWHJfVlhJMWg1bVd3WGxTeDNQWkF3d0pyaWd5M1FjWkFySnVzVzk1U2NmbVh1REpERDl4Z2s3V3gzaHZyTmsxQ19IUkh2c0NYUm15dmlzbWJlQnpIU0tBVUhMdlc2VzBFMm1Yc1JLdzF2UDlRRGM3bzZaVmw0LTFHU1NoNmN2VWJ4RzlvM3dhY1ZlQQ?oc=5",
-   "date": "2026-12-13T19:23:25Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Yahoo Tech",
-   "icon": "inv_misc_spyglass_03",
-   "id": "5f31a677ca",
-   "first": "2026-12-13T19:23:25Z",
-   "last": "2026-12-13T19:23:25Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Healer Tuning & Warrior Buffs Coming to WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/healer-tuning-warrior-buffs-coming-to-wow-forever/",
    "date": "2026-12-12T15:35:59Z",
@@ -980,8 +988,8 @@
    ],
    "classes": [
     "paladin",
-    "warrior",
-    "shaman"
+    "shaman",
+    "warrior"
    ],
    "n": 3,
    "official": true,
@@ -1145,8 +1153,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1167,9 +1175,9 @@
    "last": "2026-12-11T21:16:30Z",
    "tags": [
     "hotfix",
-    "professions",
     "items",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1489,8 +1497,8 @@
     "raids"
    ],
    "classes": [
-    "paladin",
-    "shaman"
+    "shaman",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -1612,8 +1620,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "pvp",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 2,
@@ -1999,8 +2007,8 @@
     "raids"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 2,
    "official": false,
@@ -2065,8 +2073,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2105,8 +2113,8 @@
    "last": "2026-12-08T16:00:00Z",
    "tags": [
     "items",
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2168,8 +2176,8 @@
    "last": "2026-12-07T22:52:53Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "professions"
+    "professions",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2287,8 +2295,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -2528,8 +2536,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2589,8 +2597,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2745,9 +2753,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
-    "professions",
+    "classes",
     "items",
-    "classes"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3076,8 +3084,8 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "business"
    ],
    "classes": [],
@@ -3312,8 +3320,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "professions",
-    "story"
+    "story",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3332,8 +3340,8 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "professions"
    ],
    "classes": [],
@@ -3355,8 +3363,8 @@
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "hotfix",
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3376,8 +3384,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "professions",
-    "classes"
+    "classes",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3398,8 +3406,8 @@
    "last": "2026-11-23T18:56:23Z",
    "tags": [],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": true,
@@ -3523,9 +3531,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "items",
     "story",
-    "classes"
+    "classes",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3545,8 +3553,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T16:21:03Z",
    "tags": [
-    "ui",
-    "realms"
+    "realms",
+    "ui"
    ],
    "classes": [],
    "n": 1,
@@ -3607,8 +3615,8 @@
    "first": "2026-11-19T18:58:48Z",
    "last": "2026-11-19T18:58:48Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "raids"
    ],
    "classes": [],
@@ -3629,8 +3637,8 @@
    "first": "2026-11-19T18:37:59Z",
    "last": "2026-11-19T18:37:59Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3670,8 +3678,8 @@
    "first": "2026-11-19T17:53:00Z",
    "last": "2026-11-19T17:53:00Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "leveling"
    ],
    "classes": [],
@@ -3740,31 +3748,35 @@
      "date": "2026-11-18T23:47:07Z"
     }
    ]
-  },
-  {
-   "title": "WoW Forever Lone Wolf Hunter Bug",
-   "url": "https://www.warcrafttavern.com/forever/news/wow-forever-lone-wolf-hunter-bug/",
-   "date": "2026-11-18T17:34:28Z",
-   "label": "press",
-   "source": "Warcraft Tavern",
-   "summary": "If you ever thought Hunter was a strong class in WoW Forever, the latest bug makes them even more overpowered! In the latest patch, Hunter’s Lone Wolf talent works incorrectly, applying to pets when it’s supposed to grant Hunters a 20% damage increase when…",
-   "who": "Nevermore",
-   "icon": "inv_misc_food_15",
-   "id": "ca8e5b518c",
-   "first": "2026-11-18T17:34:28Z",
-   "last": "2026-11-18T17:34:28Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "hunter"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
   }
  ],
  "items": [
+  {
+   "title": "New Legacy Challenges Coming to WoW: Forever Hardcore",
+   "url": "https://www.mmo-champion.com/content/14792-New-Legacy-Challenges-Coming-to-WoW-Forever-Hardcore",
+   "date": "2026-12-16T14:46:00Z",
+   "summary": "New Legacy Challenges Coming to WoW: Forever Hardcore Patch 1.60.2 PTR received an update yesterday, bringing 12 new Legacy Challenges exclusive to WoW: Forever Hardcore. Originally Posted by MMO-Champion New Legacy Challenges Just a Taste - Reach level 10…",
+   "source": "MMO-Champion",
+   "label": "press",
+   "icon": "inv_misc_book_07",
+   "tags": [
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPc29aS2l5QWVfZW1MTFFfQmN0UkgwNXN6dmFibTdXbnFvR0VnLUNJcHN5RWFfcUp0ZjNES3lCQzNLVzlUZ1ZnWllVOWFHdkY4QnlpSXJWMnFqbVg5ZHRxNmI3QUJxb0llMnQ2UTlnb3hUWWxxMFdfblhRdTl6cVFaZmZHblIzUW1qcUlmWEo2Uy1YWFRiMU53dmZ3TXhmSnNtSXZWSDJ1S0hNMXFhWUJpaHRFWFhFcFUyRXpkdjJ3NFpHVElDa2J2ZTA5US1rcE9tUUJjSFYzRVlnWk04TWNBWTBJOTRsSWNyS0xsUW5PRk1oc2lBMmhIUEc3NWhlYVNMV18xZHhUR2Flc3oyN2llOS0wLUpJQQ?oc=5",
+   "date": "2026-12-16T12:13:09Z",
+   "who": "PC Gamer",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
   {
    "title": "Even More Raid Nerfs Are Coming to WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/even-more-raid-nerfs-are-coming-to-wow-forever/",
@@ -3975,6 +3987,19 @@
    "source": "Wowhead",
    "label": "press",
    "icon": "inv_misc_book_09",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Best raid consumables in WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2ZEdTNtWnY0RUh2bWoyZ3B6cHdSTGw1NnJPSjl2cVZUUHgyYzc3VlZ5RFNCNGItbmtRQ3hmTWNWY2E1Z2xvNEFDLW5YS3FXdGhVWDlOX1UxZUd4X0NIdlEzU1QwamFVdG9RZTZsTDdUU3ZGbHFMb3o0aHdkRTJQZ2Z1N1lsZTAxOG9vdVA4bmY?oc=5",
+   "date": "2026-12-15T20:02:07Z",
+   "who": "Yahoo Tech",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
    "tags": [
     "raids"
    ],
@@ -4467,32 +4492,6 @@
    "label": "press",
    "icon": "inv_misc_spyglass_03",
    "tags": [],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Has Launched Its First Raids",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFabkpVMXNoRmJBQzMweGl6MFNXUU1nTEp5RVhnYjJkLXhhdzNxdmpndXBKNlJOZkhOdVRWWWlKYW1La1N1ZXRUMFdiT1NpR2ZscFJ1QkY1MEhSaFFWSzJsQWoxYWJUeUNpQWc2MnNiRmpxaWl5SXYySWh1Um84YWZCRFIwV1JvNjdpOFVYbw?oc=5",
-   "date": "2026-12-14T04:43:10Z",
-   "who": "Bleeding Cool News",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "All Barrow Deeps entrances in WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWHJfVlhJMWg1bVd3WGxTeDNQWkF3d0pyaWd5M1FjWkFySnVzVzk1U2NmbVh1REpERDl4Z2s3V3gzaHZyTmsxQ19IUkh2c0NYUm15dmlzbWJlQnpIU0tBVUhMdlc2VzBFMm1Yc1JLdzF2UDlRRGM3bzZaVmw0LTFHU1NoNmN2VWJ4RzlvM3dhY1ZlQQ?oc=5",
-   "date": "2026-12-13T19:23:25Z",
-   "who": "Yahoo Tech",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
    "classes": []
   },
   {
@@ -6781,22 +6780,6 @@
     "pvp"
    ],
    "classes": []
-  },
-  {
-   "title": "WoW Forever Lone Wolf Hunter Bug",
-   "url": "https://www.warcrafttavern.com/forever/news/wow-forever-lone-wolf-hunter-bug/",
-   "date": "2026-11-18T17:34:28Z",
-   "summary": "If you ever thought Hunter was a strong class in WoW Forever, the latest bug makes them even more overpowered! In the latest patch, Hunter’s Lone Wolf talent works incorrectly, applying to pets when it’s supposed to grant Hunters a 20% damage increase when…",
-   "who": "Nevermore",
-   "source": "Warcraft Tavern",
-   "label": "press",
-   "icon": "inv_misc_food_15",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "hunter"
-   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:02:37Z",
+ "updated": "2026-12-17T05:04:42Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -130,8 +130,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "ui",
     "raids",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -293,8 +293,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -570,6 +570,25 @@
    "also": []
   },
   {
+   "title": "Complete Subtlety Rogue - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xMU9EMkVSeGg0U3VLWE1NTXFpNzZRMGVBcGdjNk9OenF1a1ZMSXk2VWU0N2pKS2VacmNHaDhSQ1dTWFdlQVIyVVhjZHRKdWY0QXluZ09NWXlmOW5sRTNOYTNTWks5ZDlYUkdROUR2UWgyS0ViZzNxY3FzOA?oc=5",
+   "date": "2026-12-16T15:45:02Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "07ae451ad7",
+   "first": "2026-12-16T15:45:02Z",
+   "last": "2026-12-16T15:45:02Z",
+   "tags": [],
+   "classes": [
+    "rogue"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "WoW: Forever Additional Raid Adjustments - December 16",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1",
    "date": "2026-12-16T02:13:28.609000Z",
@@ -829,8 +848,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-15T21:59:02Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -918,34 +937,6 @@
    "also": []
   },
   {
-   "title": "The Feast of Winter Veil Holiday Event Has Begun in WoW Forever",
-   "url": "https://www.warcrafttavern.com/forever/news/the-feast-of-winter-veil-holiday-event-has-begun-in-wow-forever/",
-   "date": "2026-12-15T13:52:39Z",
-   "label": "press",
-   "source": "Warcraft Tavern",
-   "summary": "The first holiday event of WoW Forever is here, bringing joy and cheer to all corners of Azeroth for the winter season. The Feast of Winter Veil lasts from December 15th through January 2nd and offers some unique quests, fun cosmetic items, and even a few…",
-   "who": "Luxrah",
-   "icon": "inv_misc_food_15",
-   "id": "50fafaef10",
-   "first": "2026-12-15T13:52:39Z",
-   "last": "2026-12-15T19:50:33Z",
-   "tags": [
-    "items"
-   ],
-   "classes": [],
-   "n": 2,
-   "official": false,
-   "also": [
-    {
-     "title": "World of Warcraft: Forever – All Winter Veil Quests and Rewards",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUlkLVJ2ZVRmalVLXzRfZmFubTBjdV9yS0Z2bXZ6SWFJWmtadnREeUVfVndQNEQya1lLM0tqX3pUcDVmSmR1V0x0ME5OOUtRMXhpZEk1akVHZkNuV1oxa0l0Z0Niamh3cVpFakNxOGZqcndDclM1X0xnXzFkUG94elA5OVRyY0dXcXRKSzNSeWU2SkExanp2SQ?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-15T19:50:33Z"
-    }
-   ]
-  },
-  {
    "title": "[#Overwatch #WoWForever] We are currently experiencing a DDoS attack, which may result in high latency and disconnections for some…",
    "url": "https://bsky.app/profile/support.blizzard.com/post/3n4q5q666m42t",
    "date": "2026-12-15T19:11:17.626000Z",
@@ -994,8 +985,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1014,8 +1005,28 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "The Feast of Winter Veil Holiday Event Has Begun in WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/the-feast-of-winter-veil-holiday-event-has-begun-in-wow-forever/",
+   "date": "2026-12-15T13:52:39Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "The first holiday event of WoW Forever is here, bringing joy and cheer to all corners of Azeroth for the winter season. The Feast of Winter Veil lasts from December 15th through January 2nd and offers some unique quests, fun cosmetic items, and even a few…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "50fafaef10",
+   "first": "2026-12-15T13:52:39Z",
+   "last": "2026-12-15T13:52:39Z",
+   "tags": [
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1100,8 +1111,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [
     "warrior"
@@ -1128,8 +1139,8 @@
    ],
    "classes": [
     "paladin",
-    "shaman",
-    "warrior"
+    "warrior",
+    "shaman"
    ],
    "n": 3,
    "official": true,
@@ -1183,8 +1194,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1203,8 +1214,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1224,8 +1235,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1293,8 +1304,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1315,8 +1326,8 @@
    "last": "2026-12-11T21:16:30Z",
    "tags": [
     "raids",
-    "items",
     "professions",
+    "items",
     "hotfix"
    ],
    "classes": [],
@@ -1353,8 +1364,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1544,8 +1555,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1633,8 +1644,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "paladin",
@@ -1760,8 +1771,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "pvp",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 2,
@@ -1845,8 +1856,8 @@
    "first": "2026-12-10T00:04:00Z",
    "last": "2026-12-10T00:04:00Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2143,8 +2154,8 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "warlock",
@@ -2193,8 +2204,8 @@
    "first": "2026-12-08T19:34:26Z",
    "last": "2026-12-08T19:34:26Z",
    "tags": [
-    "leveling",
-    "items"
+    "items",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2213,8 +2224,8 @@
    "first": "2026-12-08T16:45:01Z",
    "last": "2026-12-08T16:45:01Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2252,9 +2263,9 @@
    "first": "2026-12-08T16:00:00Z",
    "last": "2026-12-08T16:00:00Z",
    "tags": [
-    "leveling",
+    "raids",
     "items",
-    "raids"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2274,8 +2285,8 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "raids",
     "classes",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -2315,8 +2326,8 @@
    "first": "2026-12-07T22:52:53Z",
    "last": "2026-12-07T22:52:53Z",
    "tags": [
-    "leveling",
     "professions",
+    "leveling",
     "hotfix"
    ],
    "classes": [],
@@ -2378,8 +2389,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -2478,14 +2489,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "raids",
     "classes",
+    "raids",
     "hotfix"
    ],
    "classes": [
     "rogue",
-    "druid",
-    "hunter"
+    "hunter",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -2549,8 +2560,8 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "leveling",
     "classes",
+    "leveling",
     "hotfix"
    ],
    "classes": [],
@@ -2571,8 +2582,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2611,8 +2622,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2652,9 +2663,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
     "classes",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2674,8 +2685,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "rogue",
@@ -2753,9 +2764,9 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "items",
-    "professions",
     "classes",
+    "professions",
+    "items",
     "hotfix"
    ],
    "classes": [],
@@ -2815,8 +2826,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2873,8 +2884,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2991,8 +3002,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "pvp",
-    "hotfix"
+    "hotfix",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -3085,9 +3096,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "story",
+    "business",
     "items",
-    "business"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3321,8 +3332,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "story",
-    "professions"
+    "professions",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3341,9 +3352,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "story",
+    "professions",
     "items",
-    "professions"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3385,8 +3396,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "professions",
-    "classes"
+    "classes",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3407,8 +3418,8 @@
    "last": "2026-11-23T18:56:23Z",
    "tags": [],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": true,
@@ -3532,9 +3543,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "story",
+    "classes",
     "items",
-    "classes"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3554,8 +3565,8 @@
    "first": "2026-11-20T16:21:03Z",
    "last": "2026-11-20T16:21:03Z",
    "tags": [
-    "ui",
-    "realms"
+    "realms",
+    "ui"
    ],
    "classes": [],
    "n": 1,
@@ -4023,6 +4034,19 @@
    "classes": []
   },
   {
+   "title": "Complete Subtlety Rogue - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xMU9EMkVSeGg0U3VLWE1NTXFpNzZRMGVBcGdjNk9OenF1a1ZMSXk2VWU0N2pKS2VacmNHaDhSQ1dTWFdlQVIyVVhjZHRKdWY0QXluZ09NWXlmOW5sRTNOYTNTWks5ZDlYUkdROUR2UWgyS0ViZzNxY3FzOA?oc=5",
+   "date": "2026-12-16T15:45:02Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "rogue"
+   ]
+  },
+  {
    "title": "New Legacy Challenges Coming to WoW: Forever Hardcore",
    "url": "https://www.mmo-champion.com/content/14792-New-Legacy-Challenges-Coming-to-WoW-Forever-Hardcore",
    "date": "2026-12-16T14:46:00Z",
@@ -4303,17 +4327,6 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fbmJIbU5URWlDWUI0MkljSWtRSDVBalJtbXFGTDM2YWpWay1hN2MtcDlkS2FLT1NiUHh5S2kyS2Z4U1VfOXRsYmMxUWlvR3p1UWdVdTlYXy1VWTlpXzBSWGY3OGZ3TEdHa1BqZm1WZw?oc=5",
    "date": "2026-12-15T20:01:13Z",
    "who": "DualShockers",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever – All Winter Veil Quests and Rewards",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUlkLVJ2ZVRmalVLXzRfZmFubTBjdV9yS0Z2bXZ6SWFJWmtadnREeUVfVndQNEQya1lLM0tqX3pUcDVmSmR1V0x0ME5OOUtRMXhpZEk1akVHZkNuV1oxa0l0Z0Niamh3cVpFakNxOGZqcndDclM1X0xnXzFkUG94elA5OVRyY0dXcXRKSzNSeWU2SkExanp2SQ?oc=5",
-   "date": "2026-12-15T19:50:33Z",
-   "who": "VICE",
    "source": "Google News",
    "label": "press",
    "icon": "inv_misc_spyglass_03",

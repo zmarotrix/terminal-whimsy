@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:28:30Z",
+ "updated": "2026-12-17T22:50:12Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,65 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Should WoW: Forever Introduce Raid Consumable Vendors?",
+   "url": "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors",
+   "date": "2026-12-17T21:18:10Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Raids are finally here in WoW: Forever, and there's been lots of community discussion about difficulty, consumables, and what a raid should actually be. Should consumables be added to vendors to reduce the cost? Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "a612de0ae3",
+   "first": "2026-12-17T21:18:10Z",
+   "last": "2026-12-17T21:18:10Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "'This is going to be a bloodbath': WoW: Forever's permadeath mode has players worried it isn't ready",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYkpwTlVtTXBjLUl5eUNMRzZKYUZaVTdHakhKb0Y4UTZIeDBkdk9ZbzdweHRXVmg3SUxuZEtlaXZlcnFDNEJOMTlEQUxhTkZXM0NXdUVzdXRNUTM5RlZKZE1JbHdvdTJOazZZQy1aMUlTSFJMbUxCZDE0SExKT0hRRlJWY3VZQ2prMGtIMXl4UmhERVpMV0pKeS01X3EtU0VHZnlNdjVtVGQwN2NNQkdaekJ5M3ZGV3ltWjF0REVmb1RLQWg0YVhHYmxqWTNmVUxtUmk4czNjWFFqb1hhWnNnN3YwWXBPN0dLTk56NUo5Z2VkbjEzdkdlMFNramRXeVp6SkE?oc=5",
+   "date": "2026-12-17T21:02:52Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "PC Gamer",
+   "icon": "inv_misc_spyglass_03",
+   "id": "2494749c1d",
+   "first": "2026-12-17T21:02:52Z",
+   "last": "2026-12-17T21:02:52Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Warrior PvP Gear: Items, Costs and Upgrades - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2SEZ5d3BzbEN0QlgxQVY2SnFoUjAxQzU5cHh1RUtrTi1saVh3aC13UDZQSG14UUE4NXplZC1UWXdHaFlPNmQ1T1dpOXpEUDJuUmI0bHZpcDJRRVlZa2VfdklDcmRJWHhQRkE?oc=5",
+   "date": "2026-12-17T18:37:13Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "5c11259145",
+   "first": "2026-12-17T18:37:13Z",
+   "last": "2026-12-17T18:37:13Z",
+   "tags": [
+    "pvp",
+    "business",
+    "items"
+   ],
+   "classes": [
+    "warrior"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Blizzard Releases New Video Highlighting Professions and Campfire Features in WoW: Forever",
    "url": "https://www.wowhead.com/news=384281/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in",
@@ -62,8 +121,8 @@
    "first": "2026-12-17T17:35:05Z",
    "last": "2026-12-17T17:35:05Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [
     "paladin"
@@ -124,8 +183,8 @@
    "tags": [
     "pvp",
     "items",
-    "raids",
-    "hotfix"
+    "hotfix",
+    "business"
    ],
    "classes": [
     "rogue"
@@ -156,8 +215,8 @@
    "tags": [
     "pvp",
     "items",
-    "raids",
-    "hotfix"
+    "hotfix",
+    "business"
    ],
    "classes": [
     "shaman"
@@ -307,11 +366,28 @@
    "first": "2026-12-17T13:43:52Z",
    "last": "2026-12-17T13:43:52Z",
    "tags": [
-    "raids",
-    "hotfix",
+    "classes",
     "leveling",
-    "classes"
+    "raids",
+    "hotfix"
    ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Dreadsteed of Xoroth Quest Guide - WoW FOREVER",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqMFVFS0xCVWo2eFA5UmFBOXdfR0NrVHFkNU9Kb2xpU3pnZjFiY1JmQ1d1dTkwVG1fbFQ3OU5nRTNlTldUellYMmY5bjhxWnQ1ZWFYZ2NFaGtFYW16?oc=5",
+   "date": "2026-12-17T12:42:12Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "YouTube",
+   "icon": "inv_misc_spyglass_03",
+   "id": "c0c478819d",
+   "first": "2026-12-17T12:42:12Z",
+   "last": "2026-12-17T12:42:12Z",
+   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -348,8 +424,8 @@
    "first": "2026-12-17T12:06:29Z",
    "last": "2026-12-17T12:06:29Z",
    "tags": [
-    "pvp",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -450,9 +526,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "raids",
     "realms",
-    "pvp"
+    "pvp",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -491,8 +567,8 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "raids",
     "realms",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -515,8 +591,8 @@
     "leveling"
    ],
    "classes": [
-    "rogue",
-    "hunter"
+    "hunter",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -658,25 +734,6 @@
    ]
   },
   {
-   "title": "World of Warcraft: Forever Hardcore Rule Arrives February 5, 2027",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObVNUUEtTLWVvYUVDSHBoc1N5c09YMGRZeWkwM3hIQ0o5MGM4Uk9iMXJkd1hUVlhWOWRWNnBIR0pyZHJqa2pyOWJveUloeUgyR21TVTdVRDY3Vk1lZkFSQmRHRVI4UVRmNmJJUG1odGJaRHhfXzhDODVvRW9hR1lHYUMyb21DSFA1b3Rrd0RycGtDbGNZ?oc=5",
-   "date": "2026-12-17T00:00:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "PAP Magazine",
-   "icon": "inv_misc_spyglass_03",
-   "id": "95b0fc539e",
-   "first": "2026-12-17T00:00:00Z",
-   "last": "2026-12-17T00:00:00Z",
-   "tags": [
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Raid lockouts didnt reset after last maintenance",
    "url": "https://www.wowhead.com/forever/blue-tracker/topic/eu/651739",
    "date": "2026-12-16T23:50:56Z",
@@ -688,60 +745,14 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
+    "ui",
     "raids",
-    "hotfix",
-    "ui"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
    "official": true,
    "also": []
-  },
-  {
-   "title": "WoW Forever News: Blizzard Admits Raid Difficulty Missed the Mark as Major Nerfs Arrive",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWV9BV3R5SDBSaHF1ckE0eTV6SlRJczRsQkE3RzBUbjRHTmI0ZXZQX3dwc0dVa2U4Q0daLW1Jd1VMSkNrZG5sVnhsZXZIdzk4dGJZejJXbUtHTVdhc1kteTVSdTVMU1NRSFFBRnlUeXpWdnc2c1pPRXphTFNTNFB3R04tRTNYVndHSjRudktjcllxNHIyTHlqSmh4VFhiRDNFYVM5SnF0dnhZYTBqd1lKQl9TVGtyN01LZTl1Q3BSQ1FLWTRJTFotOHl1WHFvZ1NYNHBSOVkwanpJT3g1Wkl5Y2ExYnZ3UQ?oc=5",
-   "date": "2026-12-16T23:49:04Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "c36bdb2191",
-   "first": "2026-12-16T23:49:04Z",
-   "last": "2026-12-16T23:49:04Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Blizzard Acknowledges Consumble Issue with WoW: Forever Raids - Almost Every Encounter Will Be Nerfed Soon",
-   "url": "https://www.wowhead.com/news=384256/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every",
-   "date": "2026-12-16T02:14:42Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Blizzard has acknowledged the consumable issue with the WoW: Forever raids and almost every encounter will have \"impactful reductions\" the health and damage. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "81dc4ed6e4",
-   "first": "2026-12-16T02:14:42Z",
-   "last": "2026-12-16T23:33:38Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 2,
-   "official": false,
-   "also": [
-    {
-     "title": "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZlNGa3VRT3JtVzBsUW4wSXRFc2pqU3NuenRJU0tYSEUwWG5EWjVGMmlGWXVDSTRkcG9mRkFtMHNGcVhKek1fbVl6TDJIY0l6a1VvZDB4SFpDelB3QUdSbDVuQ2szSFBzVXNVbXBNVUdpd2FNeDNCQUhBdGx2MjVTeU8yNjRwUjZXcnZZc19ub2ZEVnFoMjcxWkJRUG1MU0p2YS1pMEtLUzRLMWVYOGtueXdOMml4ckRLZ1RQMmtzbUF6RTdKOGo4eXRPNkl2QTIw?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-16T23:33:38Z"
-    }
-   ]
   },
   {
    "title": "All New Items Discovered in WoW: Forever Yesterday - Barrow Deeps Final Bosses",
@@ -886,6 +897,25 @@
      "date": "2026-12-16T04:43:52Z"
     }
    ]
+  },
+  {
+   "title": "Blizzard Acknowledges Consumble Issue with WoW: Forever Raids - Almost Every Encounter Will Be Nerfed Soon",
+   "url": "https://www.wowhead.com/news=384256/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every",
+   "date": "2026-12-16T02:14:42Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Blizzard has acknowledged the consumable issue with the WoW: Forever raids and almost every encounter will have \"impactful reductions\" the health and damage. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "81dc4ed6e4",
+   "first": "2026-12-16T02:14:42Z",
+   "last": "2026-12-16T02:14:42Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
   },
   {
    "title": "New Streamer Mode Options Available on the WoW Forever PTR",
@@ -1184,9 +1214,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
+    "items",
     "raids",
-    "hotfix",
-    "items"
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1415,8 +1445,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1463,8 +1493,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1484,10 +1514,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "raids",
+    "items",
     "professions",
-    "hotfix",
-    "items"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1523,8 +1553,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1605,8 +1635,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1686,8 +1716,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -1803,8 +1833,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "paladin",
@@ -2292,8 +2322,8 @@
    "first": "2026-12-09T02:53:23Z",
    "last": "2026-12-09T02:53:23Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2313,8 +2343,8 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "hunter",
@@ -2411,27 +2441,6 @@
    "also": []
   },
   {
-   "title": "How to Earn Tier 0.5 Gear in WoW: Forever - Gear Up for Raid",
-   "url": "https://www.wowhead.com/news=383962/how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid",
-   "date": "2026-12-08T16:00:00Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "As players get ready for raiding tomorrow, many are gearing and chasing Tier 0.5 (also known as Dungeon Set 2). This is a long, expensive, and often difficult quest chain with some changes for Forever - take a look at what to do and how to get ready to raid.…",
-   "icon": "inv_misc_book_09",
-   "id": "43b09eb4fe",
-   "first": "2026-12-08T16:00:00Z",
-   "last": "2026-12-08T16:00:00Z",
-   "tags": [
-    "items",
-    "raids",
-    "leveling"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "DM Tribute Chest Can’t Be Sold: WoW Forever Hotfixes for December 7",
    "url": "https://www.warcrafttavern.com/forever/news/dm-tribute-chest-cant-be-sold-wow-forever-hotfixes-for-december-7/",
    "date": "2026-12-08T02:29:22Z",
@@ -2444,9 +2453,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
+    "classes",
     "raids",
-    "hotfix",
-    "classes"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2507,8 +2516,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -2607,14 +2616,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
+    "classes",
     "raids",
-    "hotfix",
-    "classes"
+    "hotfix"
    ],
    "classes": [
-    "rogue",
     "hunter",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -2678,9 +2687,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "hotfix",
+    "classes",
     "leveling",
-    "classes"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2700,8 +2709,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2781,9 +2790,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
+    "classes",
     "raids",
-    "classes"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2803,8 +2812,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "rogue",
@@ -2826,11 +2835,10 @@
    "first": "2026-12-03T17:23:00Z",
    "last": "2026-12-03T18:02:05.737000Z",
    "tags": [
-    "story",
-    "raids"
+    "story"
    ],
    "classes": [],
-   "n": 3,
+   "n": 2,
    "official": true,
    "also": [
     {
@@ -2839,15 +2847,29 @@
      "source": "Blizzard forums (US)",
      "label": "official",
      "date": "2026-12-03T18:02:05.737000Z"
-    },
-    {
-     "title": "Episode 9 of the WoW Forever Podcast Covers Raids",
-     "url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-03T17:38:04Z"
     }
    ]
+  },
+  {
+   "title": "Episode 9 of the WoW Forever Podcast Covers Raids",
+   "url": "https://www.warcrafttavern.com/forever/news/episode-9-of-the-wow-forever-podcast-covers-raids/",
+   "date": "2026-12-03T17:38:04Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "The official WoW Forever Podcast has returned after its holiday hiatus with Episode 9, diving into the game’s first raids which will be opening next week on December 9th. Host CountdowntoClassic is joined this week by Senior Game Designers Jay Hartman and…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "71445aeb84",
+   "first": "2026-12-03T17:38:04Z",
+   "last": "2026-12-03T17:38:04Z",
+   "tags": [
+    "raids",
+    "story"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
   },
   {
    "title": "If the rulesets are greyed out, or you're receiving a \"No Server Available\" error when trying to log into #WoWForever, you may need to…",
@@ -2882,10 +2904,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "professions",
-    "hotfix",
+    "classes",
     "items",
-    "classes"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3097,8 +3119,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -3450,8 +3472,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "story",
-    "professions"
+    "professions",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3492,9 +3514,9 @@
    "first": "2026-11-24T02:30:39Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
+    "items",
     "economy",
-    "hotfix",
-    "items"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3514,8 +3536,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "professions",
-    "classes"
+    "classes",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3618,8 +3640,8 @@
    "first": "2026-11-22T21:38:00Z",
    "last": "2026-11-22T21:38:00Z",
    "tags": [
-    "hotfix",
-    "items"
+    "items",
+    "hotfix"
    ],
    "classes": [
     "rogue"
@@ -3661,9 +3683,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
+    "classes",
     "story",
-    "items",
-    "classes"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3693,6 +3715,47 @@
   }
  ],
  "items": [
+  {
+   "title": "Should WoW: Forever Introduce Raid Consumable Vendors?",
+   "url": "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors",
+   "date": "2026-12-17T21:18:10Z",
+   "summary": "Raids are finally here in WoW: Forever, and there's been lots of community discussion about difficulty, consumables, and what a raid should actually be. Should consumables be added to vendors to reduce the cost? Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "'This is going to be a bloodbath': WoW: Forever's permadeath mode has players worried it isn't ready",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYkpwTlVtTXBjLUl5eUNMRzZKYUZaVTdHakhKb0Y4UTZIeDBkdk9ZbzdweHRXVmg3SUxuZEtlaXZlcnFDNEJOMTlEQUxhTkZXM0NXdUVzdXRNUTM5RlZKZE1JbHdvdTJOazZZQy1aMUlTSFJMbUxCZDE0SExKT0hRRlJWY3VZQ2prMGtIMXl4UmhERVpMV0pKeS01X3EtU0VHZnlNdjVtVGQwN2NNQkdaekJ5M3ZGV3ltWjF0REVmb1RLQWg0YVhHYmxqWTNmVUxtUmk4czNjWFFqb1hhWnNnN3YwWXBPN0dLTk56NUo5Z2VkbjEzdkdlMFNramRXeVp6SkE?oc=5",
+   "date": "2026-12-17T21:02:52Z",
+   "who": "PC Gamer",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Warrior PvP Gear: Items, Costs and Upgrades - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2SEZ5d3BzbEN0QlgxQVY2SnFoUjAxQzU5cHh1RUtrTi1saVh3aC13UDZQSG14UUE4NXplZC1UWXdHaFlPNmQ1T1dpOXpEUDJuUmI0bHZpcDJRRVlZa2VfdklDcmRJWHhQRkE?oc=5",
+   "date": "2026-12-17T18:37:13Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items",
+    "pvp",
+    "business"
+   ],
+   "classes": [
+    "warrior"
+   ]
+  },
   {
    "title": "Blizzard Releases New Video Highlighting Professions and Campfire Features in WoW: Forever",
    "url": "https://www.wowhead.com/news=384281/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in",
@@ -3875,6 +3938,17 @@
     "leveling",
     "classes"
    ],
+   "classes": []
+  },
+  {
+   "title": "Dreadsteed of Xoroth Quest Guide - WoW FOREVER",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqMFVFS0xCVWo2eFA5UmFBOXdfR0NrVHFkNU9Kb2xpU3pnZjFiY1JmQ1d1dTkwVG1fbFQ3OU5nRTNlTldUellYMmY5bjhxWnQ1ZWFYZ2NFaGtFYW16?oc=5",
+   "date": "2026-12-17T12:42:12Z",
+   "who": "YouTube",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
    "classes": []
   },
   {
@@ -4080,19 +4154,6 @@
    "classes": []
   },
   {
-   "title": "World of Warcraft: Forever Hardcore Rule Arrives February 5, 2027",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObVNUUEtTLWVvYUVDSHBoc1N5c09YMGRZeWkwM3hIQ0o5MGM4Uk9iMXJkd1hUVlhWOWRWNnBIR0pyZHJqa2pyOWJveUloeUgyR21TVTdVRDY3Vk1lZkFSQmRHRVI4UVRmNmJJUG1odGJaRHhfXzhDODVvRW9hR1lHYUMyb21DSFA1b3Rrd0RycGtDbGNZ?oc=5",
-   "date": "2026-12-17T00:00:00Z",
-   "who": "PAP Magazine",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "realms"
-   ],
-   "classes": []
-  },
-  {
    "title": "Raid lockouts didnt reset after last maintenance",
    "url": "https://www.wowhead.com/forever/blue-tracker/topic/eu/651739",
    "date": "2026-12-16T23:50:56Z",
@@ -4149,32 +4210,6 @@
    "tags": [
     "raids",
     "ui"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW Forever News: Blizzard Admits Raid Difficulty Missed the Mark as Major Nerfs Arrive",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWV9BV3R5SDBSaHF1ckE0eTV6SlRJczRsQkE3RzBUbjRHTmI0ZXZQX3dwc0dVa2U4Q0daLW1Jd1VMSkNrZG5sVnhsZXZIdzk4dGJZejJXbUtHTVdhc1kteTVSdTVMU1NRSFFBRnlUeXpWdnc2c1pPRXphTFNTNFB3R04tRTNYVndHSjRudktjcllxNHIyTHlqSmh4VFhiRDNFYVM5SnF0dnhZYTBqd1lKQl9TVGtyN01LZTl1Q3BSQ1FLWTRJTFotOHl1WHFvZ1NYNHBSOVkwanpJT3g1Wkl5Y2ExYnZ3UQ?oc=5",
-   "date": "2026-12-16T23:49:04Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZlNGa3VRT3JtVzBsUW4wSXRFc2pqU3NuenRJU0tYSEUwWG5EWjVGMmlGWXVDSTRkcG9mRkFtMHNGcVhKek1fbVl6TDJIY0l6a1VvZDB4SFpDelB3QUdSbDVuQ2szSFBzVXNVbXBNVUdpd2FNeDNCQUhBdGx2MjVTeU8yNjRwUjZXcnZZc19ub2ZEVnFoMjcxWkJRUG1MU0p2YS1pMEtLUzRLMWVYOGtueXdOMml4ckRLZ1RQMmtzbUF6RTdKOGo4eXRPNkl2QTIw?oc=5",
-   "date": "2026-12-16T23:33:38Z",
-   "who": "IGN Nordic",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
    ],
    "classes": []
   },
@@ -5685,21 +5720,6 @@
    "icon": "inv_misc_book_09",
    "tags": [
     "hotfix"
-   ],
-   "classes": []
-  },
-  {
-   "title": "How to Earn Tier 0.5 Gear in WoW: Forever - Gear Up for Raid",
-   "url": "https://www.wowhead.com/news=383962/how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid",
-   "date": "2026-12-08T16:00:00Z",
-   "summary": "As players get ready for raiding tomorrow, many are gearing and chasing Tier 0.5 (also known as Dungeon Set 2). This is a long, expensive, and often difficult quest chain with some changes for Forever - take a look at what to do and how to get ready to raid.…",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "raids",
-    "leveling",
-    "items"
    ],
    "classes": []
   },

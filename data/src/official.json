@@ -9,6 +9,36 @@
   "who": "Kaivax"
  },
  {
+  "date": "2026-12-16",
+  "title": "Hotfixes: Hyjal Summit and Barrow Deeps bosses lose up to 40% health",
+  "summary": "The raid cuts announced earlier today are live. Ravus and Darlissa and the Time-Lost Battalion lose 40% health, most other Barrow Deeps bosses lose 10 to 20%, and Well of Sorrow's enrage timer gets 60 more seconds. Fury's Enrage talent now gives the right damage bonus after you take a critical hit.",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Raids did reset this week despite the Group Finder lockout icon",
+  "summary": "Some players still see last week's raids marked as locked in the Group Finder. Blizzard says the bug is only in the UI, and the raids they checked had reset, so you should be able to zone in as normal.",
+  "topic": "raids",
+  "kind": "blue-reply",
+  "url": "https://us.forums.blizzard.com/en/wow/t/weekly-raid-lockout-hasnt-reset-yet/2452040/25",
+  "who": "Kaivax",
+  "also": [
+   "https://eu.forums.blizzard.com/en/wow/t/raid-lockouts-didnt-reset-after-last-maintenance/651739/4"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Hardcore goes live 4 February at 3 p.m. PST",
+  "summary": "The Hardcore ruleset opens 4 February at 3 p.m. PST. Death is permanent, though a dead character can take a free transfer to another ruleset and play on there. PvP needs a deliberate /pvp, and attacking enemy faction NPCs still flags you. Legacy Points earned in Hardcore carry over to your other characters unless they come from the 12 Hardcore-only points.",
+  "topic": "launch",
+  "kind": "article",
+  "url": "https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4",
+  "who": "Blizzard Entertainment"
+ },
+ {
   "date": "2026-12-15",
   "title": "Epic PvP gear is moving up to item level 68 and 70",
   "summary": "Epic PvP armor goes to item level 68, with chests and legs at 70. Rank 14 weapons from High Warlord and Grand Marshal also go to 68 and shift their stats toward Stamina. Kaivax expects the work to wrap up in about a day, and the next hotfix notes will confirm it.",

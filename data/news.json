@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:02:57Z",
+ "updated": "2026-12-18T16:16:55Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -89,9 +89,9 @@
    "first": "2026-12-18T13:02:57Z",
    "last": "2026-12-18T13:02:57Z",
    "tags": [
+    "raids",
     "economy",
-    "hotfix",
-    "raids"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -118,6 +118,25 @@
    "also": []
   },
   {
+   "title": "WoW Forever December 2026 Hotfixes - World of Warcraft Guide",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlJJQXlvRU9KeGU3ZVBFOW9ZUFFkc0dPMzUzbkRaZWVGa1pmd2h2d0E2NGZ3WmdycEQ4RFk0dTRDSzFXODBWWkNOUXQyR1RuOHFXUTRMVWpkMnJGM28wOFdrSndlY0FZdkZUT05YeHpINmdjb2NJQkpGT1lPMlB5NFJSU08?oc=5",
+   "date": "2026-12-18T11:30:20Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "IGN",
+   "icon": "inv_misc_spyglass_03",
+   "id": "906800953a",
+   "first": "2026-12-18T11:30:20Z",
+   "last": "2026-12-18T11:30:20Z",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Returning to Azeroth - Is Another Warcraft Movie Coming? What World of Warcraft: Forever Changes And What It Doesn't",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDViWElZdjZtQmNLYTE5RFZfeDYyZzNTUDc1V1hFYnp2UTZ3TllvNnlVRXFkaEtJZUduVFltNlVBNTJsd21SLUVieFlnU3dmWVlsSG1IdTNXNGVaYWxIcDhxTHdNU29haWdUT0o3UVo1Q1JfVTBzMURJWE5Dbjd6cmlPVGZIYmFWOFF3VU9sRGZDc3RwYXZ3NWdMb0E0bmhfaGZpMVkyTFhYbWtxNUtBRl9waDBlcDdQ?oc=5",
    "date": "2026-12-18T11:14:55Z",
@@ -130,6 +149,29 @@
    "last": "2026-12-18T11:14:55Z",
    "tags": [],
    "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Shaman PvP Gear: Items, Costs and Upgrades - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TUnBqeEhhdjMzNVE2Y0duY2wyS24zZ2R4SWNkY3FXTFhkZy1WbFJEYlhaZmxmU05BekZnX0lNZWFHLXM5LTBhQ3VYc0JaeHo5Z3hsLV85UlhFelhtZDdia3k1S2VPNFha?oc=5",
+   "date": "2026-12-18T10:06:33Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "9cdedf9faf",
+   "first": "2026-12-18T10:06:33Z",
+   "last": "2026-12-18T10:06:33Z",
+   "tags": [
+    "business",
+    "items",
+    "pvp"
+   ],
+   "classes": [
+    "shaman"
+   ],
    "n": 1,
    "official": false,
    "also": []
@@ -185,8 +227,8 @@
    "last": "2026-12-18T02:06:23Z",
    "tags": [
     "professions",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -235,8 +277,8 @@
    "tags": [
     "items",
     "pvp",
-    "hotfix",
-    "raids"
+    "raids",
+    "business"
    ],
    "classes": [
     "priest"
@@ -381,28 +423,6 @@
    "also": []
   },
   {
-   "title": "Protection Paladin Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcURWamozQkM0Mk1uRURQcnBEckZ2bU5kVmxhemxvWWZhejNPczkwb0Y3VjFwODZjY3h0aWF0ODJHVXdDRVBTYXBQT1MxRHJ0OUFSR1JsRzM1R3Q0dU9OR3VVRGJNS1dwTzRTd1I5SWJzRlVjS3JQWmUxbTZ3TEQ3TUd5UVZla3lsMmc?oc=5",
-   "date": "2026-12-17T17:35:05Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "7ad3b254a4",
-   "first": "2026-12-17T17:35:05Z",
-   "last": "2026-12-17T17:35:05Z",
-   "tags": [
-    "leveling",
-    "classes"
-   ],
-   "classes": [
-    "paladin"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Blizzard nerfs WoW: Forever raids and admits consumable costs have soared",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMjc2WGpZZUJVbGFJTUxqQ0I1ZFZ3eXYyMFh4bE5hYklfN1VVNUNiM21adEVYTE9UZHhkRmU1RXZGbDRpc3pIY2pIWUFudG56aEp1LU45TDd2QjZtd2xURkRiMEk1ZWpVTnZHQnJ3?oc=5",
    "date": "2026-12-17T16:15:10Z",
@@ -454,8 +474,8 @@
    "tags": [
     "items",
     "pvp",
-    "hotfix",
-    "raids"
+    "raids",
+    "business"
    ],
    "classes": [
     "rogue"
@@ -564,8 +584,8 @@
    "first": "2026-12-17T14:20:36Z",
    "last": "2026-12-17T14:20:36Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
     "warrior"
@@ -605,10 +625,10 @@
    "first": "2026-12-17T13:43:52Z",
    "last": "2026-12-17T13:43:52Z",
    "tags": [
-    "leveling",
-    "hotfix",
     "raids",
-    "classes"
+    "hotfix",
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -686,26 +706,6 @@
    ]
   },
   {
-   "title": "Hardcore is coming to World of Warcraft Forever, and Blizzard has clamped down on PvP trolling",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBibmVrUVpvQjd1MmU4S0xfM3lLdFZRdUdGYWF5LTRTUTFwUmpRU0ozUlB4MUZoWk96M2lqMDYxUFJ0bUtLdjN4NF9ITHlROUFTN2R1bGVYcmFIYUNFdld6T2dVV2pINlRaNUtlT0s0aWlPWnI3amxuOThQd05XUQ?oc=5",
-   "date": "2026-12-17T12:06:29Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "PCGamesN",
-   "icon": "inv_misc_spyglass_03",
-   "id": "1d00934c10",
-   "first": "2026-12-17T12:06:29Z",
-   "last": "2026-12-17T12:06:29Z",
-   "tags": [
-    "pvp",
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Additional Changes to Last Two Bosses of Hyjal Summit",
    "url": "https://www.wowhead.com/news=384276/additional-changes-to-last-two-bosses-of-hyjal-summit",
    "date": "2026-12-17T07:20:49Z",
@@ -737,8 +737,8 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "pvp",
     "raids",
+    "pvp",
     "realms"
    ],
    "classes": [],
@@ -759,8 +759,8 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "realms"
    ],
    "classes": [],
@@ -800,8 +800,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "ui",
     "raids",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -843,9 +843,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "ui",
+    "raids",
     "hotfix",
-    "raids"
+    "ui"
    ],
    "classes": [],
    "n": 1,
@@ -1086,8 +1086,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [
@@ -1212,8 +1212,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1253,8 +1253,8 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-15T03:21:35.094000Z",
    "tags": [
-    "pvp",
-    "items"
+    "items",
+    "pvp"
    ],
    "classes": [],
    "n": 3,
@@ -1288,8 +1288,8 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "items"
    ],
    "classes": [],
@@ -1402,8 +1402,8 @@
    ],
    "classes": [
     "paladin",
-    "shaman",
-    "warrior"
+    "warrior",
+    "shaman"
    ],
    "n": 3,
    "official": true,
@@ -1436,8 +1436,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1589,8 +1589,8 @@
    "last": "2026-12-11T21:16:30Z",
    "tags": [
     "professions",
-    "hotfix",
     "raids",
+    "hotfix",
     "items"
    ],
    "classes": [],
@@ -1627,8 +1627,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1688,8 +1688,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1730,8 +1730,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1790,8 +1790,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -1907,12 +1907,12 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "shaman",
-    "paladin"
+    "paladin",
+    "shaman"
    ],
    "n": 1,
    "official": false,
@@ -2449,8 +2449,8 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [],
@@ -2512,8 +2512,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -2612,8 +2612,8 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [
@@ -2683,9 +2683,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "leveling",
     "hotfix",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2705,8 +2705,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2745,8 +2745,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2786,9 +2786,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
     "raids",
-    "classes"
+    "classes",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2808,8 +2808,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "rogue",
@@ -2889,8 +2889,8 @@
    "tags": [
     "professions",
     "hotfix",
-    "items",
-    "classes"
+    "classes",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3125,8 +3125,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "pvp",
-    "hotfix"
+    "hotfix",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -3219,9 +3219,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "story",
     "business",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3476,8 +3476,8 @@
    "last": "2026-11-24T19:47:06Z",
    "tags": [
     "professions",
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3550,8 +3550,8 @@
    "last": "2026-11-23T18:56:23Z",
    "tags": [],
    "classes": [
-    "warlock",
-    "paladin"
+    "paladin",
+    "warlock"
    ],
    "n": 2,
    "official": true,
@@ -3653,9 +3653,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
+    "classes",
     "story",
-    "items",
-    "classes"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3730,6 +3730,19 @@
    "classes": []
   },
   {
+   "title": "WoW Forever December 2026 Hotfixes - World of Warcraft Guide",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlJJQXlvRU9KeGU3ZVBFOW9ZUFFkc0dPMzUzbkRaZWVGa1pmd2h2d0E2NGZ3WmdycEQ4RFk0dTRDSzFXODBWWkNOUXQyR1RuOHFXUTRMVWpkMnJGM28wOFdrSndlY0FZdkZUT05YeHpINmdjb2NJQkpGT1lPMlB5NFJSU08?oc=5",
+   "date": "2026-12-18T11:30:20Z",
+   "who": "IGN",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": []
+  },
+  {
    "title": "Returning to Azeroth - Is Another Warcraft Movie Coming? What World of Warcraft: Forever Changes And What It Doesn't",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDViWElZdjZtQmNLYTE5RFZfeDYyZzNTUDc1V1hFYnp2UTZ3TllvNnlVRXFkaEtJZUduVFltNlVBNTJsd21SLUVieFlnU3dmWVlsSG1IdTNXNGVaYWxIcDhxTHdNU29haWdUT0o3UVo1Q1JfVTBzMURJWE5Dbjd6cmlPVGZIYmFWOFF3VU9sRGZDc3RwYXZ3NWdMb0E0bmhfaGZpMVkyTFhYbWtxNUtBRl9waDBlcDdQ?oc=5",
    "date": "2026-12-18T11:14:55Z",
@@ -3739,6 +3752,23 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [],
    "classes": []
+  },
+  {
+   "title": "Shaman PvP Gear: Items, Costs and Upgrades - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TUnBqeEhhdjMzNVE2Y0duY2wyS24zZ2R4SWNkY3FXTFhkZy1WbFJEYlhaZmxmU05BekZnX0lNZWFHLXM5LTBhQ3VYc0JaeHo5Z3hsLV85UlhFelhtZDdia3k1S2VPNFha?oc=5",
+   "date": "2026-12-18T10:06:33Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items",
+    "pvp",
+    "business"
+   ],
+   "classes": [
+    "shaman"
+   ]
   },
   {
    "title": "Onyxia Attunement WoW Forever: How to Complete the Quest Chain Efficiently",
@@ -3900,22 +3930,6 @@
    "classes": []
   },
   {
-   "title": "Protection Paladin Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcURWamozQkM0Mk1uRURQcnBEckZ2bU5kVmxhemxvWWZhejNPczkwb0Y3VjFwODZjY3h0aWF0ODJHVXdDRVBTYXBQT1MxRHJ0OUFSR1JsRzM1R3Q0dU9OR3VVRGJNS1dwTzRTd1I5SWJzRlVjS3JQWmUxbTZ3TEQ3TUd5UVZla3lsMmc?oc=5",
-   "date": "2026-12-17T17:35:05Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes"
-   ],
-   "classes": [
-    "paladin"
-   ]
-  },
-  {
    "title": "Blizzard nerfs WoW: Forever raids and admits consumable costs have soared",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMjc2WGpZZUJVbGFJTUxqQ0I1ZFZ3eXYyMFh4bE5hYklfN1VVNUNiM21adEVYTE9UZHhkRmU1RXZGbDRpc3pIY2pIWUFudG56aEp1LU45TDd2QjZtd2xURkRiMEk1ZWpVTnZHQnJ3?oc=5",
    "date": "2026-12-17T16:15:10Z",
@@ -4075,20 +4089,6 @@
    "label": "press",
    "icon": "inv_misc_spyglass_03",
    "tags": [
-    "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Hardcore is coming to World of Warcraft Forever, and Blizzard has clamped down on PvP trolling",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBibmVrUVpvQjd1MmU4S0xfM3lLdFZRdUdGYWF5LTRTUTFwUmpRU0ozUlB4MUZoWk96M2lqMDYxUFJ0bUtLdjN4NF9ITHlROUFTN2R1bGVYcmFIYUNFdld6T2dVV2pINlRaNUtlT0s0aWlPWnI3amxuOThQd05XUQ?oc=5",
-   "date": "2026-12-17T12:06:29Z",
-   "who": "PCGamesN",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "pvp",
     "realms"
    ],
    "classes": []

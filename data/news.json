@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:22:25Z",
+ "updated": "2026-12-18T05:02:52Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -27,8 +27,8 @@
    "last": "2026-12-18T02:06:23Z",
    "tags": [
     "raids",
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -55,8 +55,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -75,9 +75,9 @@
    "first": "2026-12-17T23:07:32Z",
    "last": "2026-12-17T23:07:32Z",
    "tags": [
-    "items",
     "pvp",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [
     "priest"
@@ -170,9 +170,9 @@
    "first": "2026-12-17T18:37:13Z",
    "last": "2026-12-17T18:37:13Z",
    "tags": [
-    "items",
     "pvp",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [
     "warrior"
@@ -229,8 +229,8 @@
    "first": "2026-12-17T17:35:05Z",
    "last": "2026-12-17T17:35:05Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [
     "paladin"
@@ -289,9 +289,9 @@
    "first": "2026-12-17T15:34:54Z",
    "last": "2026-12-17T15:34:54Z",
    "tags": [
-    "items",
     "pvp",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [
     "rogue"
@@ -312,8 +312,8 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-17T15:24:50Z",
    "tags": [
-    "pvp",
     "items",
+    "pvp",
     "hotfix",
     "raids"
    ],
@@ -465,10 +465,10 @@
    "first": "2026-12-17T13:43:52Z",
    "last": "2026-12-17T13:43:52Z",
    "tags": [
-    "raids",
-    "hotfix",
+    "classes",
     "leveling",
-    "classes"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -581,6 +581,25 @@
    "also": []
   },
   {
+   "title": "WoW Forever December 2026 Hotfixes - World of Warcraft Guide",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlJJQXlvRU9KeGU3ZVBFOW9ZUFFkc0dPMzUzbkRaZWVGa1pmd2h2d0E2NGZ3WmdycEQ4RFk0dTRDSzFXODBWWkNOUXQyR1RuOHFXUTRMVWpkMnJGM28wOFdrSndlY0FZdkZUT05YeHpINmdjb2NJQkpGT1lPMlB5NFJSU08?oc=5",
+   "date": "2026-12-17T11:03:20Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "IGN",
+   "icon": "inv_misc_spyglass_03",
+   "id": "906800953a",
+   "first": "2026-12-17T11:03:20Z",
+   "last": "2026-12-17T11:03:20Z",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0MVhSSkpmMS1WaTdhVlVlUkpoVVR3MkdPMjBVTjJfY2ZOSWQwSm0zMFNldWFLOE9kSjc2NzZEc3lLVFJhYlVSTF9RWHI0YjlxSVVkMm90MkJSRmZkYnljSTRDbkgzMDJkelZEQlpMa1VPUQ?oc=5",
    "date": "2026-12-17T10:38:40Z",
@@ -619,6 +638,27 @@
    "also": []
   },
   {
+   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
+   "date": "2026-12-17T07:19:30Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "7a73b4bb42",
+   "first": "2026-12-17T07:19:30Z",
+   "last": "2026-12-17T07:19:30Z",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "rogue"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "POLAR Claims World First Barrow Deeps in WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/polar-claims-world-first-barrow-deeps-in-wow-forever/",
    "date": "2026-12-17T06:35:00Z",
@@ -631,8 +671,8 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "raids",
     "realms",
+    "raids",
     "pvp"
    ],
    "classes": [],
@@ -672,50 +712,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
+    "realms",
     "raids",
-    "hotfix",
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW: Forever gives Hunters a damage haircut and Rogues a boost, Polygon reports",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HcTN6WWgwTTJWaWMxSG9kS2lDZ3R1ZkZjRFRlR2RtdlpMN1l2akdMU0VVVXlCS3RBQTYzRm05OUlILWxHRVpz?oc=5",
-   "date": "2026-12-17T05:05:49Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Digg",
-   "icon": "inv_misc_spyglass_03",
-   "id": "d9d6e0a6d3",
-   "first": "2026-12-17T05:05:49Z",
-   "last": "2026-12-17T05:05:49Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "hunter",
-    "rogue"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW Forever Hardcore launches in early 2027",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmtwblhfNTVseXJhVmJPXzlCSDY4QzJtZWQ2NHFaY0VoSGxYaDJLdlpaYVpWTk5CelQtNVZIdDZfenJJbjR2TDhjaUd0LXFBQkZPY3RyTDliM2xLVXBiR0JBcmh0anhOOWpTWTFQMXdoMV9jSUQyeFZVel9WbFZQSGtsV192LXpYT0RVMV9xTQ?oc=5",
-   "date": "2026-12-17T04:23:18Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Esports.gg",
-   "icon": "inv_misc_spyglass_03",
-   "id": "75d880835e",
-   "first": "2026-12-17T04:23:18Z",
-   "last": "2026-12-17T04:23:18Z",
-   "tags": [
-    "realms"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1223,8 +1222,8 @@
    "first": "2026-12-15T03:28:18Z",
    "last": "2026-12-15T03:28:18Z",
    "tags": [
-    "items",
-    "pvp"
+    "pvp",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1244,8 +1243,8 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-15T03:21:35.094000Z",
    "tags": [
-    "items",
-    "pvp"
+    "pvp",
+    "items"
    ],
    "classes": [],
    "n": 3,
@@ -1510,8 +1509,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1580,9 +1579,9 @@
    "last": "2026-12-11T21:16:30Z",
    "tags": [
     "raids",
+    "professions",
     "hotfix",
-    "items",
-    "professions"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1700,8 +1699,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2004,8 +2003,8 @@
    "first": "2026-12-10T05:45:05Z",
    "last": "2026-12-10T05:45:05Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2387,8 +2386,8 @@
    "first": "2026-12-09T02:53:23Z",
    "last": "2026-12-09T02:53:23Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2408,8 +2407,8 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "hunter",
@@ -2458,8 +2457,8 @@
    "first": "2026-12-08T19:34:26Z",
    "last": "2026-12-08T19:34:26Z",
    "tags": [
-    "items",
-    "leveling"
+    "leveling",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2479,9 +2478,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
+    "classes",
     "raids",
-    "hotfix",
-    "classes"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2521,8 +2520,8 @@
    "first": "2026-12-06T02:00:01.201000Z",
    "last": "2026-12-06T02:00:01.201000Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2542,8 +2541,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -2642,14 +2641,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
+    "classes",
     "raids",
-    "hotfix",
-    "classes"
+    "hotfix"
    ],
    "classes": [
     "hunter",
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -2713,9 +2712,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "hotfix",
+    "classes",
     "leveling",
-    "classes"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2775,8 +2774,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2816,8 +2815,8 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "raids",
     "classes",
+    "raids",
     "story"
    ],
    "classes": [],
@@ -2842,8 +2841,8 @@
     "story"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -2917,10 +2916,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "hotfix",
-    "items",
+    "classes",
     "professions",
-    "classes"
+    "hotfix",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3037,8 +3036,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3132,8 +3131,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -3155,8 +3154,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "hotfix",
-    "pvp"
+    "pvp",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3249,9 +3248,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "items",
+    "story",
     "business",
-    "story"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3485,8 +3484,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "professions",
-    "story"
+    "story",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3505,9 +3504,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "items",
+    "story",
     "professions",
-    "story"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3527,9 +3526,9 @@
    "first": "2026-11-24T02:30:39Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
+    "economy",
     "hotfix",
-    "items",
-    "economy"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3549,8 +3548,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "professions",
-    "classes"
+    "classes",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3571,8 +3570,8 @@
    "last": "2026-11-23T18:56:23Z",
    "tags": [],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": true,
@@ -3676,8 +3675,8 @@
    "first": "2026-11-21T02:55:12Z",
    "last": "2026-11-21T02:55:12Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3696,9 +3695,9 @@
    "first": "2026-11-20T18:00:00Z",
    "last": "2026-11-20T18:00:00Z",
    "tags": [
-    "items",
     "classes",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -4065,6 +4064,19 @@
    "classes": []
   },
   {
+   "title": "WoW Forever December 2026 Hotfixes - World of Warcraft Guide",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlJJQXlvRU9KeGU3ZVBFOW9ZUFFkc0dPMzUzbkRaZWVGa1pmd2h2d0E2NGZ3WmdycEQ4RFk0dTRDSzFXODBWWkNOUXQyR1RuOHFXUTRMVWpkMnJGM28wOFdrSndlY0FZdkZUT05YeHpINmdjb2NJQkpGT1lPMlB5NFJSU08?oc=5",
+   "date": "2026-12-17T11:03:20Z",
+   "who": "IGN",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix"
+   ],
+   "classes": []
+  },
+  {
    "title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0MVhSSkpmMS1WaTdhVlVlUkpoVVR3MkdPMjBVTjJfY2ZOSWQwSm0zMFNldWFLOE9kSjc2NzZEc3lLVFJhYlVSTF9RWHI0YjlxSVVkMm90MkJSRmZkYnljSTRDbkgzMDJkelZEQlpMa1VPUQ?oc=5",
    "date": "2026-12-17T10:38:40Z",
@@ -4089,6 +4101,21 @@
     "raids"
    ],
    "classes": []
+  },
+  {
+   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
+   "date": "2026-12-17T07:19:30Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "rogue"
+   ]
   },
   {
    "title": "POLAR Claims World First Barrow Deeps in WoW Forever",
@@ -4131,35 +4158,6 @@
    "tags": [
     "hotfix",
     "raids",
-    "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW: Forever gives Hunters a damage haircut and Rogues a boost, Polygon reports",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HcTN6WWgwTTJWaWMxSG9kS2lDZ3R1ZkZjRFRlR2RtdlpMN1l2akdMU0VVVXlCS3RBQTYzRm05OUlILWxHRVpz?oc=5",
-   "date": "2026-12-17T05:05:49Z",
-   "who": "Digg",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "hunter",
-    "rogue"
-   ]
-  },
-  {
-   "title": "WoW Forever Hardcore launches in early 2027",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmtwblhfNTVseXJhVmJPXzlCSDY4QzJtZWQ2NHFaY0VoSGxYaDJLdlpaYVpWTk5CelQtNVZIdDZfenJJbjR2TDhjaUd0LXFBQkZPY3RyTDliM2xLVXBiR0JBcmh0anhOOWpTWTFQMXdoMV9jSUQyeFZVel9WbFZQSGtsV192LXpYT0RVMV9xTQ?oc=5",
-   "date": "2026-12-17T04:23:18Z",
-   "who": "Esports.gg",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
     "realms"
    ],
    "classes": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:03:14Z",
+ "updated": "2026-12-19T17:39:51Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,60 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "WoW Forever Will Not Always See Such Frequent Changes",
+   "url": "https://www.warcrafttavern.com/forever/news/wow-forever-will-not-always-see-such-frequent-changes/",
+   "date": "2026-12-19T17:16:40Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "To wrap up a week of steady hotfixes, including some major changes to the new raids and loot, the developers have shared a message explaining that the current rate of changes is not to be expected going forward. The early adjustments are in response to new…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "7c5e1b5da2",
+   "first": "2026-12-19T17:16:40Z",
+   "last": "2026-12-19T17:16:40Z",
+   "tags": [
+    "raids",
+    "items",
+    "hotfix"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Paladin & Warlock Apprentice Riding Fixed in Today's WoW: Forever Hotfixes",
+   "url": "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
+   "date": "2026-12-19T01:52:49Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "The latest Forever hotfixes have been announced, and they include a fix for Paladins and Warlocks who were missing their free apprentice riding skill. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "c088e17944",
+   "first": "2026-12-19T01:52:49Z",
+   "last": "2026-12-19T16:59:54Z",
+   "tags": [
+    "hotfix",
+    "professions",
+    "raids"
+   ],
+   "classes": [
+    "paladin",
+    "warlock"
+   ],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "Paladin & Warlock Riding Skill: WoW Forever Hotfixes for December 18",
+     "url": "https://www.warcrafttavern.com/forever/news/paladin-warlock-riding-skill-wow-forever-hotfixes-for-december-18/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-19T16:59:54Z"
+    }
+   ]
+  },
   {
    "title": "BRO, This New Rogue Spec Is WILD! | WoW Forever Ep. 39",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9udzJ3cDBlWmtwUTdTZDNvV3otQkZWSkFzaTFmaXZpYTFZZDVmOTVOMGh4eHVEQjlFaTBR?oc=5",
@@ -30,28 +84,6 @@
    ],
    "classes": [
     "rogue"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Paladin & Warlock Apprentice Riding Fixed in Today's WoW: Forever Hotfixes",
-   "url": "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
-   "date": "2026-12-19T01:52:49Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "The latest Forever hotfixes have been announced, and they include a fix for Paladins and Warlocks who were missing their free apprentice riding skill. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "c088e17944",
-   "first": "2026-12-19T01:52:49Z",
-   "last": "2026-12-19T01:52:49Z",
-   "tags": [
-    "hotfix"
-   ],
-   "classes": [
-    "paladin",
-    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -504,8 +536,8 @@
    "first": "2026-12-18T13:02:57Z",
    "last": "2026-12-18T13:02:57Z",
    "tags": [
-    "raids",
     "economy",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -599,9 +631,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
+    "professions",
     "raids",
-    "hotfix",
-    "professions"
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -628,8 +660,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -872,9 +904,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "realms",
+    "pvp",
     "raids",
-    "pvp"
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -935,8 +967,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "ui",
     "raids",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -978,8 +1010,8 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "ui",
     "raids",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -1449,8 +1481,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1490,8 +1522,8 @@
    "last": "2026-12-15T01:39:38Z",
    "tags": [
     "raids",
-    "hotfix",
-    "items"
+    "items",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1720,8 +1752,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1768,8 +1800,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1789,10 +1821,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "raids",
     "professions",
-    "hotfix",
-    "items"
+    "raids",
+    "items",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1828,8 +1860,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1910,8 +1942,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2108,8 +2140,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "paladin",
@@ -2235,8 +2267,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -2480,13 +2512,13 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
+    "classes",
     "raids",
-    "hotfix",
-    "classes"
+    "hotfix"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -2540,9 +2572,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
+    "classes",
     "raids",
-    "hotfix",
-    "classes"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2638,8 +2670,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -2738,14 +2770,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
+    "classes",
     "raids",
-    "hotfix",
-    "classes"
+    "hotfix"
    ],
    "classes": [
-    "druid",
     "rogue",
-    "hunter"
+    "hunter",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -2809,9 +2841,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "hotfix",
+    "leveling",
     "classes",
-    "leveling"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2831,8 +2863,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2912,9 +2944,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "raids",
+    "story",
     "classes",
-    "story"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2934,12 +2966,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -3014,9 +3046,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "professions",
-    "hotfix",
     "classes",
-    "items"
+    "items",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3228,8 +3260,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -3345,9 +3377,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "business",
     "story",
-    "items"
+    "items",
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -3581,8 +3613,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "story",
-    "professions"
+    "professions",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3601,8 +3633,8 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "story",
     "professions",
+    "story",
     "items"
    ],
    "classes": [],
@@ -3624,8 +3656,8 @@
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "economy",
-    "hotfix",
-    "items"
+    "items",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3652,38 +3684,44 @@
    "n": 1,
    "official": false,
    "also": []
-  },
-  {
-   "title": "Blizzard replied in “Epic Mount - Bug Riding Skill”",
-   "url": "https://eu.forums.blizzard.com/en/wow/t/epic-mount-bug-riding-skill/642667/11",
-   "date": "2026-11-23T18:56:15.717000Z",
-   "label": "official",
-   "source": "Blizzard forums (EU)",
-   "summary": "We’ve found the bug here, and we think it’s affecting both Paladins and Warlocks. We’re working on a fix, but the fix is going to take another day or two. Thank you very much for your patience. We’ll get it fixed ASAP.",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "f604eaa24d",
-   "first": "2026-11-23T18:56:15.717000Z",
-   "last": "2026-11-23T18:56:23Z",
-   "tags": [],
-   "classes": [
-    "paladin",
-    "warlock"
-   ],
-   "n": 2,
-   "official": true,
-   "also": [
-    {
-     "title": "Epic Mount - Bug Riding Skill",
-     "url": "https://www.wowhead.com/forever/blue-tracker/topic/eu/642667",
-     "source": "Wowhead Blue Tracker",
-     "label": "official",
-     "date": "2026-11-23T18:56:23Z"
-    }
-   ]
   }
  ],
  "items": [
+  {
+   "title": "WoW Forever Will Not Always See Such Frequent Changes",
+   "url": "https://www.warcrafttavern.com/forever/news/wow-forever-will-not-always-see-such-frequent-changes/",
+   "date": "2026-12-19T17:16:40Z",
+   "summary": "To wrap up a week of steady hotfixes, including some major changes to the new raids and loot, the developers have shared a message explaining that the current rate of changes is not to be expected going forward. The early adjustments are in response to new…",
+   "who": "Luxrah",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [
+    "hotfix",
+    "raids",
+    "items"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Paladin & Warlock Riding Skill: WoW Forever Hotfixes for December 18",
+   "url": "https://www.warcrafttavern.com/forever/news/paladin-warlock-riding-skill-wow-forever-hotfixes-for-december-18/",
+   "date": "2026-12-19T16:59:54Z",
+   "summary": "Another set of hotfixes has gone out for WoW Forever, continuing a week of daily changes since the first raids came out. This round includes the change to Camping buffs that was announced earlier. The Winter Wonderform at Powderfuse Port has been fixed for…",
+   "who": "Luxrah",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [
+    "hotfix",
+    "raids",
+    "professions"
+   ],
+   "classes": [
+    "paladin",
+    "warlock"
+   ]
+  },
   {
    "title": "BRO, This New Rogue Spec Is WILD! | WoW Forever Ep. 39",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9udzJ3cDBlWmtwUTdTZDNvV3otQkZWSkFzaTFmaXZpYTFZZDVmOTVOMGh4eHVEQjlFaTBR?oc=5",
@@ -6690,32 +6728,6 @@
     "professions"
    ],
    "classes": []
-  },
-  {
-   "title": "Epic Mount - Bug Riding Skill",
-   "url": "https://www.wowhead.com/forever/blue-tracker/topic/eu/642667",
-   "date": "2026-11-23T18:56:23Z",
-   "summary": "There appears to be a bug on Forever, you don’t learn the Journeyman Riding skill upon completing the epic mount quest. You are unable to ride the Heroic Pack Cerulean Prideclaw (or any other mounts)... By Driesel on 2026/11/23 at 12:56 PM",
-   "source": "Wowhead Blue Tracker",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Blizzard replied in “Epic Mount - Bug Riding Skill”",
-   "url": "https://eu.forums.blizzard.com/en/wow/t/epic-mount-bug-riding-skill/642667/11",
-   "date": "2026-11-23T18:56:15.717000Z",
-   "summary": "We’ve found the bug here, and we think it’s affecting both Paladins and Warlocks. We’re working on a fix, but the fix is going to take another day or two. Thank you very much for your patience. We’ll get it fixed ASAP.",
-   "who": "Kaivax (Community Manager)",
-   "source": "Blizzard forums (EU)",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [],
-   "classes": [
-    "paladin",
-    "warlock"
-   ]
   }
  ]
 }

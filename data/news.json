@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:05:39Z",
+ "updated": "2026-12-19T16:03:14Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -30,28 +30,6 @@
    ],
    "classes": [
     "rogue"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "1-60 Frost Mage AoE Leveling Guide - Talents, Routing & Strategy - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlFJRFlOc3FaZE03TGhxZzJickNTSUtlTURyZmp0LU9WNWVnZUZWUkxoWlNGZ0dIV2pySTB6RlhOV3dkRkNxMHpFdkF3QjZzMUQ2dEZJblNVem1KQjExeURhdmhINmk1Uk80TUgwN2ZIX0lVSXROZkM1ZDh4YVZCODZhZWMxT24wSVVjQU9Henc2eGl6dmlPRXpRV0prT2RkQUJVa0h1ckpvMGJPdEQ2NlM3eFZzS2lKSXZYWDFDWVNOSFYyV0hR?oc=5",
-   "date": "2026-12-19T01:59:06Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "2d1b39f923",
-   "first": "2026-12-19T01:59:06Z",
-   "last": "2026-12-19T01:59:06Z",
-   "tags": [
-    "classes",
-    "leveling"
-   ],
-   "classes": [
-    "mage"
    ],
    "n": 1,
    "official": false,
@@ -494,6 +472,27 @@
    "also": []
   },
   {
+   "title": "Assassination Rogue Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lUWR6eGFvYlM3bzZSb2F5Z2pZVWhJVExwSzBMT004bTR3eWNUUkV3OGlGR0NSVTNtMEdmVENiNkg3RVlrMk41MFFVdzFMS2tmdG1GaElLRDRTd0lhRWlLbFFuVFNtMXVCMUdfR1pOMGxVQVhBZFE?oc=5",
+   "date": "2026-12-18T13:54:21Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "671b3411c1",
+   "first": "2026-12-18T13:54:21Z",
+   "last": "2026-12-18T13:54:21Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "rogue"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "December 17 Hotfix Adds Gold Rewards to High-Level Quests and Fixes Raid Issues for World of Warcraft: Forever",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLTlBY0dzVmlrcGkwR2lqbEczbnVSb0pWS0tsTEg2QmE3Q01wUVBqWkZjc3c3Wkh1N0NIVzB2WDFoVmdVNC0tLWhaUl9CMWNGeF9KaVNhbU5Wb05wdDg4anN4Z1ZhMlJwb3Z4ZUZVdXlSa2N2UURFXzJZdG5LdjI3MFk1T3dkekhFLWpWY282SVI0UkRHdk9XRnVHVWVWbEgxREZ3TGN1aXJlM1dtUFVsTUs1dUszZw?oc=5",
    "date": "2026-12-18T13:02:57Z",
@@ -505,8 +504,8 @@
    "first": "2026-12-18T13:02:57Z",
    "last": "2026-12-18T13:02:57Z",
    "tags": [
-    "economy",
     "raids",
+    "economy",
     "hotfix"
    ],
    "classes": [],
@@ -1187,10 +1186,10 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "items",
     "pvp",
-    "hotfix",
-    "raids"
+    "items",
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 4,
@@ -1413,10 +1412,10 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "items",
     "pvp",
-    "hotfix",
-    "raids"
+    "items",
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 3,
@@ -1490,9 +1489,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "items",
     "raids",
-    "hotfix"
+    "hotfix",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1604,8 +1603,8 @@
    ],
    "classes": [
     "paladin",
-    "shaman",
-    "warrior"
+    "warrior",
+    "shaman"
    ],
    "n": 3,
    "official": true,
@@ -1790,10 +1789,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "items",
     "raids",
+    "professions",
     "hotfix",
-    "professions"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1829,8 +1828,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -1852,8 +1851,8 @@
     "hotfix"
    ],
    "classes": [
-    "priest",
-    "mage"
+    "mage",
+    "priest"
    ],
    "n": 1,
    "official": false,
@@ -1911,8 +1910,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2109,8 +2108,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "paladin",
@@ -2481,13 +2480,13 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "classes",
     "raids",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2541,9 +2540,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "classes",
     "raids",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2739,14 +2738,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "classes",
     "raids",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
+    "druid",
     "rogue",
-    "hunter",
-    "druid"
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2810,8 +2809,8 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "classes",
     "hotfix",
+    "classes",
     "leveling"
    ],
    "classes": [],
@@ -2832,8 +2831,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2913,9 +2912,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
+    "raids",
     "classes",
-    "raids"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2935,12 +2934,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -3014,10 +3013,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "items",
-    "classes",
+    "professions",
     "hotfix",
-    "professions"
+    "classes",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3134,8 +3133,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3229,8 +3228,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "druid"
@@ -3252,8 +3251,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "hotfix",
-    "pvp"
+    "pvp",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3603,8 +3602,8 @@
    "last": "2026-11-24T19:47:06Z",
    "tags": [
     "story",
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3624,9 +3623,9 @@
    "first": "2026-11-24T02:30:39Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
-    "items",
     "economy",
-    "hotfix"
+    "hotfix",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3646,8 +3645,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "classes",
-    "professions"
+    "professions",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3698,22 +3697,6 @@
    ],
    "classes": [
     "rogue"
-   ]
-  },
-  {
-   "title": "1-60 Frost Mage AoE Leveling Guide - Talents, Routing & Strategy - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlFJRFlOc3FaZE03TGhxZzJickNTSUtlTURyZmp0LU9WNWVnZUZWUkxoWlNGZ0dIV2pySTB6RlhOV3dkRkNxMHpFdkF3QjZzMUQ2dEZJblNVem1KQjExeURhdmhINmk1Uk80TUgwN2ZIX0lVSXROZkM1ZDh4YVZCODZhZWMxT24wSVVjQU9Henc2eGl6dmlPRXpRV0prT2RkQUJVa0h1ckpvMGJPdEQ2NlM3eFZzS2lKSXZYWDFDWVNOSFYyV0hR?oc=5",
-   "date": "2026-12-19T01:59:06Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes"
-   ],
-   "classes": [
-    "mage"
    ]
   },
   {
@@ -4029,6 +4012,21 @@
     "story"
    ],
    "classes": []
+  },
+  {
+   "title": "Assassination Rogue Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lUWR6eGFvYlM3bzZSb2F5Z2pZVWhJVExwSzBMT004bTR3eWNUUkV3OGlGR0NSVTNtMEdmVENiNkg3RVlrMk41MFFVdzFMS2tmdG1GaElLRDRTd0lhRWlLbFFuVFNtMXVCMUdfR1pOMGxVQVhBZFE?oc=5",
+   "date": "2026-12-18T13:54:21Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "rogue"
+   ]
   },
   {
    "title": "December 17 Hotfix Adds Gold Rewards to High-Level Quests and Fixes Raid Issues for World of Warcraft: Forever",

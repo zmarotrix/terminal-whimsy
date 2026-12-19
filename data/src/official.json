@@ -1,5 +1,32 @@
 [
  {
+  "date": "2026-12-19",
+  "title": "Forever team says the big weekly changes will slow down",
+  "summary": "Kaivax says the size and pace of changes over the past month won't be the norm going forward. The team pushed fixes hard while most players were still leveling and gearing. More on content and systems plans comes in the new year.",
+  "topic": "roadmap",
+  "kind": "blue-post",
+  "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Hotfixes: Iron Will fixed, missing apprentice riding now free",
+  "summary": "Warrior Iron Will reduces fears and stuns again. Paladins and warlocks missing apprentice riding after their level 40 class quest can get it free from their class trainers in Bandarion Keep, the Stormwind Cathedral, the Cleft of Shadow and the Slaughtered Lamb. Sonya Darkhallow's cache in the Barrow Deeps opens properly and no longer leaves players stuck in combat. Shadowshard Fragments in Maraudon now drop for the whole group.",
+  "topic": "hotfix",
+  "kind": "hotfix",
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29",
+  "who": "Kaivax"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Camping buffs no longer vanish when a Blessing lands",
+  "summary": "Since the 18 December hotfix, a Camping buff stays on when a similar buff is applied. It drops to zero while the other buff is up and comes back once that buff ends, so Mana Well sits at 0 mp5 under any rank of Blessing of Wisdom and returns afterward.",
+  "topic": "hotfix",
+  "kind": "blue-reply",
+  "url": "https://us.forums.blizzard.com/en/wow/t/please-change-campfire-buffs-to-not-get-wiped-out-by-blessing-of-kings/2454732/8",
+  "who": "Kaivax"
+ },
+ {
   "date": "2026-12-17",
   "title": "Hotfixes: herb nodes give twice as much, Barrow Deeps credit fixed",
   "summary": "Herb nodes now yield double on average, and high-level herbs have a 1 to 3% chance of a bonus Black Lotus. Mobs drop mana potions twice as often, and eight cooking recipes are no longer Bind-on-Pickup. Conquerer of the Deeps credit now counts kills of Del'lynar Songwood and Sonya Darkhallow, though the Legacy Point waits for your next clear. Rain of Fire no longer gains from Haste, and yesterday's Nythus Crushing Brambles change was reverted.",
@@ -45,7 +72,10 @@
   "topic": "launch",
   "kind": "article",
   "url": "https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4",
-  "who": "Blizzard Entertainment"
+  "who": "Blizzard Entertainment",
+  "also": [
+   "https://news.blizzard.com/en-us/article/24319213/wow-forever-hardcore-ruleset-midnight-season-2-eclipse-update-and-more-in-wow-weekly"
+  ]
  },
  {
   "date": "2026-12-15",

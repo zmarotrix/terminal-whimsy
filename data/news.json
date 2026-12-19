@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:03:16Z",
+ "updated": "2026-12-19T05:05:39Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -47,8 +47,8 @@
    "first": "2026-12-19T01:59:06Z",
    "last": "2026-12-19T01:59:06Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -226,8 +226,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -326,8 +326,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -348,8 +348,8 @@
    "last": "2026-12-18T18:59:52Z",
    "tags": [
     "professions",
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -505,9 +505,9 @@
    "first": "2026-12-18T13:02:57Z",
    "last": "2026-12-18T13:02:57Z",
    "tags": [
-    "hotfix",
     "economy",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -600,9 +600,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
+    "raids",
     "hotfix",
-    "professions",
-    "raids"
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -765,6 +765,28 @@
    "also": []
   },
   {
+   "title": "December 16 Hotfix Brings Major Raid Nerfs and Warrior Fixes for World of Warcraft: Forever",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc0FPTGVoT2ZRN21xbXFrcVNWbm9qSVBYUGlOOGxjWjA1THQzNmVzWndZamtkdTRvVThKdmhPLVBjdDNScnd1bHRDTllmY09meGZGNVN3SjVSMGt1TVk4X280TUFhcGRzVmhZSTA4U090R2ZxOXB0WUhFdnlnZFlzOHg1Z2ZNMXE5RTFDVmdYRlVNOXZwQWU3S3BsYzE?oc=5",
+   "date": "2026-12-17T17:47:50Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Maxroll",
+   "icon": "inv_misc_spyglass_03",
+   "id": "2ef56de75f",
+   "first": "2026-12-17T17:47:50Z",
+   "last": "2026-12-17T17:47:50Z",
+   "tags": [
+    "raids",
+    "hotfix"
+   ],
+   "classes": [
+    "warrior"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "World of Warcraft: Forever",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zdFBzX19ybEhTc1ZEQmdCS1AzNmxNejBZVkZaRkNGQUg2T2Z3Sk1VbTk1SjFsUGsyWE1OWENRRVRFVlRlV3BXanpiYWl1dEVMNlNvQnM2YkV1YXYySXhn?oc=5",
    "date": "2026-12-17T17:04:12Z",
@@ -820,52 +842,6 @@
    "also": []
   },
   {
-   "title": "PVP Gear also needs to get buffed accordingly",
-   "url": "https://www.wowhead.com/forever/blue-tracker/topic/eu/650468",
-   "date": "2026-12-15T03:21:35Z",
-   "label": "official",
-   "source": "Wowhead Blue Tracker",
-   "summary": "We’ve been working on updates to PvP items. The summary of that work is: Adjusting epic PvP armor to be iLvl 68 Adusting epic PvP chests and legs to be iLvl 70 Adjusting Rank 14 (High Warlord / Grand... By Kaivax on 2026/12/14 at 9:21 PM",
-   "icon": "inv_scroll_03",
-   "id": "ada622b747",
-   "first": "2026-12-15T03:21:35Z",
-   "last": "2026-12-17T15:34:54Z",
-   "tags": [
-    "items",
-    "pvp",
-    "business",
-    "hotfix"
-   ],
-   "classes": [
-    "rogue"
-   ],
-   "n": 4,
-   "official": true,
-   "also": [
-    {
-     "title": "Blizzard Buffing PvP Gear Soon in WoW: Forever",
-     "url": "https://www.wowhead.com/news=384232/blizzard-buffing-pvp-gear-soon-in-wow-forever",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-12-15T03:28:18Z"
-    },
-    {
-     "title": "PvP Gear Will Be Buffed in WoW Forever",
-     "url": "https://www.warcrafttavern.com/forever/news/pvp-gear-will-be-buffed-in-wow-forever/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-15T17:02:07Z"
-    },
-    {
-     "title": "Rogue PvP Gear: Items, Costs and Upgrades - WoW Forever",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qdlYtcFVyQ3hxVDFUTV9jZklxZV9Da3M2dDlCQTRZeTNhei1WanYyZDRmRlR0b29HQ3ZFMUhLdHpnWmd1VzRHekNtUXdUM3RhZXJuWnJVaHNIMXd2TXNiTHp4bmY0UzA?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-17T15:34:54Z"
-    }
-   ]
-  },
-  {
    "title": "Additional Changes to Last Two Bosses of Hyjal Summit",
    "url": "https://www.wowhead.com/news=384276/additional-changes-to-last-two-bosses-of-hyjal-summit",
    "date": "2026-12-17T07:20:49Z",
@@ -898,8 +874,8 @@
    "last": "2026-12-17T06:35:00Z",
    "tags": [
     "realms",
-    "pvp",
-    "raids"
+    "raids",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -920,8 +896,8 @@
    "last": "2026-12-17T06:24:25Z",
    "tags": [
     "realms",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1003,9 +979,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "hotfix",
     "ui",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1024,8 +1000,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1311,8 +1287,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [
@@ -1417,13 +1393,50 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
    "official": false,
    "also": []
+  },
+  {
+   "title": "PVP Gear also needs to get buffed accordingly",
+   "url": "https://www.wowhead.com/forever/blue-tracker/topic/eu/650468",
+   "date": "2026-12-15T03:21:35Z",
+   "label": "official",
+   "source": "Wowhead Blue Tracker",
+   "summary": "We’ve been working on updates to PvP items. The summary of that work is: Adjusting epic PvP armor to be iLvl 68 Adusting epic PvP chests and legs to be iLvl 70 Adjusting Rank 14 (High Warlord / Grand... By Kaivax on 2026/12/14 at 9:21 PM",
+   "icon": "inv_scroll_03",
+   "id": "ada622b747",
+   "first": "2026-12-15T03:21:35Z",
+   "last": "2026-12-15T17:02:07Z",
+   "tags": [
+    "items",
+    "pvp",
+    "hotfix",
+    "raids"
+   ],
+   "classes": [],
+   "n": 3,
+   "official": true,
+   "also": [
+    {
+     "title": "Blizzard Buffing PvP Gear Soon in WoW: Forever",
+     "url": "https://www.wowhead.com/news=384232/blizzard-buffing-pvp-gear-soon-in-wow-forever",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-12-15T03:28:18Z"
+    },
+    {
+     "title": "PvP Gear Will Be Buffed in WoW Forever",
+     "url": "https://www.warcrafttavern.com/forever/news/pvp-gear-will-be-buffed-in-wow-forever/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-15T17:02:07Z"
+    }
+   ]
   },
   {
    "title": "Weekly Gold Quest Returns to Blackmaw Hold, Sunken Temple and Shaper's Terrace in WoW: Forever",
@@ -1437,8 +1450,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1478,8 +1491,8 @@
    "last": "2026-12-15T01:39:38Z",
    "tags": [
     "items",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1525,8 +1538,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1563,8 +1576,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [
     "warrior"
@@ -1591,8 +1604,8 @@
    ],
    "classes": [
     "paladin",
-    "warrior",
-    "shaman"
+    "shaman",
+    "warrior"
    ],
    "n": 3,
    "official": true,
@@ -1625,8 +1638,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1646,8 +1659,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1666,8 +1679,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1687,8 +1700,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1756,8 +1769,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1778,9 +1791,9 @@
    "last": "2026-12-11T21:16:30Z",
    "tags": [
     "items",
+    "raids",
     "hotfix",
-    "professions",
-    "raids"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1839,8 +1852,8 @@
     "hotfix"
    ],
    "classes": [
-    "mage",
-    "priest"
+    "priest",
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -1877,8 +1890,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1919,8 +1932,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2007,8 +2020,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2308,8 +2321,8 @@
    "first": "2026-12-10T00:04:00Z",
    "last": "2026-12-10T00:04:00Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2468,13 +2481,13 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "hotfix",
     "classes",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -2528,9 +2541,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "hotfix",
     "classes",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2626,8 +2639,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -2726,14 +2739,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "hotfix",
     "classes",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
-    "druid",
     "rogue",
-    "hunter"
+    "hunter",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -2797,9 +2810,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "leveling",
+    "classes",
     "hotfix",
-    "classes"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2859,8 +2872,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2926,8 +2939,8 @@
     "raids"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -3002,8 +3015,8 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "items",
-    "hotfix",
     "classes",
+    "hotfix",
     "professions"
    ],
    "classes": [],
@@ -3063,8 +3076,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3216,8 +3229,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -3334,8 +3347,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "business",
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3589,8 +3602,8 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "items",
     "story",
+    "items",
     "professions"
    ],
    "classes": [],
@@ -3612,8 +3625,8 @@
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "items",
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -4225,6 +4238,22 @@
    "classes": []
   },
   {
+   "title": "December 16 Hotfix Brings Major Raid Nerfs and Warrior Fixes for World of Warcraft: Forever",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc0FPTGVoT2ZRN21xbXFrcVNWbm9qSVBYUGlOOGxjWjA1THQzNmVzWndZamtkdTRvVThKdmhPLVBjdDNScnd1bHRDTllmY09meGZGNVN3SjVSMGt1TVk4X280TUFhcGRzVmhZSTA4U090R2ZxOXB0WUhFdnlnZFlzOHg1Z2ZNMXE5RTFDVmdYRlVNOXZwQWU3S3BsYzE?oc=5",
+   "date": "2026-12-17T17:47:50Z",
+   "who": "Maxroll",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix",
+    "raids"
+   ],
+   "classes": [
+    "warrior"
+   ]
+  },
+  {
    "title": "World of Warcraft: Forever",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zdFBzX19ybEhTc1ZEQmdCS1AzNmxNejBZVkZaRkNGQUg2T2Z3Sk1VbTk1SjFsUGsyWE1OWENRRVRFVlRlV3BXanpiYWl1dEVMNlNvQnM2YkV1YXYySXhn?oc=5",
    "date": "2026-12-17T17:04:12Z",
@@ -4260,23 +4289,6 @@
     "ui"
    ],
    "classes": []
-  },
-  {
-   "title": "Rogue PvP Gear: Items, Costs and Upgrades - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qdlYtcFVyQ3hxVDFUTV9jZklxZV9Da3M2dDlCQTRZeTNhei1WanYyZDRmRlR0b29HQ3ZFMUhLdHpnWmd1VzRHekNtUXdUM3RhZXJuWnJVaHNIMXd2TXNiTHp4bmY0UzA?oc=5",
-   "date": "2026-12-17T15:34:54Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "items",
-    "pvp",
-    "business"
-   ],
-   "classes": [
-    "rogue"
-   ]
   },
   {
    "title": "Additional Changes to Last Two Bosses of Hyjal Summit",

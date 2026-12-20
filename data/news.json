@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:25:07Z",
+ "updated": "2026-12-20T13:23:37Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -82,9 +82,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "raids",
     "hotfix",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -104,12 +104,12 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": false,
@@ -191,8 +191,8 @@
    "first": "2026-12-18T23:55:32Z",
    "last": "2026-12-18T23:55:32Z",
    "tags": [
-    "realms",
-    "items"
+    "items",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -211,8 +211,8 @@
    "first": "2026-12-18T23:50:31Z",
    "last": "2026-12-18T23:50:31Z",
    "tags": [
-    "realms",
-    "items"
+    "items",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -344,25 +344,6 @@
    "also": []
   },
   {
-   "title": "Complete Combat Leveling 1-60 - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MZnE2TDZ0M25ObWNaLUZLTjR3dUZIdUNiSFo0QktILVJTUkE2cUJYNzcyRUEwQmtHU1pCOFEyM0pWWnQxUmlnc05ncU5DUTNzMEM1ckRGMXplZGlFdS1IMTVRNlhnbERKT0otUk4tcmVLUmhnZFNraA?oc=5",
-   "date": "2026-12-18T19:27:48Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "5acfc62b6f",
-   "first": "2026-12-18T19:27:48Z",
-   "last": "2026-12-18T19:27:48Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Undercity EXPERT BLACKSMITH!! Location - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4RlAyOHJMTDM1dWtYT0dBR1l3bjRydXdXYmxBOUY1Wm9HVVFqdERIcnBheUdhc0pjeW5Mc003QzRSNUgxUFRDaDBlYzBQS2laV1pmRmlmUUJqRkht?oc=5",
    "date": "2026-12-18T19:26:29Z",
@@ -391,8 +372,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "economy",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -473,27 +454,6 @@
      "date": "2026-12-18T18:08:00Z"
     }
    ]
-  },
-  {
-   "title": "Holy Paladin Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kcDVFUVZiSmhZLTJjZExIeVFIeldnQzhCWUJIam93ckc4NkhzTGdGMEtvNnhhWlhMZU1KVzZiYnRGQlhQbkw3cHpPSU1qVlduM3hmYl9WV3NQWXdGQ3FhNEZEdEpsSThHVXRaRw?oc=5",
-   "date": "2026-12-18T16:54:39Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "74259540d1",
-   "first": "2026-12-18T16:54:39Z",
-   "last": "2026-12-18T16:54:39Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "paladin"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
   },
   {
    "title": "Elder Minderel in Hyjal Summit Didn't Get Nerfed in WoW: Forever",
@@ -591,8 +551,8 @@
    "first": "2026-12-18T13:02:57Z",
    "last": "2026-12-18T13:02:57Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "economy"
    ],
    "classes": [],
@@ -637,16 +597,35 @@
    "also": []
   },
   {
+   "title": "Complete Combat Leveling 1-60 - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MZnE2TDZ0M25ObWNaLUZLTjR3dUZIdUNiSFo0QktILVJTUkE2cUJYNzcyRUEwQmtHU1pCOFEyM0pWWnQxUmlnc05ncU5DUTNzMEM1ckRGMXplZGlFdS1IMTVRNlhnbERKT0otUk4tcmVLUmhnZFNraA?oc=5",
+   "date": "2026-12-18T10:47:41Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "5acfc62b6f",
+   "first": "2026-12-18T10:47:41Z",
+   "last": "2026-12-18T10:47:41Z",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Hunter Pets Guide and Locations - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55Q2hvcUpoaFUwdXM3SExKbmEzdWg4c1ZLMmhxaXpocS1yWFlKbVJzN2RtT1paMlhBWFMzcWhFQnZsdTJTeDVkNVI2emV0eExaN2tNTTlMX1lsSjFtaDhYbER3?oc=5",
-   "date": "2026-12-18T11:05:33Z",
+   "date": "2026-12-18T09:27:36Z",
    "label": "press",
    "source": "Google News",
    "who": "Mobalytics",
    "icon": "inv_misc_spyglass_03",
    "id": "548c96935a",
-   "first": "2026-12-18T11:05:33Z",
-   "last": "2026-12-18T11:05:33Z",
+   "first": "2026-12-18T09:27:36Z",
+   "last": "2026-12-18T09:27:36Z",
    "tags": [],
    "classes": [
     "hunter"
@@ -670,6 +649,46 @@
     "realms"
    ],
    "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Holy Paladin Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wTG5fenZkMEpGTTd6NXhYX2huTklSUk1ORURnSE9vd3hBNXpIeENvTF9pVVRTWHJnQi1qNGk3VUwzcDI4b0xlM25qMUFaQ3N3dGx4OWF2VmQtd3lFbzR6elVMUTlRRllqSEFUOTlwbXZhcVJNb05Qbg?oc=5",
+   "date": "2026-12-18T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "dbeca35246",
+   "first": "2026-12-18T08:00:00Z",
+   "last": "2026-12-18T08:00:00Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "paladin"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Complete Subtlety Rogue - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xMU9EMkVSeGg0U3VLWE1NTXFpNzZRMGVBcGdjNk9OenF1a1ZMSXk2VWU0N2pKS2VacmNHaDhSQ1dTWFdlQVIyVVhjZHRKdWY0QXluZ09NWXlmOW5sRTNOYTNTWks5ZDlYUkdROUR2UWgyS0ViZzNxY3FzOA?oc=5",
+   "date": "2026-12-18T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "07ae451ad7",
+   "first": "2026-12-18T08:00:00Z",
+   "last": "2026-12-18T08:00:00Z",
+   "tags": [],
+   "classes": [
+    "rogue"
+   ],
    "n": 1,
    "official": false,
    "also": []
@@ -707,9 +726,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "professions",
+    "hotfix",
     "raids",
-    "hotfix"
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -736,9 +755,26 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zdFBzX19ybEhTc1ZEQmdCS1AzNmxNejBZVkZaRkNGQUg2T2Z3Sk1VbTk1SjFsUGsyWE1OWENRRVRFVlRlV3BXanpiYWl1dEVMNlNvQnM2YkV1YXYySXhn?oc=5",
+   "date": "2026-12-17T22:35:47Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Polygon.com",
+   "icon": "inv_misc_spyglass_03",
+   "id": "3f0d4406a0",
+   "first": "2026-12-17T22:35:47Z",
+   "last": "2026-12-17T22:35:47Z",
+   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -800,42 +836,6 @@
    "also": []
   },
   {
-   "title": "SD Models for Skyborne and Skyborne Druid Forms Revealed on Forever PTR",
-   "url": "https://www.wowhead.com/news=384253/sd-models-for-skyborne-and-skyborne-druid-forms-revealed-on-forever-ptr",
-   "date": "2026-12-15T23:59:18Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "The Forever PTR is now available, and the SD models for Skyborne and their Druid forms have been revealed! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "f62089881a",
-   "first": "2026-12-15T23:59:18Z",
-   "last": "2026-12-17T20:15:30Z",
-   "tags": [
-    "realms"
-   ],
-   "classes": [
-    "druid"
-   ],
-   "n": 3,
-   "official": false,
-   "also": [
-    {
-     "title": "WoW Forever Patch 1.60.2 is on the PTR & Includes Skyborne SD Models",
-     "url": "https://www.warcrafttavern.com/forever/news/wow-forever-patch-1-60-2-is-on-the-ptr-includes-skyborne-sd-models/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-16T00:14:04Z"
-    },
-    {
-     "title": "WoW Forever's NEXT Update | Hardcore, Skyborne SD & Streamer Mode",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE80ZmxwbTlHb2s5d1dlazNHQjNzWkxtWE1FdlpGREllWTQ2aURUUnhhMzhmY0ZGODlNZERkcS1IbFJOQQ?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-17T20:15:30Z"
-    }
-   ]
-  },
-  {
    "title": "Blizzard Releases New Video Highlighting Professions and Campfire Features in WoW: Forever",
    "url": "https://www.wowhead.com/news=384281/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in",
    "date": "2026-12-17T18:12:48Z",
@@ -849,23 +849,6 @@
    "tags": [
     "professions"
    ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "2026 has been huge for WoW, but it's World of Warcraft Forever that's reminded me why I love the MMO world so much",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeWdubFBmcHRWaEkzcFhCZVBuckgteWdNam03eFRyQUxxNk14cTA4dU9XYTZVUXd4WTZCaURUY2xmSnZnWVNzZmxvZFFidmlVTmFNS2lDbXVoUjllckxFUHFVTUJlQjhrdFZfRnRQWXZqcjFhSXI5bVNPN1V3X01xNzJqQ2FUUGNFenBpQnFzT3B5dlFvMFQ4YTFIX3hXZGFmc0pHWXpoQ3FneXhWRnh6Z2xnV2hCV2M4dTZNSzdxNWVGS3NvWnBSWGtmSGlheFJlT1l2NzlMS2lzVzNNTEpPMG5KbjJEZHNpZ0pDdzAxLUtNT0tZMEE?oc=5",
-   "date": "2026-12-17T18:00:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GamesRadar+",
-   "icon": "inv_misc_spyglass_03",
-   "id": "974e5c2b77",
-   "first": "2026-12-17T18:00:00Z",
-   "last": "2026-12-17T18:00:00Z",
-   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -903,9 +886,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "realms",
     "raids",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -925,9 +908,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "realms",
+    "hotfix",
     "raids",
-    "hotfix"
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -966,8 +949,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "ui",
     "raids",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -1009,9 +992,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
+    "hotfix",
     "ui",
-    "raids",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1217,10 +1200,10 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "pvp",
     "items",
-    "raids",
-    "hotfix"
+    "pvp",
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 4,
@@ -1270,6 +1253,33 @@
    "also": []
   },
   {
+   "title": "SD Models for Skyborne and Skyborne Druid Forms Revealed on Forever PTR",
+   "url": "https://www.wowhead.com/news=384253/sd-models-for-skyborne-and-skyborne-druid-forms-revealed-on-forever-ptr",
+   "date": "2026-12-15T23:59:18Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "The Forever PTR is now available, and the SD models for Skyborne and their Druid forms have been revealed! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "f62089881a",
+   "first": "2026-12-15T23:59:18Z",
+   "last": "2026-12-16T00:14:04Z",
+   "tags": [],
+   "classes": [
+    "druid"
+   ],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "WoW Forever Patch 1.60.2 is on the PTR & Includes Skyborne SD Models",
+     "url": "https://www.warcrafttavern.com/forever/news/wow-forever-patch-1-60-2-is-on-the-ptr-includes-skyborne-sd-models/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-16T00:14:04Z"
+    }
+   ]
+  },
+  {
    "title": "The WoW Forever Patch 1.60.2 Public Test Realm",
    "url": "https://www.wowhead.com/forever/blue-tracker/topic/us/2452142",
    "date": "2026-12-16T00:04:43Z",
@@ -1317,8 +1327,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "classes"
    ],
    "classes": [
@@ -1443,10 +1453,10 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "pvp",
     "items",
-    "raids",
-    "hotfix"
+    "pvp",
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 3,
@@ -1480,8 +1490,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1520,9 +1530,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "raids",
     "hotfix",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -1634,8 +1644,8 @@
    ],
    "classes": [
     "paladin",
-    "shaman",
-    "warrior"
+    "warrior",
+    "shaman"
    ],
    "n": 3,
    "official": true,
@@ -1668,8 +1678,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1751,8 +1761,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -1799,8 +1809,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1820,10 +1830,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "professions",
-    "raids",
     "hotfix",
-    "items"
+    "items",
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1882,8 +1892,8 @@
     "hotfix"
    ],
    "classes": [
-    "priest",
-    "mage"
+    "mage",
+    "priest"
    ],
    "n": 1,
    "official": false,
@@ -1920,8 +1930,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1962,8 +1972,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2022,8 +2032,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -2143,8 +2153,8 @@
     "story"
    ],
    "classes": [
-    "shaman",
-    "paladin"
+    "paladin",
+    "shaman"
    ],
    "n": 1,
    "official": false,
@@ -2245,8 +2255,8 @@
    "first": "2026-12-10T05:45:05Z",
    "last": "2026-12-10T05:45:05Z",
    "tags": [
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2266,8 +2276,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -2511,8 +2521,8 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "classes"
    ],
    "classes": [
@@ -2571,8 +2581,8 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "classes"
    ],
    "classes": [],
@@ -2648,8 +2658,8 @@
    "first": "2026-12-06T02:00:01.201000Z",
    "last": "2026-12-06T02:00:01.201000Z",
    "tags": [
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2669,8 +2679,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -2769,13 +2779,13 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "classes"
    ],
    "classes": [
-    "rogue",
     "hunter",
+    "rogue",
     "druid"
    ],
    "n": 1,
@@ -2840,9 +2850,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "leveling",
     "hotfix",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -3044,9 +3054,9 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "professions",
     "hotfix",
     "items",
+    "professions",
     "classes"
    ],
    "classes": [],
@@ -3164,8 +3174,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3282,8 +3292,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "pvp",
-    "hotfix"
+    "hotfix",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -3376,9 +3386,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "business",
     "items",
-    "story"
+    "story",
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -3632,8 +3642,8 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "professions",
     "items",
+    "professions",
     "story"
    ],
    "classes": [],
@@ -3654,9 +3664,9 @@
    "first": "2026-11-24T02:30:39Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
-    "economy",
     "hotfix",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -3906,19 +3916,6 @@
    "classes": []
   },
   {
-   "title": "Complete Combat Leveling 1-60 - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MZnE2TDZ0M25ObWNaLUZLTjR3dUZIdUNiSFo0QktILVJTUkE2cUJYNzcyRUEwQmtHU1pCOFEyM0pWWnQxUmlnc05ncU5DUTNzMEM1ckRGMXplZGlFdS1IMTVRNlhnbERKT0otUk4tcmVLUmhnZFNraA?oc=5",
-   "date": "2026-12-18T19:27:48Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling"
-   ],
-   "classes": []
-  },
-  {
    "title": "Undercity EXPERT BLACKSMITH!! Location - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4RlAyOHJMTDM1dWtYT0dBR1l3bjRydXdXYmxBOUY1Wm9HVVFqdERIcnBheUdhc0pjeW5Mc003QzRSNUgxUFRDaDBlYzBQS2laV1pmRmlmUUJqRkht?oc=5",
    "date": "2026-12-18T19:26:29Z",
@@ -4036,21 +4033,6 @@
    ]
   },
   {
-   "title": "Holy Paladin Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kcDVFUVZiSmhZLTJjZExIeVFIeldnQzhCWUJIam93ckc4NkhzTGdGMEtvNnhhWlhMZU1KVzZiYnRGQlhQbkw3cHpPSU1qVlduM3hmYl9WV3NQWXdGQ3FhNEZEdEpsSThHVXRaRw?oc=5",
-   "date": "2026-12-18T16:54:39Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "paladin"
-   ]
-  },
-  {
    "title": "Elder Minderel in Hyjal Summit Didn't Get Nerfed in WoW: Forever",
    "url": "https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all",
    "date": "2026-12-18T15:53:25Z",
@@ -4155,17 +4137,17 @@
    "classes": []
   },
   {
-   "title": "Hunter Pets Guide and Locations - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55Q2hvcUpoaFUwdXM3SExKbmEzdWg4c1ZLMmhxaXpocS1yWFlKbVJzN2RtT1paMlhBWFMzcWhFQnZsdTJTeDVkNVI2emV0eExaN2tNTTlMX1lsSjFtaDhYbER3?oc=5",
-   "date": "2026-12-18T11:05:33Z",
+   "title": "Complete Combat Leveling 1-60 - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MZnE2TDZ0M25ObWNaLUZLTjR3dUZIdUNiSFo0QktILVJTUkE2cUJYNzcyRUEwQmtHU1pCOFEyM0pWWnQxUmlnc05ncU5DUTNzMEM1ckRGMXplZGlFdS1IMTVRNlhnbERKT0otUk4tcmVLUmhnZFNraA?oc=5",
+   "date": "2026-12-18T10:47:41Z",
    "who": "Mobalytics",
    "source": "Google News",
    "label": "press",
    "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "hunter"
-   ]
+   "tags": [
+    "leveling"
+   ],
+   "classes": []
   },
   {
    "title": "Onyxia Attunement WoW Forever: How to Complete the Quest Chain Efficiently",
@@ -4181,6 +4163,19 @@
    "classes": []
   },
   {
+   "title": "Hunter Pets Guide and Locations - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55Q2hvcUpoaFUwdXM3SExKbmEzdWg4c1ZLMmhxaXpocS1yWFlKbVJzN2RtT1paMlhBWFMzcWhFQnZsdTJTeDVkNVI2emV0eExaN2tNTTlMX1lsSjFtaDhYbER3?oc=5",
+   "date": "2026-12-18T09:27:36Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "hunter"
+   ]
+  },
+  {
    "title": "WoW: Forever Hardcore Starts 4 February, a Friday Morning Launch in Australia and NZ",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTWRfSHZzbW9qcVY4Tko1LUtfZzltdjRlTjN2ZEhib0tDLW1jbU84dzQ3bzdEN3lJMEJtd01JdHZWcUU3RnVQOFVnZDNqaVJpcnFvX21sMlIyUDBDSHcxZ0ZiMm1nems0ODFxR0NfWVFnVEFUVi1Zdi14ZWNRMllmYVpIaEFRWDQ2MlpkYk1DeWVucHNjN0JVUg?oc=5",
    "date": "2026-12-18T08:43:19Z",
@@ -4192,6 +4187,34 @@
     "realms"
    ],
    "classes": []
+  },
+  {
+   "title": "Holy Paladin Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wTG5fenZkMEpGTTd6NXhYX2huTklSUk1ORURnSE9vd3hBNXpIeENvTF9pVVRTWHJnQi1qNGk3VUwzcDI4b0xlM25qMUFaQ3N3dGx4OWF2VmQtd3lFbzR6elVMUTlRRllqSEFUOTlwbXZhcVJNb05Qbg?oc=5",
+   "date": "2026-12-18T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "paladin"
+   ]
+  },
+  {
+   "title": "Complete Subtlety Rogue - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xMU9EMkVSeGg0U3VLWE1NTXFpNzZRMGVBcGdjNk9OenF1a1ZMSXk2VWU0N2pKS2VacmNHaDhSQ1dTWFdlQVIyVVhjZHRKdWY0QXluZ09NWXlmOW5sRTNOYTNTWks5ZDlYUkdROUR2UWgyS0ViZzNxY3FzOA?oc=5",
+   "date": "2026-12-18T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "rogue"
+   ]
   },
   {
    "title": "Perplexity's Rogue PvP Guide - WoW Forever",
@@ -4251,6 +4274,17 @@
    "classes": []
   },
   {
+   "title": "World of Warcraft: Forever",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zdFBzX19ybEhTc1ZEQmdCS1AzNmxNejBZVkZaRkNGQUg2T2Z3Sk1VbTk1SjFsUGsyWE1OWENRRVRFVlRlV3BXanpiYWl1dEVMNlNvQnM2YkV1YXYySXhn?oc=5",
+   "date": "2026-12-17T22:35:47Z",
+   "who": "Polygon.com",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
    "title": "Should WoW: Forever Introduce Raid Consumable Vendors?",
    "url": "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors",
    "date": "2026-12-17T21:18:10Z",
@@ -4288,19 +4322,6 @@
    "classes": []
   },
   {
-   "title": "WoW Forever's NEXT Update | Hardcore, Skyborne SD & Streamer Mode",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE80ZmxwbTlHb2s5d1dlazNHQjNzWkxtWE1FdlpGREllWTQ2aURUUnhhMzhmY0ZGODlNZERkcS1IbFJOQQ?oc=5",
-   "date": "2026-12-17T20:15:30Z",
-   "who": "YouTube",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "realms"
-   ],
-   "classes": []
-  },
-  {
    "title": "Blizzard Releases New Video Highlighting Professions and Campfire Features in WoW: Forever",
    "url": "https://www.wowhead.com/news=384281/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in",
    "date": "2026-12-17T18:12:48Z",
@@ -4311,17 +4332,6 @@
    "tags": [
     "professions"
    ],
-   "classes": []
-  },
-  {
-   "title": "2026 has been huge for WoW, but it's World of Warcraft Forever that's reminded me why I love the MMO world so much",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeWdubFBmcHRWaEkzcFhCZVBuckgteWdNam03eFRyQUxxNk14cTA4dU9XYTZVUXd4WTZCaURUY2xmSnZnWVNzZmxvZFFidmlVTmFNS2lDbXVoUjllckxFUHFVTUJlQjhrdFZfRnRQWXZqcjFhSXI5bVNPN1V3X01xNzJqQ2FUUGNFenBpQnFzT3B5dlFvMFQ4YTFIX3hXZGFmc0pHWXpoQ3FneXhWRnh6Z2xnV2hCV2M4dTZNSzdxNWVGS3NvWnBSWGtmSGlheFJlT1l2NzlMS2lzVzNNTEpPMG5KbjJEZHNpZ0pDdzAxLUtNT0tZMEE?oc=5",
-   "date": "2026-12-17T18:00:00Z",
-   "who": "GamesRadar+",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {

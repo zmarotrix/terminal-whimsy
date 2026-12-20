@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:23:26Z",
+ "updated": "2026-12-20T01:00:37Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,42 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "World of Warcraft: Forever Officially Confirms Big Release For February 2027",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5eW0zcXBxUldOZVpmSkJ6clZ4WjNXWnota3R5YmRyeTA0S3poYl9ycElZbktrZ1BCa29iZlBqcEJvZkhneV9nMU1JdXpveExkN1hWZXYyVmpaNl9maGV1MnZGZnd5NUk?oc=5",
+   "date": "2026-12-20T00:30:44Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "IMDb",
+   "icon": "inv_misc_spyglass_03",
+   "id": "26a411b770",
+   "first": "2026-12-20T00:30:44Z",
+   "last": "2026-12-20T00:30:44Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever Players Find S-Tier Paladin Farming Build",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WMExGOERSSGtWY051cUNWRlc0OUdwTmpXWDJydHJDSjZhOWdCa2cya09Tb2JJWHY5aXhSb0pOQnNsZzY1NFl2WHpoYlNvOUlWMXNlRmFFZUdVZ0tDYUdCTWY4Y2dlRjA?oc=5",
+   "date": "2026-12-19T21:58:33Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "IMDb",
+   "icon": "inv_misc_spyglass_03",
+   "id": "89f34dc95b",
+   "first": "2026-12-19T21:58:33Z",
+   "last": "2026-12-19T21:58:33Z",
+   "tags": [],
+   "classes": [
+    "paladin"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "WoW Forever Will Not Always See Such Frequent Changes",
    "url": "https://www.warcrafttavern.com/forever/news/wow-forever-will-not-always-see-such-frequent-changes/",
@@ -336,8 +372,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -537,8 +573,8 @@
    "last": "2026-12-18T13:02:57Z",
    "tags": [
     "raids",
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -632,8 +668,8 @@
    "last": "2026-12-18T02:06:23Z",
    "tags": [
     "raids",
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -660,8 +696,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -831,8 +867,8 @@
    "tags": [
     "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
     "rogue"
@@ -862,42 +898,6 @@
      "date": "2026-12-17T17:42:01Z"
     }
    ]
-  },
-  {
-   "title": "World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zdFBzX19ybEhTc1ZEQmdCS1AzNmxNejBZVkZaRkNGQUg2T2Z3Sk1VbTk1SjFsUGsyWE1OWENRRVRFVlRlV3BXanpiYWl1dEVMNlNvQnM2YkV1YXYySXhn?oc=5",
-   "date": "2026-12-17T17:04:12Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Polygon.com",
-   "icon": "inv_misc_spyglass_03",
-   "id": "3f0d4406a0",
-   "first": "2026-12-17T17:04:12Z",
-   "last": "2026-12-17T17:04:12Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Blizzard nerfs WoW: Forever raids and admits consumable costs have soared",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMjc2WGpZZUJVbGFJTUxqQ0I1ZFZ3eXYyMFh4bE5hYklfN1VVNUNiM21adEVYTE9UZHhkRmU1RXZGbDRpc3pIY2pIWUFudG56aEp1LU45TDd2QjZtd2xURkRiMEk1ZWpVTnZHQnJ3?oc=5",
-   "date": "2026-12-17T16:15:10Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "MMOs.com",
-   "icon": "inv_misc_spyglass_03",
-   "id": "d3cbb1cd7a",
-   "first": "2026-12-17T16:15:10Z",
-   "last": "2026-12-17T16:15:10Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
   },
   {
    "title": "Additional Changes to Last Two Bosses of Hyjal Summit",
@@ -932,8 +932,8 @@
    "last": "2026-12-17T06:35:00Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -954,8 +954,8 @@
    "last": "2026-12-17T06:24:25Z",
    "tags": [
     "raids",
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -1038,8 +1038,8 @@
    "last": "2026-12-16T23:50:56Z",
    "tags": [
     "raids",
-    "hotfix",
-    "ui"
+    "ui",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1247,8 +1247,8 @@
    "tags": [
     "items",
     "pvp",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 4,
@@ -1471,8 +1471,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1625,8 +1625,8 @@
    ],
    "classes": [
     "paladin",
-    "shaman",
-    "warrior"
+    "warrior",
+    "shaman"
    ],
    "n": 3,
    "official": true,
@@ -1742,8 +1742,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -1813,8 +1813,8 @@
    "tags": [
     "raids",
     "items",
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1873,8 +1873,8 @@
     "hotfix"
    ],
    "classes": [
-    "mage",
-    "priest"
+    "priest",
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -2134,8 +2134,8 @@
     "story"
    ],
    "classes": [
-    "shaman",
-    "paladin"
+    "paladin",
+    "shaman"
    ],
    "n": 1,
    "official": false,
@@ -2257,8 +2257,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -2503,12 +2503,12 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "raids",
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2563,8 +2563,8 @@
    "last": "2026-12-08T02:29:22Z",
    "tags": [
     "raids",
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2761,13 +2761,13 @@
    "last": "2026-12-04T19:59:09Z",
    "tags": [
     "raids",
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "rogue",
-    "hunter",
-    "druid"
+    "druid",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -3036,9 +3036,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "items",
-    "classes",
     "professions",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3250,8 +3250,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "druid"
@@ -3273,8 +3273,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "hotfix",
-    "pvp"
+    "pvp",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3645,9 +3645,9 @@
    "first": "2026-11-24T02:30:39Z",
    "last": "2026-11-24T02:30:39Z",
    "tags": [
+    "economy",
     "items",
-    "hotfix",
-    "economy"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3667,8 +3667,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "classes",
-    "professions"
+    "professions",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3677,6 +3677,30 @@
   }
  ],
  "items": [
+  {
+   "title": "World of Warcraft: Forever Officially Confirms Big Release For February 2027",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5eW0zcXBxUldOZVpmSkJ6clZ4WjNXWnota3R5YmRyeTA0S3poYl9ycElZbktrZ1BCa29iZlBqcEJvZkhneV9nMU1JdXpveExkN1hWZXYyVmpaNl9maGV1MnZGZnd5NUk?oc=5",
+   "date": "2026-12-20T00:30:44Z",
+   "who": "IMDb",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever Players Find S-Tier Paladin Farming Build",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WMExGOERSSGtWY051cUNWRlc0OUdwTmpXWDJydHJDSjZhOWdCa2cya09Tb2JJWHY5aXhSb0pOQnNsZzY1NFl2WHpoYlNvOUlWMXNlRmFFZUdVZ0tDYUdCTWY4Y2dlRjA?oc=5",
+   "date": "2026-12-19T21:58:33Z",
+   "who": "IMDb",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "paladin"
+   ]
+  },
   {
    "title": "WoW Forever Will Not Always See Such Frequent Changes",
    "url": "https://www.warcrafttavern.com/forever/news/wow-forever-will-not-always-see-such-frequent-changes/",
@@ -4293,30 +4317,6 @@
    "classes": [
     "rogue"
    ]
-  },
-  {
-   "title": "World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zdFBzX19ybEhTc1ZEQmdCS1AzNmxNejBZVkZaRkNGQUg2T2Z3Sk1VbTk1SjFsUGsyWE1OWENRRVRFVlRlV3BXanpiYWl1dEVMNlNvQnM2YkV1YXYySXhn?oc=5",
-   "date": "2026-12-17T17:04:12Z",
-   "who": "Polygon.com",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Blizzard nerfs WoW: Forever raids and admits consumable costs have soared",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMjc2WGpZZUJVbGFJTUxqQ0I1ZFZ3eXYyMFh4bE5hYklfN1VVNUNiM21adEVYTE9UZHhkRmU1RXZGbDRpc3pIY2pIWUFudG56aEp1LU45TDd2QjZtd2xURkRiMEk1ZWpVTnZHQnJ3?oc=5",
-   "date": "2026-12-17T16:15:10Z",
-   "who": "MMOs.com",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
   },
   {
    "title": "Additional Changes to Last Two Bosses of Hyjal Summit",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:11:04Z",
+ "updated": "2026-12-21T05:02:34Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,27 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
+   "date": "2026-12-21T02:37:09Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "a6b21e1a03",
+   "first": "2026-12-21T02:37:09Z",
+   "last": "2026-12-21T02:37:09Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "warrior"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "WoW: Forever Hardcore Ruleset, Midnight Season 2, Eclipse Update, and More in WoW Weekly",
    "url": "https://news.blizzard.com/en-us/article/24319213/wow-forever-hardcore-ruleset-midnight-season-2-eclipse-update-and-more-in-wow-weekly",
@@ -157,9 +178,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "raids",
     "hotfix",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -179,12 +200,12 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [
-    "warlock",
-    "paladin"
+    "paladin",
+    "warlock"
    ],
    "n": 2,
    "official": false,
@@ -197,6 +218,27 @@
      "date": "2026-12-19T16:59:54Z"
     }
    ]
+  },
+  {
+   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
+   "date": "2026-12-19T02:49:50Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "7a73b4bb42",
+   "first": "2026-12-19T02:49:50Z",
+   "last": "2026-12-19T02:49:50Z",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "rogue"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
   },
   {
    "title": "BRO, This New Rogue Spec Is WILD! | WoW Forever Ep. 39",
@@ -366,8 +408,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -469,8 +511,8 @@
    "last": "2026-12-18T18:59:52Z",
    "tags": [
     "professions",
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "paladin"
@@ -597,9 +639,9 @@
    "first": "2026-12-18T13:02:57Z",
    "last": "2026-12-18T13:02:57Z",
    "tags": [
-    "raids",
+    "economy",
     "hotfix",
-    "economy"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -657,25 +699,6 @@
     "leveling"
    ],
    "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Hunter Pets Guide and Locations - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55Q2hvcUpoaFUwdXM3SExKbmEzdWg4c1ZLMmhxaXpocS1yWFlKbVJzN2RtT1paMlhBWFMzcWhFQnZsdTJTeDVkNVI2emV0eExaN2tNTTlMX1lsSjFtaDhYbER3?oc=5",
-   "date": "2026-12-18T09:27:36Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "548c96935a",
-   "first": "2026-12-18T09:27:36Z",
-   "last": "2026-12-18T09:27:36Z",
-   "tags": [],
-   "classes": [
-    "hunter"
-   ],
    "n": 1,
    "official": false,
    "also": []
@@ -740,25 +763,6 @@
    "also": []
   },
   {
-   "title": "Arcane Mage Guide | Avoid",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85MWhMQWtYVmIwdDNsYTNvU1N1Y0JENExSOVY3YjZnbFNuUmhQcEV5STlwRlpQaHYwR2cwa1RjVV9WekdScjFYMU9EZ2hPdnQ1WFljaGQteEtDbkYzcU9ZMTNGbDBjOVJnRDJDQlhQX21HbTc2NnpF?oc=5",
-   "date": "2026-12-18T08:00:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "3a7dd8f914",
-   "first": "2026-12-18T08:00:00Z",
-   "last": "2026-12-18T08:00:00Z",
-   "tags": [],
-   "classes": [
-    "mage"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Massive Buffs to Herbalism in WoW: Forever - Black Lotus from Random Flowers",
    "url": "https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers",
    "date": "2026-12-18T00:56:23Z",
@@ -770,9 +774,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "raids",
     "professions",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -799,8 +803,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -877,9 +881,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "raids",
+    "realms",
     "pvp",
-    "realms"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -899,9 +903,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "raids",
+    "realms",
     "hotfix",
-    "realms"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -983,9 +987,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "ui",
+    "hotfix",
     "raids",
-    "hotfix"
+    "ui"
    ],
    "classes": [],
    "n": 1,
@@ -1004,8 +1008,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1191,10 +1195,10 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "pvp",
     "items",
-    "raids",
-    "hotfix"
+    "pvp",
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 4,
@@ -1318,8 +1322,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "classes"
    ],
    "classes": [
@@ -1424,8 +1428,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1444,10 +1448,10 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "pvp",
     "items",
-    "raids",
-    "hotfix"
+    "pvp",
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 3,
@@ -1521,9 +1525,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "raids",
     "hotfix",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -1569,8 +1573,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1607,8 +1611,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [
     "warrior"
@@ -1669,8 +1673,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1690,8 +1694,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1710,8 +1714,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1731,8 +1735,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1752,8 +1756,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1800,8 +1804,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1821,10 +1825,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "raids",
-    "hotfix",
     "professions",
-    "items"
+    "hotfix",
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1860,8 +1864,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1921,8 +1925,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1963,8 +1967,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2051,8 +2055,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2140,8 +2144,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "paladin",
@@ -2267,8 +2271,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "pvp",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 2,
@@ -2352,8 +2356,8 @@
    "first": "2026-12-10T00:04:00Z",
    "last": "2026-12-10T00:04:00Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2512,9 +2516,9 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
+    "hotfix",
     "classes",
-    "raids",
-    "hotfix"
+    "raids"
    ],
    "classes": [
     "warlock",
@@ -2572,9 +2576,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
+    "hotfix",
     "classes",
-    "raids",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2770,14 +2774,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
+    "hotfix",
     "classes",
-    "raids",
-    "hotfix"
+    "raids"
    ],
    "classes": [
     "rogue",
-    "druid",
-    "hunter"
+    "hunter",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -2841,8 +2845,8 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "classes",
     "hotfix",
+    "classes",
     "leveling"
    ],
    "classes": [],
@@ -2863,8 +2867,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2944,9 +2948,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
+    "story",
     "classes",
-    "raids",
-    "story"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2966,8 +2970,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "rogue",
@@ -3045,9 +3049,9 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "classes",
-    "hotfix",
     "professions",
+    "hotfix",
+    "classes",
     "items"
    ],
    "classes": [],
@@ -3107,8 +3111,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3260,8 +3264,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "druid"
@@ -3377,9 +3381,9 @@
    "first": "2026-11-25T18:15:00Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
-    "business",
     "story",
-    "items"
+    "items",
+    "business"
    ],
    "classes": [],
    "n": 1,
@@ -3634,8 +3638,8 @@
    "last": "2026-11-24T19:47:06Z",
    "tags": [
     "professions",
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3677,8 +3681,8 @@
    "first": "2026-11-23T22:46:03Z",
    "last": "2026-11-23T22:46:03Z",
    "tags": [
-    "classes",
-    "professions"
+    "professions",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3687,6 +3691,21 @@
   }
  ],
  "items": [
+  {
+   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
+   "date": "2026-12-21T02:37:09Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "warrior"
+   ]
+  },
   {
    "title": "World of Warcraft: Forever Will Launch Hardcore Ruleset on February 4",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcldfVllKRTlpU2xIdlFDYXkyWGJ6dXQyaHpQcVVfUjZiUkpYOWQ1dEdPd0lIYkNQY2hUaGotdENJcEkwNzdtMWVkQ19oemthVEtWc2VDeEc0VDRhMUw2UThVMEtzTnltamgzdWxuX3M0Mkx4ZWRZQldzWkV2ZDA2U3dZVllzZTFGWkpqb2hyLWpUa0E2MEFlRFZtTC1ibGliV0E?oc=5",
@@ -3797,6 +3816,21 @@
    "classes": [
     "paladin",
     "warlock"
+   ]
+  },
+  {
+   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
+   "date": "2026-12-19T02:49:50Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "rogue"
    ]
   },
   {
@@ -4194,19 +4228,6 @@
    "classes": []
   },
   {
-   "title": "Hunter Pets Guide and Locations - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55Q2hvcUpoaFUwdXM3SExKbmEzdWg4c1ZLMmhxaXpocS1yWFlKbVJzN2RtT1paMlhBWFMzcWhFQnZsdTJTeDVkNVI2emV0eExaN2tNTTlMX1lsSjFtaDhYbER3?oc=5",
-   "date": "2026-12-18T09:27:36Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "hunter"
-   ]
-  },
-  {
    "title": "WoW: Forever Hardcore Starts 4 February, a Friday Morning Launch in Australia and NZ",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTWRfSHZzbW9qcVY4Tko1LUtfZzltdjRlTjN2ZEhib0tDLW1jbU84dzQ3bzdEN3lJMEJtd01JdHZWcUU3RnVQOFVnZDNqaVJpcnFvX21sMlIyUDBDSHcxZ0ZiMm1nems0ODFxR0NfWVFnVEFUVi1Zdi14ZWNRMllmYVpIaEFRWDQ2MlpkYk1DeWVucHNjN0JVUg?oc=5",
    "date": "2026-12-18T08:43:19Z",
@@ -4245,19 +4266,6 @@
    "tags": [],
    "classes": [
     "rogue"
-   ]
-  },
-  {
-   "title": "Arcane Mage Guide | Avoid",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85MWhMQWtYVmIwdDNsYTNvU1N1Y0JENExSOVY3YjZnbFNuUmhQcEV5STlwRlpQaHYwR2cwa1RjVV9WekdScjFYMU9EZ2hPdnQ1WFljaGQteEtDbkYzcU9ZMTNGbDBjOVJnRDJDQlhQX21HbTc2NnpF?oc=5",
-   "date": "2026-12-18T08:00:00Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "mage"
    ]
   },
   {

@@ -56,9 +56,141 @@
    "topic": 2452302,
    "n": 1,
    "title": "WoW: Forever Additional Raid Adjustments - December 16"
+  },
+  {
+   "id": 31414124,
+   "topic": 2457893,
+   "n": 1,
+   "title": "Mage Tuning Incoming - December 22"
   }
  ],
  "lines": [
+  {
+   "id": "bd067a925ced",
+   "post": "2457893/1",
+   "date": "2026-12-21",
+   "posted": "2026-12-21T18:54:02.650Z",
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "text": "Pyroblast (non-periodic) base impact damage increased by 11%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
+   "classes": [
+    "mage"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Mage Tuning Incoming - December 22"
+  },
+  {
+   "id": "c99b7cd73c2e",
+   "post": "2457893/1",
+   "date": "2026-12-21",
+   "posted": "2026-12-21T18:54:02.650Z",
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "text": "Fire Blast base damage increased by 9%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
+   "classes": [
+    "mage"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Mage Tuning Incoming - December 22"
+  },
+  {
+   "id": "6cc2022918e3",
+   "post": "2457893/1",
+   "date": "2026-12-21",
+   "posted": "2026-12-21T18:54:02.650Z",
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "text": "Fireball (non-periodic) base impact damage increased by 13%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
+   "classes": [
+    "mage"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Mage Tuning Incoming - December 22"
+  },
+  {
+   "id": "bc7d62ebc4c9",
+   "post": "2457893/1",
+   "date": "2026-12-21",
+   "posted": "2026-12-21T18:54:02.650Z",
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "text": "Scorch base damage increased by 12%",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
+   "classes": [
+    "mage"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Mage Tuning Incoming - December 22"
+  },
+  {
+   "id": "10928f29cfa1",
+   "post": "2457893/1",
+   "date": "2026-12-21",
+   "posted": "2026-12-21T18:54:02.650Z",
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "text": "Arcane Missiles base damage increased by 13%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
+   "classes": [
+    "mage"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Mage Tuning Incoming - December 22"
+  },
+  {
+   "id": "6470debbaa6a",
+   "post": "2457893/1",
+   "date": "2026-12-21",
+   "posted": "2026-12-21T18:54:02.650Z",
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "text": "Arcane Blast base damage increased by 14%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
+   "classes": [
+    "mage"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Mage Tuning Incoming - December 22"
+  },
+  {
+   "id": "a743cdf62196",
+   "post": "2457893/1",
+   "date": "2026-12-21",
+   "posted": "2026-12-21T18:54:02.650Z",
+   "path": [
+    "Classes",
+    "Mage"
+   ],
+   "text": "Arcane Wrath base damage increased by 19%.",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
+   "classes": [
+    "mage"
+   ],
+   "area": "Classes",
+   "who": "Kaivax",
+   "src": "Mage Tuning Incoming - December 22"
+  },
   {
    "id": "cef1dc39e154",
    "post": "2403040/29",

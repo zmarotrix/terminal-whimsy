@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:27:07Z",
+ "updated": "2026-12-21T02:11:04Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,64 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "WoW: Forever Hardcore Ruleset, Midnight Season 2, Eclipse Update, and More in WoW Weekly",
+   "url": "https://news.blizzard.com/en-us/article/24319213/wow-forever-hardcore-ruleset-midnight-season-2-eclipse-update-and-more-in-wow-weekly",
+   "date": "2026-12-18T18:00:00Z",
+   "label": "official",
+   "source": "Blizzard News",
+   "summary": "In this week's WoW Weekly, the WoW: Forever Hardcore Ruleset goes live February 4! Finish your remaining Midnight Season 2 tasks before Season 3 arrives, read an update on Eclipse and the road ahead for The Worldsoul Saga, take a walk on the wild side with…",
+   "icon": "inv_letter_15",
+   "id": "2758f5d16f",
+   "first": "2026-12-18T18:00:00Z",
+   "last": "2026-12-21T01:42:10Z",
+   "tags": [
+    "realms"
+   ],
+   "classes": [
+    "druid"
+   ],
+   "n": 3,
+   "official": true,
+   "also": [
+    {
+     "title": "WoW Weekly: Forever Hardcore, Midnight Season 2 Wrap-Up, Eclipse Update and More",
+     "url": "https://www.mmo-champion.com/content/14798-WoW-Weekly-Forever-Hardcore-Midnight-Season-2-Wrap-Up-Eclipse-Update-and-More",
+     "source": "MMO-Champion",
+     "label": "press",
+     "date": "2026-12-18T18:08:00Z"
+    },
+    {
+     "title": "World of Warcraft: Forever Will Launch Hardcore Ruleset on February 4",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcldfVllKRTlpU2xIdlFDYXkyWGJ6dXQyaHpQcVVfUjZiUkpYOWQ1dEdPd0lIYkNQY2hUaGotdENJcEkwNzdtMWVkQ19oemthVEtWc2VDeEc0VDRhMUw2UThVMEtzTnltamgzdWxuX3M0Mkx4ZWRZQldzWkV2ZDA2U3dZVllzZTFGWkpqb2hyLWpUa0E2MEFlRFZtTC1ibGliV0E?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-21T01:42:10Z"
+    }
+   ]
+  },
+  {
+   "title": "Priest Leveling Guide (Level 1-60) - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWWS0yOWlQbWNlbl93bzczLXZjcHBDbWdicmtEXzJCUXVHSVlXYl9LWS01MWZRNkdoZTdUVkxnQlYzQ2w4dTU3anJtcmpyeUdGQVNTdnBYSklSS3lmWjI5ZFEwU2RNYThJQU9VRUZiRjBrazZXVk1n?oc=5",
+   "date": "2026-12-20T22:33:52Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "da354bc80a",
+   "first": "2026-12-20T22:33:52Z",
+   "last": "2026-12-20T22:33:52Z",
+   "tags": [
+    "classes",
+    "leveling"
+   ],
+   "classes": [
+    "priest"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "WoW: Forever Is More Than Just A Millennial Retirement Home",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmkxcE5vUlpTd1Y1dEY3MzZWSmRzOWx0UUxZOFZWZ21pdnlwNHNZRzJUbF9WNExLNjJoaHFFbjVfSk5tSWJ2SFJ2VFRGNWlQRVp1NlNyWldaSlg3NmtVM05SLWtTY1BrUGZTeWozOHY0Smd3NG1LcEk5SlVGYTJtUFVZMA?oc=5",
@@ -100,8 +158,8 @@
    "last": "2026-12-19T17:16:40Z",
    "tags": [
     "raids",
-    "items",
-    "hotfix"
+    "hotfix",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -125,8 +183,8 @@
     "professions"
    ],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": false,
@@ -270,7 +328,7 @@
     "realms"
    ],
    "classes": [],
-   "n": 5,
+   "n": 4,
    "official": true,
    "also": [
     {
@@ -286,13 +344,6 @@
      "source": "Wowhead",
      "label": "press",
      "date": "2026-12-16T18:02:03Z"
-    },
-    {
-     "title": "WoW Forever Hardcore Arrives February 4 With New Rules",
-     "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-16T20:25:02Z"
     },
     {
      "title": "World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
@@ -451,35 +502,6 @@
    ]
   },
   {
-   "title": "WoW: Forever Hardcore Ruleset, Midnight Season 2, Eclipse Update, and More in WoW Weekly",
-   "url": "https://news.blizzard.com/en-us/article/24319213/wow-forever-hardcore-ruleset-midnight-season-2-eclipse-update-and-more-in-wow-weekly",
-   "date": "2026-12-18T18:00:00Z",
-   "label": "official",
-   "source": "Blizzard News",
-   "summary": "In this week's WoW Weekly, the WoW: Forever Hardcore Ruleset goes live February 4! Finish your remaining Midnight Season 2 tasks before Season 3 arrives, read an update on Eclipse and the road ahead for The Worldsoul Saga, take a walk on the wild side with…",
-   "icon": "inv_letter_15",
-   "id": "2758f5d16f",
-   "first": "2026-12-18T18:00:00Z",
-   "last": "2026-12-18T18:08:00Z",
-   "tags": [
-    "realms"
-   ],
-   "classes": [
-    "druid"
-   ],
-   "n": 2,
-   "official": true,
-   "also": [
-    {
-     "title": "WoW Weekly: Forever Hardcore, Midnight Season 2 Wrap-Up, Eclipse Update and More",
-     "url": "https://www.mmo-champion.com/content/14798-WoW-Weekly-Forever-Hardcore-Midnight-Season-2-Wrap-Up-Eclipse-Update-and-More",
-     "source": "MMO-Champion",
-     "label": "press",
-     "date": "2026-12-18T18:08:00Z"
-    }
-   ]
-  },
-  {
    "title": "Elder Minderel in Hyjal Summit Didn't Get Nerfed in WoW: Forever",
    "url": "https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all",
    "date": "2026-12-18T15:53:25Z",
@@ -576,8 +598,8 @@
    "last": "2026-12-18T13:02:57Z",
    "tags": [
     "raids",
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -737,27 +759,6 @@
    "also": []
   },
   {
-   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
-   "date": "2026-12-18T05:43:49Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "7a73b4bb42",
-   "first": "2026-12-18T05:43:49Z",
-   "last": "2026-12-18T05:43:49Z",
-   "tags": [
-    "pvp"
-   ],
-   "classes": [
-    "rogue"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Massive Buffs to Herbalism in WoW: Forever - Black Lotus from Random Flowers",
    "url": "https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers",
    "date": "2026-12-18T00:56:23Z",
@@ -798,26 +799,9 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zdFBzX19ybEhTc1ZEQmdCS1AzNmxNejBZVkZaRkNGQUg2T2Z3Sk1VbTk1SjFsUGsyWE1OWENRRVRFVlRlV3BXanpiYWl1dEVMNlNvQnM2YkV1YXYySXhn?oc=5",
-   "date": "2026-12-17T22:35:47Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Polygon.com",
-   "icon": "inv_misc_spyglass_03",
-   "id": "3f0d4406a0",
-   "first": "2026-12-17T22:35:47Z",
-   "last": "2026-12-17T22:35:47Z",
-   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -893,9 +877,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
+    "raids",
     "pvp",
-    "realms",
-    "raids"
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -915,9 +899,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "realms",
     "raids",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -999,9 +983,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
+    "ui",
     "raids",
-    "hotfix",
-    "ui"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1061,6 +1045,26 @@
      "date": "2026-12-16T22:26:05Z"
     }
    ]
+  },
+  {
+   "title": "WoW Forever Hardcore Arrives February 4 With New Rules",
+   "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules/",
+   "date": "2026-12-16T20:25:02Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "The Hardcore ruleset for WoW Forever will go live on February 4, 2027, bringing a challenging new way to approach the game with some new rules and features, all designed around the central mechanic of death being permanent. Characters who die on Hardcore…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "ca799bbad8",
+   "first": "2026-12-16T20:25:02Z",
+   "last": "2026-12-16T20:25:02Z",
+   "tags": [
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
   },
   {
    "title": "[#Midnight #OW #WoWForever] We are currently experiencing a DDoS attack, which may result in high latency and disconnections for some…",
@@ -1189,8 +1193,8 @@
    "tags": [
     "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 4,
@@ -1442,8 +1446,8 @@
    "tags": [
     "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 3,
@@ -1518,8 +1522,8 @@
    "last": "2026-12-15T01:39:38Z",
    "tags": [
     "raids",
-    "items",
-    "hotfix"
+    "hotfix",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1631,8 +1635,8 @@
    ],
    "classes": [
     "paladin",
-    "shaman",
-    "warrior"
+    "warrior",
+    "shaman"
    ],
    "n": 3,
    "official": true,
@@ -1748,8 +1752,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -1818,9 +1822,9 @@
    "last": "2026-12-11T21:16:30Z",
    "tags": [
     "raids",
+    "hotfix",
     "professions",
-    "items",
-    "hotfix"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1879,8 +1883,8 @@
     "hotfix"
    ],
    "classes": [
-    "priest",
-    "mage"
+    "mage",
+    "priest"
    ],
    "n": 1,
    "official": false,
@@ -1938,8 +1942,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2019,8 +2023,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -2508,13 +2512,13 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "raids",
     "classes",
+    "raids",
     "hotfix"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2568,8 +2572,8 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "raids",
     "classes",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -2766,14 +2770,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "raids",
     "classes",
+    "raids",
     "hotfix"
    ],
    "classes": [
     "rogue",
-    "hunter",
-    "druid"
+    "druid",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2838,8 +2842,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "classes",
-    "leveling",
-    "hotfix"
+    "hotfix",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2940,8 +2944,8 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "raids",
     "classes",
+    "raids",
     "story"
    ],
    "classes": [],
@@ -3042,9 +3046,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "classes",
+    "hotfix",
     "professions",
-    "items",
-    "hotfix"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3279,8 +3283,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "pvp",
-    "hotfix"
+    "hotfix",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -3609,8 +3613,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "story",
-    "professions"
+    "professions",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3629,8 +3633,8 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "story",
     "professions",
+    "story",
     "items"
    ],
    "classes": [],
@@ -3652,8 +3656,8 @@
    "last": "2026-11-24T02:30:39Z",
    "tags": [
     "economy",
-    "items",
-    "hotfix"
+    "hotfix",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3683,6 +3687,35 @@
   }
  ],
  "items": [
+  {
+   "title": "World of Warcraft: Forever Will Launch Hardcore Ruleset on February 4",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcldfVllKRTlpU2xIdlFDYXkyWGJ6dXQyaHpQcVVfUjZiUkpYOWQ1dEdPd0lIYkNQY2hUaGotdENJcEkwNzdtMWVkQ19oemthVEtWc2VDeEc0VDRhMUw2UThVMEtzTnltamgzdWxuX3M0Mkx4ZWRZQldzWkV2ZDA2U3dZVllzZTFGWkpqb2hyLWpUa0E2MEFlRFZtTC1ibGliV0E?oc=5",
+   "date": "2026-12-21T01:42:10Z",
+   "who": "Bleeding Cool News",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Priest Leveling Guide (Level 1-60) - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWWS0yOWlQbWNlbl93bzczLXZjcHBDbWdicmtEXzJCUXVHSVlXYl9LWS01MWZRNkdoZTdUVkxnQlYzQ2w4dTU3anJtcmpyeUdGQVNTdnBYSklSS3lmWjI5ZFEwU2RNYThJQU9VRUZiRjBrazZXVk1n?oc=5",
+   "date": "2026-12-20T22:33:52Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "priest"
+   ]
+  },
   {
    "title": "WoW: Forever Is More Than Just A Millennial Retirement Home",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmkxcE5vUlpTd1Y1dEY3MzZWSmRzOWx0UUxZOFZWZ21pdnlwNHNZRzJUbF9WNExLNjJoaHFFbjVfSk5tSWJ2SFJ2VFRGNWlQRVp1NlNyWldaSlg3NmtVM05SLWtTY1BrUGZTeWozOHY0Smd3NG1LcEk5SlVGYTJtUFVZMA?oc=5",
@@ -4228,21 +4261,6 @@
    ]
   },
   {
-   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
-   "date": "2026-12-18T05:43:49Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "pvp"
-   ],
-   "classes": [
-    "rogue"
-   ]
-  },
-  {
    "title": "More Herbs Per Node & More Black Lotus: WoW Forever Hotfixes for December 17",
    "url": "https://www.warcrafttavern.com/forever/news/more-herbs-per-node-more-black-lotus-wow-forever-hotfixes-for-december-17/",
    "date": "2026-12-18T02:06:23Z",
@@ -4282,17 +4300,6 @@
    "tags": [
     "professions"
    ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zdFBzX19ybEhTc1ZEQmdCS1AzNmxNejBZVkZaRkNGQUg2T2Z3Sk1VbTk1SjFsUGsyWE1OWENRRVRFVlRlV3BXanpiYWl1dEVMNlNvQnM2YkV1YXYySXhn?oc=5",
-   "date": "2026-12-17T22:35:47Z",
-   "who": "Polygon.com",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {

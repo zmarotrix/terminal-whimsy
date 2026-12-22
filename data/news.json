@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:02:49Z",
+ "updated": "2026-12-22T05:04:30Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -151,8 +151,29 @@
    "first": "2026-12-21T21:09:24Z",
    "last": "2026-12-21T21:09:24Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "December 17 Hotfix Adds Gold Rewards to High-Level Quests and Fixes Raid Issues for World of Warcraft: Forever",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLTlBY0dzVmlrcGkwR2lqbEczbnVSb0pWS0tsTEg2QmE3Q01wUVBqWkZjc3c3Wkh1N0NIVzB2WDFoVmdVNC0tLWhaUl9CMWNGeF9KaVNhbU5Wb05wdDg4anN4Z1ZhMlJwb3Z4ZUZVdXlSa2N2UURFXzJZdG5LdjI3MFk1T3dkekhFLWpWY282SVI0UkRHdk9XRnVHVWVWbEgxREZ3TGN1aXJlM1dtUFVsTUs1dUszZw?oc=5",
+   "date": "2026-12-21T20:48:34Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Maxroll",
+   "icon": "inv_misc_spyglass_03",
+   "id": "44587de991",
+   "first": "2026-12-21T20:48:34Z",
+   "last": "2026-12-21T20:48:34Z",
+   "tags": [
+    "hotfix",
+    "economy",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -174,8 +195,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [
     "mage"
@@ -260,6 +281,23 @@
    "also": []
   },
   {
+   "title": "The Shattered Hand Quest 2 - WoW FOREVER",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CRkMybkNjbUQ1d0VtVHhVYXZjUnUxcEVZbnBlM1kzal9ZOWt1QUxrT2ZvXzk4OFB0WnE1akQzajFfMHhEZ2FVTUFzSlQzY3VkMXp4Qk52aFIxbWU2?oc=5",
+   "date": "2026-12-21T18:04:54Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "YouTube",
+   "icon": "inv_misc_spyglass_03",
+   "id": "95ea8353e1",
+   "first": "2026-12-21T18:04:54Z",
+   "last": "2026-12-21T18:04:54Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "WoW: Forever's Servers Are Filling Up",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GeDFxLW1GemdLaEZDdFdTQnlwaklEZEhYUUo4bWJwWnFqZ19UOE94WUdabnJucWM3Z1kzdUFjUWJCR09NNzJoOGFrOXVYenVMeTZqbTE2aXoyYld2ZkRwWnRSZkFFVFd3Z1ZuNEpmQm5UbjRYSXM0dEFibkF3QQ?oc=5",
    "date": "2026-12-21T18:01:00Z",
@@ -326,8 +364,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -346,10 +384,10 @@
    "first": "2026-12-21T14:15:00Z",
    "last": "2026-12-21T14:15:00Z",
    "tags": [
-    "raids",
     "hotfix",
     "professions",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -368,8 +406,8 @@
    "first": "2026-12-21T14:10:20Z",
    "last": "2026-12-21T14:10:20Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [
     "warrior"
@@ -609,46 +647,6 @@
    "also": []
   },
   {
-   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
-   "date": "2026-12-20T02:58:33Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "7a73b4bb42",
-   "first": "2026-12-20T02:58:33Z",
-   "last": "2026-12-20T02:58:33Z",
-   "tags": [
-    "pvp"
-   ],
-   "classes": [
-    "rogue"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
-   "date": "2026-12-20T00:45:58Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "af7124b1a2",
-   "first": "2026-12-20T00:45:58Z",
-   "last": "2026-12-20T00:45:58Z",
-   "tags": [],
-   "classes": [
-    "shaman"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "WoW Forever Will Not Always See Such Frequent Changes",
    "url": "https://www.warcrafttavern.com/forever/news/wow-forever-will-not-always-see-such-frequent-changes/",
    "date": "2026-12-19T17:16:40Z",
@@ -661,9 +659,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "raids",
     "hotfix",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -683,8 +681,8 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [
     "warlock",
@@ -732,8 +730,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -793,8 +791,8 @@
    "last": "2026-12-18T18:59:52Z",
    "tags": [
     "professions",
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -904,8 +902,8 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "professions"
    ],
    "classes": [],
@@ -1011,9 +1009,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "raids",
     "realms",
-    "pvp"
+    "pvp",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1033,9 +1031,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "realms",
+    "hotfix",
     "raids",
-    "hotfix"
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -1074,8 +1072,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "raids",
     "ui",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -1117,9 +1115,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "raids",
     "hotfix",
-    "ui"
+    "ui",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1138,8 +1136,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1322,10 +1320,10 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "pvp",
     "items",
-    "raids",
-    "hotfix"
+    "pvp",
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 4,
@@ -1449,8 +1447,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "classes"
    ],
    "classes": [
@@ -1555,8 +1553,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1575,10 +1573,10 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "pvp",
     "items",
-    "raids",
-    "hotfix"
+    "pvp",
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 3,
@@ -1652,9 +1650,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "raids",
     "hotfix",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -1700,8 +1698,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1738,8 +1736,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [
     "warrior"
@@ -1800,8 +1798,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1821,8 +1819,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1841,8 +1839,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1862,8 +1860,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1931,8 +1929,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1952,10 +1950,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "raids",
     "hotfix",
     "items",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2014,8 +2012,8 @@
     "hotfix"
    ],
    "classes": [
-    "mage",
-    "priest"
+    "priest",
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -2052,8 +2050,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2073,8 +2071,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2094,8 +2092,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2154,8 +2152,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -2182,8 +2180,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2377,8 +2375,8 @@
    "first": "2026-12-10T05:45:05Z",
    "last": "2026-12-10T05:45:05Z",
    "tags": [
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2506,8 +2504,8 @@
    "first": "2026-12-09T21:59:12Z",
    "last": "2026-12-09T21:59:12Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2570,13 +2568,13 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "raids",
+    "classes",
     "hotfix",
-    "classes"
+    "raids"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -2630,9 +2628,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "raids",
+    "classes",
     "hotfix",
-    "classes"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2707,8 +2705,8 @@
    "first": "2026-12-06T02:00:01.201000Z",
    "last": "2026-12-06T02:00:01.201000Z",
    "tags": [
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2828,14 +2826,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "raids",
+    "classes",
     "hotfix",
-    "classes"
+    "raids"
    ],
    "classes": [
-    "druid",
     "rogue",
-    "hunter"
+    "hunter",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -2899,8 +2897,8 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "hotfix",
     "classes",
+    "hotfix",
     "leveling"
    ],
    "classes": [],
@@ -3002,8 +3000,8 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "raids",
     "classes",
+    "raids",
     "story"
    ],
    "classes": [],
@@ -3028,8 +3026,8 @@
     "story"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -3103,10 +3101,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "professions",
+    "classes",
     "hotfix",
     "items",
-    "classes"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3165,8 +3163,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3223,8 +3221,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3318,8 +3316,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -3436,8 +3434,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "items",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [],
    "n": 3,
@@ -3672,8 +3670,8 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "professions",
     "items",
+    "professions",
     "story"
    ],
    "classes": [],
@@ -3775,6 +3773,21 @@
    "tags": [
     "raids",
     "classes"
+   ],
+   "classes": []
+  },
+  {
+   "title": "December 17 Hotfix Adds Gold Rewards to High-Level Quests and Fixes Raid Issues for World of Warcraft: Forever",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLTlBY0dzVmlrcGkwR2lqbEczbnVSb0pWS0tsTEg2QmE3Q01wUVBqWkZjc3c3Wkh1N0NIVzB2WDFoVmdVNC0tLWhaUl9CMWNGeF9KaVNhbU5Wb05wdDg4anN4Z1ZhMlJwb3Z4ZUZVdXlSa2N2UURFXzJZdG5LdjI3MFk1T3dkekhFLWpWY282SVI0UkRHdk9XRnVHVWVWbEgxREZ3TGN1aXJlM1dtUFVsTUs1dUszZw?oc=5",
+   "date": "2026-12-21T20:48:34Z",
+   "who": "Maxroll",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix",
+    "raids",
+    "economy"
    ],
    "classes": []
   },
@@ -3891,6 +3904,17 @@
    "tags": [
     "leveling"
    ],
+   "classes": []
+  },
+  {
+   "title": "The Shattered Hand Quest 2 - WoW FOREVER",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CRkMybkNjbUQ1d0VtVHhVYXZjUnUxcEVZbnBlM1kzal9ZOWt1QUxrT2ZvXzk4OFB0WnE1akQzajFfMHhEZ2FVTUFzSlQzY3VkMXp4Qk52aFIxbWU2?oc=5",
+   "date": "2026-12-21T18:04:54Z",
+   "who": "YouTube",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
    "classes": []
   },
   {
@@ -4108,34 +4132,6 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [],
    "classes": []
-  },
-  {
-   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
-   "date": "2026-12-20T02:58:33Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "pvp"
-   ],
-   "classes": [
-    "rogue"
-   ]
-  },
-  {
-   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
-   "date": "2026-12-20T00:45:58Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "shaman"
-   ]
   },
   {
    "title": "WoW Forever Will Not Always See Such Frequent Changes",

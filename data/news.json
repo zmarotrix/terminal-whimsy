@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:29:06Z",
+ "updated": "2026-12-22T05:02:49Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,6 +15,49 @@
  ],
  "stories": [
   {
+   "title": "PvP Feral Druid Guide",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGFYY1pOdDI5a1NMTjlIT00zV3pCVlZzX2U1X1k0U1d4Tm5ZcjVLYlpIT2FObDM2OHFjWTNQUmxJX1NmLUViUzRPQzJ3MmdmS2xlc3puTnJld0tsdVF1QVl0aEZKNDJHcUM3SFlDRVRyb1pLRWJpUFV0a1hGSlN0dA?oc=5",
+   "date": "2026-12-22T03:16:36Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "93ee602506",
+   "first": "2026-12-22T03:16:36Z",
+   "last": "2026-12-22T03:16:36Z",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "druid"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
+   "date": "2026-12-22T02:58:16Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Shortly after last week's Krol'dok Stronghold fix, the Mage gold farm in Shaper's Terrace has now been hotfixed in WoW: Forever. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "7adf3739dc",
+   "first": "2026-12-22T02:58:16Z",
+   "last": "2026-12-22T02:58:16Z",
+   "tags": [
+    "hotfix",
+    "economy"
+   ],
+   "classes": [
+    "mage"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "December 10 Raid Adjustments Lower Boss Health and Damage for World of Warcraft: Forever",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHZEYnNnRnVsVnl4T0RYb0Joa1R1NWVyZEptcU9JZ280eFpMNGprcmhqTVo2T3dSYVhNSzZJQU1SZVFmSnpsb1pFbDgtbkZFYms2OWFPc3E2ckNGYUN5RFMzNlE0V2IzQUgwMmdGbTdDY1I3WkEyeThhZVRLNzBkNE1kZ1Rfdm5qeGxrejJNSDNYV0ZSVXJyeQ?oc=5",
    "date": "2026-12-22T00:12:58Z",
@@ -27,25 +70,6 @@
    "last": "2026-12-22T00:12:58Z",
    "tags": [
     "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Complete Combat Leveling 1-60 - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MZnE2TDZ0M25ObWNaLUZLTjR3dUZIdUNiSFo0QktILVJTUkE2cUJYNzcyRUEwQmtHU1pCOFEyM0pWWnQxUmlnc05ncU5DUTNzMEM1ckRGMXplZGlFdS1IMTVRNlhnbERKT0otUk4tcmVLUmhnZFNraA?oc=5",
-   "date": "2026-12-21T23:06:40Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "5acfc62b6f",
-   "first": "2026-12-21T23:06:40Z",
-   "last": "2026-12-21T23:06:40Z",
-   "tags": [
-    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -150,8 +174,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -213,6 +237,23 @@
    "tags": [
     "items"
    ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever Officially Reveals New Skyborne Models for 2027",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92dzJjVmxMNkVoU0Z6S0RsZEJBS2dBdlN2VGpJdGFaSlhVa29mSGpnRXhpZjdnUVRUcjBrRWxRVTFmSWtON0lDRHIxRUtIN0tYOHVzQ01vSXRkUVNUaTdFMm4wdmZfWEU?oc=5",
+   "date": "2026-12-21T18:27:47Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "IMDb",
+   "icon": "inv_misc_spyglass_03",
+   "id": "44c34a45b7",
+   "first": "2026-12-21T18:27:47Z",
+   "last": "2026-12-21T18:27:47Z",
+   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -307,8 +348,8 @@
    "tags": [
     "raids",
     "hotfix",
-    "leveling",
-    "professions"
+    "professions",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -449,8 +490,8 @@
    "last": "2026-12-21T05:10:59Z",
    "tags": [
     "classes",
-    "leveling",
-    "items"
+    "items",
+    "leveling"
    ],
    "classes": [
     "shaman"
@@ -551,27 +592,6 @@
    "also": []
   },
   {
-   "title": "Assassination Rogue Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lUWR6eGFvYlM3bzZSb2F5Z2pZVWhJVExwSzBMT004bTR3eWNUUkV3OGlGR0NSVTNtMEdmVENiNkg3RVlrMk41MFFVdzFMS2tmdG1GaElLRDRTd0lhRWlLbFFuVFNtMXVCMUdfR1pOMGxVQVhBZFE?oc=5",
-   "date": "2026-12-20T20:23:48Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "671b3411c1",
-   "first": "2026-12-20T20:23:48Z",
-   "last": "2026-12-20T20:23:48Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "rogue"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "WoW: Forever Is More Than Just A Millennial Retirement Home",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmkxcE5vUlpTd1Y1dEY3MzZWSmRzOWx0UUxZOFZWZ21pdnlwNHNZRzJUbF9WNExLNjJoaHFFbjVfSk5tSWJ2SFJ2VFRGNWlQRVp1NlNyWldaSlg3NmtVM05SLWtTY1BrUGZTeWozOHY0Smd3NG1LcEk5SlVGYTJtUFVZMA?oc=5",
    "date": "2026-12-20T18:01:00Z",
@@ -584,6 +604,27 @@
    "last": "2026-12-20T18:01:00Z",
    "tags": [],
    "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
+   "date": "2026-12-20T02:58:33Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "7a73b4bb42",
+   "first": "2026-12-20T02:58:33Z",
+   "last": "2026-12-20T02:58:33Z",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "rogue"
+   ],
    "n": 1,
    "official": false,
    "also": []
@@ -603,23 +644,6 @@
    "classes": [
     "shaman"
    ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever Officially Confirms Big Release For February 2027",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5eW0zcXBxUldOZVpmSkJ6clZ4WjNXWnota3R5YmRyeTA0S3poYl9ycElZbktrZ1BCa29iZlBqcEJvZkhneV9nMU1JdXpveExkN1hWZXYyVmpaNl9maGV1MnZGZnd5NUk?oc=5",
-   "date": "2026-12-20T00:30:44Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "IMDb",
-   "icon": "inv_misc_spyglass_03",
-   "id": "26a411b770",
-   "first": "2026-12-20T00:30:44Z",
-   "last": "2026-12-20T00:30:44Z",
-   "tags": [],
-   "classes": [],
    "n": 1,
    "official": false,
    "also": []
@@ -663,8 +687,8 @@
     "professions"
    ],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": false,
@@ -747,8 +771,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "economy",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -769,8 +793,8 @@
    "last": "2026-12-18T18:59:52Z",
    "tags": [
     "professions",
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "paladin"
@@ -956,32 +980,23 @@
    "also": []
   },
   {
-   "title": "WoW: Forever Additional Raid Adjustments - December 16",
-   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1",
-   "date": "2026-12-16T02:13:28.609000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "Greetings, As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply, the launch difficulty of the raids…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "f2719597f7",
-   "first": "2026-12-16T02:13:28.609000Z",
+   "title": "Additional Changes to Last Two Bosses of Hyjal Summit",
+   "url": "https://www.wowhead.com/news=384276/additional-changes-to-last-two-bosses-of-hyjal-summit",
+   "date": "2026-12-17T07:20:49Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "The last two bosses for Hyjal Summit have two changes that don't match the announced nerfs. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "e1a43c3980",
+   "first": "2026-12-17T07:20:49Z",
    "last": "2026-12-17T07:20:49Z",
    "tags": [
     "raids"
    ],
    "classes": [],
-   "n": 2,
-   "official": true,
-   "also": [
-    {
-     "title": "Additional Changes to Last Two Bosses of Hyjal Summit",
-     "url": "https://www.wowhead.com/news=384276/additional-changes-to-last-two-bosses-of-hyjal-summit",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-12-17T07:20:49Z"
-    }
-   ]
+   "n": 1,
+   "official": false,
+   "also": []
   },
   {
    "title": "POLAR Claims World First Barrow Deeps in WoW Forever",
@@ -1018,8 +1033,8 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "raids",
     "realms",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -1275,6 +1290,26 @@
    "also": []
   },
   {
+   "title": "WoW: Forever Additional Raid Adjustments - December 16",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1",
+   "date": "2026-12-16T02:13:28.609000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "Greetings, As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply, the launch difficulty of the raids…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "f2719597f7",
+   "first": "2026-12-16T02:13:28.609000Z",
+   "last": "2026-12-16T02:13:28.609000Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": true,
+   "also": []
+  },
+  {
    "title": "Blizzard replied in “Is PvP Gear going to be updated as well?”",
    "url": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860/2",
    "date": "2026-12-15T03:21:30.247000Z",
@@ -1289,8 +1324,8 @@
    "tags": [
     "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 4,
@@ -1542,8 +1577,8 @@
    "tags": [
     "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 3,
@@ -1577,8 +1612,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1731,8 +1766,8 @@
    ],
    "classes": [
     "paladin",
-    "warrior",
-    "shaman"
+    "shaman",
+    "warrior"
    ],
    "n": 3,
    "official": true,
@@ -1979,8 +2014,8 @@
     "hotfix"
    ],
    "classes": [
-    "priest",
-    "mage"
+    "mage",
+    "priest"
    ],
    "n": 1,
    "official": false,
@@ -2240,8 +2275,8 @@
     "story"
    ],
    "classes": [
-    "paladin",
-    "shaman"
+    "shaman",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -2399,25 +2434,6 @@
    "also": []
   },
   {
-   "title": "Farm Reputation with Trash Runs to Unlock Later Raid Bosses Faster in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384170/farm-reputation-with-trash-runs-to-unlock-later-raid-bosses-faster-in-wow",
-   "date": "2026-12-10T02:40:50Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Before you start killing bosses in the Barrow Deeps raid, you can farm trash for Friendly reputation to get closer to unlocking the final bosses. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "26083adfab",
-   "first": "2026-12-10T02:40:50Z",
-   "last": "2026-12-10T02:40:50Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "World of Warcraft: Forever Raids Now Live!",
    "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live",
    "date": "2026-12-09T23:00:00Z",
@@ -2559,8 +2575,8 @@
     "classes"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2817,8 +2833,8 @@
     "classes"
    ],
    "classes": [
-    "rogue",
     "druid",
+    "rogue",
     "hunter"
    ],
    "n": 1,
@@ -2883,8 +2899,8 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "classes",
     "hotfix",
+    "classes",
     "leveling"
    ],
    "classes": [],
@@ -3012,8 +3028,8 @@
     "story"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -3087,10 +3103,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "classes",
+    "professions",
     "hotfix",
     "items",
-    "professions"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3207,8 +3223,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3302,8 +3318,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "druid"
@@ -3325,8 +3341,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "pvp",
-    "hotfix"
+    "hotfix",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -3420,8 +3436,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "business",
-    "items"
+    "items",
+    "business"
    ],
    "classes": [],
    "n": 3,
@@ -3636,8 +3652,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "story",
-    "professions"
+    "professions",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3656,9 +3672,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "story",
+    "professions",
     "items",
-    "professions"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3667,6 +3683,37 @@
   }
  ],
  "items": [
+  {
+   "title": "PvP Feral Druid Guide",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGFYY1pOdDI5a1NMTjlIT00zV3pCVlZzX2U1X1k0U1d4Tm5ZcjVLYlpIT2FObDM2OHFjWTNQUmxJX1NmLUViUzRPQzJ3MmdmS2xlc3puTnJld0tsdVF1QVl0aEZKNDJHcUM3SFlDRVRyb1pLRWJpUFV0a1hGSlN0dA?oc=5",
+   "date": "2026-12-22T03:16:36Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "druid"
+   ]
+  },
+  {
+   "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
+   "date": "2026-12-22T02:58:16Z",
+   "summary": "Shortly after last week's Krol'dok Stronghold fix, the Mage gold farm in Shaper's Terrace has now been hotfixed in WoW: Forever. Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "hotfix",
+    "economy"
+   ],
+   "classes": [
+    "mage"
+   ]
+  },
   {
    "title": "December 10 Raid Adjustments Lower Boss Health and Damage for World of Warcraft: Forever",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHZEYnNnRnVsVnl4T0RYb0Joa1R1NWVyZEptcU9JZ280eFpMNGprcmhqTVo2T3dSYVhNSzZJQU1SZVFmSnpsb1pFbDgtbkZFYms2OWFPc3E2ckNGYUN5RFMzNlE0V2IzQUgwMmdGbTdDY1I3WkEyeThhZVRLNzBkNE1kZ1Rfdm5qeGxrejJNSDNYV0ZSVXJyeQ?oc=5",
@@ -3677,19 +3724,6 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [
     "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Complete Combat Leveling 1-60 - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MZnE2TDZ0M25ObWNaLUZLTjR3dUZIdUNiSFo0QktILVJTUkE2cUJYNzcyRUEwQmtHU1pCOFEyM0pWWnQxUmlnc05ncU5DUTNzMEM1ckRGMXplZGlFdS1IMTVRNlhnbERKT0otUk4tcmVLUmhnZFNraA?oc=5",
-   "date": "2026-12-21T23:06:40Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling"
    ],
    "classes": []
   },
@@ -3834,6 +3868,17 @@
    "classes": [
     "mage"
    ]
+  },
+  {
+   "title": "World of Warcraft: Forever Officially Reveals New Skyborne Models for 2027",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92dzJjVmxMNkVoU0Z6S0RsZEJBS2dBdlN2VGpJdGFaSlhVa29mSGpnRXhpZjdnUVRUcjBrRWxRVTFmSWtON0lDRHIxRUtIN0tYOHVzQ01vSXRkUVNUaTdFMm4wdmZfWEU?oc=5",
+   "date": "2026-12-21T18:27:47Z",
+   "who": "IMDb",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
   },
   {
    "title": "Blizzard Once Again Confirms No Plans for WoW Token or Boost in Forever",
@@ -4054,21 +4099,6 @@
    ]
   },
   {
-   "title": "Assassination Rogue Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lUWR6eGFvYlM3bzZSb2F5Z2pZVWhJVExwSzBMT004bTR3eWNUUkV3OGlGR0NSVTNtMEdmVENiNkg3RVlrMk41MFFVdzFMS2tmdG1GaElLRDRTd0lhRWlLbFFuVFNtMXVCMUdfR1pOMGxVQVhBZFE?oc=5",
-   "date": "2026-12-20T20:23:48Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "rogue"
-   ]
-  },
-  {
    "title": "WoW: Forever Is More Than Just A Millennial Retirement Home",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmkxcE5vUlpTd1Y1dEY3MzZWSmRzOWx0UUxZOFZWZ21pdnlwNHNZRzJUbF9WNExLNjJoaHFFbjVfSk5tSWJ2SFJ2VFRGNWlQRVp1NlNyWldaSlg3NmtVM05SLWtTY1BrUGZTeWozOHY0Smd3NG1LcEk5SlVGYTJtUFVZMA?oc=5",
    "date": "2026-12-20T18:01:00Z",
@@ -4078,6 +4108,21 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [],
    "classes": []
+  },
+  {
+   "title": "Perplexity's Rogue PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeXlXUTdnYTZyX1IwaDJ0NG95NHdjNU1sMi04WVNhcEJ1MGIxQmZmbjZsc2hTZHI0WVpYRkJ3QXVNMjBxRFVuanFWYm4xd1BjZ0hEVGRpcHR4OHFrRFN0MkFtQVNna3B4?oc=5",
+   "date": "2026-12-20T02:58:33Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "rogue"
+   ]
   },
   {
    "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
@@ -4091,17 +4136,6 @@
    "classes": [
     "shaman"
    ]
-  },
-  {
-   "title": "World of Warcraft: Forever Officially Confirms Big Release For February 2027",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5eW0zcXBxUldOZVpmSkJ6clZ4WjNXWnota3R5YmRyeTA0S3poYl9ycElZbktrZ1BCa29iZlBqcEJvZkhneV9nMU1JdXpveExkN1hWZXYyVmpaNl9maGV1MnZGZnd5NUk?oc=5",
-   "date": "2026-12-20T00:30:44Z",
-   "who": "IMDb",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
   },
   {
    "title": "WoW Forever Will Not Always See Such Frequent Changes",
@@ -5680,19 +5714,6 @@
    "url": "https://www.wowhead.com/news=384172/earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever",
    "date": "2026-12-10T03:20:45Z",
    "summary": "A new ring can be obtained at Friendly reputation with the Watchers, which players can get from farming trash in the Barrow Deeps raid. Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Farm Reputation with Trash Runs to Unlock Later Raid Bosses Faster in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384170/farm-reputation-with-trash-runs-to-unlock-later-raid-bosses-faster-in-wow",
-   "date": "2026-12-10T02:40:50Z",
-   "summary": "Before you start killing bosses in the Barrow Deeps raid, you can farm trash for Friendly reputation to get closer to unlocking the final bosses. Continue reading »",
    "source": "Wowhead",
    "label": "press",
    "icon": "inv_misc_book_09",

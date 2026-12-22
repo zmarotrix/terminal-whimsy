@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:04:30Z",
+ "updated": "2026-12-22T16:02:56Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,115 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Rare Mount Drop from Hyjal Summit Renamed in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever",
+   "date": "2026-12-22T15:00:00Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "There’s a rare mount that drops from the final boss of the Hyjal Summit raid, and it has just been renamed! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "e9508dae3f",
+   "first": "2026-12-22T15:00:00Z",
+   "last": "2026-12-22T15:00:00Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever Confirms More Class Changes in December 22 Weekly Maintenance",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeDlBNGJsMlpwM3doUlEyOW9HSmtqT2Uyc21IZEpsQTByeGI2bUhqT3VUN0R1VmhlVEQwTkZsTlZ0bnZUTVF1dnlSMUFGSUdEdU8tZklBSmVaLTMtWU5TWmo4S2RPYTFkUFk1NXgwa1pWb2FWUURqa1FUZGpDOGlwS2k1Y29QYkQ2Y0lONUZiSWxXbHdjYjZmU3Q1T0E1STBCanh2N3JfVkZoN3Q5N3JVb3dQUTVPTTVsOGVQTQ?oc=5",
+   "date": "2026-12-22T13:23:35Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "VICE",
+   "icon": "inv_misc_spyglass_03",
+   "id": "4d1f634b7a",
+   "first": "2026-12-22T13:23:35Z",
+   "last": "2026-12-22T13:23:35Z",
+   "tags": [
+    "hotfix",
+    "classes"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
+   "date": "2026-12-22T12:59:01Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "af7124b1a2",
+   "first": "2026-12-22T12:59:01Z",
+   "last": "2026-12-22T12:59:01Z",
+   "tags": [],
+   "classes": [
+    "shaman"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever review - an excellent MMO that enhances a classic, but not to its full potential",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CR2hQNjkyQ3FzUk9QMzJTcW90c0h6OEoyWGhKNU9WUmNYM1k3azNobnA4UHBzN0kwT1Y4ZVZ3YjZzMGlOOXRDRURULWlpb2pxQ3FxOElBM3hROXlEeUVuMkluVGZVQWsxQ3c?oc=5",
+   "date": "2026-12-22T12:00:20Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Eurogamer.net",
+   "icon": "inv_misc_spyglass_03",
+   "id": "f6214cfc45",
+   "first": "2026-12-22T12:00:20Z",
+   "last": "2026-12-22T12:00:20Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaHIzcDFjYmY2MVJjU0ZfeEU4U3lPWU12d0tKajVXZGs1MWQ5Uy1HYUdTTXFXeWllczkzclJzeWhwamVPa2t2cVk1TzNUTXRpNEdLWDBpZE8tUjMxczUyTlNJZXJ0dG8wVXdDd01DQklLZGxsejdWY0xtYVE5Y2p3ZWcyWUs2WmZubTlaSy1qSFFCaE9wMVlFNUQ0d2Rzd0Q1a1kxZUxSUnRVQ3hTYk4wZVRBSU4yOTI3VDRWbnRjVU9YcWNsQWxPMGlaVUIzTmFDZWk4TWhzckpIQnUxU0k0?oc=5",
+   "date": "2026-12-22T11:43:27Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "PC Gamer",
+   "icon": "inv_misc_spyglass_03",
+   "id": "77ea94edf6",
+   "first": "2026-12-22T11:43:27Z",
+   "last": "2026-12-22T11:43:27Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever Final Review – Identity Crisis",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUVnSUo3aWZJX0JzV1pPQWYxUlBUQ3Qxa1kzdXhVZ2NuM2ZOSVlyWTA2R09qMzhGckNRekhFSDhVQmFDTE5Wb1NjSEd5QkJScEJlaUhEenJKd2hkN3ZMQ1ZscXVnZEZxNS12NzVuWFFheUVEb3dfQ21CeUc4aUlJc1Fzbw?oc=5",
+   "date": "2026-12-22T10:14:49Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GamingBolt",
+   "icon": "inv_misc_spyglass_03",
+   "id": "0538d0a048",
+   "first": "2026-12-22T10:14:49Z",
+   "last": "2026-12-22T10:14:49Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "PvP Feral Druid Guide",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGFYY1pOdDI5a1NMTjlIT00zV3pCVlZzX2U1X1k0U1d4Tm5ZcjVLYlpIT2FObDM2OHFjWTNQUmxJX1NmLUViUzRPQzJ3MmdmS2xlc3puTnJld0tsdVF1QVl0aEZKNDJHcUM3SFlDRVRyb1pLRWJpUFV0a1hGSlN0dA?oc=5",
@@ -47,31 +156,12 @@
    "first": "2026-12-22T02:58:16Z",
    "last": "2026-12-22T02:58:16Z",
    "tags": [
-    "hotfix",
-    "economy"
+    "economy",
+    "hotfix"
    ],
    "classes": [
     "mage"
    ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "December 10 Raid Adjustments Lower Boss Health and Damage for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHZEYnNnRnVsVnl4T0RYb0Joa1R1NWVyZEptcU9JZ280eFpMNGprcmhqTVo2T3dSYVhNSzZJQU1SZVFmSnpsb1pFbDgtbkZFYms2OWFPc3E2ckNGYUN5RFMzNlE0V2IzQUgwMmdGbTdDY1I3WkEyeThhZVRLNzBkNE1kZ1Rfdm5qeGxrejJNSDNYV0ZSVXJyeQ?oc=5",
-   "date": "2026-12-22T00:12:58Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "47b3ad8aa4",
-   "first": "2026-12-22T00:12:58Z",
-   "last": "2026-12-22T00:12:58Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
    "n": 1,
    "official": false,
    "also": []
@@ -171,8 +261,8 @@
    "first": "2026-12-21T20:48:34Z",
    "last": "2026-12-21T20:48:34Z",
    "tags": [
-    "hotfix",
     "economy",
+    "hotfix",
     "raids"
    ],
    "classes": [],
@@ -195,8 +285,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -364,8 +454,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -384,10 +474,10 @@
    "first": "2026-12-21T14:15:00Z",
    "last": "2026-12-21T14:15:00Z",
    "tags": [
-    "hotfix",
     "professions",
-    "leveling",
-    "raids"
+    "hotfix",
+    "raids",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -499,6 +589,25 @@
    "also": []
   },
   {
+   "title": "December 10 Raid Adjustments Lower Boss Health and Damage for World of Warcraft: Forever",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHZEYnNnRnVsVnl4T0RYb0Joa1R1NWVyZEptcU9JZ280eFpMNGprcmhqTVo2T3dSYVhNSzZJQU1SZVFmSnpsb1pFbDgtbkZFYms2OWFPc3E2ckNGYUN5RFMzNlE0V2IzQUgwMmdGbTdDY1I3WkEyeThhZVRLNzBkNE1kZ1Rfdm5qeGxrejJNSDNYV0ZSVXJyeQ?oc=5",
+   "date": "2026-12-21T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Maxroll",
+   "icon": "inv_misc_spyglass_03",
+   "id": "47b3ad8aa4",
+   "first": "2026-12-21T08:00:00Z",
+   "last": "2026-12-21T08:00:00Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "WoW Token Datamined In WoW: Forever, And Players Say Adding It Would Be A Major Betrayal Of Trust",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM2Q0UVQxaXpRQy1RSEVCdGJQR2I0VnhmSVVXSXZpQTM2cVN2dUo5cWlhY3ZoUHh5eUJRbWZNWGJWVVZBcEx4SFlIQXJMb09XMXFxeTRhY2YyemhiUm9ITjdxblFHOWt1eDBUZ3diaVVHME5HMmZzWDZ6aGYtVFY0a2YwTnhxVkNCSVpDSGRsMVRCRXJ0eHhyVlBheFBSR2hLd3ZZcFRoTVEtNVpkckdhMGQ4cXZZb1JucUZGT1NWRGtobmRYck5DazhCelBvMWt6bGNmSw?oc=5",
    "date": "2026-12-21T06:10:00Z",
@@ -509,137 +618,6 @@
    "id": "dec667d23b",
    "first": "2026-12-21T06:10:00Z",
    "last": "2026-12-21T06:10:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
-   "date": "2026-12-21T05:10:59Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "c03932eb6f",
-   "first": "2026-12-21T05:10:59Z",
-   "last": "2026-12-21T05:10:59Z",
-   "tags": [
-    "classes",
-    "items",
-    "leveling"
-   ],
-   "classes": [
-    "shaman"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
-   "date": "2026-12-21T02:37:09Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "a6b21e1a03",
-   "first": "2026-12-21T02:37:09Z",
-   "last": "2026-12-21T02:37:09Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "warrior"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
-   "url": "https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4",
-   "date": "2026-12-16T18:00:00Z",
-   "label": "official",
-   "source": "Blizzard News",
-   "summary": "Face Azeroth’s dangers in WoW: Forever’s Hardcore Ruleset, where only those who dare will see just how far they can go. You have one life to live, and the Spirit Healers won’t send you back out into the world of the living when you die. Every step carries…",
-   "icon": "inv_letter_15",
-   "id": "d9bb16668a",
-   "first": "2026-12-16T18:00:00Z",
-   "last": "2026-12-21T01:42:10Z",
-   "tags": [
-    "realms"
-   ],
-   "classes": [],
-   "n": 5,
-   "official": true,
-   "also": [
-    {
-     "title": "Face Azeroth’s dangers in WoW Forever's Hardcore Ruleset, where only those who dare will see just how far they can go. Are you ready to…",
-     "url": "https://bsky.app/profile/support.blizzard.com/post/3n4y2abs7cw23",
-     "source": "BlizzardCS on Bluesky",
-     "label": "social",
-     "date": "2026-12-18T22:30:01.371000Z"
-    },
-    {
-     "title": "World of Warcraft: Forever Hardcore Ruleset Goes Live February 4th",
-     "url": "https://www.wowhead.com/news=384264/world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4th",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-12-16T18:02:03Z"
-    },
-    {
-     "title": "WoW Forever Hardcore Arrives February 4 With New Rules",
-     "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-16T20:25:02Z"
-    },
-    {
-     "title": "World of Warcraft: Forever Will Launch Hardcore Ruleset on February 4",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcldfVllKRTlpU2xIdlFDYXkyWGJ6dXQyaHpQcVVfUjZiUkpYOWQ1dEdPd0lIYkNQY2hUaGotdENJcEkwNzdtMWVkQ19oemthVEtWc2VDeEc0VDRhMUw2UThVMEtzTnltamgzdWxuX3M0Mkx4ZWRZQldzWkV2ZDA2U3dZVllzZTFGWkpqb2hyLWpUa0E2MEFlRFZtTC1ibGliV0E?oc=5",
-     "source": "Google News",
-     "label": "press",
-     "date": "2026-12-21T01:42:10Z"
-    }
-   ]
-  },
-  {
-   "title": "Priest Leveling Guide (Level 1-60) - Talents, Rotations, Races & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWWS0yOWlQbWNlbl93bzczLXZjcHBDbWdicmtEXzJCUXVHSVlXYl9LWS01MWZRNkdoZTdUVkxnQlYzQ2w4dTU3anJtcmpyeUdGQVNTdnBYSklSS3lmWjI5ZFEwU2RNYThJQU9VRUZiRjBrazZXVk1n?oc=5",
-   "date": "2026-12-20T21:39:38Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "da354bc80a",
-   "first": "2026-12-20T21:39:38Z",
-   "last": "2026-12-20T21:39:38Z",
-   "tags": [
-    "classes",
-    "leveling"
-   ],
-   "classes": [
-    "priest"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW: Forever Is More Than Just A Millennial Retirement Home",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmkxcE5vUlpTd1Y1dEY3MzZWSmRzOWx0UUxZOFZWZ21pdnlwNHNZRzJUbF9WNExLNjJoaHFFbjVfSk5tSWJ2SFJ2VFRGNWlQRVp1NlNyWldaSlg3NmtVM05SLWtTY1BrUGZTeWozOHY0Smd3NG1LcEk5SlVGYTJtUFVZMA?oc=5",
-   "date": "2026-12-20T18:01:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Yahoo Tech",
-   "icon": "inv_misc_spyglass_03",
-   "id": "e3285cf7f2",
-   "first": "2026-12-20T18:01:00Z",
-   "last": "2026-12-20T18:01:00Z",
    "tags": [],
    "classes": [],
    "n": 1,
@@ -685,8 +663,8 @@
     "raids"
    ],
    "classes": [
-    "warlock",
-    "paladin"
+    "paladin",
+    "warlock"
    ],
    "n": 2,
    "official": false,
@@ -717,6 +695,47 @@
    "n": 1,
    "official": true,
    "also": []
+  },
+  {
+   "title": "The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
+   "url": "https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4",
+   "date": "2026-12-16T18:00:00Z",
+   "label": "official",
+   "source": "Blizzard News",
+   "summary": "Face Azeroth’s dangers in WoW: Forever’s Hardcore Ruleset, where only those who dare will see just how far they can go. You have one life to live, and the Spirit Healers won’t send you back out into the world of the living when you die. Every step carries…",
+   "icon": "inv_letter_15",
+   "id": "d9bb16668a",
+   "first": "2026-12-16T18:00:00Z",
+   "last": "2026-12-18T22:30:01.371000Z",
+   "tags": [
+    "realms"
+   ],
+   "classes": [],
+   "n": 4,
+   "official": true,
+   "also": [
+    {
+     "title": "Face Azeroth’s dangers in WoW Forever's Hardcore Ruleset, where only those who dare will see just how far they can go. Are you ready to…",
+     "url": "https://bsky.app/profile/support.blizzard.com/post/3n4y2abs7cw23",
+     "source": "BlizzardCS on Bluesky",
+     "label": "social",
+     "date": "2026-12-18T22:30:01.371000Z"
+    },
+    {
+     "title": "World of Warcraft: Forever Hardcore Ruleset Goes Live February 4th",
+     "url": "https://www.wowhead.com/news=384264/world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4th",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-12-16T18:02:03Z"
+    },
+    {
+     "title": "WoW Forever Hardcore Arrives February 4 With New Rules",
+     "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-16T20:25:02Z"
+    }
+   ]
   },
   {
    "title": "Latest Items Discovered in WoW: Forever - More Barrow Deeps Raid Drops",
@@ -769,8 +788,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -791,8 +810,8 @@
    "last": "2026-12-18T18:59:52Z",
    "tags": [
     "professions",
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "paladin"
@@ -902,9 +921,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
+    "professions",
     "hotfix",
-    "raids",
-    "professions"
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -931,8 +950,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1009,8 +1028,8 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "realms",
     "pvp",
+    "realms",
     "raids"
    ],
    "classes": [],
@@ -1031,9 +1050,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
+    "realms",
     "hotfix",
-    "raids",
-    "realms"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1115,8 +1134,8 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "hotfix",
     "ui",
+    "hotfix",
     "raids"
    ],
    "classes": [],
@@ -1320,8 +1339,8 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "items",
     "pvp",
+    "items",
     "hotfix",
     "raids"
    ],
@@ -1573,8 +1592,8 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "items",
     "pvp",
+    "items",
     "hotfix",
     "raids"
    ],
@@ -1764,8 +1783,8 @@
    ],
    "classes": [
     "paladin",
-    "shaman",
-    "warrior"
+    "warrior",
+    "shaman"
    ],
    "n": 3,
    "official": true,
@@ -1881,8 +1900,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1950,9 +1969,9 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
+    "professions",
     "hotfix",
     "items",
-    "professions",
     "raids"
    ],
    "classes": [],
@@ -1989,8 +2008,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2269,12 +2288,12 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
-    "shaman",
-    "paladin"
+    "paladin",
+    "shaman"
    ],
    "n": 1,
    "official": false,
@@ -2396,8 +2415,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -2411,25 +2430,6 @@
      "date": "2026-12-10T03:45:56Z"
     }
    ]
-  },
-  {
-   "title": "Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384172/earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever",
-   "date": "2026-12-10T03:20:45Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "A new ring can be obtained at Friendly reputation with the Watchers, which players can get from farming trash in the Barrow Deeps raid. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "4ef17a057d",
-   "first": "2026-12-10T03:20:45Z",
-   "last": "2026-12-10T03:20:45Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
   },
   {
    "title": "World of Warcraft: Forever Raids Now Live!",
@@ -2568,9 +2568,9 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "classes",
     "hotfix",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "hunter",
@@ -2628,9 +2628,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "classes",
     "hotfix",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2826,14 +2826,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "classes",
     "hotfix",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
+    "druid",
     "rogue",
-    "hunter",
-    "druid"
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2897,9 +2897,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "classes",
     "hotfix",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2919,8 +2919,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2959,8 +2959,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3000,9 +3000,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
+    "story",
     "classes",
-    "raids",
-    "story"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3022,12 +3022,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -3101,10 +3101,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "classes",
+    "professions",
     "hotfix",
     "items",
-    "professions"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3221,8 +3221,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3316,8 +3316,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "druid"
@@ -3339,8 +3339,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "hotfix",
-    "pvp"
+    "pvp",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3434,8 +3434,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "business",
-    "items"
+    "items",
+    "business"
    ],
    "classes": [],
    "n": 3,
@@ -3670,9 +3670,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "items",
     "professions",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3681,6 +3681,79 @@
   }
  ],
  "items": [
+  {
+   "title": "Rare Mount Drop from Hyjal Summit Renamed in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever",
+   "date": "2026-12-22T15:00:00Z",
+   "summary": "There’s a rare mount that drops from the final boss of the Hyjal Summit raid, and it has just been renamed! Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever Confirms More Class Changes in December 22 Weekly Maintenance",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeDlBNGJsMlpwM3doUlEyOW9HSmtqT2Uyc21IZEpsQTByeGI2bUhqT3VUN0R1VmhlVEQwTkZsTlZ0bnZUTVF1dnlSMUFGSUdEdU8tZklBSmVaLTMtWU5TWmo4S2RPYTFkUFk1NXgwa1pWb2FWUURqa1FUZGpDOGlwS2k1Y29QYkQ2Y0lONUZiSWxXbHdjYjZmU3Q1T0E1STBCanh2N3JfVkZoN3Q5N3JVb3dQUTVPTTVsOGVQTQ?oc=5",
+   "date": "2026-12-22T13:23:35Z",
+   "who": "VICE",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "hotfix",
+    "classes"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
+   "date": "2026-12-22T12:59:01Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "shaman"
+   ]
+  },
+  {
+   "title": "World of Warcraft: Forever review - an excellent MMO that enhances a classic, but not to its full potential",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CR2hQNjkyQ3FzUk9QMzJTcW90c0h6OEoyWGhKNU9WUmNYM1k3azNobnA4UHBzN0kwT1Y4ZVZ3YjZzMGlOOXRDRURULWlpb2pxQ3FxOElBM3hROXlEeUVuMkluVGZVQWsxQ3c?oc=5",
+   "date": "2026-12-22T12:00:20Z",
+   "who": "Eurogamer.net",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaHIzcDFjYmY2MVJjU0ZfeEU4U3lPWU12d0tKajVXZGs1MWQ5Uy1HYUdTTXFXeWllczkzclJzeWhwamVPa2t2cVk1TzNUTXRpNEdLWDBpZE8tUjMxczUyTlNJZXJ0dG8wVXdDd01DQklLZGxsejdWY0xtYVE5Y2p3ZWcyWUs2WmZubTlaSy1qSFFCaE9wMVlFNUQ0d2Rzd0Q1a1kxZUxSUnRVQ3hTYk4wZVRBSU4yOTI3VDRWbnRjVU9YcWNsQWxPMGlaVUIzTmFDZWk4TWhzckpIQnUxU0k0?oc=5",
+   "date": "2026-12-22T11:43:27Z",
+   "who": "PC Gamer",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever Final Review – Identity Crisis",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUVnSUo3aWZJX0JzV1pPQWYxUlBUQ3Qxa1kzdXhVZ2NuM2ZOSVlyWTA2R09qMzhGckNRekhFSDhVQmFDTE5Wb1NjSEd5QkJScEJlaUhEenJKd2hkN3ZMQ1ZscXVnZEZxNS12NzVuWFFheUVEb3dfQ21CeUc4aUlJc1Fzbw?oc=5",
+   "date": "2026-12-22T10:14:49Z",
+   "who": "GamingBolt",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
   {
    "title": "PvP Feral Druid Guide",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGFYY1pOdDI5a1NMTjlIT00zV3pCVlZzX2U1X1k0U1d4Tm5ZcjVLYlpIT2FObDM2OHFjWTNQUmxJX1NmLUViUzRPQzJ3MmdmS2xlc3puTnJld0tsdVF1QVl0aEZKNDJHcUM3SFlDRVRyb1pLRWJpUFV0a1hGSlN0dA?oc=5",
@@ -3711,19 +3784,6 @@
    "classes": [
     "mage"
    ]
-  },
-  {
-   "title": "December 10 Raid Adjustments Lower Boss Health and Damage for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHZEYnNnRnVsVnl4T0RYb0Joa1R1NWVyZEptcU9JZ280eFpMNGprcmhqTVo2T3dSYVhNSzZJQU1SZVFmSnpsb1pFbDgtbkZFYms2OWFPc3E2ckNGYUN5RFMzNlE0V2IzQUgwMmdGbTdDY1I3WkEyeThhZVRLNzBkNE1kZ1Rfdm5qeGxrejJNSDNYV0ZSVXJyeQ?oc=5",
-   "date": "2026-12-22T00:12:58Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
   },
   {
    "title": "Eighth Boss of Barrow Deeps Nerfed in WoW: Forever",
@@ -4051,82 +4111,23 @@
    "classes": []
   },
   {
+   "title": "December 10 Raid Adjustments Lower Boss Health and Damage for World of Warcraft: Forever",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHZEYnNnRnVsVnl4T0RYb0Joa1R1NWVyZEptcU9JZ280eFpMNGprcmhqTVo2T3dSYVhNSzZJQU1SZVFmSnpsb1pFbDgtbkZFYms2OWFPc3E2ckNGYUN5RFMzNlE0V2IzQUgwMmdGbTdDY1I3WkEyeThhZVRLNzBkNE1kZ1Rfdm5qeGxrejJNSDNYV0ZSVXJyeQ?oc=5",
+   "date": "2026-12-21T08:00:00Z",
+   "who": "Maxroll",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
    "title": "WoW Token Datamined In WoW: Forever, And Players Say Adding It Would Be A Major Betrayal Of Trust",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM2Q0UVQxaXpRQy1RSEVCdGJQR2I0VnhmSVVXSXZpQTM2cVN2dUo5cWlhY3ZoUHh5eUJRbWZNWGJWVVZBcEx4SFlIQXJMb09XMXFxeTRhY2YyemhiUm9ITjdxblFHOWt1eDBUZ3diaVVHME5HMmZzWDZ6aGYtVFY0a2YwTnhxVkNCSVpDSGRsMVRCRXJ0eHhyVlBheFBSR2hLd3ZZcFRoTVEtNVpkckdhMGQ4cXZZb1JucUZGT1NWRGtobmRYck5DazhCelBvMWt6bGNmSw?oc=5",
    "date": "2026-12-21T06:10:00Z",
    "who": "GameFragger.com",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
-   "date": "2026-12-21T05:10:59Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes",
-    "items"
-   ],
-   "classes": [
-    "shaman"
-   ]
-  },
-  {
-   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
-   "date": "2026-12-21T02:37:09Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "warrior"
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever Will Launch Hardcore Ruleset on February 4",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcldfVllKRTlpU2xIdlFDYXkyWGJ6dXQyaHpQcVVfUjZiUkpYOWQ1dEdPd0lIYkNQY2hUaGotdENJcEkwNzdtMWVkQ19oemthVEtWc2VDeEc0VDRhMUw2UThVMEtzTnltamgzdWxuX3M0Mkx4ZWRZQldzWkV2ZDA2U3dZVllzZTFGWkpqb2hyLWpUa0E2MEFlRFZtTC1ibGliV0E?oc=5",
-   "date": "2026-12-21T01:42:10Z",
-   "who": "Bleeding Cool News",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Priest Leveling Guide (Level 1-60) - Talents, Rotations, Races & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWWS0yOWlQbWNlbl93bzczLXZjcHBDbWdicmtEXzJCUXVHSVlXYl9LWS01MWZRNkdoZTdUVkxnQlYzQ2w4dTU3anJtcmpyeUdGQVNTdnBYSklSS3lmWjI5ZFEwU2RNYThJQU9VRUZiRjBrazZXVk1n?oc=5",
-   "date": "2026-12-20T21:39:38Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes"
-   ],
-   "classes": [
-    "priest"
-   ]
-  },
-  {
-   "title": "WoW: Forever Is More Than Just A Millennial Retirement Home",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmkxcE5vUlpTd1Y1dEY3MzZWSmRzOWx0UUxZOFZWZ21pdnlwNHNZRzJUbF9WNExLNjJoaHFFbjVfSk5tSWJ2SFJ2VFRGNWlQRVp1NlNyWldaSlg3NmtVM05SLWtTY1BrUGZTeWozOHY0Smd3NG1LcEk5SlVGYTJtUFVZMA?oc=5",
-   "date": "2026-12-20T18:01:00Z",
-   "who": "Yahoo Tech",
    "source": "Google News",
    "label": "press",
    "icon": "inv_misc_spyglass_03",
@@ -5697,19 +5698,6 @@
    "url": "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
    "date": "2026-12-10T03:39:34Z",
    "summary": "Vexillum has cleared Hyjal Summit as the World First guild in the first raid tier of WoW: Forever! Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384172/earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever",
-   "date": "2026-12-10T03:20:45Z",
-   "summary": "A new ring can be obtained at Friendly reputation with the Watchers, which players can get from farming trash in the Barrow Deeps raid. Continue reading »",
    "source": "Wowhead",
    "label": "press",
    "icon": "inv_misc_book_09",

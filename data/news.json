@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:02:56Z",
+ "updated": "2026-12-22T16:51:14Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,42 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "World of Warcraft Forever assuages worries over frequency of changes and the return of the WoW token",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM0ZVajVlZGk1RHpZSk1rTjNXU1c5RzV1NEN3VENMY1JPRDVyVkI1czNtR2FOQU5qVWFaelJBMEtKQUJpYVBfRm5SQ2VGcjgzSl9ScUdtY2t4R2xyb2xTZjlxTHd3ZHlPNU85Q0NYZU9IcUdJaldHVGlsXzBfSG5DWklUSGZZNEdHRmFCZWxMbDJvZWFBWlp6dG5vY213VVZzcW5kN3ZyYlJ4eDBLd0hVaWluNGd2OVlpaU0zdGJmNUVVQW1ZdEQxYW9lN2tpNGc2bWc?oc=5",
+   "date": "2026-12-22T16:30:04Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Massively Overpowered",
+   "icon": "inv_misc_spyglass_03",
+   "id": "55b60f6a5b",
+   "first": "2026-12-22T16:30:04Z",
+   "last": "2026-12-22T16:30:04Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Complete Stratholme and Scholomance for This Week's Gold Quest in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384325/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever",
+   "date": "2026-12-22T16:27:09Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "For the first time in WoW: Forever, the weekly gold quest asks players to complete Stratholme and Scholomance! Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "db0209f19c",
+   "first": "2026-12-22T16:27:09Z",
+   "last": "2026-12-22T16:27:09Z",
+   "tags": [
+    "economy"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Rare Mount Drop from Hyjal Summit Renamed in WoW: Forever",
    "url": "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever",
@@ -124,6 +160,27 @@
    "also": []
   },
   {
+   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
+   "date": "2026-12-22T09:05:44Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "a6b21e1a03",
+   "first": "2026-12-22T09:05:44Z",
+   "last": "2026-12-22T09:05:44Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "warrior"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "PvP Feral Druid Guide",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGFYY1pOdDI5a1NMTjlIT00zV3pCVlZzX2U1X1k0U1d4Tm5ZcjVLYlpIT2FObDM2OHFjWTNQUmxJX1NmLUViUzRPQzJ3MmdmS2xlc3puTnJld0tsdVF1QVl0aEZKNDJHcUM3SFlDRVRyb1pLRWJpUFV0a1hGSlN0dA?oc=5",
    "date": "2026-12-22T03:16:36Z",
@@ -156,11 +213,34 @@
    "first": "2026-12-22T02:58:16Z",
    "last": "2026-12-22T02:58:16Z",
    "tags": [
-    "economy",
-    "hotfix"
+    "hotfix",
+    "economy"
    ],
    "classes": [
     "mage"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
+   "date": "2026-12-22T02:24:44Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "c03932eb6f",
+   "first": "2026-12-22T02:24:44Z",
+   "last": "2026-12-22T02:24:44Z",
+   "tags": [
+    "leveling",
+    "items",
+    "classes"
+   ],
+   "classes": [
+    "shaman"
    ],
    "n": 1,
    "official": false,
@@ -241,8 +321,8 @@
    "first": "2026-12-21T21:09:24Z",
    "last": "2026-12-21T21:09:24Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -261,9 +341,9 @@
    "first": "2026-12-21T20:48:34Z",
    "last": "2026-12-21T20:48:34Z",
    "tags": [
-    "economy",
     "hotfix",
-    "raids"
+    "raids",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -285,8 +365,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [
     "mage"
@@ -507,6 +587,28 @@
    "also": []
   },
   {
+   "title": "Priest Leveling Guide (Level 1-60) - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWWS0yOWlQbWNlbl93bzczLXZjcHBDbWdicmtEXzJCUXVHSVlXYl9LWS01MWZRNkdoZTdUVkxnQlYzQ2w4dTU3anJtcmpyeUdGQVNTdnBYSklSS3lmWjI5ZFEwU2RNYThJQU9VRUZiRjBrazZXVk1n?oc=5",
+   "date": "2026-12-21T13:59:09Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "da354bc80a",
+   "first": "2026-12-21T13:59:09Z",
+   "last": "2026-12-21T13:59:09Z",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "priest"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Magnitude and Frequency of Recent Changes Will Not Be the Norm - A Message from the WoW: Forever Team",
    "url": "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from",
    "date": "2026-12-19T01:28:19Z",
@@ -553,78 +655,6 @@
    "also": []
   },
   {
-   "title": "Meet the Skyborne, the New Playable Race for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0ZoTFliLUcyeUhFTlYzX2JHLVluNnZFR2xWSnZsN3E2d2Z1SFpGSmZXZ2NKVEJhTW4wb3NNTDF4eFE2TC16RlBIYk5xUF81RVZjbUlEUWRhdVJDbHdiNUF2bEVoNDNTRkRTVWcyRUVkSTQ0aVgtUHpfOFk2WGdxN29fZ0c1MUVodUtVVA?oc=5",
-   "date": "2026-12-21T12:56:54Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "04cc88ead4",
-   "first": "2026-12-21T12:56:54Z",
-   "last": "2026-12-21T12:56:54Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever Hardcore Ruleset Launches 5 February With Permanent Death and Self-Found Mode",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDJYaXpKT2lQd0h1djFqUnR5bjNPSFhTNzU3MVB2dzR5dUlNLTFFQXJWN1hxdzJrTkpYbm5yWkFEcGRJREx5N2wwRXNQMGhzNG4zS0drR2FPMmFBNFp0WnZrTWt5YWw0VlFuVVBKaGRWc3d0QUVxcVJtamJQR1Y2X3YzZ09OU0g0Y2UxUy11MWxDTEJvUXNwdGkwUDR2S1hRQjl1ZQ?oc=5",
-   "date": "2026-12-21T12:12:14Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "The Otaku's Study",
-   "icon": "inv_misc_spyglass_03",
-   "id": "74b7de5f50",
-   "first": "2026-12-21T12:12:14Z",
-   "last": "2026-12-21T12:12:14Z",
-   "tags": [
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "December 10 Raid Adjustments Lower Boss Health and Damage for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHZEYnNnRnVsVnl4T0RYb0Joa1R1NWVyZEptcU9JZ280eFpMNGprcmhqTVo2T3dSYVhNSzZJQU1SZVFmSnpsb1pFbDgtbkZFYms2OWFPc3E2ckNGYUN5RFMzNlE0V2IzQUgwMmdGbTdDY1I3WkEyeThhZVRLNzBkNE1kZ1Rfdm5qeGxrejJNSDNYV0ZSVXJyeQ?oc=5",
-   "date": "2026-12-21T08:00:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "47b3ad8aa4",
-   "first": "2026-12-21T08:00:00Z",
-   "last": "2026-12-21T08:00:00Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW Token Datamined In WoW: Forever, And Players Say Adding It Would Be A Major Betrayal Of Trust",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM2Q0UVQxaXpRQy1RSEVCdGJQR2I0VnhmSVVXSXZpQTM2cVN2dUo5cWlhY3ZoUHh5eUJRbWZNWGJWVVZBcEx4SFlIQXJMb09XMXFxeTRhY2YyemhiUm9ITjdxblFHOWt1eDBUZ3diaVVHME5HMmZzWDZ6aGYtVFY0a2YwTnhxVkNCSVpDSGRsMVRCRXJ0eHhyVlBheFBSR2hLd3ZZcFRoTVEtNVpkckdhMGQ4cXZZb1JucUZGT1NWRGtobmRYck5DazhCelBvMWt6bGNmSw?oc=5",
-   "date": "2026-12-21T06:10:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameFragger.com",
-   "icon": "inv_misc_spyglass_03",
-   "id": "dec667d23b",
-   "first": "2026-12-21T06:10:00Z",
-   "last": "2026-12-21T06:10:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "WoW Forever Will Not Always See Such Frequent Changes",
    "url": "https://www.warcrafttavern.com/forever/news/wow-forever-will-not-always-see-such-frequent-changes/",
    "date": "2026-12-19T17:16:40Z",
@@ -638,8 +668,8 @@
    "last": "2026-12-19T17:16:40Z",
    "tags": [
     "hotfix",
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -749,8 +779,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1028,9 +1058,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
+    "raids",
     "pvp",
-    "realms",
-    "raids"
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -1050,9 +1080,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "realms",
     "hotfix",
-    "raids"
+    "raids",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -1155,8 +1185,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1572,8 +1602,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1629,8 +1659,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1670,8 +1700,8 @@
    "last": "2026-12-15T01:39:38Z",
    "tags": [
     "hotfix",
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1717,8 +1747,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1755,8 +1785,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [
     "warrior"
@@ -1783,8 +1813,8 @@
    ],
    "classes": [
     "paladin",
-    "warrior",
-    "shaman"
+    "shaman",
+    "warrior"
    ],
    "n": 3,
    "official": true,
@@ -1838,8 +1868,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1858,8 +1888,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1879,8 +1909,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1971,8 +2001,8 @@
    "tags": [
     "professions",
     "hotfix",
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2090,8 +2120,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2199,8 +2229,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2292,8 +2322,8 @@
     "raids"
    ],
    "classes": [
-    "paladin",
-    "shaman"
+    "shaman",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -2403,15 +2433,16 @@
    "also": []
   },
   {
-   "title": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
-   "date": "2026-12-10T03:39:34Z",
+   "title": "Vexillum Claims World First Hyjal Summit in WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/vexillum-claims-world-first-hyjal-summit-in-wow-forever/",
+   "date": "2026-12-10T03:45:56Z",
    "label": "press",
-   "source": "Wowhead",
-   "summary": "Vexillum has cleared Hyjal Summit as the World First guild in the first raid tier of WoW: Forever! Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "ca310cc3bb",
-   "first": "2026-12-10T03:39:34Z",
+   "source": "Warcraft Tavern",
+   "summary": "Hyjal Summit has been cleared for the first time in WoW Forever, with Vexillum claiming the World First. Vexillum is a Horde guild on the EU PvP ruleset. Alliance guilds Numen and Progress were ahead of Vexillum for much of the night, and are currently both…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "0b3b3160c9",
+   "first": "2026-12-10T03:45:56Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
@@ -2419,17 +2450,9 @@
     "realms"
    ],
    "classes": [],
-   "n": 2,
+   "n": 1,
    "official": false,
-   "also": [
-    {
-     "title": "Vexillum Claims World First Hyjal Summit in WoW Forever",
-     "url": "https://www.warcrafttavern.com/forever/news/vexillum-claims-world-first-hyjal-summit-in-wow-forever/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-10T03:45:56Z"
-    }
-   ]
+   "also": []
   },
   {
    "title": "World of Warcraft: Forever Raids Now Live!",
@@ -2573,8 +2596,8 @@
     "classes"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2726,8 +2749,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -2832,8 +2855,8 @@
    ],
    "classes": [
     "druid",
-    "rogue",
-    "hunter"
+    "hunter",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -3001,8 +3024,8 @@
    "last": "2026-12-03T18:23:56Z",
    "tags": [
     "story",
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3103,8 +3126,8 @@
    "tags": [
     "professions",
     "hotfix",
-    "items",
-    "classes"
+    "classes",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3163,8 +3186,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3339,8 +3362,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "pvp",
-    "hotfix"
+    "hotfix",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -3682,6 +3705,30 @@
  ],
  "items": [
   {
+   "title": "World of Warcraft Forever assuages worries over frequency of changes and the return of the WoW token",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM0ZVajVlZGk1RHpZSk1rTjNXU1c5RzV1NEN3VENMY1JPRDVyVkI1czNtR2FOQU5qVWFaelJBMEtKQUJpYVBfRm5SQ2VGcjgzSl9ScUdtY2t4R2xyb2xTZjlxTHd3ZHlPNU85Q0NYZU9IcUdJaldHVGlsXzBfSG5DWklUSGZZNEdHRmFCZWxMbDJvZWFBWlp6dG5vY213VVZzcW5kN3ZyYlJ4eDBLd0hVaWluNGd2OVlpaU0zdGJmNUVVQW1ZdEQxYW9lN2tpNGc2bWc?oc=5",
+   "date": "2026-12-22T16:30:04Z",
+   "who": "Massively Overpowered",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Complete Stratholme and Scholomance for This Week's Gold Quest in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384325/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever",
+   "date": "2026-12-22T16:27:09Z",
+   "summary": "For the first time in WoW: Forever, the weekly gold quest asks players to complete Stratholme and Scholomance! Continue reading »",
+   "source": "Wowhead",
+   "label": "press",
+   "icon": "inv_misc_book_09",
+   "tags": [
+    "economy"
+   ],
+   "classes": []
+  },
+  {
    "title": "Rare Mount Drop from Hyjal Summit Renamed in WoW: Forever",
    "url": "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever",
    "date": "2026-12-22T15:00:00Z",
@@ -3755,6 +3802,21 @@
    "classes": []
   },
   {
+   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
+   "date": "2026-12-22T09:05:44Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "warrior"
+   ]
+  },
+  {
    "title": "PvP Feral Druid Guide",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGFYY1pOdDI5a1NMTjlIT00zV3pCVlZzX2U1X1k0U1d4Tm5ZcjVLYlpIT2FObDM2OHFjWTNQUmxJX1NmLUViUzRPQzJ3MmdmS2xlc3puTnJld0tsdVF1QVl0aEZKNDJHcUM3SFlDRVRyb1pLRWJpUFV0a1hGSlN0dA?oc=5",
    "date": "2026-12-22T03:16:36Z",
@@ -3783,6 +3845,23 @@
    ],
    "classes": [
     "mage"
+   ]
+  },
+  {
+   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
+   "date": "2026-12-22T02:24:44Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes",
+    "items"
+   ],
+   "classes": [
+    "shaman"
    ]
   },
   {
@@ -4061,6 +4140,22 @@
    ]
   },
   {
+   "title": "Priest Leveling Guide (Level 1-60) - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWWS0yOWlQbWNlbl93bzczLXZjcHBDbWdicmtEXzJCUXVHSVlXYl9LWS01MWZRNkdoZTdUVkxnQlYzQ2w4dTU3anJtcmpyeUdGQVNTdnBYSklSS3lmWjI5ZFEwU2RNYThJQU9VRUZiRjBrazZXVk1n?oc=5",
+   "date": "2026-12-21T13:59:09Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "priest"
+   ]
+  },
+  {
    "title": "World of Warcraft: Forever Team Shares Update on Frequency of Hotfixes",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa3BRZWVIVjh6ZDA4aUV5SUE5T2MtaFFrbzhaemhsRFV6UF8tM2tCTXF1cHpLNk15UWNvdmFPSnRLR19nQXNlam0wWVVXYzNabzFqZDBOSlpWY2t1dDcwbzJWVE41U2E3N29oSFZRdXZycFhZc3RCallvN3podWpjb1pzVUNkREw5OVVFY044bFZjMzAzQzVyOE0zMlRqNjB1Z0t5Rw?oc=5",
    "date": "2026-12-21T13:25:31Z",
@@ -4084,54 +4179,6 @@
    "tags": [
     "realms"
    ],
-   "classes": []
-  },
-  {
-   "title": "Meet the Skyborne, the New Playable Race for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0ZoTFliLUcyeUhFTlYzX2JHLVluNnZFR2xWSnZsN3E2d2Z1SFpGSmZXZ2NKVEJhTW4wb3NNTDF4eFE2TC16RlBIYk5xUF81RVZjbUlEUWRhdVJDbHdiNUF2bEVoNDNTRkRTVWcyRUVkSTQ0aVgtUHpfOFk2WGdxN29fZ0c1MUVodUtVVA?oc=5",
-   "date": "2026-12-21T12:56:54Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Hardcore Ruleset Launches 5 February With Permanent Death and Self-Found Mode",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDJYaXpKT2lQd0h1djFqUnR5bjNPSFhTNzU3MVB2dzR5dUlNLTFFQXJWN1hxdzJrTkpYbm5yWkFEcGRJREx5N2wwRXNQMGhzNG4zS0drR2FPMmFBNFp0WnZrTWt5YWw0VlFuVVBKaGRWc3d0QUVxcVJtamJQR1Y2X3YzZ09OU0g0Y2UxUy11MWxDTEJvUXNwdGkwUDR2S1hRQjl1ZQ?oc=5",
-   "date": "2026-12-21T12:12:14Z",
-   "who": "The Otaku's Study",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "December 10 Raid Adjustments Lower Boss Health and Damage for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHZEYnNnRnVsVnl4T0RYb0Joa1R1NWVyZEptcU9JZ280eFpMNGprcmhqTVo2T3dSYVhNSzZJQU1SZVFmSnpsb1pFbDgtbkZFYms2OWFPc3E2ckNGYUN5RFMzNlE0V2IzQUgwMmdGbTdDY1I3WkEyeThhZVRLNzBkNE1kZ1Rfdm5qeGxrejJNSDNYV0ZSVXJyeQ?oc=5",
-   "date": "2026-12-21T08:00:00Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW Token Datamined In WoW: Forever, And Players Say Adding It Would Be A Major Betrayal Of Trust",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM2Q0UVQxaXpRQy1RSEVCdGJQR2I0VnhmSVVXSXZpQTM2cVN2dUo5cWlhY3ZoUHh5eUJRbWZNWGJWVVZBcEx4SFlIQXJMb09XMXFxeTRhY2YyemhiUm9ITjdxblFHOWt1eDBUZ3diaVVHME5HMmZzWDZ6aGYtVFY0a2YwTnhxVkNCSVpDSGRsMVRCRXJ0eHhyVlBheFBSR2hLd3ZZcFRoTVEtNVpkckdhMGQ4cXZZb1JucUZGT1NWRGtobmRYck5DazhCelBvMWt6bGNmSw?oc=5",
-   "date": "2026-12-21T06:10:00Z",
-   "who": "GameFragger.com",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {
@@ -5690,19 +5737,6 @@
     "raids",
     "pvp",
     "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
-   "date": "2026-12-10T03:39:34Z",
-   "summary": "Vexillum has cleared Hyjal Summit as the World First guild in the first raid tier of WoW: Forever! Continue reading »",
-   "source": "Wowhead",
-   "label": "press",
-   "icon": "inv_misc_book_09",
-   "tags": [
-    "raids"
    ],
    "classes": []
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:22:40Z",
+ "updated": "2026-12-23T23:00:35Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,6 +15,90 @@
  ],
  "stories": [
   {
+   "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
+   "date": "2026-12-22T02:58:16Z",
+   "label": "press",
+   "source": "Wowhead",
+   "summary": "Shortly after last week's Krol'dok Stronghold fix, the Mage gold farm in Shaper's Terrace has now been hotfixed in WoW: Forever. Continue reading »",
+   "icon": "inv_misc_book_09",
+   "id": "7adf3739dc",
+   "first": "2026-12-22T02:58:16Z",
+   "last": "2026-12-23T18:17:39Z",
+   "tags": [
+    "economy",
+    "hotfix",
+    "leveling"
+   ],
+   "classes": [
+    "mage"
+   ],
+   "n": 2,
+   "official": false,
+   "also": [
+    {
+     "title": "Transmute Crystals for Gold in Shaper’s Terrace in WoW Forever",
+     "url": "https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-23T18:17:39Z"
+    }
+   ]
+  },
+  {
+   "title": "Casually Classic: Will WoW Forever’s hardcore mode be more than a novelty?",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDFNWlBYckcxUnVPam5OZEVrLVZJN2VGUDBkTW11SnVVQ3NSWlVOX05Rc3VHclM5Q1czLTZFQkpaYXZWZ0w4VTVlZDdYN1hrRG0ybkEyMjlsUC1hY2RwQ2dmdEF4SVdpdFlyeXhhMG1wVlRiQzU1c0gxWmg4THgzSzRhbXozYjNvMkNaNmRvck5MM1ZDQm9HbUJNMm5tMDFVblpIeU10dnhJT2c?oc=5",
+   "date": "2026-12-23T18:00:10Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Massively Overpowered",
+   "icon": "inv_misc_spyglass_03",
+   "id": "a5d224d45c",
+   "first": "2026-12-23T18:00:10Z",
+   "last": "2026-12-23T18:00:10Z",
+   "tags": [
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft Forever Review: Old Azeroth Meets New",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ08waHhQeTZRaTdRWm5yNHZpZGlvM2EyNjRiTXczZC1qYS1EeXp4bUVWaTM1c09iV0RpeG5OdVhTY00yODRyeTZHa19hS2RvbXdsUlJUbzRtdEpJQ1RMUWtBZUpQVlJwaEJ2S05lVkFCN3R5TDAyQTEtc2YyUUtnQlF1clNhUWMzVkpVY1phTFNiWUt1eWlIbmtkT3c?oc=5",
+   "date": "2026-12-23T17:45:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "MMORPG.com",
+   "icon": "inv_misc_spyglass_03",
+   "id": "385b3183b5",
+   "first": "2026-12-23T17:45:00Z",
+   "last": "2026-12-23T17:45:00Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "A Typical Day in WoW: Forever",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10UkVmWkhyLWZSc2hKeUZNT1hZU21iMk1aeEx0d3lvV25mMHRiRkhFXy1CQWQtVDBRcnZUTF94ak1EQzJsQWlZRTZSdnd3SWNIcHc4aHdhUWJqQUU1bk1uQzJJeXg0RWYwOW1jWnEtNEp4b3VLZmhz?oc=5",
+   "date": "2026-12-23T17:30:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Yahoo Tech",
+   "icon": "inv_misc_spyglass_03",
+   "id": "31bf0afed5",
+   "first": "2026-12-23T17:30:00Z",
+   "last": "2026-12-23T17:30:00Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Blizzard plans to slow down WoW Forever balance changes",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWnJEblplM3oxZkw5Qk9GdHRMZDZCbE9GZFlXcC1LaVp2eUJycnVEMUJkUEg3VXVGNDJ1YmJOOWFKZl9HT1dfT1NtNm9nREJyVVJWMWlNOVZOVjNJRFhjeDR2LURiZ1VzQzM1S2RydHVaTXJKRWFWeXN2eFFnalJweFZQM0c0TVZQOUthT05JSmN5eHFfSENIc2Q1MzdROWMtSWhHNg?oc=5",
    "date": "2026-12-23T16:01:34Z",
@@ -27,6 +111,25 @@
    "last": "2026-12-23T16:01:34Z",
    "tags": [],
    "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Darnassus DRUID TRAINER! Location - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03WEFTTFFDbDB6NXU2XzBaS0hGR0Uxa2c4NWx2ZERSQUt2VHdvVk1WZG5kZHVhSXN3WmVfbTNhYWltbmhuVE5PRFFldnhQTDd4azE2M0RGSjdwWWpJ?oc=5",
+   "date": "2026-12-23T13:43:07Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "YouTube",
+   "icon": "inv_misc_spyglass_03",
+   "id": "4e5b887d1d",
+   "first": "2026-12-23T13:43:07Z",
+   "last": "2026-12-23T13:43:07Z",
+   "tags": [],
+   "classes": [
+    "druid"
+   ],
    "n": 1,
    "official": false,
    "also": []
@@ -191,8 +294,8 @@
    "first": "2026-12-22T13:23:35Z",
    "last": "2026-12-22T13:23:35Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -331,28 +434,6 @@
    "also": []
   },
   {
-   "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
-   "date": "2026-12-22T02:58:16Z",
-   "label": "press",
-   "source": "Wowhead",
-   "summary": "Shortly after last week's Krol'dok Stronghold fix, the Mage gold farm in Shaper's Terrace has now been hotfixed in WoW: Forever. Continue reading »",
-   "icon": "inv_misc_book_09",
-   "id": "7adf3739dc",
-   "first": "2026-12-22T02:58:16Z",
-   "last": "2026-12-22T02:58:16Z",
-   "tags": [
-    "economy",
-    "hotfix"
-   ],
-   "classes": [
-    "mage"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
    "date": "2026-12-22T02:24:44Z",
@@ -365,8 +446,8 @@
    "last": "2026-12-22T02:24:44Z",
    "tags": [
     "classes",
-    "items",
-    "leveling"
+    "leveling",
+    "items"
    ],
    "classes": [
     "shaman"
@@ -489,11 +570,33 @@
    "first": "2026-12-21T20:48:34Z",
    "last": "2026-12-21T20:48:34Z",
    "tags": [
-    "raids",
+    "hotfix",
     "economy",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Priest Leveling Guide (Level 1-60) - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWWS0yOWlQbWNlbl93bzczLXZjcHBDbWdicmtEXzJCUXVHSVlXYl9LWS01MWZRNkdoZTdUVkxnQlYzQ2w4dTU3anJtcmpyeUdGQVNTdnBYSklSS3lmWjI5ZFEwU2RNYThJQU9VRUZiRjBrazZXVk1n?oc=5",
+   "date": "2026-12-21T20:17:30Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "da354bc80a",
+   "first": "2026-12-21T20:17:30Z",
+   "last": "2026-12-21T20:17:30Z",
+   "tags": [
+    "classes",
+    "leveling"
+   ],
+   "classes": [
+    "priest"
+   ],
    "n": 1,
    "official": false,
    "also": []
@@ -582,93 +685,6 @@
    "also": []
   },
   {
-   "title": "World of Warcraft: Forever Officially Reveals New Skyborne Models for 2027",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92dzJjVmxMNkVoU0Z6S0RsZEJBS2dBdlN2VGpJdGFaSlhVa29mSGpnRXhpZjdnUVRUcjBrRWxRVTFmSWtON0lDRHIxRUtIN0tYOHVzQ01vSXRkUVNUaTdFMm4wdmZfWEU?oc=5",
-   "date": "2026-12-21T18:27:47Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "IMDb",
-   "icon": "inv_misc_spyglass_03",
-   "id": "44c34a45b7",
-   "first": "2026-12-21T18:27:47Z",
-   "last": "2026-12-21T18:27:47Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "The Shattered Hand Quest 2 - WoW FOREVER",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CRkMybkNjbUQ1d0VtVHhVYXZjUnUxcEVZbnBlM1kzal9ZOWt1QUxrT2ZvXzk4OFB0WnE1akQzajFfMHhEZ2FVTUFzSlQzY3VkMXp4Qk52aFIxbWU2?oc=5",
-   "date": "2026-12-21T18:04:54Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "YouTube",
-   "icon": "inv_misc_spyglass_03",
-   "id": "95ea8353e1",
-   "first": "2026-12-21T18:04:54Z",
-   "last": "2026-12-21T18:04:54Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW: Forever's Servers Are Filling Up",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GeDFxLW1GemdLaEZDdFdTQnlwaklEZEhYUUo4bWJwWnFqZ19UOE94WUdabnJucWM3Z1kzdUFjUWJCR09NNzJoOGFrOXVYenVMeTZqbTE2aXoyYld2ZkRwWnRSZkFFVFd3Z1ZuNEpmQm5UbjRYSXM0dEFibkF3QQ?oc=5",
-   "date": "2026-12-21T18:01:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Yahoo Tech",
-   "icon": "inv_misc_spyglass_03",
-   "id": "f720419978",
-   "first": "2026-12-21T18:01:00Z",
-   "last": "2026-12-21T18:01:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever Players Are Quitting One Profession",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2dBaG1jbkQzR0Rlc0gyRU5kZmd5VENSRFR2YjVEZGo0ckpORlQ1Qkdib1VJT1R2Ql80YlR3am12aDdPSFhodHBsbDA1aExPd2J5MG8yd2hGZ2wzWEpkekZzLXdEMVZmT2V6VGlBYVd5WDBrbFlsQkh4S3pIVnl4TXpGcGNvdC1GZ25uR0p2WE9ZNzFtUUMtemktQQ?oc=5",
-   "date": "2026-12-21T17:37:30Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "OpenCritic",
-   "icon": "inv_misc_spyglass_03",
-   "id": "eda36b17dc",
-   "first": "2026-12-21T17:37:30Z",
-   "last": "2026-12-21T17:37:30Z",
-   "tags": [
-    "professions"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Meet the Skyborne, the New Playable Race for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0ZoTFliLUcyeUhFTlYzX2JHLVluNnZFR2xWSnZsN3E2d2Z1SFpGSmZXZ2NKVEJhTW4wb3NNTDF4eFE2TC16RlBIYk5xUF81RVZjbUlEUWRhdVJDbHdiNUF2bEVoNDNTRkRTVWcyRUVkSTQ0aVgtUHpfOFk2WGdxN29fZ0c1MUVodUtVVA?oc=5",
-   "date": "2026-12-21T17:29:03Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "04cc88ead4",
-   "first": "2026-12-21T17:29:03Z",
-   "last": "2026-12-21T17:29:03Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons",
    "url": "https://www.wowhead.com/news=384297/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons",
    "date": "2026-12-21T15:00:00Z",
@@ -701,9 +717,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "raids",
+    "hotfix",
     "items",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -723,8 +739,8 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [
     "paladin",
@@ -869,8 +885,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -891,8 +907,8 @@
    "last": "2026-12-18T18:59:52Z",
    "tags": [
     "professions",
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "paladin"
@@ -1002,9 +1018,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "raids",
+    "hotfix",
     "professions",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -1031,8 +1047,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1131,9 +1147,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "raids",
+    "hotfix",
     "realms",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1215,9 +1231,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "raids",
+    "hotfix",
     "ui",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1420,10 +1436,10 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "items",
     "pvp",
-    "raids",
-    "hotfix"
+    "items",
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 4,
@@ -1547,8 +1563,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "classes"
    ],
    "classes": [
@@ -1673,10 +1689,10 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "items",
     "pvp",
-    "raids",
-    "hotfix"
+    "items",
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 3,
@@ -1710,8 +1726,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1750,9 +1766,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "raids",
+    "hotfix",
     "items",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -1898,8 +1914,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1981,8 +1997,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -2050,10 +2066,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "raids",
-    "items",
+    "hotfix",
     "professions",
-    "hotfix"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2112,8 +2128,8 @@
     "hotfix"
    ],
    "classes": [
-    "mage",
-    "priest"
+    "priest",
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -2150,8 +2166,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2192,8 +2208,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2252,8 +2268,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -2373,8 +2389,8 @@
     "story"
    ],
    "classes": [
-    "shaman",
-    "paladin"
+    "paladin",
+    "shaman"
    ],
    "n": 1,
    "official": false,
@@ -2532,8 +2548,8 @@
    "first": "2026-12-09T21:59:12Z",
    "last": "2026-12-09T21:59:12Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2596,9 +2612,9 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "raids",
+    "hotfix",
     "classes",
-    "hotfix"
+    "raids"
    ],
    "classes": [
     "hunter",
@@ -2656,9 +2672,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "raids",
+    "hotfix",
     "classes",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2733,8 +2749,8 @@
    "first": "2026-12-06T02:00:01.201000Z",
    "last": "2026-12-06T02:00:01.201000Z",
    "tags": [
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2854,9 +2870,9 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "raids",
+    "hotfix",
     "classes",
-    "hotfix"
+    "raids"
    ],
    "classes": [
     "hunter",
@@ -2925,9 +2941,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
+    "hotfix",
     "classes",
-    "leveling",
-    "hotfix"
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2987,8 +3003,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3029,8 +3045,8 @@
    "last": "2026-12-03T18:23:56Z",
    "tags": [
     "raids",
-    "classes",
-    "story"
+    "story",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3054,8 +3070,8 @@
     "story"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -3129,10 +3145,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "classes",
-    "items",
+    "hotfix",
     "professions",
-    "hotfix"
+    "classes",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3249,8 +3265,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3344,8 +3360,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "druid"
@@ -3367,8 +3383,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "pvp",
-    "hotfix"
+    "hotfix",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -3458,24 +3474,17 @@
    "summary": "Celebrate World of Warcraft: Forever with 365 days of WoW Game Time at a special price. This week also brings the \"Al'Aketh Rising\" comic, the December Trading Post, a Cuddly Seafoam Grrgle Twitch Drop, and Mythic 2/6 gear in the Labyrinth of Kindo'jan.",
    "icon": "inv_letter_15",
    "id": "14d308f8e8",
-   "first": "2026-11-24T18:32:00Z",
+   "first": "2026-11-24T20:19:01Z",
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "items",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [],
-   "n": 3,
+   "n": 2,
    "official": true,
    "also": [
-    {
-     "title": "World of Warcraft: Forever Comic: \"Al'Aketh Rising\"",
-     "url": "https://www.mmo-champion.com/content/14717-World-of-Warcraft-Forever-Comic-Al-Aketh-Rising",
-     "source": "MMO-Champion",
-     "label": "press",
-     "date": "2026-11-24T18:32:00Z"
-    },
     {
      "title": "New WoW Forever Comic: Al’Aketh Rising",
      "url": "https://www.warcrafttavern.com/forever/news/new-wow-forever-comic-alaketh-rising/",
@@ -3678,8 +3687,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "story",
-    "professions"
+    "professions",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3698,9 +3707,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "items",
+    "professions",
     "story",
-    "professions"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3709,6 +3718,56 @@
   }
  ],
  "items": [
+  {
+   "title": "Transmute Crystals for Gold in Shaper’s Terrace in WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/",
+   "date": "2026-12-23T18:17:39Z",
+   "summary": "The new Shaper’s Terrace dungeon in WoW Forever has given new purpose to all those colorful power crystals you can pick up around Un’goro Crater, and a new way to earn some gold if you’re in the know. This method of making gold can be done solo by Shadow…",
+   "who": "Luxrah",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [
+    "leveling",
+    "economy"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Casually Classic: Will WoW Forever’s hardcore mode be more than a novelty?",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDFNWlBYckcxUnVPam5OZEVrLVZJN2VGUDBkTW11SnVVQ3NSWlVOX05Rc3VHclM5Q1czLTZFQkpaYXZWZ0w4VTVlZDdYN1hrRG0ybkEyMjlsUC1hY2RwQ2dmdEF4SVdpdFlyeXhhMG1wVlRiQzU1c0gxWmg4THgzSzRhbXozYjNvMkNaNmRvck5MM1ZDQm9HbUJNMm5tMDFVblpIeU10dnhJT2c?oc=5",
+   "date": "2026-12-23T18:00:10Z",
+   "who": "Massively Overpowered",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft Forever Review: Old Azeroth Meets New",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ08waHhQeTZRaTdRWm5yNHZpZGlvM2EyNjRiTXczZC1qYS1EeXp4bUVWaTM1c09iV0RpeG5OdVhTY00yODRyeTZHa19hS2RvbXdsUlJUbzRtdEpJQ1RMUWtBZUpQVlJwaEJ2S05lVkFCN3R5TDAyQTEtc2YyUUtnQlF1clNhUWMzVkpVY1phTFNiWUt1eWlIbmtkT3c?oc=5",
+   "date": "2026-12-23T17:45:00Z",
+   "who": "MMORPG.com",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "A Typical Day in WoW: Forever",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10UkVmWkhyLWZSc2hKeUZNT1hZU21iMk1aeEx0d3lvV25mMHRiRkhFXy1CQWQtVDBRcnZUTF94ak1EQzJsQWlZRTZSdnd3SWNIcHc4aHdhUWJqQUU1bk1uQzJJeXg0RWYwOW1jWnEtNEp4b3VLZmhz?oc=5",
+   "date": "2026-12-23T17:30:00Z",
+   "who": "Yahoo Tech",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
   {
    "title": "Blizzard plans to slow down WoW Forever balance changes",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWnJEblplM3oxZkw5Qk9GdHRMZDZCbE9GZFlXcC1LaVp2eUJycnVEMUJkUEg3VXVGNDJ1YmJOOWFKZl9HT1dfT1NtNm9nREJyVVJWMWlNOVZOVjNJRFhjeDR2LURiZ1VzQzM1S2RydHVaTXJKRWFWeXN2eFFnalJweFZQM0c0TVZQOUthT05JSmN5eHFfSENIc2Q1MzdROWMtSWhHNg?oc=5",
@@ -3719,6 +3778,19 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [],
    "classes": []
+  },
+  {
+   "title": "Darnassus DRUID TRAINER! Location - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03WEFTTFFDbDB6NXU2XzBaS0hGR0Uxa2c4NWx2ZERSQUt2VHdvVk1WZG5kZHVhSXN3WmVfbTNhYWltbmhuVE5PRFFldnhQTDd4azE2M0RGSjdwWWpJ?oc=5",
+   "date": "2026-12-23T13:43:07Z",
+   "who": "YouTube",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "druid"
+   ]
   },
   {
    "title": "Nerfs to Dragonbreath Chili and Oil Consumables in WoW: Forever",
@@ -4036,6 +4108,22 @@
    "classes": []
   },
   {
+   "title": "Priest Leveling Guide (Level 1-60) - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWWS0yOWlQbWNlbl93bzczLXZjcHBDbWdicmtEXzJCUXVHSVlXYl9LWS01MWZRNkdoZTdUVkxnQlYzQ2w4dTU3anJtcmpyeUdGQVNTdnBYSklSS3lmWjI5ZFEwU2RNYThJQU9VRUZiRjBrazZXVk1n?oc=5",
+   "date": "2026-12-21T20:17:30Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "priest"
+   ]
+  },
+  {
    "title": "Arcane & Fire Mage Buffs Coming to WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/",
    "date": "2026-12-21T19:14:05Z",
@@ -4127,17 +4215,6 @@
    "classes": []
   },
   {
-   "title": "World of Warcraft: Forever Officially Reveals New Skyborne Models for 2027",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92dzJjVmxMNkVoU0Z6S0RsZEJBS2dBdlN2VGpJdGFaSlhVa29mSGpnRXhpZjdnUVRUcjBrRWxRVTFmSWtON0lDRHIxRUtIN0tYOHVzQ01vSXRkUVNUaTdFMm4wdmZfWEU?oc=5",
-   "date": "2026-12-21T18:27:47Z",
-   "who": "IMDb",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
    "title": "Blizzard Once Again Confirms No Plans for WoW Token or Boost in Forever",
    "url": "https://www.wowhead.com/news=384316/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever",
    "date": "2026-12-21T18:18:59Z",
@@ -4148,52 +4225,6 @@
    "tags": [
     "leveling"
    ],
-   "classes": []
-  },
-  {
-   "title": "The Shattered Hand Quest 2 - WoW FOREVER",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CRkMybkNjbUQ1d0VtVHhVYXZjUnUxcEVZbnBlM1kzal9ZOWt1QUxrT2ZvXzk4OFB0WnE1akQzajFfMHhEZ2FVTUFzSlQzY3VkMXp4Qk52aFIxbWU2?oc=5",
-   "date": "2026-12-21T18:04:54Z",
-   "who": "YouTube",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "WoW: Forever's Servers Are Filling Up",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GeDFxLW1GemdLaEZDdFdTQnlwaklEZEhYUUo4bWJwWnFqZ19UOE94WUdabnJucWM3Z1kzdUFjUWJCR09NNzJoOGFrOXVYenVMeTZqbTE2aXoyYld2ZkRwWnRSZkFFVFd3Z1ZuNEpmQm5UbjRYSXM0dEFibkF3QQ?oc=5",
-   "date": "2026-12-21T18:01:00Z",
-   "who": "Yahoo Tech",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Players Are Quitting One Profession",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2dBaG1jbkQzR0Rlc0gyRU5kZmd5VENSRFR2YjVEZGo0ckpORlQ1Qkdib1VJT1R2Ql80YlR3am12aDdPSFhodHBsbDA1aExPd2J5MG8yd2hGZ2wzWEpkekZzLXdEMVZmT2V6VGlBYVd5WDBrbFlsQkh4S3pIVnl4TXpGcGNvdC1GZ25uR0p2WE9ZNzFtUUMtemktQQ?oc=5",
-   "date": "2026-12-21T17:37:30Z",
-   "who": "OpenCritic",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "professions"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Meet the Skyborne, the New Playable Race for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0ZoTFliLUcyeUhFTlYzX2JHLVluNnZFR2xWSnZsN3E2d2Z1SFpGSmZXZ2NKVEJhTW4wb3NNTDF4eFE2TC16RlBIYk5xUF81RVZjbUlEUWRhdVJDbHdiNUF2bEVoNDNTRkRTVWcyRUVkSTQ0aVgtUHpfOFk2WGdxN29fZ0c1MUVodUtVVA?oc=5",
-   "date": "2026-12-21T17:29:03Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {
@@ -6735,19 +6766,6 @@
    "tags": [
     "items",
     "professions",
-    "story"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Comic: \"Al'Aketh Rising\"",
-   "url": "https://www.mmo-champion.com/content/14717-World-of-Warcraft-Forever-Comic-Al-Aketh-Rising",
-   "date": "2026-11-24T18:32:00Z",
-   "summary": "World of Warcraft: Forever Comic: \"Al'Aketh Rising\" Originally Posted by Blizzard ( Blue Tracker / Official Forums ) Constable Aonda of the Skyborne travels into a remote settlement that appears to be under strict control. Prisoners march under close guard,…",
-   "source": "MMO-Champion",
-   "label": "press",
-   "icon": "inv_misc_book_07",
-   "tags": [
     "story"
    ],
    "classes": []

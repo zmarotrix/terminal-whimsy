@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:02:43Z",
+ "updated": "2026-12-23T16:03:23Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,23 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Blizzard plans to slow down WoW Forever balance changes",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWnJEblplM3oxZkw5Qk9GdHRMZDZCbE9GZFlXcC1LaVp2eUJycnVEMUJkUEg3VXVGNDJ1YmJOOWFKZl9HT1dfT1NtNm9nREJyVVJWMWlNOVZOVjNJRFhjeDR2LURiZ1VzQzM1S2RydHVaTXJKRWFWeXN2eFFnalJweFZQM0c0TVZQOUthT05JSmN5eHFfSENIc2Q1MzdROWMtSWhHNg?oc=5",
+   "date": "2026-12-23T16:01:40Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "KitGuru",
+   "icon": "inv_misc_spyglass_03",
+   "id": "dbfa91a1f1",
+   "first": "2026-12-23T16:01:40Z",
+   "last": "2026-12-23T16:01:40Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Nerfs to Dragonbreath Chili and Oil Consumables in WoW: Forever",
    "url": "https://www.wowhead.com/news=384329/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever",
@@ -452,8 +469,8 @@
    "first": "2026-12-21T21:09:24Z",
    "last": "2026-12-21T21:09:24Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -473,8 +490,8 @@
    "last": "2026-12-21T20:48:34Z",
    "tags": [
     "hotfix",
-    "raids",
-    "economy"
+    "economy",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -496,8 +513,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [
     "mage"
@@ -652,25 +669,6 @@
    "also": []
   },
   {
-   "title": "Realm Selection Replaced With Rulesets for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeExmbHVFQXppSkNXQWozZUtRLXFVaTI0cnBieGR4QmtQSzdFZnN6clkyOFRpT2ZQNl96bEpQYzRQd3dtYTFJZlBkcS1UcG5QREZhWUVXblc3N3BfV2VOaG9BdElnMDNreW52WlNkaGh3cERpTGF6eE9VR1cxaG9nTWRzY2ktRkNDVFMzckktMA?oc=5",
-   "date": "2026-12-21T15:25:30Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "9bafa87e8b",
-   "first": "2026-12-21T15:25:30Z",
-   "last": "2026-12-21T15:25:30Z",
-   "tags": [
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons",
    "url": "https://www.wowhead.com/news=384297/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons",
    "date": "2026-12-21T15:00:00Z",
@@ -682,8 +680,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1004,9 +1002,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "professions",
+    "raids",
     "hotfix",
-    "raids"
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -1033,8 +1031,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1111,9 +1109,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
+    "realms",
     "pvp",
-    "raids",
-    "realms"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1133,9 +1131,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
+    "realms",
     "hotfix",
-    "raids",
-    "realms"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1174,8 +1172,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "raids",
     "ui",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -1218,8 +1216,8 @@
    "last": "2026-12-16T23:50:56Z",
    "tags": [
     "hotfix",
-    "raids",
-    "ui"
+    "ui",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1422,8 +1420,8 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "pvp",
     "items",
+    "pvp",
     "hotfix",
     "raids"
    ],
@@ -1675,8 +1673,8 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "pvp",
     "items",
+    "pvp",
     "hotfix",
     "raids"
    ],
@@ -1712,8 +1710,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1866,8 +1864,8 @@
    ],
    "classes": [
     "paladin",
-    "warrior",
-    "shaman"
+    "shaman",
+    "warrior"
    ],
    "n": 3,
    "official": true,
@@ -1983,8 +1981,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -2054,8 +2052,8 @@
    "tags": [
     "items",
     "hotfix",
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2091,8 +2089,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2173,8 +2171,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2371,12 +2369,12 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
-    "paladin",
-    "shaman"
+    "shaman",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -2452,9 +2450,9 @@
    "first": "2026-12-10T03:45:56Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
+    "realms",
     "pvp",
-    "raids",
-    "realms"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2599,8 +2597,8 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "warlock",
@@ -2659,8 +2657,8 @@
    "last": "2026-12-08T02:29:22Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2857,12 +2855,12 @@
    "last": "2026-12-04T19:59:09Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
-    "druid",
     "rogue",
+    "druid",
     "hunter"
    ],
    "n": 1,
@@ -2949,8 +2947,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3030,9 +3028,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
+    "classes",
     "story",
-    "raids",
-    "classes"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3052,8 +3050,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "rogue",
@@ -3369,8 +3367,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "pvp",
-    "hotfix"
+    "hotfix",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -3680,8 +3678,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "professions",
-    "story"
+    "story",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3701,8 +3699,8 @@
    "last": "2026-11-24T19:47:06Z",
    "tags": [
     "items",
-    "professions",
-    "story"
+    "story",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3711,6 +3709,17 @@
   }
  ],
  "items": [
+  {
+   "title": "Blizzard plans to slow down WoW Forever balance changes",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWnJEblplM3oxZkw5Qk9GdHRMZDZCbE9GZFlXcC1LaVp2eUJycnVEMUJkUEg3VXVGNDJ1YmJOOWFKZl9HT1dfT1NtNm9nREJyVVJWMWlNOVZOVjNJRFhjeDR2LURiZ1VzQzM1S2RydHVaTXJKRWFWeXN2eFFnalJweFZQM0c0TVZQOUthT05JSmN5eHFfSENIc2Q1MzdROWMtSWhHNg?oc=5",
+   "date": "2026-12-23T16:01:40Z",
+   "who": "KitGuru",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
   {
    "title": "Nerfs to Dragonbreath Chili and Oil Consumables in WoW: Forever",
    "url": "https://www.wowhead.com/news=384329/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever",
@@ -4185,19 +4194,6 @@
    "label": "press",
    "icon": "inv_misc_spyglass_03",
    "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Realm Selection Replaced With Rulesets for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeExmbHVFQXppSkNXQWozZUtRLXFVaTI0cnBieGR4QmtQSzdFZnN6clkyOFRpT2ZQNl96bEpQYzRQd3dtYTFJZlBkcS1UcG5QREZhWUVXblc3N3BfV2VOaG9BdElnMDNreW52WlNkaGh3cERpTGF6eE9VR1cxaG9nTWRzY2ktRkNDVFMzckktMA?oc=5",
-   "date": "2026-12-21T15:25:30Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "realms"
-   ],
    "classes": []
   },
   {

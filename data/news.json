@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:47:30Z",
+ "updated": "2026-12-24T23:29:13Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,27 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
+   "date": "2026-12-24T18:46:36Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "a6b21e1a03",
+   "first": "2026-12-24T18:46:36Z",
+   "last": "2026-12-24T18:46:36Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "warrior"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "World of Warcraft Forever: Choosing Your Rule Set",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY21nSmNPNTVJWVJCYUlXRTdEZUhpSDFfVUplaUpYRlY3cjU4Wjhfamc3LWhWdGdEMHA0QjZMXzU2LVBIdnJxZWxyMEppaFJPUG1iV2xGVDhBRnpJOU84Z251cFMtMkJJZUYtdzZOSzNFNXhwV2VNNzYxVnJZWWs5RVNLZ2FHNTdp?oc=5",
@@ -81,9 +102,9 @@
    "first": "2026-12-24T05:01:07Z",
    "last": "2026-12-24T05:01:07Z",
    "tags": [
-    "items",
+    "leveling",
     "classes",
-    "leveling"
+    "items"
    ],
    "classes": [
     "shaman"
@@ -251,9 +272,9 @@
    "first": "2026-12-23T19:48:56Z",
    "last": "2026-12-23T19:48:56Z",
    "tags": [
-    "items",
     "classes",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [
     "warlock"
@@ -455,6 +476,25 @@
    "also": []
   },
   {
+   "title": "When do raids reset in WoW Forever, and why your lockout still shows after reset",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFZJSjdPcFk1bkdkOFV0T1dsUjVpNjRaQjFPcVFhYlhMb2ZsSGxsQlFLbDlnQ1FVX1ZRVE1OSEpqMGNFb3FwRHhubUpGNmNxNVhzSTV1cTBWci1UdGhacFlkSXFmSHdJRU40MFRnWFlDN0hDZXB4c25vazVBdi1qNEZfTVZUVmRTNFdIOTdaOEV6dng4TkdvbmlZQ3R3WGpLZlVfMmQzSHRJU3B0?oc=5",
+   "date": "2026-12-22T17:42:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Destructoid",
+   "icon": "inv_misc_spyglass_03",
+   "id": "59fdd9c555",
+   "first": "2026-12-22T17:42:00Z",
+   "last": "2026-12-22T17:42:00Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Paladin Leveling Guide by Ruse Cruize - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRUl4STE2azhsM3B5ZEZNLXAxRTVPVVVzelUzbnBSMGxVbVprVUxXTU91MnRHcHVPZEstZUY0NDZJeWNLTTdoeXUxeUFDTGFNcXRVYXVXVmVJUE91V0I0aE1vWFFmUEtweGRFcDVsTmZDVDRiRVQwQ05MTnVNMGRWTWV3?oc=5",
    "date": "2026-12-22T17:04:43Z",
@@ -563,45 +603,9 @@
    "first": "2026-12-22T13:23:35Z",
    "last": "2026-12-22T13:23:35Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
-   "date": "2026-12-22T12:59:01Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "af7124b1a2",
-   "first": "2026-12-22T12:59:01Z",
-   "last": "2026-12-22T12:59:01Z",
-   "tags": [],
-   "classes": [
-    "shaman"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever review - an excellent MMO that enhances a classic, but not to its full potential",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CR2hQNjkyQ3FzUk9QMzJTcW90c0h6OEoyWGhKNU9WUmNYM1k3azNobnA4UHBzN0kwT1Y4ZVZ3YjZzMGlOOXRDRURULWlpb2pxQ3FxOElBM3hROXlEeUVuMkluVGZVQWsxQ3c?oc=5",
-   "date": "2026-12-22T12:00:20Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Eurogamer.net",
-   "icon": "inv_misc_spyglass_03",
-   "id": "f6214cfc45",
-   "first": "2026-12-22T12:00:20Z",
-   "last": "2026-12-22T12:00:20Z",
-   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -706,9 +710,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "items",
     "hotfix",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -732,8 +736,8 @@
     "raids"
    ],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": false,
@@ -835,8 +839,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -874,8 +878,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -896,8 +900,8 @@
    "last": "2026-12-18T18:59:52Z",
    "tags": [
     "professions",
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "paladin"
@@ -1007,9 +1011,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "raids",
     "hotfix",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -1115,8 +1119,8 @@
    "last": "2026-12-17T06:35:00Z",
    "tags": [
     "realms",
-    "pvp",
-    "raids"
+    "raids",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -1136,8 +1140,8 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "realms",
     "hotfix",
+    "realms",
     "raids"
    ],
    "classes": [],
@@ -1241,8 +1245,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1425,8 +1429,8 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "items",
     "pvp",
+    "items",
     "hotfix",
     "raids"
    ],
@@ -1658,8 +1662,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1678,8 +1682,8 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "items",
     "pvp",
+    "items",
     "hotfix",
     "raids"
    ],
@@ -1755,9 +1759,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "items",
     "hotfix",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1803,8 +1807,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1841,8 +1845,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [
     "warrior"
@@ -1869,8 +1873,8 @@
    ],
    "classes": [
     "paladin",
-    "warrior",
-    "shaman"
+    "shaman",
+    "warrior"
    ],
    "n": 3,
    "official": true,
@@ -1924,8 +1928,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1944,8 +1948,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1965,8 +1969,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2055,10 +2059,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "professions",
-    "items",
     "hotfix",
-    "raids"
+    "professions",
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2094,8 +2098,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2257,8 +2261,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -2285,8 +2289,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2374,12 +2378,12 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "paladin",
-    "shaman"
+    "shaman",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -2456,8 +2460,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "realms",
-    "pvp",
-    "raids"
+    "raids",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -2601,13 +2605,13 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "classes",
     "hotfix",
+    "classes",
     "raids"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2661,8 +2665,8 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "classes",
     "hotfix",
+    "classes",
     "raids"
    ],
    "classes": [],
@@ -2738,8 +2742,8 @@
    "first": "2026-12-06T02:00:01.201000Z",
    "last": "2026-12-06T02:00:01.201000Z",
    "tags": [
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2759,8 +2763,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -2859,14 +2863,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "classes",
     "hotfix",
+    "classes",
     "raids"
    ],
    "classes": [
-    "druid",
+    "rogue",
     "hunter",
-    "rogue"
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -2930,8 +2934,8 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "classes",
     "hotfix",
+    "classes",
     "leveling"
    ],
    "classes": [],
@@ -2952,8 +2956,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2992,8 +2996,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3033,9 +3037,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
     "classes",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3055,12 +3059,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -3134,10 +3138,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "items",
-    "classes",
     "hotfix",
-    "professions"
+    "classes",
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3196,8 +3200,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3254,8 +3258,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3349,8 +3353,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "druid"
@@ -3372,8 +3376,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "pvp",
-    "hotfix"
+    "hotfix",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -3467,8 +3471,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "items",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -3676,8 +3680,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "story",
-    "professions"
+    "professions",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3696,9 +3700,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "items",
     "story",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3707,6 +3711,21 @@
   }
  ],
  "items": [
+  {
+   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
+   "date": "2026-12-24T18:46:36Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "warrior"
+   ]
+  },
   {
    "title": "World of Warcraft Forever: Choosing Your Rule Set",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY21nSmNPNTVJWVJCYUlXRTdEZUhpSDFfVUplaUpYRlY3cjU4Wjhfamc3LWhWdGdEMHA0QjZMXzU2LVBIdnJxZWxyMEppaFJPUG1iV2xGVDhBRnpJOU84Z251cFMtMkJJZUYtdzZOSzNFNXhwV2VNNzYxVnJZWWs5RVNLZ2FHNTdp?oc=5",
@@ -3990,6 +4009,19 @@
    "classes": []
   },
   {
+   "title": "When do raids reset in WoW Forever, and why your lockout still shows after reset",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFZJSjdPcFk1bkdkOFV0T1dsUjVpNjRaQjFPcVFhYlhMb2ZsSGxsQlFLbDlnQ1FVX1ZRVE1OSEpqMGNFb3FwRHhubUpGNmNxNVhzSTV1cTBWci1UdGhacFlkSXFmSHdJRU40MFRnWFlDN0hDZXB4c25vazVBdi1qNEZfTVZUVmRTNFdIOTdaOEV6dng4TkdvbmlZQ3R3WGpLZlVfMmQzSHRJU3B0?oc=5",
+   "date": "2026-12-22T17:42:00Z",
+   "who": "Destructoid",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
    "title": "Paladin Leveling Guide by Ruse Cruize - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRUl4STE2azhsM3B5ZEZNLXAxRTVPVVVzelUzbnBSMGxVbVprVUxXTU91MnRHcHVPZEstZUY0NDZJeWNLTTdoeXUxeUFDTGFNcXRVYXVXVmVJUE91V0I0aE1vWFFmUEtweGRFcDVsTmZDVDRiRVQwQ05MTnVNMGRWTWV3?oc=5",
    "date": "2026-12-22T17:04:43Z",
@@ -4081,30 +4113,6 @@
     "hotfix",
     "classes"
    ],
-   "classes": []
-  },
-  {
-   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
-   "date": "2026-12-22T12:59:01Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "shaman"
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever review - an excellent MMO that enhances a classic, but not to its full potential",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CR2hQNjkyQ3FzUk9QMzJTcW90c0h6OEoyWGhKNU9WUmNYM1k3azNobnA4UHBzN0kwT1Y4ZVZ3YjZzMGlOOXRDRURULWlpb2pxQ3FxOElBM3hROXlEeUVuMkluVGZVQWsxQ3c?oc=5",
-   "date": "2026-12-22T12:00:20Z",
-   "who": "Eurogamer.net",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {

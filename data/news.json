@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:00:35Z",
+ "updated": "2026-12-24T03:19:23Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -15,6 +15,48 @@
  ],
  "stories": [
   {
+   "title": "Blizzard teases a 10-player WoW: Forever raid with pirate vibes, GamesRadar+ reports",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jU1BFajNUNGhlcXZHZmhYOVpKbUFZWThhOEcwWGtqSDJYcERybG1ieHBtZW5rV04wVWkwZDZBNUtHUDAzSktR?oc=5",
+   "date": "2026-12-23T22:40:37Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Digg",
+   "icon": "inv_misc_spyglass_03",
+   "id": "1834e3e57a",
+   "first": "2026-12-23T22:40:37Z",
+   "last": "2026-12-23T22:40:37Z",
+   "tags": [
+    "raids"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Destruction Warlock Guide - Talents, Rotations, Pre Raid BiS Gear & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51TndTQUlXMEZCVzdiWldOSExPbEhRam1HV2stMFlVRWxIbnUwVHB3dEhZUkFzSkYxclVDQlRqdjZfNHFydjFVX0NXOWRKLUVNelM5YmVuSFVmZ1hVUnI2VTU0Q2I5VGRRR3ZBTHoxMzRLSGV5dGc?oc=5",
+   "date": "2026-12-23T19:48:56Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "ae8f01fee9",
+   "first": "2026-12-23T19:48:56Z",
+   "last": "2026-12-23T19:48:56Z",
+   "tags": [
+    "items",
+    "classes",
+    "raids"
+   ],
+   "classes": [
+    "warlock"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
    "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
    "date": "2026-12-22T02:58:16Z",
@@ -27,8 +69,8 @@
    "last": "2026-12-23T18:17:39Z",
    "tags": [
     "economy",
-    "hotfix",
-    "leveling"
+    "leveling",
+    "hotfix"
    ],
    "classes": [
     "mage"
@@ -101,14 +143,14 @@
   {
    "title": "Blizzard plans to slow down WoW Forever balance changes",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWnJEblplM3oxZkw5Qk9GdHRMZDZCbE9GZFlXcC1LaVp2eUJycnVEMUJkUEg3VXVGNDJ1YmJOOWFKZl9HT1dfT1NtNm9nREJyVVJWMWlNOVZOVjNJRFhjeDR2LURiZ1VzQzM1S2RydHVaTXJKRWFWeXN2eFFnalJweFZQM0c0TVZQOUthT05JSmN5eHFfSENIc2Q1MzdROWMtSWhHNg?oc=5",
-   "date": "2026-12-23T16:01:34Z",
+   "date": "2026-12-23T15:52:48Z",
    "label": "press",
    "source": "Google News",
    "who": "KitGuru",
    "icon": "inv_misc_spyglass_03",
    "id": "dbfa91a1f1",
-   "first": "2026-12-23T16:01:34Z",
-   "last": "2026-12-23T16:01:34Z",
+   "first": "2026-12-23T15:52:48Z",
+   "last": "2026-12-23T15:52:48Z",
    "tags": [],
    "classes": [],
    "n": 1,
@@ -294,8 +336,8 @@
    "first": "2026-12-22T13:23:35Z",
    "last": "2026-12-22T13:23:35Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -413,6 +455,60 @@
    "also": []
   },
   {
+   "title": "Mage Tuning Incoming - December 22",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
+   "date": "2026-12-21T18:54:02.650000Z",
+   "label": "official",
+   "source": "Blizzard forums (US)",
+   "summary": "With scheduled weekly maintenance in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fire and Arcane abilities, based on preliminary data. Classes Mage Pyroblast (non-periodic) base impact damage…",
+   "who": "Kaivax (Community Manager)",
+   "icon": "inv_scroll_03",
+   "id": "2de1122570",
+   "first": "2026-12-21T18:54:02.650000Z",
+   "last": "2026-12-22T04:57:19Z",
+   "tags": [
+    "hotfix",
+    "classes",
+    "leveling",
+    "raids"
+   ],
+   "classes": [
+    "mage"
+   ],
+   "n": 5,
+   "official": true,
+   "also": [
+    {
+     "title": "Mage Buffs Coming Tomorrow with Weekly Reset in WoW: Forever",
+     "url": "https://www.wowhead.com/news=384317/mage-buffs-coming-tomorrow-with-weekly-reset",
+     "source": "Wowhead",
+     "label": "press",
+     "date": "2026-12-21T18:59:46Z"
+    },
+    {
+     "title": "Upcoming Mage Class Tuning in WoW: Forever - December 22",
+     "url": "https://www.mmo-champion.com/content/14804-Upcoming-Mage-Class-Tuning-in-WoW-Forever-December-22",
+     "source": "MMO-Champion",
+     "label": "press",
+     "date": "2026-12-21T19:00:00Z"
+    },
+    {
+     "title": "Arcane & Fire Mage Buffs Coming to WoW Forever",
+     "url": "https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/",
+     "source": "Warcraft Tavern",
+     "label": "press",
+     "date": "2026-12-21T19:14:05Z"
+    },
+    {
+     "title": "WoW Forever: Fire and Arcane Mage damage buffs",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ04zUzl1aXBqeGQybk85bW1DRDI3RTNTVGNwN1NwVmpzc3VRTnQtYi1ZVDZMRi1wbVFmMTNUMlNGMXY3ZFY3RkhIZ1NSWE1jY1ZyMmZCaC1MMk9STkZCSk1VdEtOY214SWdhaWpUMmRQQ0xDaGx1T3haRll0YW4yMk9ranJ4YzFibVRRc1BSQlpyUTdPbFpFYVEwaWVLUFo2VURWMlVJRlp1ZVliMVNQVnhkWVQtcngzQmxyWlh3?oc=5",
+     "source": "Google News",
+     "label": "press",
+     "date": "2026-12-22T04:57:19Z"
+    }
+   ]
+  },
+  {
    "title": "PvP Feral Druid Guide",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGFYY1pOdDI5a1NMTjlIT00zV3pCVlZzX2U1X1k0U1d4Tm5ZcjVLYlpIT2FObDM2OHFjWTNQUmxJX1NmLUViUzRPQzJ3MmdmS2xlc3puTnJld0tsdVF1QVl0aEZKNDJHcUM3SFlDRVRyb1pLRWJpUFV0a1hGSlN0dA?oc=5",
    "date": "2026-12-22T03:16:36Z",
@@ -445,9 +541,9 @@
    "first": "2026-12-22T02:24:44Z",
    "last": "2026-12-22T02:24:44Z",
    "tags": [
+    "items",
     "classes",
-    "leveling",
-    "items"
+    "leveling"
    ],
    "classes": [
     "shaman"
@@ -550,8 +646,8 @@
    "first": "2026-12-21T21:09:24Z",
    "last": "2026-12-21T21:09:24Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -570,115 +666,10 @@
    "first": "2026-12-21T20:48:34Z",
    "last": "2026-12-21T20:48:34Z",
    "tags": [
-    "hotfix",
     "economy",
-    "raids"
+    "raids",
+    "hotfix"
    ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Priest Leveling Guide (Level 1-60) - Talents, Rotations, Races & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWWS0yOWlQbWNlbl93bzczLXZjcHBDbWdicmtEXzJCUXVHSVlXYl9LWS01MWZRNkdoZTdUVkxnQlYzQ2w4dTU3anJtcmpyeUdGQVNTdnBYSklSS3lmWjI5ZFEwU2RNYThJQU9VRUZiRjBrazZXVk1n?oc=5",
-   "date": "2026-12-21T20:17:30Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "da354bc80a",
-   "first": "2026-12-21T20:17:30Z",
-   "last": "2026-12-21T20:17:30Z",
-   "tags": [
-    "classes",
-    "leveling"
-   ],
-   "classes": [
-    "priest"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Mage Tuning Incoming - December 22",
-   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
-   "date": "2026-12-21T18:54:02.650000Z",
-   "label": "official",
-   "source": "Blizzard forums (US)",
-   "summary": "With scheduled weekly maintenance in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fire and Arcane abilities, based on preliminary data. Classes Mage Pyroblast (non-periodic) base impact damage…",
-   "who": "Kaivax (Community Manager)",
-   "icon": "inv_scroll_03",
-   "id": "2de1122570",
-   "first": "2026-12-21T18:54:02.650000Z",
-   "last": "2026-12-21T19:14:05Z",
-   "tags": [
-    "hotfix",
-    "classes",
-    "leveling",
-    "raids"
-   ],
-   "classes": [
-    "mage"
-   ],
-   "n": 4,
-   "official": true,
-   "also": [
-    {
-     "title": "Mage Buffs Coming Tomorrow with Weekly Reset in WoW: Forever",
-     "url": "https://www.wowhead.com/news=384317/mage-buffs-coming-tomorrow-with-weekly-reset",
-     "source": "Wowhead",
-     "label": "press",
-     "date": "2026-12-21T18:59:46Z"
-    },
-    {
-     "title": "Upcoming Mage Class Tuning in WoW: Forever - December 22",
-     "url": "https://www.mmo-champion.com/content/14804-Upcoming-Mage-Class-Tuning-in-WoW-Forever-December-22",
-     "source": "MMO-Champion",
-     "label": "press",
-     "date": "2026-12-21T19:00:00Z"
-    },
-    {
-     "title": "Arcane & Fire Mage Buffs Coming to WoW Forever",
-     "url": "https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-21T19:14:05Z"
-    }
-   ]
-  },
-  {
-   "title": "How to Get Taldramir, the Legendary Staff",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sV1hNMHJKT1Nyc2tWWEVZaU1BTlMyU2VFc1B4YjNTbHZreDYzWDVzQjhHN1VhRE1nZlBPNEs0RmVqNUN5azZpdVRHWDI0ZGxPQWRWUm82MUEyWWRGRXVBLUhjRUhKSmVyVEExY2M2eXdoR0dT?oc=5",
-   "date": "2026-12-21T18:54:22Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "f0fcd55149",
-   "first": "2026-12-21T18:54:22Z",
-   "last": "2026-12-21T18:54:22Z",
-   "tags": [
-    "items"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Blizzard Shares Comment on World of Warcraft: Forever Pay-to-Win Tokens",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0ZyaU8ySFBmVXl0NmpXenRzaVN5cVV5elJ1cGR4WTEwWHdsNlpWa2hsM0Q2MHlXUU5JN3BkU0NZa3BvOW9nWUI1djlqcDRoWVF5cFp5dHA3NVR4blpBRTRGLTAwd2tDbVd4bno4b1MxTWlQZXVneEVtcnRLQXdCYWFoRFB3Vmdhdmp4bGtjdnZaSy1Fd0xV?oc=5",
-   "date": "2026-12-21T18:46:53Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Yahoo Tech",
-   "icon": "inv_misc_spyglass_03",
-   "id": "72cd595bc5",
-   "first": "2026-12-21T18:46:53Z",
-   "last": "2026-12-21T18:46:53Z",
-   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -696,8 +687,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -717,9 +708,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "hotfix",
     "items",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -743,8 +734,8 @@
     "raids"
    ],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": false,
@@ -846,8 +837,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -885,8 +876,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "economy",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -907,8 +898,8 @@
    "last": "2026-12-18T18:59:52Z",
    "tags": [
     "professions",
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -1018,9 +1009,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "hotfix",
     "professions",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1047,8 +1038,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1125,9 +1116,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "raids",
     "pvp",
-    "realms"
+    "realms",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1147,9 +1138,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "hotfix",
     "realms",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1188,8 +1179,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "raids",
     "ui",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -1231,9 +1222,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "hotfix",
     "ui",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1252,8 +1243,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1436,10 +1427,10 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "pvp",
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 4,
@@ -1563,8 +1554,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [
@@ -1669,8 +1660,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1689,10 +1680,10 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "pvp",
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 3,
@@ -1766,9 +1757,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "hotfix",
     "items",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1814,8 +1805,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1852,8 +1843,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [
     "warrior"
@@ -1914,8 +1905,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1935,8 +1926,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1955,8 +1946,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1976,8 +1967,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1997,8 +1988,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -2045,8 +2036,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2066,10 +2057,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "hotfix",
-    "professions",
     "items",
-    "raids"
+    "professions",
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2105,8 +2096,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2128,8 +2119,8 @@
     "hotfix"
    ],
    "classes": [
-    "priest",
-    "mage"
+    "mage",
+    "priest"
    ],
    "n": 1,
    "official": false,
@@ -2166,8 +2157,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2187,8 +2178,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2208,8 +2199,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2268,8 +2259,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -2296,8 +2287,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2385,8 +2376,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "paladin",
@@ -2466,9 +2457,9 @@
    "first": "2026-12-10T03:45:56Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
-    "raids",
     "pvp",
-    "realms"
+    "realms",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2548,8 +2539,8 @@
    "first": "2026-12-09T21:59:12Z",
    "last": "2026-12-09T21:59:12Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2612,9 +2603,9 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "hotfix",
     "classes",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
     "hunter",
@@ -2672,9 +2663,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "hotfix",
     "classes",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2749,8 +2740,8 @@
    "first": "2026-12-06T02:00:01.201000Z",
    "last": "2026-12-06T02:00:01.201000Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2870,13 +2861,13 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "hotfix",
     "classes",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
-    "hunter",
     "rogue",
+    "hunter",
     "druid"
    ],
    "n": 1,
@@ -2941,9 +2932,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "hotfix",
     "classes",
-    "leveling"
+    "leveling",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2963,8 +2954,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3003,8 +2994,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3044,9 +3035,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "raids",
+    "classes",
     "story",
-    "classes"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3066,12 +3057,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -3145,10 +3136,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "hotfix",
-    "professions",
+    "items",
     "classes",
-    "items"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3207,8 +3198,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3265,8 +3256,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3360,8 +3351,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -3383,8 +3374,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "hotfix",
-    "pvp"
+    "pvp",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3478,8 +3469,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "business",
-    "items"
+    "items",
+    "business"
    ],
    "classes": [],
    "n": 2,
@@ -3707,9 +3698,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
+    "items",
     "professions",
-    "story",
-    "items"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3718,6 +3709,36 @@
   }
  ],
  "items": [
+  {
+   "title": "Blizzard teases a 10-player WoW: Forever raid with pirate vibes, GamesRadar+ reports",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jU1BFajNUNGhlcXZHZmhYOVpKbUFZWThhOEcwWGtqSDJYcERybG1ieHBtZW5rV04wVWkwZDZBNUtHUDAzSktR?oc=5",
+   "date": "2026-12-23T22:40:37Z",
+   "who": "Digg",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Destruction Warlock Guide - Talents, Rotations, Pre Raid BiS Gear & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51TndTQUlXMEZCVzdiWldOSExPbEhRam1HV2stMFlVRWxIbnUwVHB3dEhZUkFzSkYxclVDQlRqdjZfNHFydjFVX0NXOWRKLUVNelM5YmVuSFVmZ1hVUnI2VTU0Q2I5VGRRR3ZBTHoxMzRLSGV5dGc?oc=5",
+   "date": "2026-12-23T19:48:56Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids",
+    "classes",
+    "items"
+   ],
+   "classes": [
+    "warlock"
+   ]
+  },
   {
    "title": "Transmute Crystals for Gold in Shaper’s Terrace in WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/",
@@ -3771,7 +3792,7 @@
   {
    "title": "Blizzard plans to slow down WoW Forever balance changes",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWnJEblplM3oxZkw5Qk9GdHRMZDZCbE9GZFlXcC1LaVp2eUJycnVEMUJkUEg3VXVGNDJ1YmJOOWFKZl9HT1dfT1NtNm9nREJyVVJWMWlNOVZOVjNJRFhjeDR2LURiZ1VzQzM1S2RydHVaTXJKRWFWeXN2eFFnalJweFZQM0c0TVZQOUthT05JSmN5eHFfSENIc2Q1MzdROWMtSWhHNg?oc=5",
-   "date": "2026-12-23T16:01:34Z",
+   "date": "2026-12-23T15:52:48Z",
    "who": "KitGuru",
    "source": "Google News",
    "label": "press",
@@ -3981,6 +4002,19 @@
    ]
   },
   {
+   "title": "WoW Forever: Fire and Arcane Mage damage buffs",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ04zUzl1aXBqeGQybk85bW1DRDI3RTNTVGNwN1NwVmpzc3VRTnQtYi1ZVDZMRi1wbVFmMTNUMlNGMXY3ZFY3RkhIZ1NSWE1jY1ZyMmZCaC1MMk9STkZCSk1VdEtOY214SWdhaWpUMmRQQ0xDaGx1T3haRll0YW4yMk9ranJ4YzFibVRRc1BSQlpyUTdPbFpFYVEwaWVLUFo2VURWMlVJRlp1ZVliMVNQVnhkWVQtcngzQmxyWlh3?oc=5",
+   "date": "2026-12-22T04:57:19Z",
+   "who": "KarloBag.eu",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "mage"
+   ]
+  },
+  {
    "title": "PvP Feral Druid Guide",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGFYY1pOdDI5a1NMTjlIT00zV3pCVlZzX2U1X1k0U1d4Tm5ZcjVLYlpIT2FObDM2OHFjWTNQUmxJX1NmLUViUzRPQzJ3MmdmS2xlc3puTnJld0tsdVF1QVl0aEZKNDJHcUM3SFlDRVRyb1pLRWJpUFV0a1hGSlN0dA?oc=5",
    "date": "2026-12-22T03:16:36Z",
@@ -4108,22 +4142,6 @@
    "classes": []
   },
   {
-   "title": "Priest Leveling Guide (Level 1-60) - Talents, Rotations, Races & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWWS0yOWlQbWNlbl93bzczLXZjcHBDbWdicmtEXzJCUXVHSVlXYl9LWS01MWZRNkdoZTdUVkxnQlYzQ2w4dTU3anJtcmpyeUdGQVNTdnBYSklSS3lmWjI5ZFEwU2RNYThJQU9VRUZiRjBrazZXVk1n?oc=5",
-   "date": "2026-12-21T20:17:30Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes"
-   ],
-   "classes": [
-    "priest"
-   ]
-  },
-  {
    "title": "Arcane & Fire Mage Buffs Coming to WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/",
    "date": "2026-12-21T19:14:05Z",
@@ -4174,19 +4192,6 @@
    ]
   },
   {
-   "title": "How to Get Taldramir, the Legendary Staff",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sV1hNMHJKT1Nyc2tWWEVZaU1BTlMyU2VFc1B4YjNTbHZreDYzWDVzQjhHN1VhRE1nZlBPNEs0RmVqNUN5azZpdVRHWDI0ZGxPQWRWUm82MUEyWWRGRXVBLUhjRUhKSmVyVEExY2M2eXdoR0dT?oc=5",
-   "date": "2026-12-21T18:54:22Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "items"
-   ],
-   "classes": []
-  },
-  {
    "title": "Mage Tuning Incoming - December 22",
    "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1",
    "date": "2026-12-21T18:54:02.650000Z",
@@ -4202,17 +4207,6 @@
    "classes": [
     "mage"
    ]
-  },
-  {
-   "title": "Blizzard Shares Comment on World of Warcraft: Forever Pay-to-Win Tokens",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0ZyaU8ySFBmVXl0NmpXenRzaVN5cVV5elJ1cGR4WTEwWHdsNlpWa2hsM0Q2MHlXUU5JN3BkU0NZa3BvOW9nWUI1djlqcDRoWVF5cFp5dHA3NVR4blpBRTRGLTAwd2tDbVd4bno4b1MxTWlQZXVneEVtcnRLQXdCYWFoRFB3Vmdhdmp4bGtjdnZaSy1Fd0xV?oc=5",
-   "date": "2026-12-21T18:46:53Z",
-   "who": "Yahoo Tech",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
   },
   {
    "title": "Blizzard Once Again Confirms No Plans for WoW Token or Boost in Forever",

@@ -24,8 +24,8 @@
   "lastOk": "2026-12-25"
  },
  "Google News": {
-  "error": "HTTP Error 503: Service Unavailable",
-  "fails": 1,
+  "error": null,
+  "fails": 0,
   "lastItems": "2026-12-25",
   "lastOk": "2026-12-25"
  },
@@ -67,7 +67,7 @@
  },
  "r/wowforever": {
   "error": "HTTP Error 404: Not Found",
-  "fails": 202,
+  "fails": 203,
   "lastItems": "2026-11-17",
   "lastOk": "2026-11-17"
  }

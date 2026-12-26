@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:08:09Z",
+ "updated": "2026-12-26T21:54:24Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -138,6 +138,26 @@
    "first": "2026-12-25T13:41:53Z",
    "last": "2026-12-25T13:41:53Z",
    "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Best Professions in WoW Forever - Tier List for Power and Gold",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CTFZXODIyalREaDgtd2tIV3gydjc3V1NZdjJ0MmFRWEZnQXR0b2xwUEZVX0R3ZnAyN0dIT1kxanJpMUZ5Z0pEN1FpTkFSRFVFbFlSWEh0MFFoSmdhWHdIcVlrU0NxaUtKX0xjSTdtaTExQQ?oc=5",
+   "date": "2026-12-25T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "592be47b2f",
+   "first": "2026-12-25T08:00:00Z",
+   "last": "2026-12-25T08:00:00Z",
+   "tags": [
+    "economy",
+    "professions"
+   ],
    "classes": [],
    "n": 1,
    "official": false,
@@ -328,9 +348,9 @@
    "first": "2026-12-24T10:19:14Z",
    "last": "2026-12-24T10:19:14Z",
    "tags": [
-    "classes",
     "items",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
     "warlock"
@@ -351,8 +371,8 @@
    "first": "2026-12-24T05:01:07Z",
    "last": "2026-12-24T05:01:07Z",
    "tags": [
-    "leveling",
     "items",
+    "leveling",
     "classes"
    ],
    "classes": [
@@ -498,25 +518,6 @@
    "also": []
   },
   {
-   "title": "World of Warcraft: Forever News, Trailer, Guides, and More",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Y3JEdzN1dkZrWlp4Tjk2cm9FaXV3RE1qaHd6bkNEU1ZKc2tSWUJtSzcxRUdGZGpiQUZVcmtBZk04OVYwTkNfSnZsak5EUTFuMmNqQ2xCMjNmYmVEcmlWRDhXT1p2Sml4aWhpSkNB?oc=5",
-   "date": "2026-12-23T20:36:15Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "fa1b7b2da6",
-   "first": "2026-12-23T20:36:15Z",
-   "last": "2026-12-23T20:36:15Z",
-   "tags": [
-    "story"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
    "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
    "date": "2026-12-22T02:58:16Z",
@@ -529,8 +530,8 @@
    "last": "2026-12-23T18:17:39Z",
    "tags": [
     "economy",
-    "leveling",
-    "hotfix"
+    "hotfix",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -636,8 +637,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -699,8 +700,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -721,8 +722,8 @@
    "last": "2026-12-19T17:16:40Z",
    "tags": [
     "hotfix",
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -742,8 +743,8 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [
     "paladin",
@@ -849,8 +850,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -888,8 +889,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1022,8 +1023,8 @@
    "last": "2026-12-18T02:06:23Z",
    "tags": [
     "hotfix",
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -1128,9 +1129,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "pvp",
+    "raids",
     "realms",
-    "raids"
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -1151,8 +1152,8 @@
    "last": "2026-12-17T06:24:25Z",
    "tags": [
     "hotfix",
-    "realms",
-    "raids"
+    "raids",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -1191,8 +1192,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "raids",
     "ui",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -1255,8 +1256,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1672,8 +1673,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1729,8 +1730,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1770,8 +1771,8 @@
    "last": "2026-12-15T01:39:38Z",
    "tags": [
     "hotfix",
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1817,8 +1818,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1855,8 +1856,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [
     "warrior"
@@ -1883,8 +1884,8 @@
    ],
    "classes": [
     "paladin",
-    "warrior",
-    "shaman"
+    "shaman",
+    "warrior"
    ],
    "n": 3,
    "official": true,
@@ -1938,8 +1939,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1958,8 +1959,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1979,8 +1980,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2048,8 +2049,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2070,9 +2071,9 @@
    "last": "2026-12-11T21:16:30Z",
    "tags": [
     "hotfix",
-    "professions",
+    "raids",
     "items",
-    "raids"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2108,8 +2109,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2131,8 +2132,8 @@
     "hotfix"
    ],
    "classes": [
-    "priest",
-    "mage"
+    "mage",
+    "priest"
    ],
    "n": 1,
    "official": false,
@@ -2190,8 +2191,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2299,8 +2300,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2388,12 +2389,12 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "paladin",
-    "shaman"
+    "shaman",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -2469,9 +2470,9 @@
    "first": "2026-12-10T03:45:56Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
-    "pvp",
+    "raids",
     "realms",
-    "raids"
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -2616,12 +2617,12 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "hotfix",
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2676,8 +2677,8 @@
    "last": "2026-12-08T02:29:22Z",
    "tags": [
     "hotfix",
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2874,13 +2875,13 @@
    "last": "2026-12-04T19:59:09Z",
    "tags": [
     "hotfix",
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [
+    "druid",
     "hunter",
-    "rogue",
-    "druid"
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -2944,8 +2945,8 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "leveling",
     "hotfix",
+    "leveling",
     "classes"
    ],
    "classes": [],
@@ -2966,8 +2967,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3006,8 +3007,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3047,9 +3048,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "classes",
+    "raids",
     "story",
-    "raids"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3069,12 +3070,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -3210,8 +3211,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3690,8 +3691,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "professions",
-    "story"
+    "story",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3711,8 +3712,8 @@
    "last": "2026-11-24T19:47:06Z",
    "tags": [
     "professions",
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3806,6 +3807,20 @@
    "label": "press",
    "icon": "inv_misc_spyglass_03",
    "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Best Professions in WoW Forever - Tier List for Power and Gold",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CTFZXODIyalREaDgtd2tIV3gydjc3V1NZdjJ0MmFRWEZnQXR0b2xwUEZVX0R3ZnAyN0dIT1kxanJpMUZ5Z0pEN1FpTkFSRFVFbFlSWEh0MFFoSmdhWHdIcVlrU0NxaUtKX0xjSTdtaTExQQ?oc=5",
+   "date": "2026-12-25T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "economy",
+    "professions"
+   ],
    "classes": []
   },
   {
@@ -4041,19 +4056,6 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [
     "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever News, Trailer, Guides, and More",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Y3JEdzN1dkZrWlp4Tjk2cm9FaXV3RE1qaHd6bkNEU1ZKc2tSWUJtSzcxRUdGZGpiQUZVcmtBZk04OVYwTkNfSnZsak5EUTFuMmNqQ2xCMjNmYmVEcmlWRDhXT1p2Sml4aWhpSkNB?oc=5",
-   "date": "2026-12-23T20:36:15Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "story"
    ],
    "classes": []
   },

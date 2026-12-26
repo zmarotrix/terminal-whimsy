@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:03:20Z",
+ "updated": "2026-12-26T18:08:09Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -99,8 +99,8 @@
    "first": "2026-12-25T14:11:31Z",
    "last": "2026-12-25T14:11:31Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [
     "hunter"
@@ -317,6 +317,29 @@
    "also": []
   },
   {
+   "title": "Destruction Warlock Guide - Talents, Rotations, Pre Raid BiS Gear & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51TndTQUlXMEZCVzdiWldOSExPbEhRam1HV2stMFlVRWxIbnUwVHB3dEhZUkFzSkYxclVDQlRqdjZfNHFydjFVX0NXOWRKLUVNelM5YmVuSFVmZ1hVUnI2VTU0Q2I5VGRRR3ZBTHoxMzRLSGV5dGc?oc=5",
+   "date": "2026-12-24T10:19:14Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "ae8f01fee9",
+   "first": "2026-12-24T10:19:14Z",
+   "last": "2026-12-24T10:19:14Z",
+   "tags": [
+    "classes",
+    "items",
+    "raids"
+   ],
+   "classes": [
+    "warlock"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
    "date": "2026-12-24T05:01:07Z",
@@ -328,9 +351,9 @@
    "first": "2026-12-24T05:01:07Z",
    "last": "2026-12-24T05:01:07Z",
    "tags": [
+    "leveling",
     "items",
-    "classes",
-    "leveling"
+    "classes"
    ],
    "classes": [
     "shaman"
@@ -424,8 +447,8 @@
    "first": "2026-12-24T02:51:54Z",
    "last": "2026-12-24T02:51:54Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [
     "priest"
@@ -494,23 +517,6 @@
    "also": []
   },
   {
-   "title": "How to get the Big Bauble Bag, the biggest bag in WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTVRNbXNDX00tWjlsLU85MkhvQ1RHWmlReWVMZkhhTk92QkVKbTkyTDFoVDY5Q3V0YkVuX29iUi1uUUZncFBmUmlwUWhPemRxTFBCTXkzQXZuTVd5ek9ZRnVvVnlveVg1Q2tmaHJXX3hIMzNjRlFheTZWWlhsOGtUUTlZS18weEkyay04ZG9aN3Zhenc?oc=5",
-   "date": "2026-12-23T20:00:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Destructoid",
-   "icon": "inv_misc_spyglass_03",
-   "id": "ab5cf013b8",
-   "first": "2026-12-23T20:00:00Z",
-   "last": "2026-12-23T20:00:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
    "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
    "date": "2026-12-22T02:58:16Z",
@@ -523,8 +529,8 @@
    "last": "2026-12-23T18:17:39Z",
    "tags": [
     "economy",
-    "hotfix",
-    "leveling"
+    "leveling",
+    "hotfix"
    ],
    "classes": [
     "mage"
@@ -693,8 +699,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -715,8 +721,8 @@
    "last": "2026-12-19T17:16:40Z",
    "tags": [
     "hotfix",
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -843,8 +849,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1122,9 +1128,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "raids",
     "pvp",
-    "realms"
+    "realms",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1145,8 +1151,8 @@
    "last": "2026-12-17T06:24:25Z",
    "tags": [
     "hotfix",
-    "raids",
-    "realms"
+    "realms",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1229,8 +1235,8 @@
    "last": "2026-12-16T23:50:56Z",
    "tags": [
     "hotfix",
-    "ui",
-    "raids"
+    "raids",
+    "ui"
    ],
    "classes": [],
    "n": 1,
@@ -1249,8 +1255,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1666,8 +1672,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1723,8 +1729,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1764,8 +1770,8 @@
    "last": "2026-12-15T01:39:38Z",
    "tags": [
     "hotfix",
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -1811,8 +1817,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1849,8 +1855,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [
     "warrior"
@@ -1932,8 +1938,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1952,8 +1958,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1973,8 +1979,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2042,8 +2048,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2065,8 +2071,8 @@
    "tags": [
     "hotfix",
     "professions",
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2102,8 +2108,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2184,8 +2190,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2293,8 +2299,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2382,8 +2388,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "paladin",
@@ -2463,9 +2469,9 @@
    "first": "2026-12-10T03:45:56Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
-    "raids",
     "pvp",
-    "realms"
+    "realms",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2610,8 +2616,8 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
     "hunter",
@@ -2670,8 +2676,8 @@
    "last": "2026-12-08T02:29:22Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2767,8 +2773,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -2868,13 +2874,13 @@
    "last": "2026-12-04T19:59:09Z",
    "tags": [
     "hotfix",
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [
-    "druid",
     "hunter",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -2938,9 +2944,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
+    "leveling",
     "hotfix",
-    "classes",
-    "leveling"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2960,8 +2966,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3041,9 +3047,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "raids",
+    "classes",
     "story",
-    "classes"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3063,12 +3069,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -3204,8 +3210,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3262,8 +3268,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3475,8 +3481,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "items",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -3704,8 +3710,8 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "items",
     "professions",
+    "items",
     "story"
    ],
    "classes": [],
@@ -3922,6 +3928,23 @@
    "classes": []
   },
   {
+   "title": "Destruction Warlock Guide - Talents, Rotations, Pre Raid BiS Gear & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51TndTQUlXMEZCVzdiWldOSExPbEhRam1HV2stMFlVRWxIbnUwVHB3dEhZUkFzSkYxclVDQlRqdjZfNHFydjFVX0NXOWRKLUVNelM5YmVuSFVmZ1hVUnI2VTU0Q2I5VGRRR3ZBTHoxMzRLSGV5dGc?oc=5",
+   "date": "2026-12-24T10:19:14Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "raids",
+    "classes",
+    "items"
+   ],
+   "classes": [
+    "warlock"
+   ]
+  },
+  {
    "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
    "date": "2026-12-24T05:01:07Z",
@@ -4032,17 +4055,6 @@
    "tags": [
     "story"
    ],
-   "classes": []
-  },
-  {
-   "title": "How to get the Big Bauble Bag, the biggest bag in WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTVRNbXNDX00tWjlsLU85MkhvQ1RHWmlReWVMZkhhTk92QkVKbTkyTDFoVDY5Q3V0YkVuX29iUi1uUUZncFBmUmlwUWhPemRxTFBCTXkzQXZuTVd5ek9ZRnVvVnlveVg1Q2tmaHJXX3hIMzNjRlFheTZWWlhsOGtUUTlZS18weEkyay04ZG9aN3Zhenc?oc=5",
-   "date": "2026-12-23T20:00:00Z",
-   "who": "Destructoid",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {

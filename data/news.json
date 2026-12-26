@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:11:55Z",
+ "updated": "2026-12-26T16:03:20Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,23 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "World of Warcraft: Forever's Most Popular Faction and Race Have Changed Since Launch",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNll0TnZHT3p1cHV6UXV5STRMNlZMOFdCOU11VDZQa2k5aE5RNEpPU2RRV1lwVXRwT0RDVzhsNW54UzhCYWhqWnBuMW9NY1hFc25ZMnEzZHBneFRqWk9oT3JjM25LSFdTZkp5dUZldmFzMnZ1b0pfWFNtbFBPYmFseXlWekQ2cGtNNTgwVk5rM0VfUDNyeW5J?oc=5",
+   "date": "2026-12-26T15:00:14Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GameRant",
+   "icon": "inv_misc_spyglass_03",
+   "id": "691e898b71",
+   "first": "2026-12-26T15:00:14Z",
+   "last": "2026-12-26T15:00:14Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "World of Warcraft: Forever's Latest Hotfix Indirectly Buffs 14 Specs",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVljTTVWdmZTUmZhY2s5TjF3czZZRGh4VUN5YUVJakx3MHFaTEZCOW9lYzZ0SEp2LVFYSHF5M2FzWk1oUzZad3JhQU1zTU9Zbno2d0psTjV5eGo0QjQyV3kwVEZKMXR2Tnd1cjl4eVVMaWdxTnhDMnoxRVlVZFRUUmtSZFpzR3FOcjRvbTVIWWF3Zw?oc=5",
@@ -82,8 +99,8 @@
    "first": "2026-12-25T14:11:31Z",
    "last": "2026-12-25T14:11:31Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [
     "hunter"
@@ -311,9 +328,9 @@
    "first": "2026-12-24T05:01:07Z",
    "last": "2026-12-24T05:01:07Z",
    "tags": [
-    "leveling",
+    "items",
     "classes",
-    "items"
+    "leveling"
    ],
    "classes": [
     "shaman"
@@ -407,8 +424,8 @@
    "first": "2026-12-24T02:51:54Z",
    "last": "2026-12-24T02:51:54Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [
     "priest"
@@ -489,29 +506,6 @@
    "last": "2026-12-23T20:00:00Z",
    "tags": [],
    "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Destruction Warlock Guide - Talents, Rotations, Pre Raid BiS Gear & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51TndTQUlXMEZCVzdiWldOSExPbEhRam1HV2stMFlVRWxIbnUwVHB3dEhZUkFzSkYxclVDQlRqdjZfNHFydjFVX0NXOWRKLUVNelM5YmVuSFVmZ1hVUnI2VTU0Q2I5VGRRR3ZBTHoxMzRLSGV5dGc?oc=5",
-   "date": "2026-12-23T19:56:01Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "ae8f01fee9",
-   "first": "2026-12-23T19:56:01Z",
-   "last": "2026-12-23T19:56:01Z",
-   "tags": [
-    "raids",
-    "classes",
-    "items"
-   ],
-   "classes": [
-    "warlock"
-   ],
    "n": 1,
    "official": false,
    "also": []
@@ -636,8 +630,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [
     "mage"
@@ -742,12 +736,12 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [
-    "warlock",
-    "paladin"
+    "paladin",
+    "warlock"
    ],
    "n": 2,
    "official": false,
@@ -888,8 +882,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "economy",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1022,8 +1016,8 @@
    "last": "2026-12-18T02:06:23Z",
    "tags": [
     "hotfix",
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -1191,8 +1185,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "ui",
     "raids",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -1439,8 +1433,8 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "pvp",
     "items",
+    "pvp",
     "hotfix",
     "raids"
    ],
@@ -1692,8 +1686,8 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "pvp",
     "items",
+    "pvp",
     "hotfix",
     "raids"
    ],
@@ -2070,9 +2064,9 @@
    "last": "2026-12-11T21:16:30Z",
    "tags": [
     "hotfix",
+    "professions",
     "raids",
-    "items",
-    "professions"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2108,8 +2102,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2131,8 +2125,8 @@
     "hotfix"
    ],
    "classes": [
-    "mage",
-    "priest"
+    "priest",
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -2388,8 +2382,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "paladin",
@@ -2773,8 +2767,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -2878,9 +2872,9 @@
     "classes"
    ],
    "classes": [
-    "rogue",
+    "druid",
     "hunter",
-    "druid"
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -2945,8 +2939,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2966,8 +2960,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3006,8 +3000,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3047,8 +3041,8 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
     "raids",
+    "story",
     "classes"
    ],
    "classes": [],
@@ -3069,12 +3063,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -3150,8 +3144,8 @@
    "tags": [
     "hotfix",
     "professions",
-    "classes",
-    "items"
+    "items",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3268,8 +3262,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3690,8 +3684,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "story",
-    "professions"
+    "professions",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3710,9 +3704,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "story",
+    "items",
     "professions",
-    "items"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3721,6 +3715,17 @@
   }
  ],
  "items": [
+  {
+   "title": "World of Warcraft: Forever's Most Popular Faction and Race Have Changed Since Launch",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNll0TnZHT3p1cHV6UXV5STRMNlZMOFdCOU11VDZQa2k5aE5RNEpPU2RRV1lwVXRwT0RDVzhsNW54UzhCYWhqWnBuMW9NY1hFc25ZMnEzZHBneFRqWk9oT3JjM25LSFdTZkp5dUZldmFzMnZ1b0pfWFNtbFBPYmFseXlWekQ2cGtNNTgwVk5rM0VfUDNyeW5J?oc=5",
+   "date": "2026-12-26T15:00:14Z",
+   "who": "GameRant",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
   {
    "title": "World of Warcraft: Forever's Latest Hotfix Indirectly Buffs 14 Specs",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVljTTVWdmZTUmZhY2s5TjF3czZZRGh4VUN5YUVJakx3MHFaTEZCOW9lYzZ0SEp2LVFYSHF5M2FzWk1oUzZad3JhQU1zTU9Zbno2d0psTjV5eGo0QjQyV3kwVEZKMXR2Tnd1cjl4eVVMaWdxTnhDMnoxRVlVZFRUUmtSZFpzR3FOcjRvbTVIWWF3Zw?oc=5",
@@ -4039,23 +4044,6 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [],
    "classes": []
-  },
-  {
-   "title": "Destruction Warlock Guide - Talents, Rotations, Pre Raid BiS Gear & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51TndTQUlXMEZCVzdiWldOSExPbEhRam1HV2stMFlVRWxIbnUwVHB3dEhZUkFzSkYxclVDQlRqdjZfNHFydjFVX0NXOWRKLUVNelM5YmVuSFVmZ1hVUnI2VTU0Q2I5VGRRR3ZBTHoxMzRLSGV5dGc?oc=5",
-   "date": "2026-12-23T19:56:01Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids",
-    "classes",
-    "items"
-   ],
-   "classes": [
-    "warlock"
-   ]
   },
   {
    "title": "Transmute Crystals for Gold in Shaper’s Terrace in WoW Forever",

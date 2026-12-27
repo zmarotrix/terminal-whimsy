@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:03:03Z",
+ "updated": "2026-12-27T16:15:13Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -29,6 +29,29 @@
     "items"
    ],
    "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
+   "date": "2026-12-27T10:22:26Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "c03932eb6f",
+   "first": "2026-12-27T10:22:26Z",
+   "last": "2026-12-27T10:22:26Z",
+   "tags": [
+    "leveling",
+    "items",
+    "classes"
+   ],
+   "classes": [
+    "shaman"
+   ],
    "n": 1,
    "official": false,
    "also": []
@@ -294,8 +317,8 @@
    "first": "2026-12-25T08:00:00Z",
    "last": "2026-12-25T08:00:00Z",
    "tags": [
-    "economy",
-    "professions"
+    "professions",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -384,6 +407,28 @@
    "also": []
   },
   {
+   "title": "(Retribution) Paladin Leveling Guide (Level 1-60) - Talents Rotation and Races - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1I5NmFrRkNQeFNDRUxOUmZubGJ1X19LZnNQa2VHbU1KQkxzQmx4YmNJZ2NhS1ZCX19wTzdGWnI4THF4OTNvbGtEQUhJeTlNMGJabU1EY1dkRXpDbm14dVFtOEgyVjNwNW9jYmh0ejFQQnpTMUlaeGtLbWo3VmpfdUplTE9JTnRGMFpINGJ5TF9QcE5DWDJpYS1FZV9TZw?oc=5",
+   "date": "2026-12-25T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "0b48271f6c",
+   "first": "2026-12-25T08:00:00Z",
+   "last": "2026-12-25T08:00:00Z",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "paladin"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "WoW Forever Healer Legendary Staff: How To Get",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWmZJRGRmbHNnM1R3TmFyY1hTTWEwMUtocGNsV2tyYnJ1VTlrbmxzLS12YThtdURVTjZRY05HZU1hWERJNGM1N2hDVXF6c1gxVmpHM0ZfVFJ0UGRXNUlMendiSTF4N0JsR2FVaFVrdlprWDZWWmJtb0Jfd0U3NUpYUnBzdmdtczF1WjNxek5QRQ?oc=5",
    "date": "2026-12-25T03:58:16Z",
@@ -456,46 +501,6 @@
    ],
    "classes": [
     "paladin"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
-   "date": "2026-12-24T20:11:05Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "af7124b1a2",
-   "first": "2026-12-24T20:11:05Z",
-   "last": "2026-12-24T20:11:05Z",
-   "tags": [],
-   "classes": [
-    "shaman"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
-   "date": "2026-12-24T18:46:36Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "a6b21e1a03",
-   "first": "2026-12-24T18:46:36Z",
-   "last": "2026-12-24T18:46:36Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "warrior"
    ],
    "n": 1,
    "official": false,
@@ -659,8 +664,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [
     "mage"
@@ -743,9 +748,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
+    "items",
     "raids",
-    "hotfix",
-    "items"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -765,12 +770,12 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": false,
@@ -872,8 +877,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -911,8 +916,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "economy",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1044,9 +1049,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
+    "professions",
     "raids",
-    "hotfix",
-    "professions"
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1073,8 +1078,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1151,9 +1156,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "raids",
     "realms",
-    "pvp"
+    "pvp",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1173,8 +1178,8 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "raids",
     "realms",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -1257,8 +1262,8 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "raids",
     "ui",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -1278,8 +1283,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1695,8 +1700,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1792,9 +1797,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
+    "items",
     "raids",
-    "hotfix",
-    "items"
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1840,8 +1845,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1878,8 +1883,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [
     "warrior"
@@ -1961,8 +1966,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1981,8 +1986,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2002,8 +2007,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2023,8 +2028,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -2071,8 +2076,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2093,9 +2098,9 @@
    "last": "2026-12-11T21:16:30Z",
    "tags": [
     "professions",
+    "items",
     "raids",
-    "hotfix",
-    "items"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2131,8 +2136,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2322,8 +2327,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2411,8 +2416,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "shaman",
@@ -2492,9 +2497,9 @@
    "first": "2026-12-10T03:45:56Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
-    "raids",
     "realms",
-    "pvp"
+    "pvp",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2643,8 +2648,8 @@
     "hotfix"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2902,8 +2907,8 @@
    ],
    "classes": [
     "rogue",
-    "hunter",
-    "druid"
+    "druid",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2967,8 +2972,8 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "leveling",
     "classes",
+    "leveling",
     "hotfix"
    ],
    "classes": [],
@@ -2989,8 +2994,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3070,9 +3075,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
+    "story",
     "classes",
-    "raids",
-    "story"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3092,8 +3097,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "rogue",
@@ -3171,10 +3176,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "classes",
     "professions",
-    "hotfix",
-    "items"
+    "classes",
+    "items",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3233,8 +3238,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3758,6 +3763,23 @@
    "classes": []
   },
   {
+   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
+   "date": "2026-12-27T10:22:26Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes",
+    "items"
+   ],
+   "classes": [
+    "shaman"
+   ]
+  },
+  {
    "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
    "date": "2026-12-27T05:17:47Z",
@@ -4000,6 +4022,22 @@
    "classes": []
   },
   {
+   "title": "(Retribution) Paladin Leveling Guide (Level 1-60) - Talents Rotation and Races - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1I5NmFrRkNQeFNDRUxOUmZubGJ1X19LZnNQa2VHbU1KQkxzQmx4YmNJZ2NhS1ZCX19wTzdGWnI4THF4OTNvbGtEQUhJeTlNMGJabU1EY1dkRXpDbm14dVFtOEgyVjNwNW9jYmh0ejFQQnpTMUlaeGtLbWo3VmpfdUplTE9JTnRGMFpINGJ5TF9QcE5DWDJpYS1FZV9TZw?oc=5",
+   "date": "2026-12-25T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "paladin"
+   ]
+  },
+  {
    "title": "WoW Forever Healer Legendary Staff: How To Get",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWmZJRGRmbHNnM1R3TmFyY1hTTWEwMUtocGNsV2tyYnJ1VTlrbmxzLS12YThtdURVTjZRY05HZU1hWERJNGM1N2hDVXF6c1gxVmpHM0ZfVFJ0UGRXNUlMendiSTF4N0JsR2FVaFVrdlprWDZWWmJtb0Jfd0U3NUpYUnBzdmdtczF1WjNxek5QRQ?oc=5",
    "date": "2026-12-25T03:58:16Z",
@@ -4051,34 +4089,6 @@
    ],
    "classes": [
     "paladin"
-   ]
-  },
-  {
-   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
-   "date": "2026-12-24T20:11:05Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "shaman"
-   ]
-  },
-  {
-   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
-   "date": "2026-12-24T18:46:36Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "warrior"
    ]
   },
   {

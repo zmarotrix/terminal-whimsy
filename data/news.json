@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:53:04Z",
+ "updated": "2026-12-27T16:03:03Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,25 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "World of Warcraft: Forever Players Want Popular Item to Become Account-Wide",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWQ5STNxMElXellMUlJLTUtEVlM4anZDUFI2SlpIbU9mTW1YVnJfd2M1bk1UZk5lamRDMDFhb09JQWt4allGb2RaV3puLXNjV1dscmNxUVFCdFhoa1liWDZrUG5lc3EySkpJZkc3a1JIRDV5dmFkTHJlOTNHdjZtcTNHTldaUVlOekRhRDBlUQ?oc=5",
+   "date": "2026-12-27T12:30:14Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GameRant",
+   "icon": "inv_misc_spyglass_03",
+   "id": "8f899f82d6",
+   "first": "2026-12-27T12:30:14Z",
+   "last": "2026-12-27T12:30:14Z",
+   "tags": [
+    "items"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
@@ -146,8 +165,8 @@
    "first": "2026-12-25T19:30:13Z",
    "last": "2026-12-25T19:30:13Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -191,6 +210,23 @@
    "also": []
   },
   {
+   "title": "A WoW: Forever Snowstorm Reminded Me What Makes Blizzard’s MMO Special",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkNNS1VUekFiRTY3dGZpanZ4NXF1YW45aEFKcGJ0MzBTd3JVY0tfN1U3d0ZOTjVOamdpdXp1TGwyZU1aMUl4OTh3VEdmUEhEclhmaUo1VmNOSDExNGNXMEh3Ulh0eDZpMGFIMi14aXZqQmtUamJEQm93bnV4WnEwLVI3R3YwbTQzT2pGaUF0NmszUkR1bU5wVTJqZTJaSnU5TTV1VEVR?oc=5",
+   "date": "2026-12-25T17:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GameSpot",
+   "icon": "inv_misc_spyglass_03",
+   "id": "b53ea71934",
+   "first": "2026-12-25T17:00:00Z",
+   "last": "2026-12-25T17:00:00Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Beast Mastery Hunter Leveling Guide (Level 1-60) - Talents Pets and Rotation",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQjY0RW1md2Z5UXYyRWxmYmlqMzdEWmMyRlVDLVdtb1BPSjdZMGZGNGNZajhhd1NBYm1qN2NCaEJwUnZ3dGVpdXV1SmZmb3FEc0c0TVQ3ZDhNMUVJWjNUSndiYy12eVExLXg1b2p0RHptR3EwRGd5TnREeVYycHNiZVlkZF9Ec01pamY0RjlvcUpIWTlUOG5DME9FZzdTZU1YMlVFdGVScXJSdWFRR3h1SU5TZHdvdlFZc2xrRVlKODRtYV9ITGlWNA?oc=5",
    "date": "2026-12-25T14:11:31Z",
@@ -202,8 +238,8 @@
    "first": "2026-12-25T14:11:31Z",
    "last": "2026-12-25T14:11:31Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [
     "hunter"
@@ -283,6 +319,66 @@
    "classes": [
     "paladin"
    ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Arcane Mage Guide | Avoid",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85MWhMQWtYVmIwdDNsYTNvU1N1Y0JENExSOVY3YjZnbFNuUmhQcEV5STlwRlpQaHYwR2cwa1RjVV9WekdScjFYMU9EZ2hPdnQ1WFljaGQteEtDbkYzcU9ZMTNGbDBjOVJnRDJDQlhQX21HbTc2NnpF?oc=5",
+   "date": "2026-12-25T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "3a7dd8f914",
+   "first": "2026-12-25T08:00:00Z",
+   "last": "2026-12-25T08:00:00Z",
+   "tags": [],
+   "classes": [
+    "mage"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Warlock Leveling Guide (Level 1-60) - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEVjV5ZW5pTGtwODVlRy16SjJNdk4yVUU2Z2cwQ2FtNmlxYldPMjZhQngtVWgtZ0l3VTZGSVo5cWc5WTFmVlg1dnRFeWE3RFFHSjRsOVVMSmdUb004OUdJQUpWdFViZzlpWVFCLU5QNGRTdw?oc=5",
+   "date": "2026-12-25T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "babf906f2b",
+   "first": "2026-12-25T08:00:00Z",
+   "last": "2026-12-25T08:00:00Z",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "warlock"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Shockadin Leveling Guide (Level 1-60): Solo & Healing as Hybrid & DPS - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTk9sQ1JCeEp2RGMxSENOVlRrWEpaNGhpVHBPTDZ3NDhzdm5KRWxDTTBQLWhGYmF1ZWtVZjBNVTFyM2dsVVVxNkg2eDFpRlV0bGdjdXdqUzVnN0xVSUtVTUd4U2FnYl9YcF9XeXZOMUM1bDdia1Z0S2cwRE9LRzN5d0FzN1dJNFRmSXlZZU5NTEJYWHJoUXBEZXdrREFQRHlR?oc=5",
+   "date": "2026-12-25T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "0568b2b407",
+   "first": "2026-12-25T08:00:00Z",
+   "last": "2026-12-25T08:00:00Z",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [],
    "n": 1,
    "official": false,
    "also": []
@@ -406,103 +502,6 @@
    "also": []
   },
   {
-   "title": "World of Warcraft Forever: Choosing Your Rule Set",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY21nSmNPNTVJWVJCYUlXRTdEZUhpSDFfVUplaUpYRlY3cjU4Wjhfamc3LWhWdGdEMHA0QjZMXzU2LVBIdnJxZWxyMEppaFJPUG1iV2xGVDhBRnpJOU84Z251cFMtMkJJZUYtdzZOSzNFNXhwV2VNNzYxVnJZWWs5RVNLZ2FHNTdp?oc=5",
-   "date": "2026-12-24T17:30:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Yahoo Tech",
-   "icon": "inv_misc_spyglass_03",
-   "id": "6ff963791a",
-   "first": "2026-12-24T17:30:00Z",
-   "last": "2026-12-24T17:30:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "New Raid Guides Are Live for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PV2FlSEFOTU5LVHlmRzhqZGlWRWhzbW05bUlVVXBkMjN2WTJWMG5aNmdsODgwd1hDWmRlOW5ySU1SU3lFRFRJQXpoOF8tV25VZ1hIMWx4SDU5cDdMbUdSRkh4TDY3U3RUdFdGNw?oc=5",
-   "date": "2026-12-24T16:30:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Maxroll",
-   "icon": "inv_misc_spyglass_03",
-   "id": "7760d0ceac",
-   "first": "2026-12-24T16:30:00Z",
-   "last": "2026-12-24T16:30:00Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "One of World of Warcraft: Forever's Worst Specs is Now One of The Strongest DPS",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3hTdUw2TUFtOGJPLXZHZlJMTm44ejBSdXR0S1B3RXFSVlNsRzN5eWhCY1lHMzliaWkwVHZtcXZyVmFXbHhWQ0l6QWc3Y3N5M1U4Wm1POTJ2N0xRaG5KSW9VTUxsNVVkZElXV2FOVmYwTzJCak1rWW56YnFZd2x3aTNOcmt2Wk9fWlE?oc=5",
-   "date": "2026-12-24T16:07:44Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "c7367e603a",
-   "first": "2026-12-24T16:07:44Z",
-   "last": "2026-12-24T16:07:44Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever News, Trailer, Guides, and More",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Y3JEdzN1dkZrWlp4Tjk2cm9FaXV3RE1qaHd6bkNEU1ZKc2tSWUJtSzcxRUdGZGpiQUZVcmtBZk04OVYwTkNfSnZsak5EUTFuMmNqQ2xCMjNmYmVEcmlWRDhXT1p2Sml4aWhpSkNB?oc=5",
-   "date": "2026-12-24T15:08:26Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "fa1b7b2da6",
-   "first": "2026-12-24T15:08:26Z",
-   "last": "2026-12-24T15:08:26Z",
-   "tags": [
-    "story"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
-   "date": "2026-12-24T05:01:07Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "c03932eb6f",
-   "first": "2026-12-24T05:01:07Z",
-   "last": "2026-12-24T05:01:07Z",
-   "tags": [
-    "items",
-    "classes",
-    "leveling"
-   ],
-   "classes": [
-    "shaman"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
    "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
    "date": "2026-12-22T02:58:16Z",
@@ -515,8 +514,8 @@
    "last": "2026-12-23T18:17:39Z",
    "tags": [
     "economy",
-    "hotfix",
-    "leveling"
+    "leveling",
+    "hotfix"
    ],
    "classes": [
     "mage"
@@ -660,8 +659,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -723,8 +722,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -744,9 +743,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "items",
+    "raids",
     "hotfix",
-    "raids"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -873,8 +872,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -912,8 +911,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -934,8 +933,8 @@
    "last": "2026-12-18T18:59:52Z",
    "tags": [
     "professions",
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -1045,8 +1044,8 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "professions"
    ],
    "classes": [],
@@ -1152,9 +1151,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "pvp",
+    "raids",
     "realms",
-    "raids"
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -1174,9 +1173,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
+    "raids",
     "realms",
-    "hotfix",
-    "raids"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1258,9 +1257,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "hotfix",
     "raids",
-    "ui"
+    "ui",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1279,8 +1278,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1465,8 +1464,8 @@
    "tags": [
     "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 4,
@@ -1590,8 +1589,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [
@@ -1696,8 +1695,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1718,8 +1717,8 @@
    "tags": [
     "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 3,
@@ -1793,9 +1792,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "items",
+    "raids",
     "hotfix",
-    "raids"
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1841,8 +1840,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1879,8 +1878,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [
     "warrior"
@@ -1941,8 +1940,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1962,8 +1961,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1982,8 +1981,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2003,8 +2002,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2093,10 +2092,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "items",
-    "hotfix",
+    "professions",
     "raids",
-    "professions"
+    "hotfix",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2155,8 +2154,8 @@
     "hotfix"
    ],
    "classes": [
-    "priest",
-    "mage"
+    "mage",
+    "priest"
    ],
    "n": 1,
    "official": false,
@@ -2193,8 +2192,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2214,8 +2213,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2235,8 +2234,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2295,8 +2294,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -2323,8 +2322,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2416,8 +2415,8 @@
     "story"
    ],
    "classes": [
-    "paladin",
-    "shaman"
+    "shaman",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -2493,9 +2492,9 @@
    "first": "2026-12-10T03:45:56Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
-    "pvp",
+    "raids",
     "realms",
-    "raids"
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -2575,8 +2574,8 @@
    "first": "2026-12-09T21:59:12Z",
    "last": "2026-12-09T21:59:12Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2640,12 +2639,12 @@
    "last": "2026-12-09T02:23:07Z",
    "tags": [
     "classes",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -2700,8 +2699,8 @@
    "last": "2026-12-08T02:29:22Z",
    "tags": [
     "classes",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2797,8 +2796,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -2898,8 +2897,8 @@
    "last": "2026-12-04T19:59:09Z",
    "tags": [
     "classes",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [
     "rogue",
@@ -2968,9 +2967,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
+    "leveling",
     "classes",
-    "hotfix",
-    "leveling"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3030,8 +3029,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3071,8 +3070,8 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "raids",
     "classes",
+    "raids",
     "story"
    ],
    "classes": [],
@@ -3172,10 +3171,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "items",
-    "hotfix",
     "classes",
-    "professions"
+    "professions",
+    "hotfix",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3234,8 +3233,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3292,8 +3291,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3387,8 +3386,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -3734,9 +3733,9 @@
    "first": "2026-11-24T19:47:06Z",
    "last": "2026-11-24T19:47:06Z",
    "tags": [
-    "items",
     "story",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3745,6 +3744,19 @@
   }
  ],
  "items": [
+  {
+   "title": "World of Warcraft: Forever Players Want Popular Item to Become Account-Wide",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWQ5STNxMElXellMUlJLTUtEVlM4anZDUFI2SlpIbU9mTW1YVnJfd2M1bk1UZk5lamRDMDFhb09JQWt4allGb2RaV3puLXNjV1dscmNxUVFCdFhoa1liWDZrUG5lc3EySkpJZkc3a1JIRDV5dmFkTHJlOTNHdjZtcTNHTldaUVlOekRhRDBlUQ?oc=5",
+   "date": "2026-12-27T12:30:14Z",
+   "who": "GameRant",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items"
+   ],
+   "classes": []
+  },
   {
    "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
@@ -3868,6 +3880,17 @@
    "classes": []
   },
   {
+   "title": "A WoW: Forever Snowstorm Reminded Me What Makes Blizzard’s MMO Special",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkNNS1VUekFiRTY3dGZpanZ4NXF1YW45aEFKcGJ0MzBTd3JVY0tfN1U3d0ZOTjVOamdpdXp1TGwyZU1aMUl4OTh3VEdmUEhEclhmaUo1VmNOSDExNGNXMEh3Ulh0eDZpMGFIMi14aXZqQmtUamJEQm93bnV4WnEwLVI3R3YwbTQzT2pGaUF0NmszUkR1bU5wVTJqZTJaSnU5TTV1VEVR?oc=5",
+   "date": "2026-12-25T17:00:00Z",
+   "who": "GameSpot",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
    "title": "Beast Mastery Hunter Leveling Guide (Level 1-60) - Talents Pets and Rotation",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQjY0RW1md2Z5UXYyRWxmYmlqMzdEWmMyRlVDLVdtb1BPSjdZMGZGNGNZajhhd1NBYm1qN2NCaEJwUnZ3dGVpdXV1SmZmb3FEc0c0TVQ3ZDhNMUVJWjNUSndiYy12eVExLXg1b2p0RHptR3EwRGd5TnREeVYycHNiZVlkZF9Ec01pamY0RjlvcUpIWTlUOG5DME9FZzdTZU1YMlVFdGVScXJSdWFRR3h1SU5TZHdvdlFZc2xrRVlKODRtYV9ITGlWNA?oc=5",
    "date": "2026-12-25T14:11:31Z",
@@ -3933,6 +3956,48 @@
    "classes": [
     "paladin"
    ]
+  },
+  {
+   "title": "Arcane Mage Guide | Avoid",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85MWhMQWtYVmIwdDNsYTNvU1N1Y0JENExSOVY3YjZnbFNuUmhQcEV5STlwRlpQaHYwR2cwa1RjVV9WekdScjFYMU9EZ2hPdnQ1WFljaGQteEtDbkYzcU9ZMTNGbDBjOVJnRDJDQlhQX21HbTc2NnpF?oc=5",
+   "date": "2026-12-25T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "mage"
+   ]
+  },
+  {
+   "title": "Warlock Leveling Guide (Level 1-60) - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEVjV5ZW5pTGtwODVlRy16SjJNdk4yVUU2Z2cwQ2FtNmlxYldPMjZhQngtVWgtZ0l3VTZGSVo5cWc5WTFmVlg1dnRFeWE3RFFHSjRsOVVMSmdUb004OUdJQUpWdFViZzlpWVFCLU5QNGRTdw?oc=5",
+   "date": "2026-12-25T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "warlock"
+   ]
+  },
+  {
+   "title": "Shockadin Leveling Guide (Level 1-60): Solo & Healing as Hybrid & DPS - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTk9sQ1JCeEp2RGMxSENOVlRrWEpaNGhpVHBPTDZ3NDhzdm5KRWxDTTBQLWhGYmF1ZWtVZjBNVTFyM2dsVVVxNkg2eDFpRlV0bGdjdXdqUzVnN0xVSUtVTUd4U2FnYl9YcF9XeXZOMUM1bDdia1Z0S2cwRE9LRzN5d0FzN1dJNFRmSXlZZU5NTEJYWHJoUXBEZXdrREFQRHlR?oc=5",
+   "date": "2026-12-25T08:00:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling"
+   ],
+   "classes": []
   },
   {
    "title": "WoW Forever Healer Legendary Staff: How To Get",
@@ -4014,73 +4079,6 @@
    ],
    "classes": [
     "warrior"
-   ]
-  },
-  {
-   "title": "World of Warcraft Forever: Choosing Your Rule Set",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY21nSmNPNTVJWVJCYUlXRTdEZUhpSDFfVUplaUpYRlY3cjU4Wjhfamc3LWhWdGdEMHA0QjZMXzU2LVBIdnJxZWxyMEppaFJPUG1iV2xGVDhBRnpJOU84Z251cFMtMkJJZUYtdzZOSzNFNXhwV2VNNzYxVnJZWWs5RVNLZ2FHNTdp?oc=5",
-   "date": "2026-12-24T17:30:00Z",
-   "who": "Yahoo Tech",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "New Raid Guides Are Live for World of Warcraft: Forever",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PV2FlSEFOTU5LVHlmRzhqZGlWRWhzbW05bUlVVXBkMjN2WTJWMG5aNmdsODgwd1hDWmRlOW5ySU1SU3lFRFRJQXpoOF8tV25VZ1hIMWx4SDU5cDdMbUdSRkh4TDY3U3RUdFdGNw?oc=5",
-   "date": "2026-12-24T16:30:00Z",
-   "who": "Maxroll",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "One of World of Warcraft: Forever's Worst Specs is Now One of The Strongest DPS",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3hTdUw2TUFtOGJPLXZHZlJMTm44ejBSdXR0S1B3RXFSVlNsRzN5eWhCY1lHMzliaWkwVHZtcXZyVmFXbHhWQ0l6QWc3Y3N5M1U4Wm1POTJ2N0xRaG5KSW9VTUxsNVVkZElXV2FOVmYwTzJCak1rWW56YnFZd2x3aTNOcmt2Wk9fWlE?oc=5",
-   "date": "2026-12-24T16:07:44Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever News, Trailer, Guides, and More",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Y3JEdzN1dkZrWlp4Tjk2cm9FaXV3RE1qaHd6bkNEU1ZKc2tSWUJtSzcxRUdGZGpiQUZVcmtBZk04OVYwTkNfSnZsak5EUTFuMmNqQ2xCMjNmYmVEcmlWRDhXT1p2Sml4aWhpSkNB?oc=5",
-   "date": "2026-12-24T15:08:26Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "story"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
-   "date": "2026-12-24T05:01:07Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes",
-    "items"
-   ],
-   "classes": [
-    "shaman"
    ]
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:03:08Z",
+ "updated": "2026-12-28T19:07:24Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,83 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Don’t Forget to Open Your Winter Veil Presents in WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/dont-forget-to-open-your-winter-veil-presents-in-wow-forever/",
+   "date": "2026-12-28T18:05:44Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "The Feast of Winter Veil has reached its culmination in WoW Forever, and the presents under the trees in Ironforge and Orgrimmar can be opened! Head to your faction’s holiday hub and open up to six gifts (based on your level) by January 2nd to receive some…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "3857d4a6a0",
+   "first": "2026-12-28T18:05:44Z",
+   "last": "2026-12-28T18:05:44Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Where to get the Truesilver Transformer recipe in WoW Forever and what it’s for",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2hUd0ZNcFFzZHRDZ0FvSVFwV2RZLWpybmVjRldpVkZXQmFTREktUGhRRWF5a0duYmVXTzFoXzYyMVJlNkVBNjRWR3BJS1V5MExxazNRdzhaX2xteW5pb1ZqWW5uUER2ZUVaZE1ZbjVSZjg4Ykh3VTNHVUdLU1JyaDVCV0lCYWhSc01vNFRZRjd5WDFJX1lJZmJaSTNOM1lwR3NjRmNEMXhxQTg?oc=5",
+   "date": "2026-12-28T17:55:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Destructoid",
+   "icon": "inv_misc_spyglass_03",
+   "id": "a6e9254261",
+   "first": "2026-12-28T17:55:00Z",
+   "last": "2026-12-28T17:55:00Z",
+   "tags": [
+    "professions"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Frost Mage Guide - Talents, Rotations & More",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50VzJHUi13YnlvTjkwdUpCTmNZeGZlYTJOUHg0U0VqaER5M3dHVlJhUHBOUkstbHRTemZRUEF0SURlME9HZHRMRU9ZYlpXMU91Szd0R2JScHdaNEtMbFRiZExDek1CTHFLSmc?oc=5",
+   "date": "2026-12-28T16:17:06Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "3f9bb948f2",
+   "first": "2026-12-28T16:17:06Z",
+   "last": "2026-12-28T16:17:06Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "mage"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Every Hardcore Legacy point in WoW Forever and which ones carry over to your other characters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTDBlYkt6MW5GTURxUFk3RG9mRk5qUmFpRjgwMDJXcV9wbzlWTXIyUExzaUFRUmRoUmYzYjdZLXRJN3hzSHh1eXA3ME9xZ3BGWmRJb2V6UUU1TjVTbnJwc09vbThuNGJHaXhQdXhtRVpLZXNiRkFKQ1hjSDJqeDFydEFCdFFoNW5tb1pzNm02MjJ1b3dCUlpSeUhCdldRcDVQTGp6akZIY2xZZWYwXzZJWlZXc2NwMTVhZWEwTURERQ?oc=5",
+   "date": "2026-12-28T16:06:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Destructoid",
+   "icon": "inv_misc_spyglass_03",
+   "id": "675488a0ed",
+   "first": "2026-12-28T16:06:00Z",
+   "last": "2026-12-28T16:06:00Z",
+   "tags": [
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "WoW Forever Linken's Sword of Mastery: How to get (full quest chain), and new stats",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa3BwYmZocDZzQlF3VWRNRTRIckljMmVNb1JNcndNelNnemhjVWdwbV9fVFBzamw5aGtaVXEtZ3FXbnJOOUpDTXFqVks1R202aWFYTldGcEtxbVI5cWFtcUtJY2VqczlEV1FTdFl5SUZ3TEhtT0EyWnlMRnFibTJUVFJEdWktN0FIM0pBOWlVSWRKSk1uTkxCeG04dXNHaWEzdXFN?oc=5",
@@ -66,12 +143,33 @@
    "also": []
   },
   {
+   "title": "Balance Druid Leveling Guide 1-60 - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGFLUUpvMWpBQWNFcklqSDFqNTZsYmFnNWt6cGVrYTZxZ05qQm9nbVQ3M3h6Mk9kcV9kd2pXdFozeTEtenhDeEpnSTRxNVBGZ0gxSDBVWE5rREwzWjQtS1ZMMDNVOWZIc3VyUjZyUm1vUENhaWJvS2NwcTdTdkZKcFl4bUludThtRVhz?oc=5",
+   "date": "2026-12-28T13:08:33Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "be25b206e6",
+   "first": "2026-12-28T13:08:33Z",
+   "last": "2026-12-28T13:08:33Z",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [
+    "druid"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "WoW Forever – Level Lockpicking From 1 to 300 Even When Boxes Turn Gray",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdDhjWHFwbXVzUlZJZG1TLU1zWThVWE9HcU1LcklSSGc5VXM5dERGUWdzZW8wUjJpeElzLXEwejVhTGNiZ2w5cy1GM0w2aTFFV1hnMlU3OHNEMFloUkFiUm55MkctV2t6TU42enUxbVRZaWFial84R2tHZjJoWFVsSV9Daw?oc=5",
    "date": "2026-12-28T12:30:00Z",
    "label": "press",
    "source": "Google News",
-   "who": "guided.news",
+   "who": "Guided.news",
    "icon": "inv_misc_spyglass_03",
    "id": "3f62a4c978",
    "first": "2026-12-28T12:30:00Z",
@@ -398,88 +496,6 @@
    "also": []
   },
   {
-   "title": "World of Warcraft: Forever Players Want Popular Item to Become Account-Wide",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWQ5STNxMElXellMUlJLTUtEVlM4anZDUFI2SlpIbU9mTW1YVnJfd2M1bk1UZk5lamRDMDFhb09JQWt4allGb2RaV3puLXNjV1dscmNxUVFCdFhoa1liWDZrUG5lc3EySkpJZkc3a1JIRDV5dmFkTHJlOTNHdjZtcTNHTldaUVlOekRhRDBlUQ?oc=5",
-   "date": "2026-12-27T12:30:14Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "8f899f82d6",
-   "first": "2026-12-27T12:30:14Z",
-   "last": "2026-12-27T12:30:14Z",
-   "tags": [
-    "items"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
-   "date": "2026-12-27T10:22:26Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "c03932eb6f",
-   "first": "2026-12-27T10:22:26Z",
-   "last": "2026-12-27T10:22:26Z",
-   "tags": [
-    "leveling",
-    "items",
-    "classes"
-   ],
-   "classes": [
-    "shaman"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
-   "date": "2026-12-27T05:17:47Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "f3b9b8729d",
-   "first": "2026-12-27T05:17:47Z",
-   "last": "2026-12-27T05:17:47Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "rogue"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Demonology Warlock | Hadoogin - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0k1eHFKN3hhQzNyZEIwZ0dkSzktWlVXbzRpZG9Gb0kzZkkzcGhCaWdiSlZvUVpUMjlBcS15Y3h4V3VBaGVNNGd6NTFfbmRvTmVKNGsyTnVzNXk5R1p2OERZU0NhemVnZE4yeUIxVWsxYmhOd0hrMTdfUjZUWWk4Tg?oc=5",
-   "date": "2026-12-27T00:55:24Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "ca9319dd8b",
-   "first": "2026-12-27T00:55:24Z",
-   "last": "2026-12-27T00:55:24Z",
-   "tags": [],
-   "classes": [
-    "warlock"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
    "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
    "date": "2026-12-22T02:58:16Z",
@@ -492,8 +508,8 @@
    "last": "2026-12-23T18:17:39Z",
    "tags": [
     "economy",
-    "hotfix",
-    "leveling"
+    "leveling",
+    "hotfix"
    ],
    "classes": [
     "mage"
@@ -637,8 +653,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -700,8 +716,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -721,9 +737,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "hotfix",
+    "raids",
     "items",
-    "raids"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -743,8 +759,8 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [
     "paladin",
@@ -850,8 +866,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -889,8 +905,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -911,8 +927,8 @@
    "last": "2026-12-18T18:59:52Z",
    "tags": [
     "professions",
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -1022,9 +1038,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "hotfix",
+    "raids",
     "professions",
-    "raids"
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1051,8 +1067,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1129,9 +1145,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "pvp",
+    "raids",
     "realms",
-    "raids"
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -1151,9 +1167,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "hotfix",
+    "raids",
     "realms",
-    "raids"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1192,8 +1208,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "ui",
     "raids",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -1235,9 +1251,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "hotfix",
+    "raids",
     "ui",
-    "raids"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1256,8 +1272,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1442,8 +1458,8 @@
    "tags": [
     "pvp",
     "items",
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 4,
@@ -1567,8 +1583,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [
@@ -1673,8 +1689,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1695,8 +1711,8 @@
    "tags": [
     "pvp",
     "items",
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 3,
@@ -1770,9 +1786,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "hotfix",
+    "raids",
     "items",
-    "raids"
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1818,8 +1834,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1856,8 +1872,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [
     "warrior"
@@ -1884,8 +1900,8 @@
    ],
    "classes": [
     "paladin",
-    "shaman",
-    "warrior"
+    "warrior",
+    "shaman"
    ],
    "n": 3,
    "official": true,
@@ -1918,8 +1934,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1939,8 +1955,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1959,8 +1975,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1980,8 +1996,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2001,8 +2017,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -2049,8 +2065,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2070,10 +2086,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "hotfix",
+    "raids",
     "professions",
     "items",
-    "raids"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2109,8 +2125,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2170,8 +2186,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2191,8 +2207,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2212,8 +2228,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2300,8 +2316,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2389,8 +2405,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "paladin",
@@ -2470,9 +2486,9 @@
    "first": "2026-12-10T03:45:56Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
-    "pvp",
+    "raids",
     "realms",
-    "raids"
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -2552,8 +2568,8 @@
    "first": "2026-12-09T21:59:12Z",
    "last": "2026-12-09T21:59:12Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2616,9 +2632,9 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "hotfix",
+    "raids",
     "classes",
-    "raids"
+    "hotfix"
    ],
    "classes": [
     "hunter",
@@ -2676,9 +2692,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "hotfix",
+    "raids",
     "classes",
-    "raids"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2753,8 +2769,8 @@
    "first": "2026-12-06T02:00:01.201000Z",
    "last": "2026-12-06T02:00:01.201000Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2874,14 +2890,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "hotfix",
+    "raids",
     "classes",
-    "raids"
+    "hotfix"
    ],
    "classes": [
-    "rogue",
+    "druid",
     "hunter",
-    "druid"
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -2945,9 +2961,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "hotfix",
+    "leveling",
     "classes",
-    "leveling"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2967,8 +2983,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3007,8 +3023,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "items",
-    "story"
+    "story",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3048,9 +3064,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
+    "raids",
     "story",
-    "classes",
-    "raids"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3070,12 +3086,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -3149,10 +3165,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "hotfix",
     "professions",
+    "classes",
     "items",
-    "classes"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3211,8 +3227,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3364,8 +3380,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -3387,8 +3403,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "hotfix",
-    "pvp"
+    "pvp",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3691,29 +3707,8 @@
    "first": "2026-11-24T19:47:07Z",
    "last": "2026-11-24T19:47:07Z",
    "tags": [
-    "professions",
-    "story"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": true,
-   "also": []
-  },
-  {
-   "title": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-   "url": "https://www.wowhead.com/forever/blue-tracker/news/us/24315205",
-   "date": "2026-11-24T19:47:06Z",
-   "label": "official",
-   "source": "Wowhead Blue Tracker",
-   "summary": "This week’s WoW Weekly is packed with lore, stories, and more! Join Sean Copeland as we dive deeper into the lore on the World of Warcraft: Forever Podcast, gather around the campfire for legendary... By Blizzard Entertainment on 2026/11/24 at 1:47 PM",
-   "icon": "inv_scroll_03",
-   "id": "423ef8e721",
-   "first": "2026-11-24T19:47:06Z",
-   "last": "2026-11-24T19:47:06Z",
-   "tags": [
-    "professions",
-    "items",
-    "story"
+    "story",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3722,6 +3717,59 @@
   }
  ],
  "items": [
+  {
+   "title": "Don’t Forget to Open Your Winter Veil Presents in WoW Forever",
+   "url": "https://www.warcrafttavern.com/forever/news/dont-forget-to-open-your-winter-veil-presents-in-wow-forever/",
+   "date": "2026-12-28T18:05:44Z",
+   "summary": "The Feast of Winter Veil has reached its culmination in WoW Forever, and the presents under the trees in Ironforge and Orgrimmar can be opened! Head to your faction’s holiday hub and open up to six gifts (based on your level) by January 2nd to receive some…",
+   "who": "Luxrah",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Where to get the Truesilver Transformer recipe in WoW Forever and what it’s for",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2hUd0ZNcFFzZHRDZ0FvSVFwV2RZLWpybmVjRldpVkZXQmFTREktUGhRRWF5a0duYmVXTzFoXzYyMVJlNkVBNjRWR3BJS1V5MExxazNRdzhaX2xteW5pb1ZqWW5uUER2ZUVaZE1ZbjVSZjg4Ykh3VTNHVUdLU1JyaDVCV0lCYWhSc01vNFRZRjd5WDFJX1lJZmJaSTNOM1lwR3NjRmNEMXhxQTg?oc=5",
+   "date": "2026-12-28T17:55:00Z",
+   "who": "Destructoid",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "professions"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Frost Mage Guide - Talents, Rotations & More",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50VzJHUi13YnlvTjkwdUpCTmNZeGZlYTJOUHg0U0VqaER5M3dHVlJhUHBOUkstbHRTemZRUEF0SURlME9HZHRMRU9ZYlpXMU91Szd0R2JScHdaNEtMbFRiZExDek1CTHFLSmc?oc=5",
+   "date": "2026-12-28T16:17:06Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "mage"
+   ]
+  },
+  {
+   "title": "Every Hardcore Legacy point in WoW Forever and which ones carry over to your other characters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTDBlYkt6MW5GTURxUFk3RG9mRk5qUmFpRjgwMDJXcV9wbzlWTXIyUExzaUFRUmRoUmYzYjdZLXRJN3hzSHh1eXA3ME9xZ3BGWmRJb2V6UUU1TjVTbnJwc09vbThuNGJHaXhQdXhtRVpLZXNiRkFKQ1hjSDJqeDFydEFCdFFoNW5tb1pzNm02MjJ1b3dCUlpSeUhCdldRcDVQTGp6akZIY2xZZWYwXzZJWlZXc2NwMTVhZWEwTURERQ?oc=5",
+   "date": "2026-12-28T16:06:00Z",
+   "who": "Destructoid",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "realms"
+   ],
+   "classes": []
+  },
   {
    "title": "WoW Forever Linken's Sword of Mastery: How to get (full quest chain), and new stats",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa3BwYmZocDZzQlF3VWRNRTRIckljMmVNb1JNcndNelNnemhjVWdwbV9fVFBzamw5aGtaVXEtZ3FXbnJOOUpDTXFqVks1R202aWFYTldGcEtxbVI5cWFtcUtJY2VqczlEV1FTdFl5SUZ3TEhtT0EyWnlMRnFibTJUVFJEdWktN0FIM0pBOWlVSWRKSk1uTkxCeG04dXNHaWEzdXFN?oc=5",
@@ -3756,10 +3804,25 @@
    "classes": []
   },
   {
+   "title": "Balance Druid Leveling Guide 1-60 - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGFLUUpvMWpBQWNFcklqSDFqNTZsYmFnNWt6cGVrYTZxZ05qQm9nbVQ3M3h6Mk9kcV9kd2pXdFozeTEtenhDeEpnSTRxNVBGZ0gxSDBVWE5rREwzWjQtS1ZMMDNVOWZIc3VyUjZyUm1vUENhaWJvS2NwcTdTdkZKcFl4bUludThtRVhz?oc=5",
+   "date": "2026-12-28T13:08:33Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [
+    "druid"
+   ]
+  },
+  {
    "title": "WoW Forever – Level Lockpicking From 1 to 300 Even When Boxes Turn Gray",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdDhjWHFwbXVzUlZJZG1TLU1zWThVWE9HcU1LcklSSGc5VXM5dERGUWdzZW8wUjJpeElzLXEwejVhTGNiZ2w5cy1GM0w2aTFFV1hnMlU3OHNEMFloUkFiUm55MkctV2t6TU42enUxbVRZaWFial84R2tHZjJoWFVsSV9Daw?oc=5",
    "date": "2026-12-28T12:30:00Z",
-   "who": "guided.news",
+   "who": "Guided.news",
    "source": "Google News",
    "label": "press",
    "icon": "inv_misc_spyglass_03",
@@ -3978,64 +4041,6 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [],
    "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Players Want Popular Item to Become Account-Wide",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWQ5STNxMElXellMUlJLTUtEVlM4anZDUFI2SlpIbU9mTW1YVnJfd2M1bk1UZk5lamRDMDFhb09JQWt4allGb2RaV3puLXNjV1dscmNxUVFCdFhoa1liWDZrUG5lc3EySkpJZkc3a1JIRDV5dmFkTHJlOTNHdjZtcTNHTldaUVlOekRhRDBlUQ?oc=5",
-   "date": "2026-12-27T12:30:14Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "items"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
-   "date": "2026-12-27T10:22:26Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling",
-    "classes",
-    "items"
-   ],
-   "classes": [
-    "shaman"
-   ]
-  },
-  {
-   "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
-   "date": "2026-12-27T05:17:47Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "rogue"
-   ]
-  },
-  {
-   "title": "Demonology Warlock | Hadoogin - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0k1eHFKN3hhQzNyZEIwZ0dkSzktWlVXbzRpZG9Gb0kzZkkzcGhCaWdiSlZvUVpUMjlBcS15Y3h4V3VBaGVNNGd6NTFfbmRvTmVKNGsyTnVzNXk5R1p2OERZU0NhemVnZE4yeUIxVWsxYmhOd0hrMTdfUjZUWWk4Tg?oc=5",
-   "date": "2026-12-27T00:55:24Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "warlock"
-   ]
   },
   {
    "title": "Transmute Crystals for Gold in Shaper’s Terrace in WoW Forever",
@@ -6747,21 +6752,6 @@
    "label": "official",
    "icon": "inv_scroll_03",
    "tags": [
-    "professions",
-    "story"
-   ],
-   "classes": []
-  },
-  {
-   "title": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-   "url": "https://www.wowhead.com/forever/blue-tracker/news/us/24315205",
-   "date": "2026-11-24T19:47:06Z",
-   "summary": "This week’s WoW Weekly is packed with lore, stories, and more! Join Sean Copeland as we dive deeper into the lore on the World of Warcraft: Forever Podcast, gather around the campfire for legendary... By Blizzard Entertainment on 2026/11/24 at 1:47 PM",
-   "source": "Wowhead Blue Tracker",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [
-    "items",
     "professions",
     "story"
    ],

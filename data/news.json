@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:05:00Z",
+ "updated": "2026-12-29T16:03:21Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,86 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "A New Challenge Awaits – WoW: Forever Hardcore Launches 5 February AEDT",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT2J6cExYZS1pOFFtOHFzdnhKUUhTZlJOY0NDU1hPTEttdWJVMURxWUpxWU01a3UzbVF5Sk9OaUtnRDRNTnJwZGpaSFRYTGxBbC04QXV5c1hSUGJGbzZJZlFYU3FlbGFaQ1JmeWVmOUl3Z3Z6bVI2aU00ZS12QjBwTTR3UnFkNVBnNkROejlNeDlKalhYOF9nUEZxOEE?oc=5",
+   "date": "2026-12-29T14:07:28Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "MKAU Gaming",
+   "icon": "inv_misc_spyglass_03",
+   "id": "3582414d16",
+   "first": "2026-12-29T14:07:28Z",
+   "last": "2026-12-29T14:07:28Z",
+   "tags": [
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Combat Rogue Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ublRCMDFnN2xMZHVFQTltTXo1UHRJUnpqenNjekRaSzhRUEpkem1KYkZ3SnVmeXZvZEw1aXA4ZDk2ZDBTNTFVZlc3QktENmFlN0lGM3dyUGJXcnZwemhONmN2ZnhoT0JUMmNuTQ?oc=5",
+   "date": "2026-12-29T13:15:04Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "d584c4d40d",
+   "first": "2026-12-29T13:15:04Z",
+   "last": "2026-12-29T13:15:04Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "rogue"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever – Hunter Bows and Guns Worth Getting From 1 to 60",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2JiMzJxVkpWX0l3dlNMdkJZU09SRjlKVm5rSHEwYXJycUdBNzhHUHQ1ZDgwZi1yTU1ZU184NE5xM09OQXVfTGhNaG9zU0syZnBBbWYzTnZ6ejliei1CTV9hMjdxak5CZWpsVXVCaTZycVNxU1A3MVR5bGRScGd0SFlXb3gzMmZn?oc=5",
+   "date": "2026-12-29T11:30:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Guided.news",
+   "icon": "inv_misc_spyglass_03",
+   "id": "98327e50d1",
+   "first": "2026-12-29T11:30:00Z",
+   "last": "2026-12-29T11:30:00Z",
+   "tags": [],
+   "classes": [
+    "hunter"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Balance Druid Leveling Guide 1-60 - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGFLUUpvMWpBQWNFcklqSDFqNTZsYmFnNWt6cGVrYTZxZ05qQm9nbVQ3M3h6Mk9kcV9kd2pXdFozeTEtenhDeEpnSTRxNVBGZ0gxSDBVWE5rREwzWjQtS1ZMMDNVOWZIc3VyUjZyUm1vUENhaWJvS2NwcTdTdkZKcFl4bUludThtRVhz?oc=5",
+   "date": "2026-12-29T10:47:39Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "be25b206e6",
+   "first": "2026-12-29T10:47:39Z",
+   "last": "2026-12-29T10:47:39Z",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [
+    "druid"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "WoW Forever Shimmering Flats: two quests to pick up at level 30 | SideQuest Dad",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HY2lZYVlOZ2VsQTkxRndNd0tqSWdzYXQwcXZLb3pwZW9HSFFrTGcyanFGMWx4SThnWE9V?oc=5",
@@ -336,9 +416,9 @@
    "first": "2026-12-28T21:50:23Z",
    "last": "2026-12-28T21:50:23Z",
    "tags": [
-    "leveling",
+    "items",
     "classes",
-    "items"
+    "leveling"
    ],
    "classes": [
     "shaman"
@@ -463,76 +543,6 @@
    "also": []
   },
   {
-   "title": "WoW Forever Linken's Sword of Mastery: How to get (full quest chain), and new stats",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa3BwYmZocDZzQlF3VWRNRTRIckljMmVNb1JNcndNelNnemhjVWdwbV9fVFBzamw5aGtaVXEtZ3FXbnJOOUpDTXFqVks1R202aWFYTldGcEtxbVI5cWFtcUtJY2VqczlEV1FTdFl5SUZ3TEhtT0EyWnlMRnFibTJUVFJEdWktN0FIM0pBOWlVSWRKSk1uTkxCeG04dXNHaWEzdXFN?oc=5",
-   "date": "2026-12-28T15:51:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Sportskeeda",
-   "icon": "inv_misc_spyglass_03",
-   "id": "1c6843a2c8",
-   "first": "2026-12-28T15:51:00Z",
-   "last": "2026-12-28T15:51:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft Forever gets a new associate game director: ‘My literal dream job’",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1NndFZBbUVfc0xtU29PUUZKaTZpRmdHR2Q2ZWJRVWxOMllWZ0M0elVObGdJdHVfU1pMSkVQa0ZXVHhnOFNoSG1rMHVQbnZkTEN2X2VfaldXSlBNSlRiSmVkVGRkZ2RCcnZjY0loZVVaSHVlcFJnaGVvTE9Pc1REY0dGTnM0OHVCTkJndk55Q2ZwS1l1TGRLaGMxTEk5MlpPRkdKeUxHdjZxZEo2UWlFU05iVnAxVlla?oc=5",
-   "date": "2026-12-28T15:00:47Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Massively Overpowered",
-   "icon": "inv_misc_spyglass_03",
-   "id": "9e52ece492",
-   "first": "2026-12-28T15:00:47Z",
-   "last": "2026-12-28T15:00:47Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever is Getting Two More Legendaries, But There's a Catch",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV0pJZERtRkIxaGZQVmFfUGFvQW4yODJncTdubGxwQndhNURkRUxDR1N0aWtUb1NRck9La1J1WE53UHVnQV9CN2NFWTBmdzR2ZG5ublRHU2xmSzctaVRhbzNodEtPXzZzV3pfQUNFRkZiMzM1V0cxcWJDWUhybnJTdkstRDBYSWtqdWZvN1E1QlpPU1pkLTZzN2J3?oc=5",
-   "date": "2026-12-28T13:18:31Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "a9027b7539",
-   "first": "2026-12-28T13:18:31Z",
-   "last": "2026-12-28T13:18:31Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Demonology Warlock | Hadoogin - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0k1eHFKN3hhQzNyZEIwZ0dkSzktWlVXbzRpZG9Gb0kzZkkzcGhCaWdiSlZvUVpUMjlBcS15Y3h4V3VBaGVNNGd6NTFfbmRvTmVKNGsyTnVzNXk5R1p2OERZU0NhemVnZE4yeUIxVWsxYmhOd0hrMTdfUjZUWWk4Tg?oc=5",
-   "date": "2026-12-28T13:10:30Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "ca9319dd8b",
-   "first": "2026-12-28T13:10:30Z",
-   "last": "2026-12-28T13:10:30Z",
-   "tags": [],
-   "classes": [
-    "warlock"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
    "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
    "date": "2026-12-22T02:58:16Z",
@@ -545,8 +555,8 @@
    "last": "2026-12-23T18:17:39Z",
    "tags": [
     "economy",
-    "leveling",
-    "hotfix"
+    "hotfix",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -796,12 +806,12 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [
-    "warlock",
-    "paladin"
+    "paladin",
+    "warlock"
    ],
    "n": 2,
    "official": false,
@@ -935,8 +945,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1069,8 +1079,8 @@
    "last": "2026-12-18T02:06:23Z",
    "tags": [
     "hotfix",
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -1197,8 +1207,8 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "realms",
     "hotfix",
+    "realms",
     "raids"
    ],
    "classes": [],
@@ -1796,8 +1806,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -2115,8 +2125,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2137,9 +2147,9 @@
    "last": "2026-12-11T21:16:30Z",
    "tags": [
     "hotfix",
+    "professions",
     "items",
-    "raids",
-    "professions"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2198,8 +2208,8 @@
     "hotfix"
    ],
    "classes": [
-    "mage",
-    "priest"
+    "priest",
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -2338,8 +2348,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -2459,8 +2469,8 @@
     "raids"
    ],
    "classes": [
-    "shaman",
-    "paladin"
+    "paladin",
+    "shaman"
    ],
    "n": 1,
    "official": false,
@@ -2819,8 +2829,8 @@
    "first": "2026-12-06T02:00:01.201000Z",
    "last": "2026-12-06T02:00:01.201000Z",
    "tags": [
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2840,8 +2850,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -2946,8 +2956,8 @@
    ],
    "classes": [
     "druid",
-    "hunter",
-    "rogue"
+    "rogue",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -3011,9 +3021,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "leveling",
     "hotfix",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -3115,8 +3125,8 @@
    "last": "2026-12-03T18:23:56Z",
    "tags": [
     "classes",
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3216,8 +3226,8 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
-    "items",
     "classes",
+    "items",
     "professions"
    ],
    "classes": [],
@@ -3335,8 +3345,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3548,8 +3558,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "business",
-    "items"
+    "items",
+    "business"
    ],
    "classes": [],
    "n": 2,
@@ -3747,6 +3757,62 @@
   }
  ],
  "items": [
+  {
+   "title": "A New Challenge Awaits – WoW: Forever Hardcore Launches 5 February AEDT",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT2J6cExYZS1pOFFtOHFzdnhKUUhTZlJOY0NDU1hPTEttdWJVMURxWUpxWU01a3UzbVF5Sk9OaUtnRDRNTnJwZGpaSFRYTGxBbC04QXV5c1hSUGJGbzZJZlFYU3FlbGFaQ1JmeWVmOUl3Z3Z6bVI2aU00ZS12QjBwTTR3UnFkNVBnNkROejlNeDlKalhYOF9nUEZxOEE?oc=5",
+   "date": "2026-12-29T14:07:28Z",
+   "who": "MKAU Gaming",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Combat Rogue Guide - Talents, Rotations, Races & More",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ublRCMDFnN2xMZHVFQTltTXo1UHRJUnpqenNjekRaSzhRUEpkem1KYkZ3SnVmeXZvZEw1aXA4ZDk2ZDBTNTFVZlc3QktENmFlN0lGM3dyUGJXcnZwemhONmN2ZnhoT0JUMmNuTQ?oc=5",
+   "date": "2026-12-29T13:15:04Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "rogue"
+   ]
+  },
+  {
+   "title": "WoW Forever – Hunter Bows and Guns Worth Getting From 1 to 60",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2JiMzJxVkpWX0l3dlNMdkJZU09SRjlKVm5rSHEwYXJycUdBNzhHUHQ1ZDgwZi1yTU1ZU184NE5xM09OQXVfTGhNaG9zU0syZnBBbWYzTnZ6ejliei1CTV9hMjdxak5CZWpsVXVCaTZycVNxU1A3MVR5bGRScGd0SFlXb3gzMmZn?oc=5",
+   "date": "2026-12-29T11:30:00Z",
+   "who": "Guided.news",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "hunter"
+   ]
+  },
+  {
+   "title": "Balance Druid Leveling Guide 1-60 - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGFLUUpvMWpBQWNFcklqSDFqNTZsYmFnNWt6cGVrYTZxZ05qQm9nbVQ3M3h6Mk9kcV9kd2pXdFozeTEtenhDeEpnSTRxNVBGZ0gxSDBVWE5rREwzWjQtS1ZMMDNVOWZIc3VyUjZyUm1vUENhaWJvS2NwcTdTdkZKcFl4bUludThtRVhz?oc=5",
+   "date": "2026-12-29T10:47:39Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [
+    "druid"
+   ]
+  },
   {
    "title": "WoW Forever Shimmering Flats: two quests to pick up at level 30 | SideQuest Dad",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HY2lZYVlOZ2VsQTkxRndNd0tqSWdzYXQwcXZLb3pwZW9HSFFrTGcyanFGMWx4SThnWE9V?oc=5",
@@ -4056,52 +4122,6 @@
     "realms"
    ],
    "classes": []
-  },
-  {
-   "title": "WoW Forever Linken's Sword of Mastery: How to get (full quest chain), and new stats",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa3BwYmZocDZzQlF3VWRNRTRIckljMmVNb1JNcndNelNnemhjVWdwbV9fVFBzamw5aGtaVXEtZ3FXbnJOOUpDTXFqVks1R202aWFYTldGcEtxbVI5cWFtcUtJY2VqczlEV1FTdFl5SUZ3TEhtT0EyWnlMRnFibTJUVFJEdWktN0FIM0pBOWlVSWRKSk1uTkxCeG04dXNHaWEzdXFN?oc=5",
-   "date": "2026-12-28T15:51:00Z",
-   "who": "Sportskeeda",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft Forever gets a new associate game director: ‘My literal dream job’",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1NndFZBbUVfc0xtU29PUUZKaTZpRmdHR2Q2ZWJRVWxOMllWZ0M0elVObGdJdHVfU1pMSkVQa0ZXVHhnOFNoSG1rMHVQbnZkTEN2X2VfaldXSlBNSlRiSmVkVGRkZ2RCcnZjY0loZVVaSHVlcFJnaGVvTE9Pc1REY0dGTnM0OHVCTkJndk55Q2ZwS1l1TGRLaGMxTEk5MlpPRkdKeUxHdjZxZEo2UWlFU05iVnAxVlla?oc=5",
-   "date": "2026-12-28T15:00:47Z",
-   "who": "Massively Overpowered",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever is Getting Two More Legendaries, But There's a Catch",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV0pJZERtRkIxaGZQVmFfUGFvQW4yODJncTdubGxwQndhNURkRUxDR1N0aWtUb1NRck9La1J1WE53UHVnQV9CN2NFWTBmdzR2ZG5ublRHU2xmSzctaVRhbzNodEtPXzZzV3pfQUNFRkZiMzM1V0cxcWJDWUhybnJTdkstRDBYSWtqdWZvN1E1QlpPU1pkLTZzN2J3?oc=5",
-   "date": "2026-12-28T13:18:31Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Demonology Warlock | Hadoogin - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0k1eHFKN3hhQzNyZEIwZ0dkSzktWlVXbzRpZG9Gb0kzZkkzcGhCaWdiSlZvUVpUMjlBcS15Y3h4V3VBaGVNNGd6NTFfbmRvTmVKNGsyTnVzNXk5R1p2OERZU0NhemVnZE4yeUIxVWsxYmhOd0hrMTdfUjZUWWk4Tg?oc=5",
-   "date": "2026-12-28T13:10:30Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "warlock"
-   ]
   },
   {
    "title": "Transmute Crystals for Gold in Shaper’s Terrace in WoW Forever",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:07:24Z",
+ "updated": "2026-12-29T02:27:10Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,264 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Teldrassil Hardcore Survival Guide | WoW Forever (Revised Draft)",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORHhHOWxVczY0cFFtYzlVbEw5SGJXaEVZQVZxdnRfdUZtVE1meHRQQ3NHOVR2RjNWUkpQMnlJWDhDUGRpUzl5cEpBMnJyTEx0bUxnMVFsNU81cmhuMjNTeTZhdWo0N09jWEpnV3pETUNkU0Z0MllWMzl1QnhOV2pzVE9tYWh2ZWM4dFV0Ri1RaUV6QUhhZGV1MHBTaWpKOS0ySTJ0XzVHOGhXRC1sQllBRXFGYnY2OFEzSHlwTUVMYw?oc=5",
+   "date": "2026-12-29T00:03:45Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "5a4c9d623e",
+   "first": "2026-12-29T00:03:45Z",
+   "last": "2026-12-29T00:03:45Z",
+   "tags": [
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Elwynn Forest Hardcore Survival Guide | WoW Forever (Revised Draft)",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWU0wZWZLaUNyWXdqR1Q0SklwTlJjMlRpNlZ4RmtIeFJOYmh6YW1VTXpxZVY1bUdsMmZXa0RSc2NPUldWZTZYLVpSX2F2eGR0RHM2TkFNREZ5SU0tc2NRWlZLUVJOQnU3cUtnV1I4Yk92clZwZDlGQ1l1VkN6NnpjSFQ2dks4dzc0YUdxTFdnRFpkdWd2SFZ2NERMQjVmRlgyUUVnVEF1ZkhQaWh6aFBYM284eWdSNDkyVkxrSlNKV2lfb3c?oc=5",
+   "date": "2026-12-29T00:03:45Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "3df5000a8b",
+   "first": "2026-12-29T00:03:45Z",
+   "last": "2026-12-29T00:03:45Z",
+   "tags": [
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Is the WoW Token coming to WoW Forever? Blizzard says \"no plans\"",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNlFralVZMWNjZHR1Y2pPX19mWUdoLXRvMFBHLTFMVkF0OUkwb1E2RnJWQkdYZFVIdlJmMjhQaGEwSzJPcFhHVnFFejNCdVVKMVZhNHFDNXlHZ2ZEN1dJdGlzc2JaV1hCcjZHZE1BU1Q4WTY2Zzd5NTJHWmFPSXZEMHVVNjVMY0xaYjRZRXhKbHAtaGRa?oc=5",
+   "date": "2026-12-28T22:58:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Destructoid",
+   "icon": "inv_misc_spyglass_03",
+   "id": "b19d7e474c",
+   "first": "2026-12-28T22:58:00Z",
+   "last": "2026-12-28T22:58:00Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Did You Know the Prairie Wolf Pup Companion Pet Can Do Tricks?",
+   "url": "https://www.warcrafttavern.com/forever/news/did-you-know-the-prairie-wolf-pup-companion-pet-can-do-tricks/",
+   "date": "2026-12-28T22:53:14Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "It’s been just under two months since WoW Forever launched, and players are still uncovering some of the smaller, charming additions scattered throughout Azeroth. Among the cuter additions is a whole host of new companion pets to add to your collection,…",
+   "who": "Sponge",
+   "icon": "inv_misc_food_15",
+   "id": "bd78e5c375",
+   "first": "2026-12-28T22:53:14Z",
+   "last": "2026-12-28T22:53:14Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Shadowfang Keep Hardcore Quests, Loot & Survival Guide Forever WoW",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUlNvaWktY2k0ckhyclVoOU96SzNVVURpV2Rua3BEUTRwT2hEal9tdG1YNV96RjRXOEN1MU1jTDFRVlBXYUYtWjdwWkNVUGpmcXRhUG5fQ2FoQmp3bnQ1WFpaVkJDOVRVS1NSaFZmaVFLOXhPYnB6YVVBam1LWjZkN3BRMWJrb3doM1hYZDRmNHY2dFlYSW91Slh5dFBROF9zQnlXSHVaN3c3U3NTeU1BejhUeXQ1QjRKaHVZT3pDZmQxckFkQUlxY3B4Yw?oc=5",
+   "date": "2026-12-28T22:24:16Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "bafdd63401",
+   "first": "2026-12-28T22:24:16Z",
+   "last": "2026-12-28T22:24:16Z",
+   "tags": [
+    "items",
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Blackfathom Deeps Hardcore Quests, Loot & Survival Guide Forever WoW",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTBVbGFPMTdka3ZkT2NnSjdSQ2Y1dWliTFlyeTNSbW85SWt0cGNOdDZ6OURhMFBSanA2MGt0ZTI4V3lTcm9LMmNXTGIxS0hSUTlMOVZPamwtbHNvYWNNWDB5TGlvWklVU29ORkVoWTdEeC1tTldjNkJrYlppUjFidFhXVHF3MDhRM0k5RnR0eFNXTnFiM2szMFd1MWYyOWgydHhlN0VoWkV0T3dxbmtnVlowWjVTZ0dITW1VS2JxODJxNjFXTGRGYTVmS29NQQ?oc=5",
+   "date": "2026-12-28T22:24:16Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "c2321024b9",
+   "first": "2026-12-28T22:24:16Z",
+   "last": "2026-12-28T22:24:16Z",
+   "tags": [
+    "items",
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Gnomeregan Hardcore Quests, Loot & Survival Guide Forever WoW",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRFJJWmdJM19iMUtCUnZxbmFjN1pVaUZ6X2VhZXhQWjNZcnlkRU1lNmYtSk1iTC1kR0tJTnR2LXh1MTR4WTVXdWo5dkVXYU1VbUNKeTFXN1lzazY3aG1wUkJtTGttUzYxNkd6YldsMkQ5QmNfYktBUUFrY1gzajZjN3dPWThaTVg3azNjYWpqOWo3YWJ6XzR0M1QzMVlWcnVTbmlPdTlxVDByOU5hN2ZEdEJpaGgxNFU5dVJUOWhQRzY5cHlq?oc=5",
+   "date": "2026-12-28T22:24:16Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "5bfefae5f6",
+   "first": "2026-12-28T22:24:16Z",
+   "last": "2026-12-28T22:24:16Z",
+   "tags": [
+    "items",
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Scarlet Monastery: Library Hardcore Quests, Loot & Survival Guide Forever WoW",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXlzYnZEOXVZM2M4YXJvS1UzeXkwdDdlTURNaHc2YWlReTAtUkliVlZjWGw0UlFLTFpDYV9EVTBpc3MwZklqcDl3Y3kzMFU0NURMVm5haV9rOV9IbGg1TEplanBjUXh0c3R4WmxVQ2F6RUpZMEZwQURVakxSeEFoUGpudjZfR0pZT0JVcEI3R0N2ZklZMEFqSzBuWGtYak9yQUZ5OWlYbzk0dE0xbHZ0VllONi1YSWJrVS03RUtSNEZSdjNjS3JGcVZBdVV6Z2tHR3M0UW9FYzY?oc=5",
+   "date": "2026-12-28T22:24:16Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "901efaad15",
+   "first": "2026-12-28T22:24:16Z",
+   "last": "2026-12-28T22:24:16Z",
+   "tags": [
+    "items",
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Scarlet Monastery: Graveyard Hardcore Quests, Loot & Survival Guide Forever WoW",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdDN6V2ttVnhfMno3WW1lZm5MYzdQZ1NfTWJoaEt6NEZ4NkFMbEJGa3BRdnl0eWU4WGgtdzREV2ttdkFzLVZYWkg1M0dXQ2ZHRnpzNktNUHZNZ2tWbld1VlUtXzhiY0FTYm00YjlLY0FZTUxLLW5LWVlzcnAyeURITDZYMVR6OHVBeVFsYjYzaUNZb1pVQ21POGdxUGF4Tm5OSTNybzZYYUN3WTRKZXp3VUt4R0lySTBUUERYRm9CLXBZaVl1S2Z6R25tS3lFU1JjZ2laU3JKTDZOQ0k?oc=5",
+   "date": "2026-12-28T22:24:16Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "1a7322493d",
+   "first": "2026-12-28T22:24:16Z",
+   "last": "2026-12-28T22:24:16Z",
+   "tags": [
+    "items",
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Scarlet Monastery: Cathedral Hardcore Quests, Loot & Survival Guide Forever WoW",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLTNkdTgtUEJDSjBtWWpwRlRLTzRXVVVqSTJvU1BMS0R2MHhzNmdMcGtNWmlGRk5pTEJFSHBYRS1jT1l0TU5vcDhjNGUySlJ3S2xFbzRNU0F0MVpqV2JvZXdWbDd6dlFrcjA2Z2o2UjUwOTlQUzlMLTlDZ3dtdUo0UjFqUUwxbjVzSm90WE1saE55V3dyNktaeWx1eU5qZVI4VzY0M2hpcTlUWVVScTZ6eEtIdkFCbk1XcE1wWDl0bjBwdkI3bUQtd0FoVFJ3bzBhOUw1eVJPOVdOQ0U?oc=5",
+   "date": "2026-12-28T22:24:16Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "b7fec6fc02",
+   "first": "2026-12-28T22:24:16Z",
+   "last": "2026-12-28T22:24:16Z",
+   "tags": [
+    "items",
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
+   "date": "2026-12-28T22:18:18Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "f3b9b8729d",
+   "first": "2026-12-28T22:18:18Z",
+   "last": "2026-12-28T22:18:18Z",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [
+    "rogue"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
+   "date": "2026-12-28T21:50:23Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "c03932eb6f",
+   "first": "2026-12-28T21:50:23Z",
+   "last": "2026-12-28T21:50:23Z",
+   "tags": [
+    "items",
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "shaman"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Beast Mastery Hunter PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnlxVG92OGNmbDE2RHVwbm1nOHV5aTlraGFGWVQtLTJDME1lYk1FNWZZWHpVc0JUaFkyUFpPYUJGQVFSLVR1Y0FPbEpRanl0aWd2UHJaQnFJWElSb0Frd1d2UnFKUkR1TF9BMlpnSHY0dlFmUjc0QTRtVzliSEg2ZEd5aGtVNFdoLV96Um9B?oc=5",
+   "date": "2026-12-28T19:35:35Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "8c3f7bfbba",
+   "first": "2026-12-28T19:35:35Z",
+   "last": "2026-12-28T19:35:35Z",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "hunter"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Don’t Forget to Open Your Winter Veil Presents in WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/dont-forget-to-open-your-winter-veil-presents-in-wow-forever/",
@@ -46,6 +304,23 @@
    "tags": [
     "professions"
    ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "The Admiral's Orders - WoW Forever Quest (1/2)",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94MFZUNnJ2NndYZUlZMWh4WjQzNE1VbjNESEg4QXN3a1VPSFc5UDV5VjRYclFCVjRwZDB2QlR3blNoWmRxXy1Jai0tOVRZck5GcEJzVzcxT0Qtd18y?oc=5",
+   "date": "2026-12-28T16:26:42Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "YouTube",
+   "icon": "inv_misc_spyglass_03",
+   "id": "f9745b62a0",
+   "first": "2026-12-28T16:26:42Z",
+   "last": "2026-12-28T16:26:42Z",
+   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -143,6 +418,25 @@
    "also": []
   },
   {
+   "title": "Demonology Warlock | Hadoogin - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0k1eHFKN3hhQzNyZEIwZ0dkSzktWlVXbzRpZG9Gb0kzZkkzcGhCaWdiSlZvUVpUMjlBcS15Y3h4V3VBaGVNNGd6NTFfbmRvTmVKNGsyTnVzNXk5R1p2OERZU0NhemVnZE4yeUIxVWsxYmhOd0hrMTdfUjZUWWk4Tg?oc=5",
+   "date": "2026-12-28T13:10:30Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "ca9319dd8b",
+   "first": "2026-12-28T13:10:30Z",
+   "last": "2026-12-28T13:10:30Z",
+   "tags": [],
+   "classes": [
+    "warlock"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "Balance Druid Leveling Guide 1-60 - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGFLUUpvMWpBQWNFcklqSDFqNTZsYmFnNWt6cGVrYTZxZ05qQm9nbVQ3M3h6Mk9kcV9kd2pXdFozeTEtenhDeEpnSTRxNVBGZ0gxSDBVWE5rREwzWjQtS1ZMMDNVOWZIc3VyUjZyUm1vUENhaWJvS2NwcTdTdkZKcFl4bUludThtRVhz?oc=5",
    "date": "2026-12-28T13:08:33Z",
@@ -225,270 +519,6 @@
    "id": "20e1b9bbcc",
    "first": "2026-12-28T09:18:00Z",
    "last": "2026-12-28T09:18:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Del'lynar Songwood Boss Guide - Barrow Deeps",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNHdtZkIycy1QdlFmbnFwS2xuNnpEVWJ5aFRZM0ZVcVdxTS0tc1NMdDA1bjdReEtTWWw3YWlDZHlzRXFUUDlyWElSX1c0NWNLQU9XSzNJNEhiZ3NZQUM5QUNfaW1qTXVJTk10eTk2ZTFmTDNxX2V1Sk5vWldlSWRRWWYtWjVkZ0QxUk5qX2xWZDkwQUdtUXBvZVFTN09XZmk4cHFTUjlUM00zZGc?oc=5",
-   "date": "2026-12-28T01:09:49Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "51d844ebf8",
-   "first": "2026-12-28T01:09:49Z",
-   "last": "2026-12-28T01:09:49Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Sonya Darkhallow Boss Guide - Barrow Deeps",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnp3VDhmYTZmUTZwelZ1aEplOGxvYTJydjNfNFFEWkkyRkFwdzY0aTJEaG1pMkxMVFJ2M203Mkk4RmJLZjJ4a3NQT3V0ZElyY1hqWGJ6Tmxqcm1TSUFOZ0o0UzhaV0E2aF9sQW9lRmNaeEF4bDRvMWEtRUVqVzVuSER0R1NJMFF5QW5nVExRZTgwZDBmM1Y3NThnQUV2LTI5M0ZiTHkySXg?oc=5",
-   "date": "2026-12-28T01:09:49Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "1b8e4b630f",
-   "first": "2026-12-28T01:09:49Z",
-   "last": "2026-12-28T01:09:49Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Arcane Mage Guide | Avoid",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85MWhMQWtYVmIwdDNsYTNvU1N1Y0JENExSOVY3YjZnbFNuUmhQcEV5STlwRlpQaHYwR2cwa1RjVV9WekdScjFYMU9EZ2hPdnQ1WFljaGQteEtDbkYzcU9ZMTNGbDBjOVJnRDJDQlhQX21HbTc2NnpF?oc=5",
-   "date": "2026-12-27T23:53:28Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "3a7dd8f914",
-   "first": "2026-12-27T23:53:28Z",
-   "last": "2026-12-27T23:53:28Z",
-   "tags": [],
-   "classes": [
-    "mage"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Blizzard teases a 10-player WoW: Forever raid with pirate vibes, GamesRadar+ reports",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jU1BFajNUNGhlcXZHZmhYOVpKbUFZWThhOEcwWGtqSDJYcERybG1ieHBtZW5rV04wVWkwZDZBNUtHUDAzSktR?oc=5",
-   "date": "2026-12-27T21:41:34Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Digg",
-   "icon": "inv_misc_spyglass_03",
-   "id": "1834e3e57a",
-   "first": "2026-12-27T21:41:34Z",
-   "last": "2026-12-27T21:41:34Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever Players Return to an Old Gold Farm After Nerfs",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUZYdFZUVnN5WktyeHJMbV9mNUJNcll0MTZpZHdVSTE5R0FCN2JyUUh6N2FHZkdmS25fV1IwcTZDSmNuOVJvOExTZFlkSFpzRmx4RktBUEU5bm82ZXMzVXRuWF9kYWR4Y2x3d2ZncW9LdlhLeDhpckRoQ1hibXgxYTU1d2hLeVMyX1hodzRleHEtaTQ1cUUwbU1QNA?oc=5",
-   "date": "2026-12-27T21:25:02Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "dd05c4cd09",
-   "first": "2026-12-27T21:25:02Z",
-   "last": "2026-12-27T21:25:02Z",
-   "tags": [
-    "economy"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
-   "date": "2026-12-27T19:46:45Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "a6b21e1a03",
-   "first": "2026-12-27T19:46:45Z",
-   "last": "2026-12-27T19:46:45Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "warrior"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
-   "date": "2026-12-27T19:04:57Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "af7124b1a2",
-   "first": "2026-12-27T19:04:57Z",
-   "last": "2026-12-27T19:04:57Z",
-   "tags": [],
-   "classes": [
-    "shaman"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "What Are Undermine Reals & How to Earn Them in WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYXprRVVIVWY3QVdqZWFaQlRyWHVVNC0xeE9zSzRVanV3ank2LS04Q0JWdkdyUmM2M192NDRCUkhzZXMwUHJ2cHlQcjdaYXRTdG84RUdDQklEQlNIZHI1Tnl0VzlLZlpKYWozU1R1UzVvX1JtWnpXVENQWmRyajBKbVlFczl0cmZ5bHc?oc=5",
-   "date": "2026-12-27T18:46:14Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "8bbbb7fb49",
-   "first": "2026-12-27T18:46:14Z",
-   "last": "2026-12-27T18:46:14Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Paladin Leveling Guide by Ruse Cruize - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRUl4STE2azhsM3B5ZEZNLXAxRTVPVVVzelUzbnBSMGxVbVprVUxXTU91MnRHcHVPZEstZUY0NDZJeWNLTTdoeXUxeUFDTGFNcXRVYXVXVmVJUE91V0I0aE1vWFFmUEtweGRFcDVsTmZDVDRiRVQwQ05MTnVNMGRWTWV3?oc=5",
-   "date": "2026-12-27T18:34:31Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "47d6670761",
-   "first": "2026-12-27T18:34:31Z",
-   "last": "2026-12-27T18:34:31Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "paladin"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Looking to take on the Hyjal Summit raid with your guild? Here's where to find its entrance.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlZNQnVBVWxxLXlpSjlpYUV6MmFFb18wTmtjdnZXcXR0clF1TFhXNFY5U3VGa2JhVEtCRXloemRXcHRYZGlKbG1EYnJKN2NEUjRUb2pZVDJlbjI3emFSQU9Uek9JWW0zNllVLXdGdEVZSzJ2TmluTHJFbi1mMkRPMWdrRFlXbEw1?oc=5",
-   "date": "2026-12-27T18:22:59Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "710dc20536",
-   "first": "2026-12-27T18:22:59Z",
-   "last": "2026-12-27T18:22:59Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Looking to take on the Barrow Deeps raid with your guild? Here's where to find its entrance in Winterspring.",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk91d2lqN3RqWkJRWHdsdGFRZnJpS0ZqZTdrQ005U0d3R2VxRlNpSTF6eGhHVjMyNXMxYXhERG9NZU9vdHh4SzZwNjJmMHp2aUhuLU1WQXA3Z081Z1hpRGRvRV9zeThIeWU4azY2UWwzWFI4TGtncFFPSDF6clBMTU82QWhlWjVEV2diVg?oc=5",
-   "date": "2026-12-27T18:01:03Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "7f185db432",
-   "first": "2026-12-27T18:01:03Z",
-   "last": "2026-12-27T18:01:03Z",
-   "tags": [
-    "raids"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Want to Get Past the Elites Near the Hyjal Entrance? Here's What We Did!",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQckdQdk9oRkhoenoxWVRQSFNYOEpaeEtSTEFYcnJoWVRCcFBwam5Ya01UQjhxM25jMGo2REZrenowLU5UWXllYm5odkJsMnJ0am92ZmJwQ0p4QTB6emVhanhELVZXcFFrSTVfa3BKYnVKZ2JJVlhyRXVIZnRjaEZfd1BXM1FOZw?oc=5",
-   "date": "2026-12-27T18:00:28Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "849ba6dcd2",
-   "first": "2026-12-27T18:00:28Z",
-   "last": "2026-12-27T18:00:28Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Darnassus PRIEST TRAINER! Location - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1dWlBaHhqMEp1Zk9BSjkxNVg5U2pUODhwQ0g0Rk4tQTl2aHVXZFVqZzZ3UVdPNVhsUDhvVmJkcTd1VExVckg5M0FxelNvaDBTY0N4WUNyRlY4SGhM?oc=5",
-   "date": "2026-12-27T17:58:43Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "YouTube",
-   "icon": "inv_misc_spyglass_03",
-   "id": "c913c47cca",
-   "first": "2026-12-27T17:58:43Z",
-   "last": "2026-12-27T17:58:43Z",
-   "tags": [],
-   "classes": [
-    "priest"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Doug Has One Life Left | A WoW Forever Short Film - YouTube",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CVktVeTV4dXRNV3BaTTF5RGpxVXQ4dGRpUEJaYnhUWGxFSWlab2VCRGRVYV9MSHVjVjV3?oc=5",
-   "date": "2026-12-27T17:29:56Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Howl.link",
-   "icon": "inv_misc_spyglass_03",
-   "id": "27b409e960",
-   "first": "2026-12-27T17:29:56Z",
-   "last": "2026-12-27T17:29:56Z",
    "tags": [],
    "classes": [],
    "n": 1,
@@ -737,8 +767,8 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "raids",
     "items",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -828,7 +858,7 @@
     "realms"
    ],
    "classes": [],
-   "n": 4,
+   "n": 3,
    "official": true,
    "also": [
     {
@@ -844,13 +874,6 @@
      "source": "Wowhead",
      "label": "press",
      "date": "2026-12-16T18:02:03Z"
-    },
-    {
-     "title": "WoW Forever Hardcore Arrives February 4 With New Rules",
-     "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules/",
-     "source": "Warcraft Tavern",
-     "label": "press",
-     "date": "2026-12-16T20:25:02Z"
     }
    ]
   },
@@ -866,8 +889,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -905,8 +928,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "economy",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1146,8 +1169,8 @@
    "last": "2026-12-17T06:35:00Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -1168,8 +1191,8 @@
    "last": "2026-12-17T06:24:25Z",
    "tags": [
     "raids",
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -1272,8 +1295,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1313,6 +1336,26 @@
      "date": "2026-12-16T22:26:05Z"
     }
    ]
+  },
+  {
+   "title": "WoW Forever Hardcore Arrives February 4 With New Rules",
+   "url": "https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-arrives-february-4-with-new-rules/",
+   "date": "2026-12-16T20:25:02Z",
+   "label": "press",
+   "source": "Warcraft Tavern",
+   "summary": "The Hardcore ruleset for WoW Forever will go live on February 4, 2027, bringing a challenging new way to approach the game with some new rules and features, all designed around the central mechanic of death being permanent. Characters who die on Hardcore…",
+   "who": "Luxrah",
+   "icon": "inv_misc_food_15",
+   "id": "ca799bbad8",
+   "first": "2026-12-16T20:25:02Z",
+   "last": "2026-12-16T20:25:02Z",
+   "tags": [
+    "realms"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
   },
   {
    "title": "New 22 Slot Bag Available in WoW: Forever",
@@ -1456,10 +1499,10 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "pvp",
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 4,
@@ -1689,8 +1732,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1709,10 +1752,10 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "pvp",
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 3,
@@ -1786,8 +1829,8 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "raids",
     "items",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -1834,8 +1877,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1872,8 +1915,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [
     "warrior"
@@ -1900,8 +1943,8 @@
    ],
    "classes": [
     "paladin",
-    "warrior",
-    "shaman"
+    "shaman",
+    "warrior"
    ],
    "n": 3,
    "official": true,
@@ -1955,8 +1998,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1975,8 +2018,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1996,8 +2039,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2086,9 +2129,9 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
+    "items",
     "raids",
     "professions",
-    "items",
     "hotfix"
    ],
    "classes": [],
@@ -2288,8 +2331,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -2316,8 +2359,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2409,8 +2452,8 @@
     "story"
    ],
    "classes": [
-    "paladin",
-    "shaman"
+    "shaman",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -2487,8 +2530,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2895,9 +2938,9 @@
     "hotfix"
    ],
    "classes": [
-    "druid",
     "hunter",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -3023,8 +3066,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3090,8 +3133,8 @@
     "story"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -3165,9 +3208,9 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
+    "items",
     "professions",
     "classes",
-    "items",
     "hotfix"
    ],
    "classes": [],
@@ -3227,8 +3270,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3285,8 +3328,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3498,8 +3541,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "business",
-    "items"
+    "items",
+    "business"
    ],
    "classes": [],
    "n": 2,
@@ -3694,29 +3737,189 @@
    "n": 1,
    "official": true,
    "also": []
-  },
-  {
-   "title": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-   "url": "https://www.wowhead.com/forever/blue-tracker/news/us/24316096",
-   "date": "2026-11-24T19:47:07Z",
-   "label": "official",
-   "source": "Wowhead Blue Tracker",
-   "summary": "As a storm rages in the skies above, the young people of the Riverglades gather around a campfire to hear the stories behind their history’s legends from the great Demar Brant. Through tales of war,... By Blizzard Entertainment on 2026/11/24 at 1:47 PM",
-   "icon": "inv_scroll_03",
-   "id": "6dd405648e",
-   "first": "2026-11-24T19:47:07Z",
-   "last": "2026-11-24T19:47:07Z",
-   "tags": [
-    "story",
-    "professions"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": true,
-   "also": []
   }
  ],
  "items": [
+  {
+   "title": "Teldrassil Hardcore Survival Guide | WoW Forever (Revised Draft)",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORHhHOWxVczY0cFFtYzlVbEw5SGJXaEVZQVZxdnRfdUZtVE1meHRQQ3NHOVR2RjNWUkpQMnlJWDhDUGRpUzl5cEpBMnJyTEx0bUxnMVFsNU81cmhuMjNTeTZhdWo0N09jWEpnV3pETUNkU0Z0MllWMzl1QnhOV2pzVE9tYWh2ZWM4dFV0Ri1RaUV6QUhhZGV1MHBTaWpKOS0ySTJ0XzVHOGhXRC1sQllBRXFGYnY2OFEzSHlwTUVMYw?oc=5",
+   "date": "2026-12-29T00:03:45Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Elwynn Forest Hardcore Survival Guide | WoW Forever (Revised Draft)",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWU0wZWZLaUNyWXdqR1Q0SklwTlJjMlRpNlZ4RmtIeFJOYmh6YW1VTXpxZVY1bUdsMmZXa0RSc2NPUldWZTZYLVpSX2F2eGR0RHM2TkFNREZ5SU0tc2NRWlZLUVJOQnU3cUtnV1I4Yk92clZwZDlGQ1l1VkN6NnpjSFQ2dks4dzc0YUdxTFdnRFpkdWd2SFZ2NERMQjVmRlgyUUVnVEF1ZkhQaWh6aFBYM284eWdSNDkyVkxrSlNKV2lfb3c?oc=5",
+   "date": "2026-12-29T00:03:45Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Is the WoW Token coming to WoW Forever? Blizzard says \"no plans\"",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNlFralVZMWNjZHR1Y2pPX19mWUdoLXRvMFBHLTFMVkF0OUkwb1E2RnJWQkdYZFVIdlJmMjhQaGEwSzJPcFhHVnFFejNCdVVKMVZhNHFDNXlHZ2ZEN1dJdGlzc2JaV1hCcjZHZE1BU1Q4WTY2Zzd5NTJHWmFPSXZEMHVVNjVMY0xaYjRZRXhKbHAtaGRa?oc=5",
+   "date": "2026-12-28T22:58:00Z",
+   "who": "Destructoid",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Did You Know the Prairie Wolf Pup Companion Pet Can Do Tricks?",
+   "url": "https://www.warcrafttavern.com/forever/news/did-you-know-the-prairie-wolf-pup-companion-pet-can-do-tricks/",
+   "date": "2026-12-28T22:53:14Z",
+   "summary": "It’s been just under two months since WoW Forever launched, and players are still uncovering some of the smaller, charming additions scattered throughout Azeroth. Among the cuter additions is a whole host of new companion pets to add to your collection,…",
+   "who": "Sponge",
+   "source": "Warcraft Tavern",
+   "label": "press",
+   "icon": "inv_misc_food_15",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Shadowfang Keep Hardcore Quests, Loot & Survival Guide Forever WoW",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUlNvaWktY2k0ckhyclVoOU96SzNVVURpV2Rua3BEUTRwT2hEal9tdG1YNV96RjRXOEN1MU1jTDFRVlBXYUYtWjdwWkNVUGpmcXRhUG5fQ2FoQmp3bnQ1WFpaVkJDOVRVS1NSaFZmaVFLOXhPYnB6YVVBam1LWjZkN3BRMWJrb3doM1hYZDRmNHY2dFlYSW91Slh5dFBROF9zQnlXSHVaN3c3U3NTeU1BejhUeXQ1QjRKaHVZT3pDZmQxckFkQUlxY3B4Yw?oc=5",
+   "date": "2026-12-28T22:24:16Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items",
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Blackfathom Deeps Hardcore Quests, Loot & Survival Guide Forever WoW",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTBVbGFPMTdka3ZkT2NnSjdSQ2Y1dWliTFlyeTNSbW85SWt0cGNOdDZ6OURhMFBSanA2MGt0ZTI4V3lTcm9LMmNXTGIxS0hSUTlMOVZPamwtbHNvYWNNWDB5TGlvWklVU29ORkVoWTdEeC1tTldjNkJrYlppUjFidFhXVHF3MDhRM0k5RnR0eFNXTnFiM2szMFd1MWYyOWgydHhlN0VoWkV0T3dxbmtnVlowWjVTZ0dITW1VS2JxODJxNjFXTGRGYTVmS29NQQ?oc=5",
+   "date": "2026-12-28T22:24:16Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items",
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Gnomeregan Hardcore Quests, Loot & Survival Guide Forever WoW",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRFJJWmdJM19iMUtCUnZxbmFjN1pVaUZ6X2VhZXhQWjNZcnlkRU1lNmYtSk1iTC1kR0tJTnR2LXh1MTR4WTVXdWo5dkVXYU1VbUNKeTFXN1lzazY3aG1wUkJtTGttUzYxNkd6YldsMkQ5QmNfYktBUUFrY1gzajZjN3dPWThaTVg3azNjYWpqOWo3YWJ6XzR0M1QzMVlWcnVTbmlPdTlxVDByOU5hN2ZEdEJpaGgxNFU5dVJUOWhQRzY5cHlq?oc=5",
+   "date": "2026-12-28T22:24:16Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items",
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Scarlet Monastery: Library Hardcore Quests, Loot & Survival Guide Forever WoW",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXlzYnZEOXVZM2M4YXJvS1UzeXkwdDdlTURNaHc2YWlReTAtUkliVlZjWGw0UlFLTFpDYV9EVTBpc3MwZklqcDl3Y3kzMFU0NURMVm5haV9rOV9IbGg1TEplanBjUXh0c3R4WmxVQ2F6RUpZMEZwQURVakxSeEFoUGpudjZfR0pZT0JVcEI3R0N2ZklZMEFqSzBuWGtYak9yQUZ5OWlYbzk0dE0xbHZ0VllONi1YSWJrVS03RUtSNEZSdjNjS3JGcVZBdVV6Z2tHR3M0UW9FYzY?oc=5",
+   "date": "2026-12-28T22:24:16Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items",
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Scarlet Monastery: Graveyard Hardcore Quests, Loot & Survival Guide Forever WoW",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdDN6V2ttVnhfMno3WW1lZm5MYzdQZ1NfTWJoaEt6NEZ4NkFMbEJGa3BRdnl0eWU4WGgtdzREV2ttdkFzLVZYWkg1M0dXQ2ZHRnpzNktNUHZNZ2tWbld1VlUtXzhiY0FTYm00YjlLY0FZTUxLLW5LWVlzcnAyeURITDZYMVR6OHVBeVFsYjYzaUNZb1pVQ21POGdxUGF4Tm5OSTNybzZYYUN3WTRKZXp3VUt4R0lySTBUUERYRm9CLXBZaVl1S2Z6R25tS3lFU1JjZ2laU3JKTDZOQ0k?oc=5",
+   "date": "2026-12-28T22:24:16Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items",
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Scarlet Monastery: Cathedral Hardcore Quests, Loot & Survival Guide Forever WoW",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLTNkdTgtUEJDSjBtWWpwRlRLTzRXVVVqSTJvU1BMS0R2MHhzNmdMcGtNWmlGRk5pTEJFSHBYRS1jT1l0TU5vcDhjNGUySlJ3S2xFbzRNU0F0MVpqV2JvZXdWbDd6dlFrcjA2Z2o2UjUwOTlQUzlMLTlDZ3dtdUo0UjFqUUwxbjVzSm90WE1saE55V3dyNktaeWx1eU5qZVI4VzY0M2hpcTlUWVVScTZ6eEtIdkFCbk1XcE1wWDl0bjBwdkI3bUQtd0FoVFJ3bzBhOUw1eVJPOVdOQ0U?oc=5",
+   "date": "2026-12-28T22:24:16Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "items",
+    "realms"
+   ],
+   "classes": []
+  },
+  {
+   "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
+   "date": "2026-12-28T22:18:18Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [
+    "rogue"
+   ]
+  },
+  {
+   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
+   "date": "2026-12-28T21:50:23Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes",
+    "items"
+   ],
+   "classes": [
+    "shaman"
+   ]
+  },
+  {
+   "title": "Beast Mastery Hunter PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnlxVG92OGNmbDE2RHVwbm1nOHV5aTlraGFGWVQtLTJDME1lYk1FNWZZWHpVc0JUaFkyUFpPYUJGQVFSLVR1Y0FPbEpRanl0aWd2UHJaQnFJWElSb0Frd1d2UnFKUkR1TF9BMlpnSHY0dlFmUjc0QTRtVzliSEg2ZEd5aGtVNFdoLV96Um9B?oc=5",
+   "date": "2026-12-28T19:35:35Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "hunter"
+   ]
+  },
   {
    "title": "Don’t Forget to Open Your Winter Veil Presents in WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/dont-forget-to-open-your-winter-veil-presents-in-wow-forever/",
@@ -3740,6 +3943,17 @@
    "tags": [
     "professions"
    ],
+   "classes": []
+  },
+  {
+   "title": "The Admiral's Orders - WoW Forever Quest (1/2)",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94MFZUNnJ2NndYZUlZMWh4WjQzNE1VbjNESEg4QXN3a1VPSFc5UDV5VjRYclFCVjRwZDB2QlR3blNoWmRxXy1Jai0tOVRZck5GcEJzVzcxT0Qtd18y?oc=5",
+   "date": "2026-12-28T16:26:42Z",
+   "who": "YouTube",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
    "classes": []
   },
   {
@@ -3804,6 +4018,19 @@
    "classes": []
   },
   {
+   "title": "Demonology Warlock | Hadoogin - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0k1eHFKN3hhQzNyZEIwZ0dkSzktWlVXbzRpZG9Gb0kzZkkzcGhCaWdiSlZvUVpUMjlBcS15Y3h4V3VBaGVNNGd6NTFfbmRvTmVKNGsyTnVzNXk5R1p2OERZU0NhemVnZE4yeUIxVWsxYmhOd0hrMTdfUjZUWWk4Tg?oc=5",
+   "date": "2026-12-28T13:10:30Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "warlock"
+   ]
+  },
+  {
    "title": "Balance Druid Leveling Guide 1-60 - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGFLUUpvMWpBQWNFcklqSDFqNTZsYmFnNWt6cGVrYTZxZ05qQm9nbVQ3M3h6Mk9kcV9kd2pXdFozeTEtenhDeEpnSTRxNVBGZ0gxSDBVWE5rREwzWjQtS1ZMMDNVOWZIc3VyUjZyUm1vUENhaWJvS2NwcTdTdkZKcFl4bUludThtRVhz?oc=5",
    "date": "2026-12-28T13:08:33Z",
@@ -3856,186 +4083,6 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVA5RUlsa1ZiX0EzRHE3QWd0UUZFX2VnaDJRem5xTFVncmk5X1JBbWVoSVJQWkljWldxREVpLUlGYlF2dC1hSUQzNEg3bW5oTlpsR2xscXMzcFhUbGI1TjdZckJORzVMX1UxTDV2NGRwT24wSDdTQ25MVVNTZ2M0bVFSNEhkOTg?oc=5",
    "date": "2026-12-28T09:18:00Z",
    "who": "Sportskeeda",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Del'lynar Songwood Boss Guide - Barrow Deeps",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNHdtZkIycy1QdlFmbnFwS2xuNnpEVWJ5aFRZM0ZVcVdxTS0tc1NMdDA1bjdReEtTWWw3YWlDZHlzRXFUUDlyWElSX1c0NWNLQU9XSzNJNEhiZ3NZQUM5QUNfaW1qTXVJTk10eTk2ZTFmTDNxX2V1Sk5vWldlSWRRWWYtWjVkZ0QxUk5qX2xWZDkwQUdtUXBvZVFTN09XZmk4cHFTUjlUM00zZGc?oc=5",
-   "date": "2026-12-28T01:09:49Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Sonya Darkhallow Boss Guide - Barrow Deeps",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnp3VDhmYTZmUTZwelZ1aEplOGxvYTJydjNfNFFEWkkyRkFwdzY0aTJEaG1pMkxMVFJ2M203Mkk4RmJLZjJ4a3NQT3V0ZElyY1hqWGJ6Tmxqcm1TSUFOZ0o0UzhaV0E2aF9sQW9lRmNaeEF4bDRvMWEtRUVqVzVuSER0R1NJMFF5QW5nVExRZTgwZDBmM1Y3NThnQUV2LTI5M0ZiTHkySXg?oc=5",
-   "date": "2026-12-28T01:09:49Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Arcane Mage Guide | Avoid",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85MWhMQWtYVmIwdDNsYTNvU1N1Y0JENExSOVY3YjZnbFNuUmhQcEV5STlwRlpQaHYwR2cwa1RjVV9WekdScjFYMU9EZ2hPdnQ1WFljaGQteEtDbkYzcU9ZMTNGbDBjOVJnRDJDQlhQX21HbTc2NnpF?oc=5",
-   "date": "2026-12-27T23:53:28Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "mage"
-   ]
-  },
-  {
-   "title": "Blizzard teases a 10-player WoW: Forever raid with pirate vibes, GamesRadar+ reports",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jU1BFajNUNGhlcXZHZmhYOVpKbUFZWThhOEcwWGtqSDJYcERybG1ieHBtZW5rV04wVWkwZDZBNUtHUDAzSktR?oc=5",
-   "date": "2026-12-27T21:41:34Z",
-   "who": "Digg",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "World of Warcraft: Forever Players Return to an Old Gold Farm After Nerfs",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUZYdFZUVnN5WktyeHJMbV9mNUJNcll0MTZpZHdVSTE5R0FCN2JyUUh6N2FHZkdmS25fV1IwcTZDSmNuOVJvOExTZFlkSFpzRmx4RktBUEU5bm82ZXMzVXRuWF9kYWR4Y2x3d2ZncW9LdlhLeDhpckRoQ1hibXgxYTU1d2hLeVMyX1hodzRleHEtaTQ1cUUwbU1QNA?oc=5",
-   "date": "2026-12-27T21:25:02Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "economy"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
-   "date": "2026-12-27T19:46:45Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "warrior"
-   ]
-  },
-  {
-   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
-   "date": "2026-12-27T19:04:57Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "shaman"
-   ]
-  },
-  {
-   "title": "What Are Undermine Reals & How to Earn Them in WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYXprRVVIVWY3QVdqZWFaQlRyWHVVNC0xeE9zSzRVanV3ank2LS04Q0JWdkdyUmM2M192NDRCUkhzZXMwUHJ2cHlQcjdaYXRTdG84RUdDQklEQlNIZHI1Tnl0VzlLZlpKYWozU1R1UzVvX1JtWnpXVENQWmRyajBKbVlFczl0cmZ5bHc?oc=5",
-   "date": "2026-12-27T18:46:14Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Paladin Leveling Guide by Ruse Cruize - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRUl4STE2azhsM3B5ZEZNLXAxRTVPVVVzelUzbnBSMGxVbVprVUxXTU91MnRHcHVPZEstZUY0NDZJeWNLTTdoeXUxeUFDTGFNcXRVYXVXVmVJUE91V0I0aE1vWFFmUEtweGRFcDVsTmZDVDRiRVQwQ05MTnVNMGRWTWV3?oc=5",
-   "date": "2026-12-27T18:34:31Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "paladin"
-   ]
-  },
-  {
-   "title": "Looking to take on the Hyjal Summit raid with your guild? Here's where to find its entrance.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlZNQnVBVWxxLXlpSjlpYUV6MmFFb18wTmtjdnZXcXR0clF1TFhXNFY5U3VGa2JhVEtCRXloemRXcHRYZGlKbG1EYnJKN2NEUjRUb2pZVDJlbjI3emFSQU9Uek9JWW0zNllVLXdGdEVZSzJ2TmluTHJFbi1mMkRPMWdrRFlXbEw1?oc=5",
-   "date": "2026-12-27T18:22:59Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Looking to take on the Barrow Deeps raid with your guild? Here's where to find its entrance in Winterspring.",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk91d2lqN3RqWkJRWHdsdGFRZnJpS0ZqZTdrQ005U0d3R2VxRlNpSTF6eGhHVjMyNXMxYXhERG9NZU9vdHh4SzZwNjJmMHp2aUhuLU1WQXA3Z081Z1hpRGRvRV9zeThIeWU4azY2UWwzWFI4TGtncFFPSDF6clBMTU82QWhlWjVEV2diVg?oc=5",
-   "date": "2026-12-27T18:01:03Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "raids"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Want to Get Past the Elites Near the Hyjal Entrance? Here's What We Did!",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQckdQdk9oRkhoenoxWVRQSFNYOEpaeEtSTEFYcnJoWVRCcFBwam5Ya01UQjhxM25jMGo2REZrenowLU5UWXllYm5odkJsMnJ0am92ZmJwQ0p4QTB6emVhanhELVZXcFFrSTVfa3BKYnVKZ2JJVlhyRXVIZnRjaEZfd1BXM1FOZw?oc=5",
-   "date": "2026-12-27T18:00:28Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Darnassus PRIEST TRAINER! Location - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1dWlBaHhqMEp1Zk9BSjkxNVg5U2pUODhwQ0g0Rk4tQTl2aHVXZFVqZzZ3UVdPNVhsUDhvVmJkcTd1VExVckg5M0FxelNvaDBTY0N4WUNyRlY4SGhM?oc=5",
-   "date": "2026-12-27T17:58:43Z",
-   "who": "YouTube",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "priest"
-   ]
-  },
-  {
-   "title": "Doug Has One Life Left | A WoW Forever Short Film - YouTube",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CVktVeTV4dXRNV3BaTTF5RGpxVXQ4dGRpUEJaYnhUWGxFSWlab2VCRGRVYV9MSHVjVjV3?oc=5",
-   "date": "2026-12-27T17:29:56Z",
-   "who": "Howl.link",
    "source": "Google News",
    "label": "press",
    "icon": "inv_misc_spyglass_03",
@@ -6740,20 +6787,6 @@
    "icon": "inv_scroll_03",
    "tags": [
     "business"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-   "url": "https://www.wowhead.com/forever/blue-tracker/news/us/24316096",
-   "date": "2026-11-24T19:47:07Z",
-   "summary": "As a storm rages in the skies above, the young people of the Riverglades gather around a campfire to hear the stories behind their history’s legends from the great Demar Brant. Through tales of war,... By Blizzard Entertainment on 2026/11/24 at 1:47 PM",
-   "source": "Wowhead Blue Tracker",
-   "label": "official",
-   "icon": "inv_scroll_03",
-   "tags": [
-    "professions",
-    "story"
    ],
    "classes": []
   }

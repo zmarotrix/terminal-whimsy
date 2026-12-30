@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:42:33Z",
+ "updated": "2026-12-30T05:02:45Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,46 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
+   "date": "2026-12-30T00:33:17Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "f3b9b8729d",
+   "first": "2026-12-30T00:33:17Z",
+   "last": "2026-12-30T00:33:17Z",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [
+    "rogue"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Demonology Warlock | Hadoogin - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0k1eHFKN3hhQzNyZEIwZ0dkSzktWlVXbzRpZG9Gb0kzZkkzcGhCaWdiSlZvUVpUMjlBcS15Y3h4V3VBaGVNNGd6NTFfbmRvTmVKNGsyTnVzNXk5R1p2OERZU0NhemVnZE4yeUIxVWsxYmhOd0hrMTdfUjZUWWk4Tg?oc=5",
+   "date": "2026-12-29T22:55:02Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "ca9319dd8b",
+   "first": "2026-12-29T22:55:02Z",
+   "last": "2026-12-29T22:55:02Z",
+   "tags": [],
+   "classes": [
+    "warlock"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "World of Warcraft: Forever Players Are Quitting After Hitting Level 60",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGJhdEo3eFFHUEUwYkNOeEJ5RnFXR0gyLUdHdDZONG9GYWcydndYQTRkamYydHllNzk3R2xCeWZkbGVjQ0NUdHJvZmRiMkl6b0dKVFh6WVNKOTNLb1pZam1mNVFUUThEdnpDczhwQ25VQjNoOVR1YVJTSnloVEdsdzg4WDAwbUtXNm1zUmhlVzhzSjA?oc=5",
@@ -68,6 +108,27 @@
    "also": []
   },
   {
+   "title": "Beast Mastery Hunter PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnlxVG92OGNmbDE2RHVwbm1nOHV5aTlraGFGWVQtLTJDME1lYk1FNWZZWHpVc0JUaFkyUFpPYUJGQVFSLVR1Y0FPbEpRanl0aWd2UHJaQnFJWElSb0Frd1d2UnFKUkR1TF9BMlpnSHY0dlFmUjc0QTRtVzliSEg2ZEd5aGtVNFdoLV96Um9B?oc=5",
+   "date": "2026-12-29T21:26:44Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "8c3f7bfbba",
+   "first": "2026-12-29T21:26:44Z",
+   "last": "2026-12-29T21:26:44Z",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "hunter"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
    "title": "World of Warcraft: Forever Warlocks Have a Controversial New Gold Farm",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMQXNZMkRYZ1kzdmRJZzdzY2oyMVdoY0RSQnI4aExJWjgyMUlXRXR5aWpqSnJnbnJERnAyVGVvaDR5RTNpLWZMelkzd2FRVWFSdXpsWm5pTlI2M1pFMkpLY0xMMUFIRjh3RzBvaC1ORlV4c3duMXhxZ2xWTQ?oc=5",
    "date": "2026-12-29T20:54:31Z",
@@ -83,6 +144,29 @@
    ],
    "classes": [
     "warlock"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
+   "date": "2026-12-29T20:33:54Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "c03932eb6f",
+   "first": "2026-12-29T20:33:54Z",
+   "last": "2026-12-29T20:33:54Z",
+   "tags": [
+    "items",
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "shaman"
    ],
    "n": 1,
    "official": false,
@@ -123,6 +207,23 @@
    "tags": [
     "classes"
    ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever – Where to Fish for Winter Squid in Azshara",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmx1c2E3MndFZFJNLVoxNHJ5SzluT3N1dDNiN3BnRWRVQ3FWbEpVVzBuS3Q5NGs4MGd5RXRZSThPYTdRM0lHMzRYV0dkSnZ2U21MOXo5V21RZTJHVjkySVZ6enFiNTg5TlBLektLTjMwNmlMZ2l2M3VMOUJiendiamtMSkU0dWtMYVdaMk9SajktU2R0dUM0?oc=5",
+   "date": "2026-12-29T19:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Guided.news",
+   "icon": "inv_misc_spyglass_03",
+   "id": "e55cece350",
+   "first": "2026-12-29T19:00:00Z",
+   "last": "2026-12-29T19:00:00Z",
+   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -415,106 +516,6 @@
    "also": []
   },
   {
-   "title": "Gnomeregan Hardcore Quests, Loot & Survival Guide Forever WoW",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRFJJWmdJM19iMUtCUnZxbmFjN1pVaUZ6X2VhZXhQWjNZcnlkRU1lNmYtSk1iTC1kR0tJTnR2LXh1MTR4WTVXdWo5dkVXYU1VbUNKeTFXN1lzazY3aG1wUkJtTGttUzYxNkd6YldsMkQ5QmNfYktBUUFrY1gzajZjN3dPWThaTVg3azNjYWpqOWo3YWJ6XzR0M1QzMVlWcnVTbmlPdTlxVDByOU5hN2ZEdEJpaGgxNFU5dVJUOWhQRzY5cHlq?oc=5",
-   "date": "2026-12-28T22:24:16Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "5bfefae5f6",
-   "first": "2026-12-28T22:24:16Z",
-   "last": "2026-12-28T22:24:16Z",
-   "tags": [
-    "items",
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Scarlet Monastery: Library Hardcore Quests, Loot & Survival Guide Forever WoW",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXlzYnZEOXVZM2M4YXJvS1UzeXkwdDdlTURNaHc2YWlReTAtUkliVlZjWGw0UlFLTFpDYV9EVTBpc3MwZklqcDl3Y3kzMFU0NURMVm5haV9rOV9IbGg1TEplanBjUXh0c3R4WmxVQ2F6RUpZMEZwQURVakxSeEFoUGpudjZfR0pZT0JVcEI3R0N2ZklZMEFqSzBuWGtYak9yQUZ5OWlYbzk0dE0xbHZ0VllONi1YSWJrVS03RUtSNEZSdjNjS3JGcVZBdVV6Z2tHR3M0UW9FYzY?oc=5",
-   "date": "2026-12-28T22:24:16Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "901efaad15",
-   "first": "2026-12-28T22:24:16Z",
-   "last": "2026-12-28T22:24:16Z",
-   "tags": [
-    "items",
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Scarlet Monastery: Graveyard Hardcore Quests, Loot & Survival Guide Forever WoW",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdDN6V2ttVnhfMno3WW1lZm5MYzdQZ1NfTWJoaEt6NEZ4NkFMbEJGa3BRdnl0eWU4WGgtdzREV2ttdkFzLVZYWkg1M0dXQ2ZHRnpzNktNUHZNZ2tWbld1VlUtXzhiY0FTYm00YjlLY0FZTUxLLW5LWVlzcnAyeURITDZYMVR6OHVBeVFsYjYzaUNZb1pVQ21POGdxUGF4Tm5OSTNybzZYYUN3WTRKZXp3VUt4R0lySTBUUERYRm9CLXBZaVl1S2Z6R25tS3lFU1JjZ2laU3JKTDZOQ0k?oc=5",
-   "date": "2026-12-28T22:24:16Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "1a7322493d",
-   "first": "2026-12-28T22:24:16Z",
-   "last": "2026-12-28T22:24:16Z",
-   "tags": [
-    "items",
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Scarlet Monastery: Cathedral Hardcore Quests, Loot & Survival Guide Forever WoW",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLTNkdTgtUEJDSjBtWWpwRlRLTzRXVVVqSTJvU1BMS0R2MHhzNmdMcGtNWmlGRk5pTEJFSHBYRS1jT1l0TU5vcDhjNGUySlJ3S2xFbzRNU0F0MVpqV2JvZXdWbDd6dlFrcjA2Z2o2UjUwOTlQUzlMLTlDZ3dtdUo0UjFqUUwxbjVzSm90WE1saE55V3dyNktaeWx1eU5qZVI4VzY0M2hpcTlUWVVScTZ6eEtIdkFCbk1XcE1wWDl0bjBwdkI3bUQtd0FoVFJ3bzBhOUw1eVJPOVdOQ0U?oc=5",
-   "date": "2026-12-28T22:24:16Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "b7fec6fc02",
-   "first": "2026-12-28T22:24:16Z",
-   "last": "2026-12-28T22:24:16Z",
-   "tags": [
-    "items",
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "The Stockade Hardcore Quests, Loot & Survival Guide Forever WoW",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQXkzRE41MDVWcVZXWlhVUWlkWG8xS3VyUmVVNTA0T1Q3YmFUX2NnalVBMVJnMmZIVThaOGVDdEFXZXQ4RHRIWEg0NHc2amk0WnRySGpYN1NRMVhiNXlPYTdsYWplUUFoTG90amdlNEprR2FlcHkzX2lPVWFtS1R0VjZXanRteEpUWHBVamVWbGhFaHRGbE5NSFJ4SjNHN0JIWTRkeXEyZXgzaFdfQU9GcERJcVl1QlRITUM2ODFuSG5DeUpvVk9Z?oc=5",
-   "date": "2026-12-28T22:23:03Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "e472b9931a",
-   "first": "2026-12-28T22:23:03Z",
-   "last": "2026-12-28T22:23:03Z",
-   "tags": [
-    "items",
-    "realms"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Don’t Forget to Open Your Winter Veil Presents in WoW Forever",
    "url": "https://www.warcrafttavern.com/forever/news/dont-forget-to-open-your-winter-veil-presents-in-wow-forever/",
    "date": "2026-12-28T18:05:44Z",
@@ -690,8 +691,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -753,8 +754,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -774,9 +775,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
+    "raids",
     "hotfix",
-    "items",
-    "raids"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -896,8 +897,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -935,8 +936,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "economy",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1068,9 +1069,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "hotfix",
     "professions",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1097,8 +1098,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1197,8 +1198,8 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "realms"
    ],
    "classes": [],
@@ -1281,9 +1282,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "hotfix",
     "ui",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1302,8 +1303,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1633,8 +1634,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [
@@ -1739,8 +1740,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1796,8 +1797,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1836,9 +1837,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
+    "raids",
     "hotfix",
-    "items",
-    "raids"
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1884,8 +1885,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1922,8 +1923,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [
     "warrior"
@@ -1950,8 +1951,8 @@
    ],
    "classes": [
     "paladin",
-    "shaman",
-    "warrior"
+    "warrior",
+    "shaman"
    ],
    "n": 3,
    "official": true,
@@ -1984,8 +1985,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2005,8 +2006,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2025,8 +2026,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2046,8 +2047,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2067,8 +2068,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -2136,10 +2137,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "hotfix",
     "professions",
-    "items",
-    "raids"
+    "raids",
+    "hotfix",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2175,8 +2176,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2236,8 +2237,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2257,8 +2258,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2278,8 +2279,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2366,8 +2367,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2455,8 +2456,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "shaman",
@@ -2618,8 +2619,8 @@
    "first": "2026-12-09T21:59:12Z",
    "last": "2026-12-09T21:59:12Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2682,13 +2683,13 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
+    "raids",
     "hotfix",
-    "classes",
-    "raids"
+    "classes"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -2742,9 +2743,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
+    "raids",
     "hotfix",
-    "classes",
-    "raids"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2940,13 +2941,13 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
+    "raids",
     "hotfix",
-    "classes",
-    "raids"
+    "classes"
    ],
    "classes": [
-    "hunter",
     "druid",
+    "hunter",
     "rogue"
    ],
    "n": 1,
@@ -3033,8 +3034,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3073,8 +3074,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3114,9 +3115,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
+    "raids",
     "classes",
-    "story",
-    "raids"
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3136,8 +3137,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "druid",
@@ -3215,8 +3216,8 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "hotfix",
     "professions",
+    "hotfix",
     "classes",
     "items"
    ],
@@ -3277,8 +3278,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3453,8 +3454,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "hotfix",
-    "pvp"
+    "pvp",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3548,8 +3549,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "items",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -3748,6 +3749,34 @@
  ],
  "items": [
   {
+   "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
+   "date": "2026-12-30T00:33:17Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [
+    "rogue"
+   ]
+  },
+  {
+   "title": "Demonology Warlock | Hadoogin - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0k1eHFKN3hhQzNyZEIwZ0dkSzktWlVXbzRpZG9Gb0kzZkkzcGhCaWdiSlZvUVpUMjlBcS15Y3h4V3VBaGVNNGd6NTFfbmRvTmVKNGsyTnVzNXk5R1p2OERZU0NhemVnZE4yeUIxVWsxYmhOd0hrMTdfUjZUWWk4Tg?oc=5",
+   "date": "2026-12-29T22:55:02Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "warlock"
+   ]
+  },
+  {
    "title": "World of Warcraft: Forever Players Are Quitting After Hitting Level 60",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGJhdEo3eFFHUEUwYkNOeEJ5RnFXR0gyLUdHdDZONG9GYWcydndYQTRkamYydHllNzk3R2xCeWZkbGVjQ0NUdHJvZmRiMkl6b0dKVFh6WVNKOTNLb1pZam1mNVFUUThEdnpDczhwQ25VQjNoOVR1YVJTSnloVEdsdzg4WDAwbUtXNm1zUmhlVzhzSjA?oc=5",
    "date": "2026-12-29T22:41:56Z",
@@ -3783,6 +3812,21 @@
    "classes": []
   },
   {
+   "title": "Beast Mastery Hunter PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnlxVG92OGNmbDE2RHVwbm1nOHV5aTlraGFGWVQtLTJDME1lYk1FNWZZWHpVc0JUaFkyUFpPYUJGQVFSLVR1Y0FPbEpRanl0aWd2UHJaQnFJWElSb0Frd1d2UnFKUkR1TF9BMlpnSHY0dlFmUjc0QTRtVzliSEg2ZEd5aGtVNFdoLV96Um9B?oc=5",
+   "date": "2026-12-29T21:26:44Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "hunter"
+   ]
+  },
+  {
    "title": "World of Warcraft: Forever Warlocks Have a Controversial New Gold Farm",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMQXNZMkRYZ1kzdmRJZzdzY2oyMVdoY0RSQnI4aExJWjgyMUlXRXR5aWpqSnJnbnJERnAyVGVvaDR5RTNpLWZMelkzd2FRVWFSdXpsWm5pTlI2M1pFMkpLY0xMMUFIRjh3RzBvaC1ORlV4c3duMXhxZ2xWTQ?oc=5",
    "date": "2026-12-29T20:54:31Z",
@@ -3795,6 +3839,23 @@
    ],
    "classes": [
     "warlock"
+   ]
+  },
+  {
+   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
+   "date": "2026-12-29T20:33:54Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes",
+    "items"
+   ],
+   "classes": [
+    "shaman"
    ]
   },
   {
@@ -3823,6 +3884,17 @@
    "tags": [
     "classes"
    ],
+   "classes": []
+  },
+  {
+   "title": "WoW Forever – Where to Fish for Winter Squid in Azshara",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmx1c2E3MndFZFJNLVoxNHJ5SzluT3N1dDNiN3BnRWRVQ3FWbEpVVzBuS3Q5NGs4MGd5RXRZSThPYTdRM0lHMzRYV0dkSnZ2U21MOXo5V21RZTJHVjkySVZ6enFiNTg5TlBLektLTjMwNmlMZ2l2M3VMOUJiendiamtMSkU0dWtMYVdaMk9SajktU2R0dUM0?oc=5",
+   "date": "2026-12-29T19:00:00Z",
+   "who": "Guided.news",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
    "classes": []
   },
   {
@@ -4011,76 +4083,6 @@
    "title": "Blackfathom Deeps Hardcore Quests, Loot & Survival Guide Forever WoW",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTBVbGFPMTdka3ZkT2NnSjdSQ2Y1dWliTFlyeTNSbW85SWt0cGNOdDZ6OURhMFBSanA2MGt0ZTI4V3lTcm9LMmNXTGIxS0hSUTlMOVZPamwtbHNvYWNNWDB5TGlvWklVU29ORkVoWTdEeC1tTldjNkJrYlppUjFidFhXVHF3MDhRM0k5RnR0eFNXTnFiM2szMFd1MWYyOWgydHhlN0VoWkV0T3dxbmtnVlowWjVTZ0dITW1VS2JxODJxNjFXTGRGYTVmS29NQQ?oc=5",
    "date": "2026-12-28T22:24:16Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "items",
-    "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Gnomeregan Hardcore Quests, Loot & Survival Guide Forever WoW",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRFJJWmdJM19iMUtCUnZxbmFjN1pVaUZ6X2VhZXhQWjNZcnlkRU1lNmYtSk1iTC1kR0tJTnR2LXh1MTR4WTVXdWo5dkVXYU1VbUNKeTFXN1lzazY3aG1wUkJtTGttUzYxNkd6YldsMkQ5QmNfYktBUUFrY1gzajZjN3dPWThaTVg3azNjYWpqOWo3YWJ6XzR0M1QzMVlWcnVTbmlPdTlxVDByOU5hN2ZEdEJpaGgxNFU5dVJUOWhQRzY5cHlq?oc=5",
-   "date": "2026-12-28T22:24:16Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "items",
-    "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Scarlet Monastery: Library Hardcore Quests, Loot & Survival Guide Forever WoW",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXlzYnZEOXVZM2M4YXJvS1UzeXkwdDdlTURNaHc2YWlReTAtUkliVlZjWGw0UlFLTFpDYV9EVTBpc3MwZklqcDl3Y3kzMFU0NURMVm5haV9rOV9IbGg1TEplanBjUXh0c3R4WmxVQ2F6RUpZMEZwQURVakxSeEFoUGpudjZfR0pZT0JVcEI3R0N2ZklZMEFqSzBuWGtYak9yQUZ5OWlYbzk0dE0xbHZ0VllONi1YSWJrVS03RUtSNEZSdjNjS3JGcVZBdVV6Z2tHR3M0UW9FYzY?oc=5",
-   "date": "2026-12-28T22:24:16Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "items",
-    "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Scarlet Monastery: Graveyard Hardcore Quests, Loot & Survival Guide Forever WoW",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdDN6V2ttVnhfMno3WW1lZm5MYzdQZ1NfTWJoaEt6NEZ4NkFMbEJGa3BRdnl0eWU4WGgtdzREV2ttdkFzLVZYWkg1M0dXQ2ZHRnpzNktNUHZNZ2tWbld1VlUtXzhiY0FTYm00YjlLY0FZTUxLLW5LWVlzcnAyeURITDZYMVR6OHVBeVFsYjYzaUNZb1pVQ21POGdxUGF4Tm5OSTNybzZYYUN3WTRKZXp3VUt4R0lySTBUUERYRm9CLXBZaVl1S2Z6R25tS3lFU1JjZ2laU3JKTDZOQ0k?oc=5",
-   "date": "2026-12-28T22:24:16Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "items",
-    "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "Scarlet Monastery: Cathedral Hardcore Quests, Loot & Survival Guide Forever WoW",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLTNkdTgtUEJDSjBtWWpwRlRLTzRXVVVqSTJvU1BMS0R2MHhzNmdMcGtNWmlGRk5pTEJFSHBYRS1jT1l0TU5vcDhjNGUySlJ3S2xFbzRNU0F0MVpqV2JvZXdWbDd6dlFrcjA2Z2o2UjUwOTlQUzlMLTlDZ3dtdUo0UjFqUUwxbjVzSm90WE1saE55V3dyNktaeWx1eU5qZVI4VzY0M2hpcTlUWVVScTZ6eEtIdkFCbk1XcE1wWDl0bjBwdkI3bUQtd0FoVFJ3bzBhOUw1eVJPOVdOQ0U?oc=5",
-   "date": "2026-12-28T22:24:16Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "items",
-    "realms"
-   ],
-   "classes": []
-  },
-  {
-   "title": "The Stockade Hardcore Quests, Loot & Survival Guide Forever WoW",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQXkzRE41MDVWcVZXWlhVUWlkWG8xS3VyUmVVNTA0T1Q3YmFUX2NnalVBMVJnMmZIVThaOGVDdEFXZXQ4RHRIWEg0NHc2amk0WnRySGpYN1NRMVhiNXlPYTdsYWplUUFoTG90amdlNEprR2FlcHkzX2lPVWFtS1R0VjZXanRteEpUWHBVamVWbGhFaHRGbE5NSFJ4SjNHN0JIWTRkeXEyZXgzaFdfQU9GcERJcVl1QlRITUM2ODFuSG5DeUpvVk9Z?oc=5",
-   "date": "2026-12-28T22:23:03Z",
    "who": "Mobalytics",
    "source": "Google News",
    "label": "press",

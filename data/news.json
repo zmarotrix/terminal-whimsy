@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:02:56Z",
+ "updated": "2026-12-31T16:02:41Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,66 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Priest Leveling Guide (1-60): Best Specs, Talents, Rotations and How to Get Your Mount Early - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkUmFFcmU3ZXB3bFQ1eDN4aG55ak4yazdBWEJ2TGxKTFhMS3ZLTjFXbEFQUUw1X1g3SDVQWnRRNGp6U2hPa0RBN2hUYjFWbndZNm9ZSU9YOG5lUDdrdUVDOHRRNFVkY2lTXzFRVGI1SGpTdXdNaFcxa0hpQnQ?oc=5",
+   "date": "2026-12-31T13:27:40Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "0c95a90077",
+   "first": "2026-12-31T13:27:40Z",
+   "last": "2026-12-31T13:27:40Z",
+   "tags": [
+    "classes",
+    "leveling"
+   ],
+   "classes": [
+    "priest"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW Forever boot speed enchants: Minor Speed 4% vs Speed 8% | SideQuest Dad",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1RYVg1UEtnQWNBdmtGWk1zdW0tUVNiaEtJQ09lckpRUkI4VnFXNjlvcDlaQnB1YXdFRldz?oc=5",
+   "date": "2026-12-31T11:29:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Howl.Link",
+   "icon": "inv_misc_spyglass_03",
+   "id": "616126f933",
+   "first": "2026-12-31T11:29:00Z",
+   "last": "2026-12-31T11:29:00Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Beast Mastery Hunter PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnlxVG92OGNmbDE2RHVwbm1nOHV5aTlraGFGWVQtLTJDME1lYk1FNWZZWHpVc0JUaFkyUFpPYUJGQVFSLVR1Y0FPbEpRanl0aWd2UHJaQnFJWElSb0Frd1d2UnFKUkR1TF9BMlpnSHY0dlFmUjc0QTRtVzliSEg2ZEd5aGtVNFdoLV96Um9B?oc=5",
+   "date": "2026-12-31T03:06:01Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "8c3f7bfbba",
+   "first": "2026-12-31T03:06:01Z",
+   "last": "2026-12-31T03:06:01Z",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "hunter"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Frost Mage Guide - Talents, Rotations & More",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50VzJHUi13YnlvTjkwdUpCTmNZeGZlYTJOUHg0U0VqaER5M3dHVlJhUHBOUkstbHRTemZRUEF0SURlME9HZHRMRU9ZYlpXMU91Szd0R2JScHdaNEtMbFRiZExDek1CTHFLSmc?oc=5",
@@ -102,13 +162,30 @@
    "first": "2026-12-30T23:49:30Z",
    "last": "2026-12-30T23:49:30Z",
    "tags": [
+    "classes",
     "items",
-    "leveling",
-    "classes"
+    "leveling"
    ],
    "classes": [
     "shaman"
    ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "ASMR World of Warcraft : Forever - Fall asleep with me while I am whispering in French 🇫🇷",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55c1g4LUZkWmViOFAzNmJZcjdnZU5TaVZMYmRjRGx3bDd1dVlLTThWRG0wc3hIVGNHS2FZ?oc=5",
+   "date": "2026-12-30T23:16:08Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Howl.Link",
+   "icon": "inv_misc_spyglass_03",
+   "id": "d3a4aeecc8",
+   "first": "2026-12-30T23:16:08Z",
+   "last": "2026-12-30T23:16:08Z",
+   "tags": [],
+   "classes": [],
    "n": 1,
    "official": false,
    "also": []
@@ -408,80 +485,6 @@
    "also": []
   },
   {
-   "title": "WoW Forever – How to Reach Mount Hyjal Through Darkwhisper Gorge",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTZDMUdiYTRTMVN3bmVpbU1VOWF5VEVZRHh4N3QtbE5yZkZCV2pCam05emQxRXJHbENtd2R3MWIzVWVwZVlkdS1HTjdaNjVyLWtUeXdsRi1OSzlwYndqWlJpa2JFQTZJN0U2eE1IYXd1MEpNV0xlWE5DcnlXSVlXQldvaXJWNURPNFdGakdscW5jSDA?oc=5",
-   "date": "2026-12-30T08:00:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Guided.news",
-   "icon": "inv_misc_spyglass_03",
-   "id": "3a862cd81e",
-   "first": "2026-12-30T08:00:00Z",
-   "last": "2026-12-30T08:00:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
-   "date": "2026-12-30T00:33:17Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "f3b9b8729d",
-   "first": "2026-12-30T00:33:17Z",
-   "last": "2026-12-30T00:33:17Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "rogue"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Demonology Warlock | Hadoogin - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0k1eHFKN3hhQzNyZEIwZ0dkSzktWlVXbzRpZG9Gb0kzZkkzcGhCaWdiSlZvUVpUMjlBcS15Y3h4V3VBaGVNNGd6NTFfbmRvTmVKNGsyTnVzNXk5R1p2OERZU0NhemVnZE4yeUIxVWsxYmhOd0hrMTdfUjZUWWk4Tg?oc=5",
-   "date": "2026-12-29T22:55:02Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "ca9319dd8b",
-   "first": "2026-12-29T22:55:02Z",
-   "last": "2026-12-29T22:55:02Z",
-   "tags": [],
-   "classes": [
-    "warlock"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "World of Warcraft: Forever Players Are Quitting After Hitting Level 60",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGJhdEo3eFFHUEUwYkNOeEJ5RnFXR0gyLUdHdDZONG9GYWcydndYQTRkamYydHllNzk3R2xCeWZkbGVjQ0NUdHJvZmRiMkl6b0dKVFh6WVNKOTNLb1pZam1mNVFUUThEdnpDczhwQ25VQjNoOVR1YVJTSnloVEdsdzg4WDAwbUtXNm1zUmhlVzhzSjA?oc=5",
-   "date": "2026-12-29T22:41:56Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameRant",
-   "icon": "inv_misc_spyglass_03",
-   "id": "4932001f78",
-   "first": "2026-12-29T22:41:56Z",
-   "last": "2026-12-29T22:41:56Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Did You Know the Prairie Wolf Pup Companion Pet Can Do Tricks?",
    "url": "https://www.warcrafttavern.com/forever/news/did-you-know-the-prairie-wolf-pup-companion-pet-can-do-tricks/",
    "date": "2026-12-28T22:53:14Z",
@@ -675,8 +678,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -759,9 +762,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
+    "raids",
     "hotfix",
-    "items",
-    "raids"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -781,8 +784,8 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [
     "paladin",
@@ -1060,8 +1063,8 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "professions"
    ],
    "classes": [],
@@ -1189,9 +1192,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
+    "raids",
     "hotfix",
-    "realms",
-    "raids"
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -1273,9 +1276,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
+    "raids",
     "hotfix",
-    "ui",
-    "raids"
+    "ui"
    ],
    "classes": [],
    "n": 1,
@@ -1480,8 +1483,8 @@
    "tags": [
     "items",
     "pvp",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 4,
@@ -1605,8 +1608,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [
@@ -1733,8 +1736,8 @@
    "tags": [
     "items",
     "pvp",
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 3,
@@ -1768,8 +1771,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1808,9 +1811,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
+    "raids",
     "hotfix",
-    "items",
-    "raids"
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1922,8 +1925,8 @@
    ],
    "classes": [
     "paladin",
-    "warrior",
-    "shaman"
+    "shaman",
+    "warrior"
    ],
    "n": 3,
    "official": true,
@@ -1956,8 +1959,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2108,10 +2111,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
+    "raids",
     "hotfix",
     "items",
-    "professions",
-    "raids"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2208,8 +2211,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2250,8 +2253,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2590,8 +2593,8 @@
    "first": "2026-12-09T21:59:12Z",
    "last": "2026-12-09T21:59:12Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2654,13 +2657,13 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -2714,8 +2717,8 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [],
@@ -2812,8 +2815,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -2912,14 +2915,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [
-    "rogue",
+    "hunter",
     "druid",
-    "hunter"
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -2984,8 +2987,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -3087,8 +3090,8 @@
    "last": "2026-12-03T18:23:56Z",
    "tags": [
     "raids",
-    "story",
-    "classes"
+    "classes",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3112,8 +3115,8 @@
     "story"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -3188,9 +3191,9 @@
    "last": "2026-12-01T22:32:00Z",
    "tags": [
     "hotfix",
+    "classes",
     "items",
-    "professions",
-    "classes"
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3720,6 +3723,48 @@
  ],
  "items": [
   {
+   "title": "Priest Leveling Guide (1-60): Best Specs, Talents, Rotations and How to Get Your Mount Early - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkUmFFcmU3ZXB3bFQ1eDN4aG55ak4yazdBWEJ2TGxKTFhMS3ZLTjFXbEFQUUw1X1g3SDVQWnRRNGp6U2hPa0RBN2hUYjFWbndZNm9ZSU9YOG5lUDdrdUVDOHRRNFVkY2lTXzFRVGI1SGpTdXdNaFcxa0hpQnQ?oc=5",
+   "date": "2026-12-31T13:27:40Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "priest"
+   ]
+  },
+  {
+   "title": "WoW Forever boot speed enchants: Minor Speed 4% vs Speed 8% | SideQuest Dad",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1RYVg1UEtnQWNBdmtGWk1zdW0tUVNiaEtJQ09lckpRUkI4VnFXNjlvcDlaQnB1YXdFRldz?oc=5",
+   "date": "2026-12-31T11:29:00Z",
+   "who": "Howl.Link",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Beast Mastery Hunter PvP Guide - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnlxVG92OGNmbDE2RHVwbm1nOHV5aTlraGFGWVQtLTJDME1lYk1FNWZZWHpVc0JUaFkyUFpPYUJGQVFSLVR1Y0FPbEpRanl0aWd2UHJaQnFJWElSb0Frd1d2UnFKUkR1TF9BMlpnSHY0dlFmUjc0QTRtVzliSEg2ZEd5aGtVNFdoLV96Um9B?oc=5",
+   "date": "2026-12-31T03:06:01Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "pvp"
+   ],
+   "classes": [
+    "hunter"
+   ]
+  },
+  {
    "title": "Frost Mage Guide - Talents, Rotations & More",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50VzJHUi13YnlvTjkwdUpCTmNZeGZlYTJOUHg0U0VqaER5M3dHVlJhUHBOUkstbHRTemZRUEF0SURlME9HZHRMRU9ZYlpXMU91Szd0R2JScHdaNEtMbFRiZExDek1CTHFLSmc?oc=5",
    "date": "2026-12-31T01:54:03Z",
@@ -3787,6 +3832,17 @@
    "classes": [
     "shaman"
    ]
+  },
+  {
+   "title": "ASMR World of Warcraft : Forever - Fall asleep with me while I am whispering in French 🇫🇷",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55c1g4LUZkWmViOFAzNmJZcjdnZU5TaVZMYmRjRGx3bDd1dVlLTThWRG0wc3hIVGNHS2FZ?oc=5",
+   "date": "2026-12-30T23:16:08Z",
+   "who": "Howl.Link",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
   },
   {
    "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
@@ -3984,56 +4040,6 @@
    "tags": [
     "ui"
    ],
-   "classes": []
-  },
-  {
-   "title": "WoW Forever – How to Reach Mount Hyjal Through Darkwhisper Gorge",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTZDMUdiYTRTMVN3bmVpbU1VOWF5VEVZRHh4N3QtbE5yZkZCV2pCam05emQxRXJHbENtd2R3MWIzVWVwZVlkdS1HTjdaNjVyLWtUeXdsRi1OSzlwYndqWlJpa2JFQTZJN0U2eE1IYXd1MEpNV0xlWE5DcnlXSVlXQldvaXJWNURPNFdGakdscW5jSDA?oc=5",
-   "date": "2026-12-30T08:00:00Z",
-   "who": "Guided.news",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
-   "date": "2026-12-30T00:33:17Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "rogue"
-   ]
-  },
-  {
-   "title": "Demonology Warlock | Hadoogin - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0k1eHFKN3hhQzNyZEIwZ0dkSzktWlVXbzRpZG9Gb0kzZkkzcGhCaWdiSlZvUVpUMjlBcS15Y3h4V3VBaGVNNGd6NTFfbmRvTmVKNGsyTnVzNXk5R1p2OERZU0NhemVnZE4yeUIxVWsxYmhOd0hrMTdfUjZUWWk4Tg?oc=5",
-   "date": "2026-12-29T22:55:02Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "warlock"
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever Players Are Quitting After Hitting Level 60",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGJhdEo3eFFHUEUwYkNOeEJ5RnFXR0gyLUdHdDZONG9GYWcydndYQTRkamYydHllNzk3R2xCeWZkbGVjQ0NUdHJvZmRiMkl6b0dKVFh6WVNKOTNLb1pZam1mNVFUUThEdnpDczhwQ25VQjNoOVR1YVJTSnloVEdsdzg4WDAwbUtXNm1zUmhlVzhzSjA?oc=5",
-   "date": "2026-12-29T22:41:56Z",
-   "who": "GameRant",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {

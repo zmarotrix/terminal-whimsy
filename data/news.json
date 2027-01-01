@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:02:44Z",
+ "updated": "2027-01-01T08:25:59Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -29,6 +29,25 @@
    "classes": [
     "hunter"
    ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft Forever All Hardcore Legacy Points",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUWVRTm1mbllDVkxCMnVnNFBRV0RucTBPX2NkTmk2NVA1UUY2ZHJfTUpHOVVpT3BfbDVCbnNxV29UelNjR09iakd2eVpFUmsyRWZkbmNRNXp6d3g5NzRCREVlNEp4UGxqQXlaV1o4U1JUS3c2cFJJMGRSZ2gzNFdqR2tCU2Jkc1JVanBhZg?oc=5",
+   "date": "2026-12-31T22:38:18Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "games.gg",
+   "icon": "inv_misc_spyglass_03",
+   "id": "606835dbe4",
+   "first": "2026-12-31T22:38:18Z",
+   "last": "2026-12-31T22:38:18Z",
+   "tags": [
+    "realms"
+   ],
+   "classes": [],
    "n": 1,
    "official": false,
    "also": []
@@ -73,17 +92,17 @@
   {
    "title": "Priest Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3YUhJdEo2Ykx6Vnp1OGNsWGxnMkdrclJya29Jcy14OVhNUENuTm91Y3Rhb1Y2WEFlTGpDVW9mS3UyS0tYajM2RVdaWnpGOHc5VkpZbnNDQ21OSlI1U21iSXFSLU53ellzdzViT3laU28?oc=5",
-   "date": "2026-12-31T20:04:35Z",
+   "date": "2026-12-31T20:04:06Z",
    "label": "press",
    "source": "Google News",
    "who": "Mobalytics",
    "icon": "inv_misc_spyglass_03",
    "id": "484d4b91eb",
-   "first": "2026-12-31T20:04:35Z",
-   "last": "2026-12-31T20:04:35Z",
+   "first": "2026-12-31T20:04:06Z",
+   "last": "2026-12-31T20:04:06Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [
     "priest"
@@ -159,8 +178,8 @@
    "first": "2026-12-31T13:27:40Z",
    "last": "2026-12-31T13:27:40Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [
     "priest"
@@ -198,8 +217,8 @@
    "first": "2026-12-31T08:05:06Z",
    "last": "2026-12-31T08:05:06Z",
    "tags": [
-    "items",
-    "realms"
+    "realms",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -357,9 +376,9 @@
    "first": "2026-12-30T23:49:30Z",
    "last": "2026-12-30T23:49:30Z",
    "tags": [
+    "leveling",
     "classes",
-    "items",
-    "leveling"
+    "items"
    ],
    "classes": [
     "shaman"
@@ -496,23 +515,6 @@
    "tags": [
     "professions"
    ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Casually Classic: How can WoW Forever’s endgame be designed to last forever?",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlRHNFd5a0RXU0FucklRNXp0V21vbTJrRFNQcTNhc1M5MDllM1p4YjhfU1lBUUc3cTQwSy0wTGpSM0dvcnRpZmt3U1N5WUtTem0td1dCb1hiWlpOSDhhWU00SzI4dWdrTWJ5ZjhNX1d6dVJsRW9iMjRpUHktZmVXbld2UXpXZ3VONl9Xb3ZRaUZBNW9Vcjl0NFg2TXZuVVB6MmNaaGhkd0R0bFljX1E?oc=5",
-   "date": "2026-12-30T17:00:32Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Massively Overpowered",
-   "icon": "inv_misc_spyglass_03",
-   "id": "9183eb2a93",
-   "first": "2026-12-30T17:00:32Z",
-   "last": "2026-12-30T17:00:32Z",
-   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -712,8 +714,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -796,8 +798,8 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "items",
     "raids",
+    "items",
     "hotfix"
    ],
    "classes": [],
@@ -822,8 +824,8 @@
     "professions"
    ],
    "classes": [
-    "paladin",
-    "warlock"
+    "warlock",
+    "paladin"
    ],
    "n": 2,
    "official": false,
@@ -964,8 +966,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "items",
-    "economy"
+    "economy",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1126,8 +1128,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1205,8 +1207,8 @@
    "last": "2026-12-17T06:35:00Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -1227,8 +1229,8 @@
    "last": "2026-12-17T06:24:25Z",
    "tags": [
     "raids",
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1310,8 +1312,8 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "ui",
     "raids",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -1515,10 +1517,10 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "items",
     "pvp",
-    "hotfix",
-    "raids"
+    "items",
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 4,
@@ -1768,10 +1770,10 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "items",
     "pvp",
-    "hotfix",
-    "raids"
+    "items",
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 3,
@@ -1805,8 +1807,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "economy",
-    "leveling"
+    "leveling",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1845,8 +1847,8 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "items",
     "raids",
+    "items",
     "hotfix"
    ],
    "classes": [],
@@ -2076,8 +2078,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "hotfix",
-    "professions"
+    "professions",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -2145,10 +2147,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "items",
     "raids",
-    "hotfix",
-    "professions"
+    "professions",
+    "items",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2184,8 +2186,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2207,8 +2209,8 @@
     "hotfix"
    ],
    "classes": [
-    "mage",
-    "priest"
+    "priest",
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -2347,8 +2349,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -2464,8 +2466,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "shaman",
@@ -2546,8 +2548,8 @@
    "last": "2026-12-10T03:45:56Z",
    "tags": [
     "raids",
-    "realms",
-    "pvp"
+    "pvp",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2696,8 +2698,8 @@
     "hotfix"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2828,8 +2830,8 @@
    "first": "2026-12-06T02:00:01.201000Z",
    "last": "2026-12-06T02:00:01.201000Z",
    "tags": [
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2849,8 +2851,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -2955,8 +2957,8 @@
    ],
    "classes": [
     "rogue",
-    "hunter",
-    "druid"
+    "druid",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -3020,9 +3022,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
+    "leveling",
     "classes",
-    "hotfix",
-    "leveling"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3042,8 +3044,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3123,8 +3125,8 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "story",
     "raids",
+    "story",
     "classes"
    ],
    "classes": [],
@@ -3145,8 +3147,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "rogue",
@@ -3224,10 +3226,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "items",
+    "professions",
     "classes",
-    "hotfix",
-    "professions"
+    "items",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3462,8 +3464,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "hotfix",
-    "pvp"
+    "pvp",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -3557,8 +3559,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "items",
-    "business"
+    "business",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -3751,6 +3753,19 @@
    ]
   },
   {
+   "title": "World of Warcraft Forever All Hardcore Legacy Points",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUWVRTm1mbllDVkxCMnVnNFBRV0RucTBPX2NkTmk2NVA1UUY2ZHJfTUpHOVVpT3BfbDVCbnNxV29UelNjR09iakd2eVpFUmsyRWZkbmNRNXp6d3g5NzRCREVlNEp4UGxqQXlaV1o4U1JUS3c2cFJJMGRSZ2gzNFdqR2tCU2Jkc1JVanBhZg?oc=5",
+   "date": "2026-12-31T22:38:18Z",
+   "who": "games.gg",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "realms"
+   ],
+   "classes": []
+  },
+  {
    "title": "Ironforge PRIEST TRAINER! Location - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44RjgwYklvcl85LVFYV0VkMXU3c0J0RnFLbTBzZXB4UTljdEU0dHFzWlgxamFwUkhnY0NRcGVhWWwxSWVyemtmTkdpcE5ZZ2JYTFZfc0xPX0FCcEV5?oc=5",
    "date": "2026-12-31T22:10:12Z",
@@ -3778,7 +3793,7 @@
   {
    "title": "Priest Leveling Guide (Level 1-60) - Talents, Rotations, Races & More",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3YUhJdEo2Ykx6Vnp1OGNsWGxnMkdrclJya29Jcy14OVhNUENuTm91Y3Rhb1Y2WEFlTGpDVW9mS3UyS0tYajM2RVdaWnpGOHc5VkpZbnNDQ21OSlI1U21iSXFSLU53ellzdzViT3laU28?oc=5",
-   "date": "2026-12-31T20:04:35Z",
+   "date": "2026-12-31T20:04:06Z",
    "who": "Mobalytics",
    "source": "Google News",
    "label": "press",
@@ -4072,17 +4087,6 @@
    "tags": [
     "professions"
    ],
-   "classes": []
-  },
-  {
-   "title": "Casually Classic: How can WoW Forever’s endgame be designed to last forever?",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlRHNFd5a0RXU0FucklRNXp0V21vbTJrRFNQcTNhc1M5MDllM1p4YjhfU1lBUUc3cTQwSy0wTGpSM0dvcnRpZmt3U1N5WUtTem0td1dCb1hiWlpOSDhhWU00SzI4dWdrTWJ5ZjhNX1d6dVJsRW9iMjRpUHktZmVXbld2UXpXZ3VONl9Xb3ZRaUZBNW9Vcjl0NFg2TXZuVVB6MmNaaGhkd0R0bFljX1E?oc=5",
-   "date": "2026-12-30T17:00:32Z",
-   "who": "Massively Overpowered",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
    "classes": []
   },
   {

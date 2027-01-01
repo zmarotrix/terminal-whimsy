@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:42:30Z",
+ "updated": "2027-01-01T05:02:44Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,25 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Hunter Pets Guide and Locations - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55Q2hvcUpoaFUwdXM3SExKbmEzdWg4c1ZLMmhxaXpocS1yWFlKbVJzN2RtT1paMlhBWFMzcWhFQnZsdTJTeDVkNVI2emV0eExaN2tNTTlMX1lsSjFtaDhYbER3?oc=5",
+   "date": "2027-01-01T01:05:12Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "548c96935a",
+   "first": "2027-01-01T01:05:12Z",
+   "last": "2027-01-01T01:05:12Z",
+   "tags": [],
+   "classes": [
+    "hunter"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Ironforge PRIEST TRAINER! Location - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44RjgwYklvcl85LVFYV0VkMXU3c0J0RnFLbTBzZXB4UTljdEU0dHFzWlgxamFwUkhnY0NRcGVhWWwxSWVyemtmTkdpcE5ZZ2JYTFZfc0xPX0FCcEV5?oc=5",
@@ -500,25 +519,6 @@
    "also": []
   },
   {
-   "title": "Shockadin Leveling Guide (Level 1-60): Solo & Healing as Hybrid & DPS - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTk9sQ1JCeEp2RGMxSENOVlRrWEpaNGhpVHBPTDZ3NDhzdm5KRWxDTTBQLWhGYmF1ZWtVZjBNVTFyM2dsVVVxNkg2eDFpRlV0bGdjdXdqUzVnN0xVSUtVTUd4U2FnYl9YcF9XeXZOMUM1bDdia1Z0S2cwRE9LRzN5d0FzN1dJNFRmSXlZZU5NTEJYWHJoUXBEZXdrREFQRHlR?oc=5",
-   "date": "2026-12-30T15:50:20Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "0568b2b407",
-   "first": "2026-12-30T15:50:20Z",
-   "last": "2026-12-30T15:50:20Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Did You Know the Prairie Wolf Pup Companion Pet Can Do Tricks?",
    "url": "https://www.warcrafttavern.com/forever/news/did-you-know-the-prairie-wolf-pup-companion-pet-can-do-tricks/",
    "date": "2026-12-28T22:53:14Z",
@@ -567,8 +567,8 @@
    "last": "2026-12-23T18:17:39Z",
    "tags": [
     "economy",
-    "hotfix",
-    "leveling"
+    "leveling",
+    "hotfix"
    ],
    "classes": [
     "mage"
@@ -712,8 +712,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [
     "mage"
@@ -775,8 +775,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -796,9 +796,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "hotfix",
     "items",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -818,12 +818,12 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [
-    "warlock",
-    "paladin"
+    "paladin",
+    "warlock"
    ],
    "n": 2,
    "official": false,
@@ -925,8 +925,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -986,8 +986,8 @@
    "last": "2026-12-18T18:59:52Z",
    "tags": [
     "professions",
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "paladin"
@@ -1097,9 +1097,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
+    "raids",
     "hotfix",
-    "professions",
-    "raids"
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -1204,9 +1204,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "pvp",
     "raids",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -1226,8 +1226,8 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "realms"
    ],
    "classes": [],
@@ -1267,8 +1267,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "ui",
     "raids",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -1310,9 +1310,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "hotfix",
     "ui",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -1331,8 +1331,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1642,8 +1642,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "hotfix",
     "raids",
+    "hotfix",
     "classes"
    ],
    "classes": [
@@ -1748,8 +1748,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1845,9 +1845,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "hotfix",
     "items",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -1893,8 +1893,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1931,8 +1931,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [
     "warrior"
@@ -1993,8 +1993,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2014,8 +2014,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2034,8 +2034,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2055,8 +2055,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2124,8 +2124,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2145,10 +2145,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "hotfix",
     "items",
-    "professions",
-    "raids"
+    "raids",
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2207,8 +2207,8 @@
     "hotfix"
    ],
    "classes": [
-    "priest",
-    "mage"
+    "mage",
+    "priest"
    ],
    "n": 1,
    "official": false,
@@ -2245,8 +2245,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2266,8 +2266,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2287,8 +2287,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2375,8 +2375,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2468,8 +2468,8 @@
     "raids"
    ],
    "classes": [
-    "paladin",
-    "shaman"
+    "shaman",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -2545,9 +2545,9 @@
    "first": "2026-12-10T03:45:56Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
-    "pvp",
     "raids",
-    "realms"
+    "realms",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -2627,8 +2627,8 @@
    "first": "2026-12-09T21:59:12Z",
    "last": "2026-12-09T21:59:12Z",
    "tags": [
-    "hotfix",
-    "raids"
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2691,9 +2691,9 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "hotfix",
+    "raids",
     "classes",
-    "raids"
+    "hotfix"
    ],
    "classes": [
     "hunter",
@@ -2751,9 +2751,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "hotfix",
+    "raids",
     "classes",
-    "raids"
+    "hotfix"
    ],
    "classes": [],
    "n": 1,
@@ -2949,9 +2949,9 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "hotfix",
+    "raids",
     "classes",
-    "raids"
+    "hotfix"
    ],
    "classes": [
     "rogue",
@@ -3020,8 +3020,8 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "hotfix",
     "classes",
+    "hotfix",
     "leveling"
    ],
    "classes": [],
@@ -3123,9 +3123,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "classes",
     "story",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3224,10 +3224,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "hotfix",
     "items",
-    "professions",
-    "classes"
+    "classes",
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3286,8 +3286,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3439,8 +3439,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "hotfix",
-    "classes"
+    "classes",
+    "hotfix"
    ],
    "classes": [
     "druid"
@@ -3557,8 +3557,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "business",
-    "items"
+    "items",
+    "business"
    ],
    "classes": [],
    "n": 2,
@@ -3737,6 +3737,19 @@
   }
  ],
  "items": [
+  {
+   "title": "Hunter Pets Guide and Locations - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55Q2hvcUpoaFUwdXM3SExKbmEzdWg4c1ZLMmhxaXpocS1yWFlKbVJzN2RtT1paMlhBWFMzcWhFQnZsdTJTeDVkNVI2emV0eExaN2tNTTlMX1lsSjFtaDhYbER3?oc=5",
+   "date": "2027-01-01T01:05:12Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "hunter"
+   ]
+  },
   {
    "title": "Ironforge PRIEST TRAINER! Location - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44RjgwYklvcl85LVFYV0VkMXU3c0J0RnFLbTBzZXB4UTljdEU0dHFzWlgxamFwUkhnY0NRcGVhWWwxSWVyemtmTkdpcE5ZZ2JYTFZfc0xPX0FCcEV5?oc=5",
@@ -4070,19 +4083,6 @@
    "label": "press",
    "icon": "inv_misc_spyglass_03",
    "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Shockadin Leveling Guide (Level 1-60): Solo & Healing as Hybrid & DPS - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTk9sQ1JCeEp2RGMxSENOVlRrWEpaNGhpVHBPTDZ3NDhzdm5KRWxDTTBQLWhGYmF1ZWtVZjBNVTFyM2dsVVVxNkg2eDFpRlV0bGdjdXdqUzVnN0xVSUtVTUd4U2FnYl9YcF9XeXZOMUM1bDdia1Z0S2cwRE9LRzN5d0FzN1dJNFRmSXlZZU5NTEJYWHJoUXBEZXdrREFQRHlR?oc=5",
-   "date": "2026-12-30T15:50:20Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling"
-   ],
    "classes": []
   },
   {

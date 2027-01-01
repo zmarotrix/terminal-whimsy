@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:25:59Z",
+ "updated": "2027-01-01T16:02:50Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,60 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQmlKMjgxa3o3WHdRTGJ1dzFjNjlVNXlLOG9obmRXY0tPUkNBX2l1YjlFU1VxUzhfT19qeXhGMGRHYTVZbXNKcUEya2FtVGt6bUp5bTlId1hRVVI5WV82MGdBazBpclpUWExJN1ZCZmM4eFdMdTJZcm1LYmEtclRsLUU1WTNQTF9HZ1BpVGxXSVU3aDRYdGhqVlAzMFJSOTBPUFRTcDRpMDlsOFFGYVpQTE1MWm5USHhTYjUzSHhpM1owSVZYWGF3?oc=5",
+   "date": "2027-01-01T14:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "PC Gamer",
+   "icon": "inv_misc_spyglass_03",
+   "id": "01dff047ee",
+   "first": "2027-01-01T14:00:00Z",
+   "last": "2027-01-01T14:00:00Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "World of Warcraft: Forever Players Find Major Problem With Legacy Epic Mount",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXlzNnJXeUdfbGg1RkZfNHdfWk9SX284cFZFbzV0YzdwZEFlRTR0VEhCQTdVYWlxc2luWnhSSzR0c2xEUU1zMmwyTHhmc2pDUmpGdl9uak5sYWNDTXByLU02UE5odktzWHNIRXRWRHN2ZnYzQjVxMGU3ZGNxc1BiQ0JITzlTNDRNYmduZHh4cWg3eTdDWlp4RGVVWQ?oc=5",
+   "date": "2027-01-01T13:34:19Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "GameRant",
+   "icon": "inv_misc_spyglass_03",
+   "id": "32ad0f7dc7",
+   "first": "2027-01-01T13:34:19Z",
+   "last": "2027-01-01T13:34:19Z",
+   "tags": [],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Best Professions for Making Gold in WoW Forever (with Current Costs)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80OWh2R0FTaE5zdzFCV25BZ1QtaUM0WWhwVDhDZkxlTEV3RUhfbmtha2FRQzNmaHVXVVFTY2tTVjFpU29saXByeTRLRThNZ2pzQUlodXNKd0swbjlQMlY1MHBCa3JMUzViVkh1ZmNkelRibzV5NWF4SWlBNnY?oc=5",
+   "date": "2027-01-01T11:37:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Sportskeeda",
+   "icon": "inv_misc_spyglass_03",
+   "id": "e415eaef18",
+   "first": "2027-01-01T11:37:00Z",
+   "last": "2027-01-01T11:37:00Z",
+   "tags": [
+    "economy",
+    "professions"
+   ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Hunter Pets Guide and Locations - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55Q2hvcUpoaFUwdXM3SExKbmEzdWg4c1ZLMmhxaXpocS1yWFlKbVJzN2RtT1paMlhBWFMzcWhFQnZsdTJTeDVkNVI2emV0eExaN2tNTTlMX1lsSjFtaDhYbER3?oc=5",
@@ -101,8 +155,8 @@
    "first": "2026-12-31T20:04:06Z",
    "last": "2026-12-31T20:04:06Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [
     "priest"
@@ -178,8 +232,8 @@
    "first": "2026-12-31T13:27:40Z",
    "last": "2026-12-31T13:27:40Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [
     "priest"
@@ -376,8 +430,8 @@
    "first": "2026-12-30T23:49:30Z",
    "last": "2026-12-30T23:49:30Z",
    "tags": [
-    "leveling",
     "classes",
+    "leveling",
     "items"
    ],
    "classes": [
@@ -462,65 +516,6 @@
    "also": []
   },
   {
-   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
-   "date": "2026-12-30T18:37:32Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "af7124b1a2",
-   "first": "2026-12-30T18:37:32Z",
-   "last": "2026-12-30T18:37:32Z",
-   "tags": [],
-   "classes": [
-    "shaman"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
-   "date": "2026-12-30T17:45:18Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "a6b21e1a03",
-   "first": "2026-12-30T17:45:18Z",
-   "last": "2026-12-30T17:45:18Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "warrior"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Tribal or Elemental Leatherworking in WoW Forever and how to unlock each",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaWMtcHd2eFE5RDRsa3FZeUxOSnBXRnVRSGxCcmpiUmFKVjd3M3FPNjhFaENDaFhITWp5RXRfcmVKWFowUDJ0Sm9fR2xMdms5c3QtV0lfLVdpTFhWT0lFT19NX3UzcGhQT2hOT0pmR3JtRy1JaDdBODBqTkxQd2tTM2pEaWlIU0dzRUZTVlFiV0lEdFhwVFVMZXZLMXROY291bkxR?oc=5",
-   "date": "2026-12-30T17:16:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Destructoid",
-   "icon": "inv_misc_spyglass_03",
-   "id": "eb5c195825",
-   "first": "2026-12-30T17:16:00Z",
-   "last": "2026-12-30T17:16:00Z",
-   "tags": [
-    "professions"
-   ],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
    "title": "Did You Know the Prairie Wolf Pup Companion Pet Can Do Tricks?",
    "url": "https://www.warcrafttavern.com/forever/news/did-you-know-the-prairie-wolf-pup-companion-pet-can-do-tricks/",
    "date": "2026-12-28T22:53:14Z",
@@ -569,8 +564,8 @@
    "last": "2026-12-23T18:17:39Z",
    "tags": [
     "economy",
-    "leveling",
-    "hotfix"
+    "hotfix",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -714,8 +709,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [
     "mage"
@@ -777,8 +772,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "raids",
-    "leveling"
+    "leveling",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -798,9 +793,9 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "raids",
+    "hotfix",
     "items",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -820,12 +815,12 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [
-    "warlock",
-    "paladin"
+    "paladin",
+    "warlock"
    ],
    "n": 2,
    "official": false,
@@ -927,8 +922,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -988,8 +983,8 @@
    "last": "2026-12-18T18:59:52Z",
    "tags": [
     "professions",
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "paladin"
@@ -1099,9 +1094,9 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "raids",
     "hotfix",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -1128,8 +1123,8 @@
    "first": "2026-12-18T01:18:20Z",
    "last": "2026-12-18T01:18:20Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -1206,9 +1201,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "raids",
     "pvp",
-    "realms"
+    "realms",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1228,9 +1223,9 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "raids",
+    "hotfix",
     "realms",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1269,8 +1264,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "raids",
     "ui",
+    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -1312,9 +1307,9 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "raids",
+    "hotfix",
     "ui",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1333,8 +1328,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1519,8 +1514,8 @@
    "tags": [
     "pvp",
     "items",
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 4,
@@ -1644,8 +1639,8 @@
    "first": "2026-12-15T21:53:02Z",
    "last": "2026-12-15T22:46:41Z",
    "tags": [
-    "raids",
     "hotfix",
+    "raids",
     "classes"
    ],
    "classes": [
@@ -1750,8 +1745,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1772,8 +1767,8 @@
    "tags": [
     "pvp",
     "items",
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 3,
@@ -1847,9 +1842,9 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "raids",
+    "hotfix",
     "items",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 2,
@@ -1895,8 +1890,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -1933,8 +1928,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [
     "warrior"
@@ -1995,8 +1990,8 @@
    "first": "2026-12-12T02:24:00Z",
    "last": "2026-12-12T02:24:00Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2016,8 +2011,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2036,8 +2031,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2057,8 +2052,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2078,8 +2073,8 @@
    "first": "2026-12-11T22:16:43Z",
    "last": "2026-12-11T23:36:28Z",
    "tags": [
-    "professions",
-    "hotfix"
+    "hotfix",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -2126,8 +2121,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "raids",
-    "professions"
+    "professions",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2147,10 +2142,10 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
-    "raids",
+    "hotfix",
     "professions",
     "items",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2186,8 +2181,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2209,8 +2204,8 @@
     "hotfix"
    ],
    "classes": [
-    "priest",
-    "mage"
+    "mage",
+    "priest"
    ],
    "n": 1,
    "official": false,
@@ -2247,8 +2242,8 @@
    "first": "2026-12-11T02:16:30Z",
    "last": "2026-12-11T02:16:30Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2268,8 +2263,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "raids",
-    "classes"
+    "classes",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2289,8 +2284,8 @@
    "first": "2026-12-10T23:34:30Z",
    "last": "2026-12-10T23:34:30Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2349,8 +2344,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 2,
@@ -2377,8 +2372,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2466,8 +2461,8 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
     "shaman",
@@ -2547,9 +2542,9 @@
    "first": "2026-12-10T03:45:56Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
-    "raids",
     "pvp",
-    "realms"
+    "realms",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2629,8 +2624,8 @@
    "first": "2026-12-09T21:59:12Z",
    "last": "2026-12-09T21:59:12Z",
    "tags": [
-    "raids",
-    "hotfix"
+    "hotfix",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2693,13 +2688,13 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "raids",
+    "hotfix",
     "classes",
-    "hotfix"
+    "raids"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -2753,9 +2748,9 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "raids",
+    "hotfix",
     "classes",
-    "hotfix"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -2830,8 +2825,8 @@
    "first": "2026-12-06T02:00:01.201000Z",
    "last": "2026-12-06T02:00:01.201000Z",
    "tags": [
-    "realms",
-    "hotfix"
+    "hotfix",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2851,8 +2846,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 2,
@@ -2951,14 +2946,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "raids",
+    "hotfix",
     "classes",
-    "hotfix"
+    "raids"
    ],
    "classes": [
-    "rogue",
     "druid",
-    "hunter"
+    "hunter",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -3022,9 +3017,9 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
+    "hotfix",
     "leveling",
-    "classes",
-    "hotfix"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3044,8 +3039,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3125,9 +3120,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "raids",
+    "classes",
     "story",
-    "classes"
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3147,12 +3142,12 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "raids",
-    "story"
+    "story",
+    "raids"
    ],
    "classes": [
-    "rogue",
-    "druid"
+    "druid",
+    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -3226,10 +3221,10 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "professions",
+    "hotfix",
     "classes",
-    "items",
-    "hotfix"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3288,8 +3283,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "raids",
-    "items"
+    "items",
+    "raids"
    ],
    "classes": [],
    "n": 1,
@@ -3346,8 +3341,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "items",
-    "professions"
+    "professions",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3441,8 +3436,8 @@
    "first": "2026-11-25T23:25:08.237000Z",
    "last": "2026-11-25T23:25:08.237000Z",
    "tags": [
-    "classes",
-    "hotfix"
+    "hotfix",
+    "classes"
    ],
    "classes": [
     "druid"
@@ -3740,6 +3735,42 @@
  ],
  "items": [
   {
+   "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQmlKMjgxa3o3WHdRTGJ1dzFjNjlVNXlLOG9obmRXY0tPUkNBX2l1YjlFU1VxUzhfT19qeXhGMGRHYTVZbXNKcUEya2FtVGt6bUp5bTlId1hRVVI5WV82MGdBazBpclpUWExJN1ZCZmM4eFdMdTJZcm1LYmEtclRsLUU1WTNQTF9HZ1BpVGxXSVU3aDRYdGhqVlAzMFJSOTBPUFRTcDRpMDlsOFFGYVpQTE1MWm5USHhTYjUzSHhpM1owSVZYWGF3?oc=5",
+   "date": "2027-01-01T14:00:00Z",
+   "who": "PC Gamer",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "World of Warcraft: Forever Players Find Major Problem With Legacy Epic Mount",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXlzNnJXeUdfbGg1RkZfNHdfWk9SX284cFZFbzV0YzdwZEFlRTR0VEhCQTdVYWlxc2luWnhSSzR0c2xEUU1zMmwyTHhmc2pDUmpGdl9uak5sYWNDTXByLU02UE5odktzWHNIRXRWRHN2ZnYzQjVxMGU3ZGNxc1BiQ0JITzlTNDRNYmduZHh4cWg3eTdDWlp4RGVVWQ?oc=5",
+   "date": "2027-01-01T13:34:19Z",
+   "who": "GameRant",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
+   "title": "Best Professions for Making Gold in WoW Forever (with Current Costs)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80OWh2R0FTaE5zdzFCV25BZ1QtaUM0WWhwVDhDZkxlTEV3RUhfbmtha2FRQzNmaHVXVVFTY2tTVjFpU29saXByeTRLRThNZ2pzQUlodXNKd0swbjlQMlY1MHBCa3JMUzViVkh1ZmNkelRibzV5NWF4SWlBNnY?oc=5",
+   "date": "2027-01-01T11:37:00Z",
+   "who": "Sportskeeda",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "economy",
+    "professions"
+   ],
+   "classes": []
+  },
+  {
    "title": "Hunter Pets Guide and Locations - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55Q2hvcUpoaFUwdXM3SExKbmEzdWg4c1ZLMmhxaXpocS1yWFlKbVJzN2RtT1paMlhBWFMzcWhFQnZsdTJTeDVkNVI2emV0eExaN2tNTTlMX1lsSjFtaDhYbER3?oc=5",
    "date": "2027-01-01T01:05:12Z",
@@ -4047,47 +4078,6 @@
    "classes": [
     "mage"
    ]
-  },
-  {
-   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
-   "date": "2026-12-30T18:37:32Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "shaman"
-   ]
-  },
-  {
-   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
-   "date": "2026-12-30T17:45:18Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "warrior"
-   ]
-  },
-  {
-   "title": "Tribal or Elemental Leatherworking in WoW Forever and how to unlock each",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaWMtcHd2eFE5RDRsa3FZeUxOSnBXRnVRSGxCcmpiUmFKVjd3M3FPNjhFaENDaFhITWp5RXRfcmVKWFowUDJ0Sm9fR2xMdms5c3QtV0lfLVdpTFhWT0lFT19NX3UzcGhQT2hOT0pmR3JtRy1JaDdBODBqTkxQd2tTM2pEaWlIU0dzRUZTVlFiV0lEdFhwVFVMZXZLMXROY291bkxR?oc=5",
-   "date": "2026-12-30T17:16:00Z",
-   "who": "Destructoid",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "professions"
-   ],
-   "classes": []
   },
   {
    "title": "Did You Know the Prairie Wolf Pup Companion Pet Can Do Tricks?",

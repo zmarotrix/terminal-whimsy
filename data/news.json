@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:02:50Z",
+ "updated": "2027-01-01T17:29:13Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,25 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
+   "date": "2027-01-01T17:06:27Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "af7124b1a2",
+   "first": "2027-01-01T17:06:27Z",
+   "last": "2027-01-01T17:06:27Z",
+   "tags": [],
+   "classes": [
+    "shaman"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQmlKMjgxa3o3WHdRTGJ1dzFjNjlVNXlLOG9obmRXY0tPUkNBX2l1YjlFU1VxUzhfT19qeXhGMGRHYTVZbXNKcUEya2FtVGt6bUp5bTlId1hRVVI5WV82MGdBazBpclpUWExJN1ZCZmM4eFdMdTJZcm1LYmEtclRsLUU1WTNQTF9HZ1BpVGxXSVU3aDRYdGhqVlAzMFJSOTBPUFRTcDRpMDlsOFFGYVpQTE1MWm5USHhTYjUzSHhpM1owSVZYWGF3?oc=5",
@@ -64,6 +83,27 @@
     "professions"
    ],
    "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
+   "date": "2027-01-01T03:17:42Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "a6b21e1a03",
+   "first": "2027-01-01T03:17:42Z",
+   "last": "2027-01-01T03:17:42Z",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "warrior"
+   ],
    "n": 1,
    "official": false,
    "also": []
@@ -430,9 +470,9 @@
    "first": "2026-12-30T23:49:30Z",
    "last": "2026-12-30T23:49:30Z",
    "tags": [
+    "items",
     "classes",
-    "leveling",
-    "items"
+    "leveling"
    ],
    "classes": [
     "shaman"
@@ -471,46 +511,6 @@
    "last": "2026-12-30T23:15:21Z",
    "tags": [],
    "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Combat Rogue Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ublRCMDFnN2xMZHVFQTltTXo1UHRJUnpqenNjekRaSzhRUEpkem1KYkZ3SnVmeXZvZEw1aXA4ZDk2ZDBTNTFVZlc3QktENmFlN0lGM3dyUGJXcnZwemhONmN2ZnhoT0JUMmNuTQ?oc=5",
-   "date": "2026-12-30T22:31:06Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "d584c4d40d",
-   "first": "2026-12-30T22:31:06Z",
-   "last": "2026-12-30T22:31:06Z",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "rogue"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Arcane Mage Guide | Avoid",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85MWhMQWtYVmIwdDNsYTNvU1N1Y0JENExSOVY3YjZnbFNuUmhQcEV5STlwRlpQaHYwR2cwa1RjVV9WekdScjFYMU9EZ2hPdnQ1WFljaGQteEtDbkYzcU9ZMTNGbDBjOVJnRDJDQlhQX21HbTc2NnpF?oc=5",
-   "date": "2026-12-30T20:50:06Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "3a7dd8f914",
-   "first": "2026-12-30T20:50:06Z",
-   "last": "2026-12-30T20:50:06Z",
-   "tags": [],
-   "classes": [
-    "mage"
-   ],
    "n": 1,
    "official": false,
    "also": []
@@ -709,8 +709,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -772,8 +772,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -794,8 +794,8 @@
    "last": "2026-12-19T17:16:40Z",
    "tags": [
     "hotfix",
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -815,8 +815,8 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [
     "paladin",
@@ -922,8 +922,8 @@
    "first": "2026-12-18T22:15:31Z",
    "last": "2026-12-18T22:15:31Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1095,8 +1095,8 @@
    "last": "2026-12-18T02:06:23Z",
    "tags": [
     "hotfix",
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 2,
@@ -1201,9 +1201,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
-    "pvp",
     "realms",
-    "raids"
+    "raids",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -1224,8 +1224,8 @@
    "last": "2026-12-17T06:24:25Z",
    "tags": [
     "hotfix",
-    "realms",
-    "raids"
+    "raids",
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -1328,8 +1328,8 @@
    "first": "2026-12-16T22:39:23Z",
    "last": "2026-12-16T22:39:23Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1745,8 +1745,8 @@
    "first": "2026-12-15T17:59:55Z",
    "last": "2026-12-15T17:59:55Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1802,8 +1802,8 @@
    "first": "2026-12-15T16:15:19Z",
    "last": "2026-12-15T16:15:19Z",
    "tags": [
-    "leveling",
-    "economy"
+    "economy",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -1843,8 +1843,8 @@
    "last": "2026-12-15T01:39:38Z",
    "tags": [
     "hotfix",
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 2,
@@ -1890,8 +1890,8 @@
    "first": "2026-12-14T21:07:14Z",
    "last": "2026-12-14T21:07:14Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -1928,8 +1928,8 @@
    "first": "2026-12-12T15:35:59Z",
    "last": "2026-12-12T15:35:59Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [
     "warrior"
@@ -1956,8 +1956,8 @@
    ],
    "classes": [
     "paladin",
-    "warrior",
-    "shaman"
+    "shaman",
+    "warrior"
    ],
    "n": 3,
    "official": true,
@@ -2011,8 +2011,8 @@
    "first": "2026-12-12T01:47:19Z",
    "last": "2026-12-12T01:47:19Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2031,8 +2031,8 @@
    "first": "2026-12-12T01:37:25Z",
    "last": "2026-12-12T01:37:25Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2052,8 +2052,8 @@
    "first": "2026-12-12T01:35:54.070000Z",
    "last": "2026-12-12T01:35:54.070000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2121,8 +2121,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2143,9 +2143,9 @@
    "last": "2026-12-11T21:16:30Z",
    "tags": [
     "hotfix",
+    "raids",
     "professions",
-    "items",
-    "raids"
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2372,8 +2372,8 @@
    "first": "2026-12-10T21:43:28Z",
    "last": "2026-12-10T21:43:28Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -2465,8 +2465,8 @@
     "raids"
    ],
    "classes": [
-    "shaman",
-    "paladin"
+    "paladin",
+    "shaman"
    ],
    "n": 1,
    "official": false,
@@ -2542,9 +2542,9 @@
    "first": "2026-12-10T03:45:56Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
-    "pvp",
     "realms",
-    "raids"
+    "raids",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -2693,8 +2693,8 @@
     "raids"
    ],
    "classes": [
-    "hunter",
-    "warlock"
+    "warlock",
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -2951,9 +2951,9 @@
     "raids"
    ],
    "classes": [
+    "rogue",
     "druid",
-    "hunter",
-    "rogue"
+    "hunter"
    ],
    "n": 1,
    "official": false,
@@ -3018,8 +3018,8 @@
    "last": "2026-12-04T01:23:56Z",
    "tags": [
     "hotfix",
-    "leveling",
-    "classes"
+    "classes",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -3120,8 +3120,8 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "classes",
     "story",
+    "classes",
     "raids"
    ],
    "classes": [],
@@ -3146,8 +3146,8 @@
     "raids"
    ],
    "classes": [
-    "druid",
-    "rogue"
+    "rogue",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -3283,8 +3283,8 @@
    "first": "2026-12-01T18:35:23.136000Z",
    "last": "2026-12-01T18:35:23.136000Z",
    "tags": [
-    "items",
-    "raids"
+    "raids",
+    "items"
    ],
    "classes": [],
    "n": 1,
@@ -3459,8 +3459,8 @@
    "first": "2026-11-25T23:04:33.801000Z",
    "last": "2026-11-25T23:04:33.801000Z",
    "tags": [
-    "pvp",
-    "hotfix"
+    "hotfix",
+    "pvp"
    ],
    "classes": [],
    "n": 1,
@@ -3735,6 +3735,19 @@
  ],
  "items": [
   {
+   "title": "Elemental Shaman Guide | Babyhoof - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3R2t1bHZ3LWVOdTROak9kZW5iVWFodzdWalNMWld0cnQ2d2tEc1hRakVnVVNfSmMtM3pOWG96c055WllMVXhzMmhwQUtNWWVkeGticjhUVkRwYnJxanhSM3NBWWdtQklWcHFMT3NWSEpheXVsOFdZRFFxamcyZw?oc=5",
+   "date": "2027-01-01T17:06:27Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": [
+    "shaman"
+   ]
+  },
+  {
    "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQmlKMjgxa3o3WHdRTGJ1dzFjNjlVNXlLOG9obmRXY0tPUkNBX2l1YjlFU1VxUzhfT19qeXhGMGRHYTVZbXNKcUEya2FtVGt6bUp5bTlId1hRVVI5WV82MGdBazBpclpUWExJN1ZCZmM4eFdMdTJZcm1LYmEtclRsLUU1WTNQTF9HZ1BpVGxXSVU3aDRYdGhqVlAzMFJSOTBPUFRTcDRpMDlsOFFGYVpQTE1MWm5USHhTYjUzSHhpM1owSVZYWGF3?oc=5",
    "date": "2027-01-01T14:00:00Z",
@@ -3769,6 +3782,21 @@
     "professions"
    ],
    "classes": []
+  },
+  {
+   "title": "Protection Warrior Endgame Guide - Talents, Rotations, Races & More - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZIM19FdnR1WUtaY3FwOUZxZnlrMnNxQXpiOGw5b0VlRUFIMS1vbHU0RVZNSXdlejdLVXBqNWZ0ZW5ublkwbjcwME8yMnpONHp2TzFyZ3c2MVFfMmdzNWJfbGdtYjhvcW9qVFBXd3dRby1kUzlodmFPR0RsRVlBWA?oc=5",
+   "date": "2027-01-01T03:17:42Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "classes"
+   ],
+   "classes": [
+    "warrior"
+   ]
   },
   {
    "title": "Hunter Pets Guide and Locations - WoW Forever",
@@ -4050,34 +4078,6 @@
    "icon": "inv_misc_spyglass_03",
    "tags": [],
    "classes": []
-  },
-  {
-   "title": "Combat Rogue Guide - Talents, Rotations, Races & More",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ublRCMDFnN2xMZHVFQTltTXo1UHRJUnpqenNjekRaSzhRUEpkem1KYkZ3SnVmeXZvZEw1aXA4ZDk2ZDBTNTFVZlc3QktENmFlN0lGM3dyUGJXcnZwemhONmN2ZnhoT0JUMmNuTQ?oc=5",
-   "date": "2026-12-30T22:31:06Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "classes"
-   ],
-   "classes": [
-    "rogue"
-   ]
-  },
-  {
-   "title": "Arcane Mage Guide | Avoid",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85MWhMQWtYVmIwdDNsYTNvU1N1Y0JENExSOVY3YjZnbFNuUmhQcEV5STlwRlpQaHYwR2cwa1RjVV9WekdScjFYMU9EZ2hPdnQ1WFljaGQteEtDbkYzcU9ZMTNGbDBjOVJnRDJDQlhQX21HbTc2NnpF?oc=5",
-   "date": "2026-12-30T20:50:06Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": [
-    "mage"
-   ]
   },
   {
    "title": "Did You Know the Prairie Wolf Pup Companion Pet Can Do Tricks?",

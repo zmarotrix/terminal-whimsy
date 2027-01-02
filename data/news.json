@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:43:23Z",
+ "updated": "2027-01-02T05:02:57Z",
  "sources": [
   "Blizzard News",
   "Blizzard forums (US)",
@@ -14,6 +14,50 @@
   "r/wowforever"
  ],
  "stories": [
+  {
+   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
+   "date": "2027-01-02T01:46:24Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "c03932eb6f",
+   "first": "2027-01-02T01:46:24Z",
+   "last": "2027-01-02T01:46:24Z",
+   "tags": [
+    "items",
+    "leveling",
+    "classes"
+   ],
+   "classes": [
+    "shaman"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "Balance Druid Leveling Guide 1-60 - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGFLUUpvMWpBQWNFcklqSDFqNTZsYmFnNWt6cGVrYTZxZ05qQm9nbVQ3M3h6Mk9kcV9kd2pXdFozeTEtenhDeEpnSTRxNVBGZ0gxSDBVWE5rREwzWjQtS1ZMMDNVOWZIc3VyUjZyUm1vUENhaWJvS2NwcTdTdkZKcFl4bUludThtRVhz?oc=5",
+   "date": "2027-01-02T00:10:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Mobalytics",
+   "icon": "inv_misc_spyglass_03",
+   "id": "be25b206e6",
+   "first": "2027-01-02T00:10:00Z",
+   "last": "2027-01-02T00:10:00Z",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [
+    "druid"
+   ],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
   {
    "title": "Arcane Mage Guide | Avoid",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85MWhMQWtYVmIwdDNsYTNvU1N1Y0JENExSOVY3YjZnbFNuUmhQcEV5STlwRlpQaHYwR2cwa1RjVV9WekdScjFYMU9EZ2hPdnQ1WFljaGQteEtDbkYzcU9ZMTNGbDBjOVJnRDJDQlhQX21HbTc2NnpF?oc=5",
@@ -155,8 +199,8 @@
    "first": "2027-01-01T11:37:00Z",
    "last": "2027-01-01T11:37:00Z",
    "tags": [
-    "professions",
-    "economy"
+    "economy",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -292,8 +336,8 @@
    "first": "2026-12-31T20:04:06Z",
    "last": "2026-12-31T20:04:06Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [
     "priest"
@@ -369,8 +413,8 @@
    "first": "2026-12-31T13:27:40Z",
    "last": "2026-12-31T13:27:40Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [
     "priest"
@@ -408,9 +452,26 @@
    "first": "2026-12-31T08:05:06Z",
    "last": "2026-12-31T08:05:06Z",
    "tags": [
-    "realms",
-    "items"
+    "items",
+    "realms"
    ],
+   "classes": [],
+   "n": 1,
+   "official": false,
+   "also": []
+  },
+  {
+   "title": "WoW: Forever’s Wuber creator clocks out after 1.6 million downloads",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9QUXFNNVVTeGRLVTdYbVQ4R21TSjJ2OVV0SXhBZGliUWI1dUw5a2dYYXhxZVBVZVRZRVBXN1A4aDZ3MTVEUm9Z?oc=5",
+   "date": "2026-12-31T08:00:00Z",
+   "label": "press",
+   "source": "Google News",
+   "who": "Digg",
+   "icon": "inv_misc_spyglass_03",
+   "id": "0d3fe10b14",
+   "first": "2026-12-31T08:00:00Z",
+   "last": "2026-12-31T08:00:00Z",
+   "tags": [],
    "classes": [],
    "n": 1,
    "official": false,
@@ -453,65 +514,6 @@
    ],
    "classes": [
     "mage"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "WoW: Forever Europe Crowns Its First Recorded Grand Marshals And High Warlords As Rank 14 Opens",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUzVwVVlsQXN1QkkzV25QSGF1Z3UzQTl2SEZaUTBudEViUFMtZ2IwTW5YMXpSemVlMjB4bnp2c0VSc1p4ZlZ3WmJYdnQ4ekpDLXZhUF9vVl9rbVpKV21RR05BdmVrLUtxQTkzMXozdlZpZmo5T1VsM0M4dTMtVFdSN29CakZtWlFnMS1oSVVFOEdZbjRQOVRMMTdNeS1wWURVMVNSM3BDSXc3Mld2S2FsdWp5S1VaR1o1b3NYQXFvT2RYSjJhRWRxZjQ5STc2SS0zWjRR?oc=5",
-   "date": "2026-12-31T01:12:00Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "GameFragger.com",
-   "icon": "inv_misc_spyglass_03",
-   "id": "740db08bac",
-   "first": "2026-12-31T01:12:00Z",
-   "last": "2026-12-31T01:12:00Z",
-   "tags": [],
-   "classes": [],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Paladin Leveling Guide by Ruse Cruize - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRUl4STE2azhsM3B5ZEZNLXAxRTVPVVVzelUzbnBSMGxVbVprVUxXTU91MnRHcHVPZEstZUY0NDZJeWNLTTdoeXUxeUFDTGFNcXRVYXVXVmVJUE91V0I0aE1vWFFmUEtweGRFcDVsTmZDVDRiRVQwQ05MTnVNMGRWTWV3?oc=5",
-   "date": "2026-12-31T01:11:43Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "47d6670761",
-   "first": "2026-12-31T01:11:43Z",
-   "last": "2026-12-31T01:11:43Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "paladin"
-   ],
-   "n": 1,
-   "official": false,
-   "also": []
-  },
-  {
-   "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
-   "date": "2026-12-31T00:31:43Z",
-   "label": "press",
-   "source": "Google News",
-   "who": "Mobalytics",
-   "icon": "inv_misc_spyglass_03",
-   "id": "f3b9b8729d",
-   "first": "2026-12-31T00:31:43Z",
-   "last": "2026-12-31T00:31:43Z",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "rogue"
    ],
    "n": 1,
    "official": false,
@@ -711,8 +713,8 @@
    "tags": [
     "hotfix",
     "classes",
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [
     "mage"
@@ -774,8 +776,8 @@
    "first": "2026-12-21T15:00:00Z",
    "last": "2026-12-21T15:00:00Z",
    "tags": [
-    "leveling",
-    "raids"
+    "raids",
+    "leveling"
    ],
    "classes": [],
    "n": 1,
@@ -795,8 +797,8 @@
    "first": "2026-12-19T17:16:40Z",
    "last": "2026-12-19T17:16:40Z",
    "tags": [
-    "items",
     "raids",
+    "items",
     "hotfix"
    ],
    "classes": [],
@@ -817,8 +819,8 @@
    "last": "2026-12-19T16:59:54Z",
    "tags": [
     "hotfix",
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [
     "paladin",
@@ -963,8 +965,8 @@
    "first": "2026-12-18T19:09:48Z",
    "last": "2026-12-18T19:09:48Z",
    "tags": [
-    "economy",
-    "items"
+    "items",
+    "economy"
    ],
    "classes": [],
    "n": 1,
@@ -1096,8 +1098,8 @@
    "first": "2026-12-18T00:56:23Z",
    "last": "2026-12-18T02:06:23Z",
    "tags": [
-    "professions",
     "raids",
+    "professions",
     "hotfix"
    ],
    "classes": [],
@@ -1203,9 +1205,9 @@
    "first": "2026-12-17T06:35:00Z",
    "last": "2026-12-17T06:35:00Z",
    "tags": [
+    "raids",
     "pvp",
-    "realms",
-    "raids"
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -1225,8 +1227,8 @@
    "first": "2026-12-17T06:24:25Z",
    "last": "2026-12-17T06:24:25Z",
    "tags": [
-    "realms",
     "raids",
+    "realms",
     "hotfix"
    ],
    "classes": [],
@@ -1266,8 +1268,8 @@
    "first": "2026-12-16T23:49:15.699000Z",
    "last": "2026-12-17T00:17:58Z",
    "tags": [
-    "ui",
     "raids",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -1309,8 +1311,8 @@
    "first": "2026-12-16T23:50:56Z",
    "last": "2026-12-16T23:50:56Z",
    "tags": [
-    "ui",
     "raids",
+    "ui",
     "hotfix"
    ],
    "classes": [],
@@ -1514,10 +1516,10 @@
    "first": "2026-12-15T03:21:30.247000Z",
    "last": "2026-12-16T01:50:32Z",
    "tags": [
-    "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "pvp",
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 4,
@@ -1767,10 +1769,10 @@
    "first": "2026-12-15T03:21:35Z",
    "last": "2026-12-15T17:02:07Z",
    "tags": [
-    "pvp",
     "items",
-    "hotfix",
-    "raids"
+    "pvp",
+    "raids",
+    "hotfix"
    ],
    "classes": [],
    "n": 3,
@@ -1844,8 +1846,8 @@
    "first": "2026-12-15T01:12:12Z",
    "last": "2026-12-15T01:39:38Z",
    "tags": [
-    "items",
     "raids",
+    "items",
     "hotfix"
    ],
    "classes": [],
@@ -1958,8 +1960,8 @@
    ],
    "classes": [
     "paladin",
-    "warrior",
-    "shaman"
+    "shaman",
+    "warrior"
    ],
    "n": 3,
    "official": true,
@@ -2123,8 +2125,8 @@
    "first": "2026-12-11T22:06:43.435000Z",
    "last": "2026-12-11T22:06:43.435000Z",
    "tags": [
-    "professions",
-    "raids"
+    "raids",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -2144,9 +2146,9 @@
    "first": "2026-12-11T21:16:30Z",
    "last": "2026-12-11T21:16:30Z",
    "tags": [
+    "raids",
     "professions",
     "items",
-    "raids",
     "hotfix"
    ],
    "classes": [],
@@ -2183,8 +2185,8 @@
    "first": "2026-12-11T18:00:00Z",
    "last": "2026-12-11T18:00:00Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -2206,8 +2208,8 @@
     "hotfix"
    ],
    "classes": [
-    "mage",
-    "priest"
+    "priest",
+    "mage"
    ],
    "n": 1,
    "official": false,
@@ -2265,8 +2267,8 @@
    "first": "2026-12-11T01:25:34Z",
    "last": "2026-12-11T01:25:34Z",
    "tags": [
-    "classes",
-    "raids"
+    "raids",
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -2346,8 +2348,8 @@
    "last": "2026-12-10T22:50:00Z",
    "tags": [
     "items",
-    "hotfix",
-    "realms"
+    "realms",
+    "hotfix"
    ],
    "classes": [],
    "n": 2,
@@ -2463,12 +2465,12 @@
    "first": "2026-12-10T18:20:19Z",
    "last": "2026-12-10T18:20:19Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
-    "paladin",
-    "shaman"
+    "shaman",
+    "paladin"
    ],
    "n": 1,
    "official": false,
@@ -2544,9 +2546,9 @@
    "first": "2026-12-10T03:45:56Z",
    "last": "2026-12-10T03:45:56Z",
    "tags": [
+    "raids",
     "pvp",
-    "realms",
-    "raids"
+    "realms"
    ],
    "classes": [],
    "n": 1,
@@ -2690,13 +2692,13 @@
    "first": "2026-12-09T02:23:07Z",
    "last": "2026-12-09T02:23:07Z",
    "tags": [
-    "classes",
     "raids",
+    "classes",
     "hotfix"
    ],
    "classes": [
-    "warlock",
-    "hunter"
+    "hunter",
+    "warlock"
    ],
    "n": 1,
    "official": false,
@@ -2750,8 +2752,8 @@
    "first": "2026-12-08T02:29:22Z",
    "last": "2026-12-08T02:29:22Z",
    "tags": [
-    "classes",
     "raids",
+    "classes",
     "hotfix"
    ],
    "classes": [],
@@ -2848,8 +2850,8 @@
    "first": "2026-12-04T19:36:21.017000Z",
    "last": "2026-12-05T04:02:00Z",
    "tags": [
-    "classes",
-    "leveling"
+    "leveling",
+    "classes"
    ],
    "classes": [],
    "n": 2,
@@ -2948,14 +2950,14 @@
    "first": "2026-12-04T19:59:09Z",
    "last": "2026-12-04T19:59:09Z",
    "tags": [
-    "classes",
     "raids",
+    "classes",
     "hotfix"
    ],
    "classes": [
     "rogue",
-    "druid",
-    "hunter"
+    "hunter",
+    "druid"
    ],
    "n": 1,
    "official": false,
@@ -3019,8 +3021,8 @@
    "first": "2026-12-04T01:23:56Z",
    "last": "2026-12-04T01:23:56Z",
    "tags": [
-    "classes",
     "leveling",
+    "classes",
     "hotfix"
    ],
    "classes": [],
@@ -3041,8 +3043,8 @@
    "first": "2026-12-03T20:01:53Z",
    "last": "2026-12-03T20:01:53Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3081,8 +3083,8 @@
    "first": "2026-12-03T19:07:16Z",
    "last": "2026-12-03T19:07:16Z",
    "tags": [
-    "story",
-    "items"
+    "items",
+    "story"
    ],
    "classes": [],
    "n": 1,
@@ -3122,9 +3124,9 @@
    "first": "2026-12-03T18:23:56Z",
    "last": "2026-12-03T18:23:56Z",
    "tags": [
-    "classes",
+    "raids",
     "story",
-    "raids"
+    "classes"
    ],
    "classes": [],
    "n": 1,
@@ -3144,8 +3146,8 @@
    "first": "2026-12-03T18:10:54Z",
    "last": "2026-12-03T18:10:54Z",
    "tags": [
-    "story",
-    "raids"
+    "raids",
+    "story"
    ],
    "classes": [
     "rogue",
@@ -3223,9 +3225,9 @@
    "first": "2026-12-01T22:32:00Z",
    "last": "2026-12-01T22:32:00Z",
    "tags": [
-    "professions",
-    "classes",
     "items",
+    "classes",
+    "professions",
     "hotfix"
    ],
    "classes": [],
@@ -3343,8 +3345,8 @@
    "first": "2026-11-30T13:18:00Z",
    "last": "2026-11-30T13:18:00Z",
    "tags": [
-    "professions",
-    "items"
+    "items",
+    "professions"
    ],
    "classes": [],
    "n": 1,
@@ -3556,8 +3558,8 @@
    "last": "2026-11-25T18:15:00Z",
    "tags": [
     "story",
-    "business",
-    "items"
+    "items",
+    "business"
    ],
    "classes": [],
    "n": 2,
@@ -3736,6 +3738,38 @@
   }
  ],
  "items": [
+  {
+   "title": "Elemental Shaman Leveling Guide 1-60 - Talents, Gear, Stats and More",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRDhPdkE5UUtWa0R5czJsSVl5bk5fWVpiTGNIUnZfMXZGS3lENjRDV2xCRENSYXBWV3lmSWdPNTJsdHBPZEpCOW5fV1YxT2hsRHlSWUlvYlhyLURFN3RZRFF3ajZxYW9ma2hacDFoZmRweWV2cWc5S19vWkRiUQ?oc=5",
+   "date": "2027-01-02T01:46:24Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling",
+    "classes",
+    "items"
+   ],
+   "classes": [
+    "shaman"
+   ]
+  },
+  {
+   "title": "Balance Druid Leveling Guide 1-60 - WoW Forever",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGFLUUpvMWpBQWNFcklqSDFqNTZsYmFnNWt6cGVrYTZxZ05qQm9nbVQ3M3h6Mk9kcV9kd2pXdFozeTEtenhDeEpnSTRxNVBGZ0gxSDBVWE5rREwzWjQtS1ZMMDNVOWZIc3VyUjZyUm1vUENhaWJvS2NwcTdTdkZKcFl4bUludThtRVhz?oc=5",
+   "date": "2027-01-02T00:10:00Z",
+   "who": "Mobalytics",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [
+    "leveling"
+   ],
+   "classes": [
+    "druid"
+   ]
+  },
   {
    "title": "Arcane Mage Guide | Avoid",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85MWhMQWtYVmIwdDNsYTNvU1N1Y0JENExSOVY3YjZnbFNuUmhQcEV5STlwRlpQaHYwR2cwa1RjVV9WekdScjFYMU9EZ2hPdnQ1WFljaGQteEtDbkYzcU9ZMTNGbDBjOVJnRDJDQlhQX21HbTc2NnpF?oc=5",
@@ -4013,6 +4047,17 @@
    "classes": []
   },
   {
+   "title": "WoW: Forever’s Wuber creator clocks out after 1.6 million downloads",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9QUXFNNVVTeGRLVTdYbVQ4R21TSjJ2OVV0SXhBZGliUWI1dUw5a2dYYXhxZVBVZVRZRVBXN1A4aDZ3MTVEUm9Z?oc=5",
+   "date": "2026-12-31T08:00:00Z",
+   "who": "Digg",
+   "source": "Google News",
+   "label": "press",
+   "icon": "inv_misc_spyglass_03",
+   "tags": [],
+   "classes": []
+  },
+  {
    "title": "Beast Mastery Hunter PvP Guide - WoW Forever",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnlxVG92OGNmbDE2RHVwbm1nOHV5aTlraGFGWVQtLTJDME1lYk1FNWZZWHpVc0JUaFkyUFpPYUJGQVFSLVR1Y0FPbEpRanl0aWd2UHJaQnFJWElSb0Frd1d2UnFKUkR1TF9BMlpnSHY0dlFmUjc0QTRtVzliSEg2ZEd5aGtVNFdoLV96Um9B?oc=5",
    "date": "2026-12-31T03:06:01Z",
@@ -4040,47 +4085,6 @@
    ],
    "classes": [
     "mage"
-   ]
-  },
-  {
-   "title": "WoW: Forever Europe Crowns Its First Recorded Grand Marshals And High Warlords As Rank 14 Opens",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUzVwVVlsQXN1QkkzV25QSGF1Z3UzQTl2SEZaUTBudEViUFMtZ2IwTW5YMXpSemVlMjB4bnp2c0VSc1p4ZlZ3WmJYdnQ4ekpDLXZhUF9vVl9rbVpKV21RR05BdmVrLUtxQTkzMXozdlZpZmo5T1VsM0M4dTMtVFdSN29CakZtWlFnMS1oSVVFOEdZbjRQOVRMMTdNeS1wWURVMVNSM3BDSXc3Mld2S2FsdWp5S1VaR1o1b3NYQXFvT2RYSjJhRWRxZjQ5STc2SS0zWjRR?oc=5",
-   "date": "2026-12-31T01:12:00Z",
-   "who": "GameFragger.com",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [],
-   "classes": []
-  },
-  {
-   "title": "Paladin Leveling Guide by Ruse Cruize - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRUl4STE2azhsM3B5ZEZNLXAxRTVPVVVzelUzbnBSMGxVbVprVUxXTU91MnRHcHVPZEstZUY0NDZJeWNLTTdoeXUxeUFDTGFNcXRVYXVXVmVJUE91V0I0aE1vWFFmUEtweGRFcDVsTmZDVDRiRVQwQ05MTnVNMGRWTWV3?oc=5",
-   "date": "2026-12-31T01:11:43Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "paladin"
-   ]
-  },
-  {
-   "title": "Rogue Leveling - Everything You Need to Know - WoW Forever",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcWNtM2FpcWhQUmlQZ0J2NnEwS2RxcEd2NXVwd2dxSjlWOXY5RFhrZ0lIcjBsdUpTcUdqZVhSQTgxVUQ5N2RHZ2tVN1puUDJpQjBPMGdoZl9ZTVZjdEpmY01FQ3NWdVhVTHNZSmpCeE0tbVpETnNZ?oc=5",
-   "date": "2026-12-31T00:31:43Z",
-   "who": "Mobalytics",
-   "source": "Google News",
-   "label": "press",
-   "icon": "inv_misc_spyglass_03",
-   "tags": [
-    "leveling"
-   ],
-   "classes": [
-    "rogue"
    ]
   },
   {
